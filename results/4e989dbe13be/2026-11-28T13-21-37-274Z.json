@@ -1,0 +1,318 @@
+{
+  "url": "https://www.wayfair.com/",
+  "name": "Wayfair",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1795872097274,
+  "date": "2026-11-28T13:21:37.274Z",
+  "runId": "2026-11-28T13-13-39-392Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 65747,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 429)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 429)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://www.wayfair.com/",
+    "finalUrl": "https://www.wayfair.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 38,
+      "accessibility": 90,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 33
+    },
+    "timings": {
+      "fcp": 1748,
+      "lcp": 12916,
+      "si": 6982,
+      "tbt": 2877,
+      "tti": 18940,
+      "cls": 0,
+      "ttfb": 665,
+      "maxPotentialFid": 770,
+      "serverResponseTime": 5,
+      "networkRtt": 11.9,
+      "networkServerLatency": 158.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 74.6,
+      "resourceLoadDelay": 935.7,
+      "resourceLoadDuration": 6.2,
+      "elementRenderDelay": 154
+    },
+    "weight": {
+      "total": 15251755,
+      "requests": 245,
+      "mainDocument": 156417,
+      "byType": {
+        "total": {
+          "bytes": 15248566,
+          "requests": 243
+        },
+        "media": {
+          "bytes": 11652781,
+          "requests": 4
+        },
+        "script": {
+          "bytes": 2386766,
+          "requests": 121
+        },
+        "image": {
+          "bytes": 945755,
+          "requests": 17
+        },
+        "document": {
+          "bytes": 156417,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 60343,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 46504,
+          "requests": 92
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 6
+        },
+        "third-party": {
+          "bytes": 15248566,
+          "requests": 243
+        }
+      },
+      "scripts": 122,
+      "stylesheets": 6,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 14821809,
+      "mainThreadMs": 2020,
+      "top": [
+        {
+          "entity": "wfcdn.com",
+          "bytes": 14603087,
+          "mainThreadMs": 1844.3,
+          "byType": {
+            "script": 1941018,
+            "stylesheet": 0,
+            "image": 945755,
+            "media": 11652781,
+            "font": 60343,
+            "other": 3190
+          },
+          "typedBytes": 14603087
+        },
+        {
+          "entity": "Quantum Metric",
+          "bytes": 153431,
+          "mainThreadMs": 125.4,
+          "byType": {
+            "script": 152706,
+            "other": 725
+          },
+          "typedBytes": 153431
+        },
+        {
+          "entity": "datadome.co",
+          "bytes": 52669,
+          "mainThreadMs": 49.8,
+          "byType": {
+            "script": 52240,
+            "other": 429
+          },
+          "typedBytes": 52669
+        },
+        {
+          "entity": "Conviva",
+          "bytes": 11415,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "other": 11415
+          },
+          "typedBytes": 11415
+        },
+        {
+          "entity": "px-cdn.net",
+          "bytes": 645,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 645
+          },
+          "typedBytes": 645
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 14217.7,
+      "byGroup": {
+        "scriptEvaluation": 10091.4,
+        "other": 2246.6,
+        "scriptParseCompile": 1092.3,
+        "styleLayout": 296.9,
+        "garbageCollection": 248.6,
+        "parseHTML": 177.3,
+        "paintCompositeRender": 64.6
+      },
+      "bootupMs": 10238.1,
+      "longTasks": 20,
+      "longestTaskMs": 770
+    },
+    "dom": {
+      "elements": 1587,
+      "depth": 27,
+      "maxChildren": 690
+    },
+    "waste": {
+      "unusedJsBytes": 502839,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 34567,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 463538.8333333334,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 30,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 7
+        },
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 24
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 116
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 24,
+      "baselineLimitedFeatures": 74
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2725.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-28T13:21:38.561Z",
+      "runtimeMs": 20207
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a619aebe8b65c17a-ATL",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": null,
+    "top": [],
+    "error": "Cannot read properties of undefined (reading 'toLowerCase')"
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8a336d4378b4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "f0582d5412e7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

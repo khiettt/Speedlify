@@ -1,0 +1,412 @@
+{
+  "url": "https://www.wegmans.com/",
+  "name": "Wegmans",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1795872166024,
+  "date": "2026-11-28T13:22:46.024Z",
+  "runId": "2026-11-28T13-13-39-392Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 432955,
+  "error": null,
+  "variance": {
+    "min": 10,
+    "max": 10,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.wegmans.com/",
+    "finalUrl": "https://www.wegmans.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 10,
+      "accessibility": 100,
+      "best-practices": 69,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1125,
+      "lcp": 25427,
+      "si": 18918,
+      "tbt": 4614,
+      "tti": 34344,
+      "cls": 1.714,
+      "ttfb": 675,
+      "maxPotentialFid": 630,
+      "serverResponseTime": 179,
+      "networkRtt": 68.8,
+      "networkServerLatency": 123.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 181.6,
+      "resourceLoadDelay": 1732.1,
+      "resourceLoadDuration": 126.3,
+      "elementRenderDelay": 66
+    },
+    "weight": {
+      "total": 7817015,
+      "requests": 724,
+      "mainDocument": 43694,
+      "byType": {
+        "total": {
+          "bytes": 7813524,
+          "requests": 721
+        },
+        "script": {
+          "bytes": 3406487,
+          "requests": 118
+        },
+        "image": {
+          "bytes": 3115099,
+          "requests": 62
+        },
+        "other": {
+          "bytes": 690730,
+          "requests": 445
+        },
+        "font": {
+          "bytes": 403432,
+          "requests": 8
+        },
+        "stylesheet": {
+          "bytes": 135596,
+          "requests": 83
+        },
+        "document": {
+          "bytes": 62180,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3134999,
+          "requests": 480
+        }
+      },
+      "scripts": 119,
+      "stylesheets": 83,
+      "fonts": 8
+    },
+    "thirdParty": {
+      "count": 23,
+      "bytes": 2848429,
+      "mainThreadMs": 616.2,
+      "top": [
+        {
+          "entity": "wegmans.cloud",
+          "bytes": 534429,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 534429
+          },
+          "typedBytes": 534429
+        },
+        {
+          "entity": "fwcdn3.com",
+          "bytes": 492068,
+          "mainThreadMs": 75.6,
+          "byType": {
+            "script": 492068
+          },
+          "typedBytes": 492068
+        },
+        {
+          "entity": "contentstack.com",
+          "bytes": 438288,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 438288
+          },
+          "typedBytes": 438288
+        },
+        {
+          "entity": "Google Maps",
+          "bytes": 352515,
+          "mainThreadMs": 39.1,
+          "byType": {
+            "script": 352470,
+            "other": 45
+          },
+          "typedBytes": 352515
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 325744,
+          "mainThreadMs": 90.3,
+          "byType": {
+            "script": 325744
+          },
+          "typedBytes": 325744
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 24156,
+      "byGroup": {
+        "scriptEvaluation": 14597.1,
+        "other": 4896,
+        "styleLayout": 2302.3,
+        "scriptParseCompile": 956.5,
+        "garbageCollection": 869.6,
+        "paintCompositeRender": 412.3,
+        "parseHTML": 122.4
+      },
+      "bootupMs": 14708.1,
+      "longTasks": 20,
+      "longestTaskMs": 630
+    },
+    "dom": {
+      "elements": 11967,
+      "depth": 22,
+      "maxChildren": 48
+    },
+    "waste": {
+      "unusedJsBytes": 1196064,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 57935,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 9496,
+      "unminifiedCssBytes": 4089,
+      "renderBlockingMs": 450,
+      "renderBlockingCount": 77,
+      "poorlyCachedBytes": 3014980.414710207,
+      "poorlyCachedCount": 220
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 32,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 22
+        },
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 9
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 9,
+      "baselineLimitedFeatures": 71
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2773.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-28T13:23:59.015Z",
+      "runtimeMs": 76042.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.4,
+    "resourceLoadDelay": 20724.6,
+    "resourceLoadDuration": 20799.7,
+    "elementRenderDelay": 18.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react",
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "1.4.1"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "x-vercel-id": "iad1::iad1::g2wh6-1795872474829-ad9a770e6b88"
+    },
+    "violations": 6,
+    "passes": 5525,
+    "incomplete": 4,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html class=\"P7Yruq_variable TSdJ8a_variable _1XFLPW_variable\" data-scroll-behavior=\"smooth\" lang=\"en\">"
+          },
+          {
+            "selector": "iframe[name=\"componentFrameLauncher\"] >>> html",
+            "snippet": "<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" style=\"background: transparent;\">"
+          },
+          {
+            "selector": "iframe[name=\"componentFrameAttention\"] >>> html",
+            "snippet": "<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" style=\"background: transparent;\">"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".swiper-slide-active.swiper-slide-fully-visible.swiper-slide-visible > .component--image-link.service-card-small.tw\\:items-start > .figure.tw\\:md\\:items-start.tw\\:text-left > .component--base-picture > .img[height=\"400\"][width=\"400\"]",
+            "snippet": "<img alt=\"Creating a Healthier, Better Planet\" class=\"img\" loading=\"lazy\" height=\"400\" width=\"400\" src=\"https://images.wegmans.com/is/image/wegmanscsprod/7355109-tiles-sustainability?wid=700&amp;hei=…"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".sign-in-greeting-button",
+            "snippet": "<button class=\"component--base-button tw:cursor-pointer sign-in-greeting-button tw:items-center tw:flex tw:xxs:px-1 text dark medium tw:justify-center tw:text-center\" type=\"button\" aria-haspopup=\"men…"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".component--cookie-banner > .component--base-content.table-appearance-default.global--body-text",
+            "snippet": "<div class=\"component--base-content default table-appearance-default global--body-text\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "0b4b33155c6b",
+        "nonce": "12b509fb6043",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-vercel-cache": "MISS"
+        }
+      },
+      {
+        "hash": "6d0df350775a",
+        "nonce": "1a055303f51a",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-vercel-cache": "MISS"
+        }
+      },
+      {
+        "hash": "225284310ffd",
+        "nonce": "b11c87d4b418",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-vercel-cache": "MISS"
+        }
+      },
+      {
+        "hash": "3ae2c32afbd6",
+        "nonce": "4a231089ec46",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-vercel-cache": "MISS"
+        }
+      },
+      {
+        "hash": "5d3c8fc49ca3",
+        "nonce": "aa518d0ef688",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-vercel-cache": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

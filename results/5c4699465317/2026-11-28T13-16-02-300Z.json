@@ -1,0 +1,501 @@
+{
+  "url": "https://www.pichiavo.com/",
+  "name": "PichiAvo",
+  "group": "wordpress-showcase",
+  "groupName": "WordPress Showcase",
+  "timestamp": 1795871762300,
+  "date": "2026-11-28T13:16:02.300Z",
+  "runId": "2026-11-28T13-13-39-392Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 164704,
+  "error": null,
+  "variance": {
+    "min": 77,
+    "max": 82,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.pichiavo.com/",
+    "finalUrl": "https://www.pichiavo.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 80,
+      "accessibility": 83,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 33
+    },
+    "timings": {
+      "fcp": 2729,
+      "lcp": 2729,
+      "si": 9904,
+      "tbt": 181,
+      "tti": 13892,
+      "cls": 0.028,
+      "ttfb": 731,
+      "maxPotentialFid": 108,
+      "serverResponseTime": 193,
+      "networkRtt": 0.2,
+      "networkServerLatency": 130.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 195.2,
+      "elementRenderDelay": 663.5
+    },
+    "weight": {
+      "total": 27611241,
+      "requests": 74,
+      "mainDocument": 73580,
+      "byType": {
+        "total": {
+          "bytes": 27611241,
+          "requests": 74
+        },
+        "media": {
+          "bytes": 23197479,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 3260055,
+          "requests": 13
+        },
+        "script": {
+          "bytes": 666883,
+          "requests": 35
+        },
+        "stylesheet": {
+          "bytes": 259543,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 145613,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 73580,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 8088,
+          "requests": 11
+        },
+        "third-party": {
+          "bytes": 23629795,
+          "requests": 19
+        }
+      },
+      "scripts": 35,
+      "stylesheets": 7,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 23619952,
+      "mainThreadMs": 101,
+      "top": [
+        {
+          "entity": "Vimeo",
+          "bytes": 23190540,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 23190540
+          },
+          "typedBytes": 23190540
+        },
+        {
+          "entity": "Google Maps",
+          "bytes": 267636,
+          "mainThreadMs": 48.9,
+          "byType": {
+            "script": 267259,
+            "other": 45,
+            "image": 332
+          },
+          "typedBytes": 267636
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 161719,
+          "mainThreadMs": 52.1,
+          "byType": {
+            "script": 161719
+          },
+          "typedBytes": 161719
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 57,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 57
+          },
+          "typedBytes": 57
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3872.4,
+      "byGroup": {
+        "other": 2057.7,
+        "scriptEvaluation": 802.3,
+        "styleLayout": 334.7,
+        "paintCompositeRender": 216.8,
+        "parseHTML": 204.1,
+        "scriptParseCompile": 197.1,
+        "garbageCollection": 59.6
+      },
+      "bootupMs": 705.2,
+      "longTasks": 10,
+      "longestTaskMs": 177
+    },
+    "dom": {
+      "elements": 2969,
+      "depth": 17,
+      "maxChildren": 254
+    },
+    "waste": {
+      "unusedJsBytes": 260131,
+      "unusedCssBytes": 244337,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2985,
+      "unminifiedCssBytes": 59974,
+      "renderBlockingMs": 1500,
+      "renderBlockingCount": 10,
+      "poorlyCachedBytes": 91061.02500000001,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 34,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 30
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2853.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-28T13:16:27.915Z",
+      "runtimeMs": 23425.4
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127,
+    "elementRenderDelay": 5663.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "wordpress-sitekit",
+      "name": "WordPress",
+      "icon": "Wordpress",
+      "version": null,
+      "source": "meta",
+      "raw": "Site Kit by Google 1.192.0"
+    },
+    "probe": {
+      "metas": [
+        "Site Kit by Google 1.192.0",
+        "WP Rocket 3.24"
+      ],
+      "marks": [
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "3.3.3"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "Apache",
+      "detailIcon": "Apache",
+      "source": "server"
+    },
+    "headers": {
+      "server": "HTTPd"
+    },
+    "violations": 15,
+    "passes": 537,
+    "incomplete": 16,
+    "violationRules": 8,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"www.pichiavo.com\"]",
+            "snippet": "<a href=\"https://www.pichiavo.com\">"
+          },
+          {
+            "selector": ".swiper-slide-duplicate.swiper-slide-next.swiper-slide-duplicate-prev > .has-video[target=\"\"]",
+            "snippet": "<a href=\"https://www.pichiavo.com/product/metaxis-candle-edition/\" target=\"\" class=\"has-video\">"
+          },
+          {
+            "selector": ".swiper-slide-duplicate-active > .has-video[target=\"\"]",
+            "snippet": "<a href=\"https://www.pichiavo.com/product/metaxis-candle-edition/\" target=\"\" class=\"has-video\">"
+          },
+          {
+            "selector": ".swiper-slide-duplicate.swiper-slide-active.swiper-slide-duplicate-prev > .has-video[target=\"\"]",
+            "snippet": "<a href=\"https://www.pichiavo.com/product/metaxis-candle-edition/\" target=\"\" class=\"has-video\">"
+          },
+          {
+            "selector": ".home__products-slider > .swiper-wrapper > .swiper-slide-active.swiper-slide > a:nth-child(1)",
+            "snippet": "<a href=\"https://www.pichiavo.com/product/metaxis-candle-edition/\">"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "nodes": 3,
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[alt=\"‘Metaxis’ candle edition\"]",
+            "snippet": "<img class=\"work-thumbnail hover-post\" src=\"https://www.pichiavo.com/wp-content/uploads/2026/11/Metaxis_2243_web.jpg\" alt=\"‘Metaxis’ candle edition\">"
+          },
+          {
+            "selector": "img[alt=\"‘Opus Tectorium’ series\"]",
+            "snippet": "<img class=\"work-thumbnail hover-post\" src=\"https://www.pichiavo.com/wp-content/uploads/2026/06/Opus-Tectorium-IV_PichiAvo_web.jpg\" alt=\"‘Opus Tectorium’ series\">"
+          },
+          {
+            "selector": "img[alt=\"‘Krystaliká Chromata’ series\"]",
+            "snippet": "<img class=\"work-thumbnail hover-post\" src=\"https://www.pichiavo.com/wp-content/uploads/2026/06/Krystalika-Chromata-XI_PichiAvo_5_web.jpg\" alt=\"‘Krystaliká Chromata’ series\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".back-to-top-mobile",
+            "snippet": "<a href=\"#mobile-to-top\" class=\"back-to-top back-to-top-mobile\">(Back to top)</a>"
+          },
+          {
+            "selector": "a[href$=\"privacy-policy\"]",
+            "snippet": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".mobile-burger",
+            "snippet": "<button class=\"mobile-burger\"><span class=\"top\"></span><span class=\"bottom\"></span></button>"
+          }
+        ]
+      },
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".cky-title",
+            "snippet": "<p class=\"cky-title\" role=\"heading\" aria-level=\"2\" data-cky-tag=\"title\" style=\"color:#FFFFFF\"></p>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".swiper-slide-active.swiper-slide > .product-bottom > h5",
+            "snippet": "<h5><p><em>‘Metaxis’</em> candle edition</p> </h5>"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".home__about-item > img[loading=\"lazy\"]",
+            "snippet": "<img loading=\"lazy\" src=\"https://www.pichiavo.com/wp-content/uploads/2021/04/painting-scaled.jpg\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en-US\" class=\"has-scroll-init\" style=\"--vh: 8.23px;\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "9411899cf048",
+        "nonce": null,
+        "stamp": {
+          "plugin": "WP Rocket",
+          "at": "cached@1795848169"
+        },
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "last-modified": "Sat, 28 Nov 2026 06:42:49 GMT"
+        }
+      },
+      {
+        "hash": "9411899cf048",
+        "nonce": null,
+        "stamp": {
+          "plugin": "WP Rocket",
+          "at": "cached@1795848169"
+        },
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "last-modified": "Sat, 28 Nov 2026 06:42:49 GMT"
+        }
+      },
+      {
+        "hash": "9411899cf048",
+        "nonce": null,
+        "stamp": {
+          "plugin": "WP Rocket",
+          "at": "cached@1795848169"
+        },
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "last-modified": "Sat, 28 Nov 2026 06:42:49 GMT"
+        }
+      },
+      {
+        "hash": "9411899cf048",
+        "nonce": null,
+        "stamp": {
+          "plugin": "WP Rocket",
+          "at": "cached@1795848169"
+        },
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "last-modified": "Sat, 28 Nov 2026 06:42:49 GMT"
+        }
+      },
+      {
+        "hash": "9411899cf048",
+        "nonce": null,
+        "stamp": {
+          "plugin": "WP Rocket",
+          "at": "cached@1795848169"
+        },
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "last-modified": "Sat, 28 Nov 2026 06:42:49 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
