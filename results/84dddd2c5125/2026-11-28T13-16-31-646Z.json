@@ -1,0 +1,437 @@
+{
+  "url": "https://www.dailykos.com/",
+  "name": "Daily Kos",
+  "group": "wordpress-showcase",
+  "groupName": "WordPress Showcase",
+  "timestamp": 1795871791646,
+  "date": "2026-11-28T13:16:31.646Z",
+  "runId": "2026-11-28T13-13-42-147Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 112878,
+  "error": null,
+  "variance": {
+    "min": 40,
+    "max": 43,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.dailykos.com/",
+    "finalUrl": "https://www.dailykos.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 43,
+      "accessibility": 87,
+      "best-practices": 54,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2132,
+      "lcp": 7982,
+      "si": 6091,
+      "tbt": 1355,
+      "tti": 27029,
+      "cls": 0,
+      "ttfb": 632,
+      "maxPotentialFid": 280,
+      "serverResponseTime": 30,
+      "networkRtt": 2.9,
+      "networkServerLatency": 69.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 32.3,
+      "resourceLoadDelay": 13.4,
+      "resourceLoadDuration": 111.7,
+      "elementRenderDelay": 120.6
+    },
+    "weight": {
+      "total": 5439822,
+      "requests": 197,
+      "mainDocument": 62558,
+      "byType": {
+        "total": {
+          "bytes": 5439822,
+          "requests": 193
+        },
+        "script": {
+          "bytes": 2489172,
+          "requests": 66
+        },
+        "image": {
+          "bytes": 1809710,
+          "requests": 63
+        },
+        "font": {
+          "bytes": 885136,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 146627,
+          "requests": 21
+        },
+        "document": {
+          "bytes": 63037,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 46140,
+          "requests": 36
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2240386,
+          "requests": 93
+        }
+      },
+      "scripts": 67,
+      "stylesheets": 21,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 22,
+      "bytes": 2239907,
+      "mainThreadMs": 508.3,
+      "top": [
+        {
+          "entity": "tickaroo.com",
+          "bytes": 361003,
+          "mainThreadMs": 28,
+          "byType": {
+            "script": 336193,
+            "stylesheet": 24810
+          },
+          "typedBytes": 361003
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 344637,
+          "mainThreadMs": 117.4,
+          "byType": {
+            "script": 344637
+          },
+          "typedBytes": 344637
+        },
+        {
+          "entity": "Viafoura",
+          "bytes": 331206,
+          "mainThreadMs": 84.5,
+          "byType": {
+            "script": 302243,
+            "stylesheet": 23467,
+            "other": 5074,
+            "image": 422
+          },
+          "typedBytes": 331206
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 306162,
+          "mainThreadMs": 45.2,
+          "byType": {
+            "script": 282972,
+            "other": 23190
+          },
+          "typedBytes": 306162
+        },
+        {
+          "entity": "intergient.com",
+          "bytes": 257209,
+          "mainThreadMs": 48.6,
+          "byType": {
+            "script": 257209
+          },
+          "typedBytes": 257209
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 6890.2,
+      "byGroup": {
+        "scriptEvaluation": 3621.7,
+        "styleLayout": 1099.2,
+        "other": 1018.6,
+        "scriptParseCompile": 643.1,
+        "paintCompositeRender": 257.4,
+        "parseHTML": 142.2,
+        "garbageCollection": 108
+      },
+      "bootupMs": 3625.7,
+      "longTasks": 20,
+      "longestTaskMs": 280
+    },
+    "dom": {
+      "elements": 2137,
+      "depth": 21,
+      "maxChildren": 48
+    },
+    "waste": {
+      "unusedJsBytes": 1785846,
+      "unusedCssBytes": 97994,
+      "legacyJsBytes": 17232,
+      "duplicatedJsBytes": 24151,
+      "unminifiedJsBytes": 2911,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1962,
+      "renderBlockingCount": 20,
+      "poorlyCachedBytes": 439398.0251388889,
+      "poorlyCachedCount": 14
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 26,
+      "failingNodes": 55,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 42
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 11
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 62
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2963.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-28T13:17:03.394Z",
+      "runtimeMs": 13172.8
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 757,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1579.4,
+    "elementRenderDelay": 329.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "preact",
+        "vue"
+      ],
+      "markVersions": {
+        "vue": "3.5.45"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx",
+      "x-powered-by": "WordPress VIP <https://wpvip.com>"
+    },
+    "violations": 45,
+    "passes": 2277,
+    "incomplete": 7,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 42,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".card--hero > .card__content.wp-container-core-group-is-layout-fe9cc265.is-vertical > .post-authors-block.wp-block-daily-kos-post-authors > .post-authors-block__author > .post-authors-block__info > .post-authors-block__role > .post-authors-block__label-staff.post-authors-block__label",
+            "snippet": "<span class=\"post-authors-block__label post-authors-block__label-staff\"> Staff </span>"
+          },
+          {
+            "selector": ".ccb__region--sidebar > .card--vertical.card--post[data-slot=\"2\"] > .card__content.wp-container-core-group-is-layout-fe9cc265.is-vertical > .post-authors-block.wp-block-daily-kos-post-authors > .post-authors-block__author > .post-authors-block__info > .post-authors-block__role > .post-authors-block__label-staff.post-authors-block__label",
+            "snippet": "<span class=\"post-authors-block__label post-authors-block__label-staff\"> Staff </span>"
+          },
+          {
+            "selector": ".card--vertical.card--post[data-slot=\"3\"] > .card__content.wp-container-core-group-is-layout-fe9cc265.is-vertical > .post-authors-block.wp-block-daily-kos-post-authors > .post-authors-block__author > .post-authors-block__info > .post-authors-block__role > .post-authors-block__label-staff.post-authors-block__label",
+            "snippet": "<span class=\"post-authors-block__label post-authors-block__label-staff\"> Staff </span>"
+          },
+          {
+            "selector": ".ccb__region--third-column > .card--post.card--small[data-slot=\"5\"] > .card__content.wp-container-core-group-is-layout-fe9cc265.is-vertical > .post-authors-block.wp-block-daily-kos-post-authors > .post-authors-block__author > .post-authors-block__info > .post-authors-block__role > .post-authors-block__label-staff.post-authors-block__label",
+            "snippet": "<span class=\"post-authors-block__label post-authors-block__label-staff\"> Staff </span>"
+          },
+          {
+            "selector": ".card--post.card--small[data-slot=\"6\"] > .card__content.wp-container-core-group-is-layout-fe9cc265.is-vertical > .post-authors-block.wp-block-daily-kos-post-authors > .post-authors-block__author > .post-authors-block__info > .post-authors-block__role > .post-authors-block__label-staff.post-authors-block__label",
+            "snippet": "<span class=\"post-authors-block__label post-authors-block__label-staff\"> Staff </span>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".wp-block-column.wp-block-column-is-layout-flow.is-layout-flow:nth-child(1) > h6",
+            "snippet": "<h6 class=\"wp-block-heading\">Daily Kos</h6>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".custom-logo-link",
+            "snippet": "<a href=\"https://www.dailykos.com/\" class=\"custom-logo-link\" rel=\"home\" aria-current=\"page\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en-US\" style=\"--dk-header-height: 73px;\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "43b27c8a5588",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "43b27c8a5588",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "43b27c8a5588",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "43b27c8a5588",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "43b27c8a5588",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

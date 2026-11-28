@@ -1,0 +1,328 @@
+{
+  "url": "https://noma.dk/",
+  "name": "Noma",
+  "group": "wordpress-showcase",
+  "groupName": "WordPress Showcase",
+  "timestamp": 1795871697202,
+  "date": "2026-11-28T13:14:57.202Z",
+  "runId": "2026-11-28T13-13-42-147Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 91443,
+  "error": null,
+  "variance": {
+    "min": 64,
+    "max": 68,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://noma.dk/",
+    "finalUrl": "https://noma.dk/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 65,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2048,
+      "lcp": 83343,
+      "si": 2173,
+      "tbt": 339,
+      "tti": 83359,
+      "cls": 0.006,
+      "ttfb": 609,
+      "maxPotentialFid": 172,
+      "serverResponseTime": 30,
+      "networkRtt": 31.1,
+      "networkServerLatency": 110.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 155.2,
+      "elementRenderDelay": 756.5
+    },
+    "weight": {
+      "total": 47118572,
+      "requests": 97,
+      "mainDocument": 29270,
+      "byType": {
+        "total": {
+          "bytes": 47118573,
+          "requests": 96
+        },
+        "media": {
+          "bytes": 27137810,
+          "requests": 5
+        },
+        "image": {
+          "bytes": 19036103,
+          "requests": 17
+        },
+        "script": {
+          "bytes": 579975,
+          "requests": 51
+        },
+        "font": {
+          "bytes": 261889,
+          "requests": 7
+        },
+        "stylesheet": {
+          "bytes": 64261,
+          "requests": 11
+        },
+        "document": {
+          "bytes": 29270,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 9265,
+          "requests": 4
+        },
+        "third-party": {
+          "bytes": 46822466,
+          "requests": 61
+        }
+      },
+      "scripts": 52,
+      "stylesheets": 11,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 20161076,
+      "mainThreadMs": 156.4,
+      "top": [
+        {
+          "entity": "WordPress",
+          "bytes": 19559807,
+          "mainThreadMs": 20.8,
+          "byType": {
+            "script": 47828,
+            "stylesheet": 2123,
+            "image": 19032646,
+            "media": 476420,
+            "other": 790
+          },
+          "typedBytes": 19559807
+        },
+        {
+          "entity": "Klaviyo",
+          "bytes": 301496,
+          "mainThreadMs": 69.4,
+          "byType": {
+            "script": 283627,
+            "stylesheet": 9946,
+            "other": 7923
+          },
+          "typedBytes": 301496
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 185873,
+          "mainThreadMs": 66.2,
+          "byType": {
+            "script": 185873
+          },
+          "typedBytes": 185873
+        },
+        {
+          "entity": "Shopify",
+          "bytes": 112913,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 112913
+          },
+          "typedBytes": 112913
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 552,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 552
+          },
+          "typedBytes": 552
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2743.4,
+      "byGroup": {
+        "other": 1083.4,
+        "scriptEvaluation": 981.5,
+        "styleLayout": 315.7,
+        "scriptParseCompile": 188.6,
+        "paintCompositeRender": 69.7,
+        "parseHTML": 67.4,
+        "garbageCollection": 37
+      },
+      "bootupMs": 827.6,
+      "longTasks": 8,
+      "longestTaskMs": 172
+    },
+    "dom": {
+      "elements": 506,
+      "depth": 21,
+      "maxChildren": 48
+    },
+    "waste": {
+      "unusedJsBytes": 139224,
+      "unusedCssBytes": 20648,
+      "legacyJsBytes": 18619,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 5839,
+      "renderBlockingMs": 1524,
+      "renderBlockingCount": 13,
+      "poorlyCachedBytes": 3130.5651388888887,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 30,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "svg-img-alt",
+          "title": "SVG elements with an `img` role do not have an accessible text alternative",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 50
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2933.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-28T13:14:58.423Z",
+      "runtimeMs": 11028.2
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "resourceLoadDelay": 1253.9,
+    "resourceLoadDuration": 28697.2,
+    "elementRenderDelay": 20.9
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Checking your browser...",
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "354d9ef48a9b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Sat, 28 Nov 2026 13:12:05 GMT",
+          "x-nananana": "Batcache-Set"
+        }
+      },
+      {
+        "hash": "354d9ef48a9b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Sat, 28 Nov 2026 13:12:05 GMT",
+          "x-nananana": "Batcache-Set"
+        }
+      },
+      {
+        "hash": "354d9ef48a9b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Sat, 28 Nov 2026 13:12:05 GMT",
+          "x-nananana": "Batcache-Set"
+        }
+      },
+      {
+        "hash": "354d9ef48a9b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Sat, 28 Nov 2026 13:12:05 GMT",
+          "x-nananana": "Batcache-Set"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
