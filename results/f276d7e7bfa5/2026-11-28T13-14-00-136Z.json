@@ -1,0 +1,447 @@
+{
+  "url": "https://app-generator.dev/",
+  "name": "eleventy-html5up-txt.appseed.us",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1795871640136,
+  "date": "2026-11-28T13:14:00.136Z",
+  "runId": "2026-11-28T13-13-46-988Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 33896,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 65,
+    "max": 74,
+    "spread": 9,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://app-generator.dev/",
+    "finalUrl": "https://app-generator.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 65,
+      "accessibility": 83,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2834,
+      "lcp": 7582,
+      "si": 4759,
+      "tbt": 217,
+      "tti": 7637,
+      "cls": 0,
+      "ttfb": 983,
+      "maxPotentialFid": 166,
+      "serverResponseTime": 598,
+      "networkRtt": 18.6,
+      "networkServerLatency": 532.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 703.8,
+      "resourceLoadDelay": 727.4,
+      "resourceLoadDuration": 728.3,
+      "elementRenderDelay": 62.2
+    },
+    "weight": {
+      "total": 2678566,
+      "requests": 41,
+      "mainDocument": 8323,
+      "byType": {
+        "total": {
+          "bytes": 2620194,
+          "requests": 40
+        },
+        "image": {
+          "bytes": 1792286,
+          "requests": 13
+        },
+        "script": {
+          "bytes": 736745,
+          "requests": 12
+        },
+        "stylesheet": {
+          "bytes": 50100,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 31588,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 8323,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1152,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 606035,
+          "requests": 25
+        }
+      },
+      "scripts": 12,
+      "stylesheets": 7,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 7,
+      "bytes": 605341,
+      "mainThreadMs": 149.8,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 455545,
+          "mainThreadMs": 47.9,
+          "byType": {
+            "script": 454671,
+            "stylesheet": 874
+          },
+          "typedBytes": 455545
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 50876,
+          "mainThreadMs": 1.6,
+          "byType": {
+            "script": 47402,
+            "stylesheet": 3474
+          },
+          "typedBytes": 50876
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 32816,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1228,
+            "font": 31588
+          },
+          "typedBytes": 32816
+        },
+        {
+          "entity": "gumroad.com",
+          "bytes": 32031,
+          "mainThreadMs": 48.9,
+          "byType": {
+            "script": 4782,
+            "stylesheet": 27249
+          },
+          "typedBytes": 32031
+        },
+        {
+          "entity": "GitHub",
+          "bytes": 23595,
+          "mainThreadMs": 0.7,
+          "byType": {
+            "script": 7186,
+            "image": 16409
+          },
+          "typedBytes": 23595
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2337.7,
+      "byGroup": {
+        "other": 715.1,
+        "scriptEvaluation": 616.4,
+        "styleLayout": 476.7,
+        "paintCompositeRender": 218.8,
+        "scriptParseCompile": 186.9,
+        "parseHTML": 97.7,
+        "garbageCollection": 26.3
+      },
+      "bootupMs": 696.7,
+      "longTasks": 11,
+      "longestTaskMs": 285
+    },
+    "dom": {
+      "elements": 192,
+      "depth": 10,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 190460,
+      "unusedCssBytes": 37368,
+      "legacyJsBytes": 58137,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 28798,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 4245,
+      "renderBlockingCount": 10,
+      "poorlyCachedBytes": 1393986.2983333336,
+      "poorlyCachedCount": 21
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 21,
+      "failingNodes": 9,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 42
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2339.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-28T13:14:03.401Z",
+      "runtimeMs": 14466.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {
+        "fontawesome": "6.7.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a619a2e17855eb97-SEA",
+      "server": "cloudflare"
+    },
+    "violations": 16,
+    "passes": 285,
+    "incomplete": 7,
+    "violationRules": 6,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 6,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".md\\:mx-0",
+            "snippet": "<div class=\"flex justify-center flex-col items-center mx-3 md:mx-0\">"
+          },
+          {
+            "selector": ".md\\:mx-auto.mb-16.px-4",
+            "snippet": "<div class=\" mx-3 md:mx-auto mb-16 w-full sm:max-w-xl md:max-w-2xl lg:max-w-4xl xl:max-w-7xl mx-auto px-4\">"
+          },
+          {
+            "selector": ".md\\:text-xl",
+            "snippet": "<h4 class=\"text-gray-900 dark:text-white font-bold text-base md:text-xl mb-3 text-center md:text-left\">Stay Updated with the Latest Insights</h4>"
+          },
+          {
+            "selector": ".md\\:text-base",
+            "snippet": "<div class=\"mb-5 text-center text-sm md:text-base\"> <p class=\"text-gray-500 dark:text-gray-300\">Get expert tips, tutorials, and the latest updates on Flask, Django, Python, and more—delivered</p> <p …"
+          },
+          {
+            "selector": "label",
+            "snippet": "<label for=\"email\" class=\"sr-only\">Email</label>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[rel=\"noopener noreferrer\"]",
+            "snippet": "<a href=\"/terms/\" rel=\"noopener noreferrer\" target=\"_blank\">pricing</a>"
+          },
+          {
+            "selector": ".col-span-3.md\\:col-span-1.shadow-md:nth-child(2) > .mt-auto.justify-between.items-center > .font-semibold.text-gray-700.dark\\:text-gray-300 > a[href$=\"terms/\"]",
+            "snippet": "<a href=\"/terms/\">PRO Users</a>"
+          },
+          {
+            "selector": ".col-span-3.md\\:col-span-1.shadow-md:nth-child(3) > .mt-auto.justify-between.items-center > .font-semibold.text-gray-700.dark\\:text-gray-300 > a[href$=\"terms/\"]",
+            "snippet": "<a href=\"/terms/\">PRO Users</a>"
+          },
+          {
+            "selector": ".text-gray-400.text-center.dark\\:text-gray-300",
+            "snippet": "<div class=\"text-center text-gray-400 dark:text-gray-300 text-sm\"> <u><a href=\"/\" rel=\"noreferrer\">App Generator</a></u> - v1.0.14 @ All rights reserved </div>"
+          },
+          {
+            "selector": "a[rel=\"noreferrer\"]",
+            "snippet": "<a href=\"/\" rel=\"noreferrer\">App Generator</a>"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".col-span-3.md\\:col-span-1.shadow-md:nth-child(2) > .mt-auto.justify-between.items-center > .font-semibold.text-gray-700.dark\\:text-gray-300 > a[href$=\"terms/\"]",
+            "snippet": "<a href=\"/terms/\">PRO Users</a>"
+          },
+          {
+            "selector": ".col-span-3.md\\:col-span-1.shadow-md:nth-child(3) > .mt-auto.justify-between.items-center > .font-semibold.text-gray-700.dark\\:text-gray-300 > a[href$=\"terms/\"]",
+            "snippet": "<a href=\"/terms/\">PRO Users</a>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#theme-toggle-2",
+            "snippet": "<button id=\"theme-toggle-2\" data-tooltip-target=\"tooltip-toggle\" type=\"button\" class=\"text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:r…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b676f4b30cf7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "dc8bc71c2812",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "eac700d1db63",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
