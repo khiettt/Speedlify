@@ -1,0 +1,272 @@
+{
+  "url": "https://bartoshevich.by/",
+  "name": "bartoshevich.by",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1795899879058,
+  "date": "2026-11-28T21:04:39.058Z",
+  "runId": "2026-11-28T21-02-51-135Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 21693,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 99,
+    "max": 99,
+    "spread": 0,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://bartoshevich.by/",
+    "finalUrl": "https://bartoshevich.by/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 861,
+      "lcp": 2105,
+      "si": 861,
+      "tbt": 0,
+      "tti": 2120,
+      "cls": 0,
+      "ttfb": 605,
+      "maxPotentialFid": 62,
+      "serverResponseTime": 4,
+      "networkRtt": 8.5,
+      "networkServerLatency": 195.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 5.9,
+      "resourceLoadDelay": 19.2,
+      "resourceLoadDuration": 13.8,
+      "elementRenderDelay": 96.9
+    },
+    "weight": {
+      "total": 241008,
+      "requests": 18,
+      "mainDocument": 12779,
+      "byType": {
+        "total": {
+          "bytes": 230189,
+          "requests": 17
+        },
+        "font": {
+          "bytes": 108452,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 54712,
+          "requests": 5
+        },
+        "image": {
+          "bytes": 30051,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 17441,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 12779,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 6754,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 21400,
+          "requests": 5
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 1,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 21400,
+      "mainThreadMs": 6.2,
+      "top": [
+        {
+          "entity": "Cloudinary",
+          "bytes": 15693,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 15693
+          },
+          "typedBytes": 15693
+        },
+        {
+          "entity": "umami.is",
+          "bytes": 5707,
+          "mainThreadMs": 6.2,
+          "byType": {
+            "script": 4714,
+            "other": 993
+          },
+          "typedBytes": 5707
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 514.5,
+      "byGroup": {
+        "other": 244.3,
+        "styleLayout": 119.8,
+        "scriptEvaluation": 57.9,
+        "parseHTML": 45.8,
+        "paintCompositeRender": 41.4,
+        "scriptParseCompile": 5.3
+      },
+      "bootupMs": 28,
+      "longTasks": 1,
+      "longestTaskMs": 62
+    },
+    "dom": {
+      "elements": 277,
+      "depth": 11,
+      "maxChildren": 8
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 12940,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 25,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 16,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 28
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2534,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-28T21:04:53.561Z",
+      "runtimeMs": 6380.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "3.1.8",
+      "source": "meta",
+      "raw": "Eleventy v3.1.8"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v3.1.8"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M8HZKF2NT5PS61K75H7WRX2G"
+    },
+    "violations": 0,
+    "passes": 500,
+    "incomplete": 44,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d170e8860b5e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535993",
+          "etag": "W/\"4def43b0b34a7b416eb1fc4e8780dbcb-ssl\""
+        }
+      },
+      {
+        "hash": "d170e8860b5e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "13",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535987",
+          "etag": "W/\"4def43b0b34a7b416eb1fc4e8780dbcb-ssl\""
+        }
+      },
+      {
+        "hash": "d170e8860b5e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535982",
+          "etag": "W/\"4def43b0b34a7b416eb1fc4e8780dbcb-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

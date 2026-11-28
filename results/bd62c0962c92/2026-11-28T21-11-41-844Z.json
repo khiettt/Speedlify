@@ -1,0 +1,423 @@
+{
+  "url": "https://www.deepseek.com/",
+  "name": "DeepSeek",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1795900301844,
+  "date": "2026-11-28T21:11:41.844Z",
+  "runId": "2026-11-28T21-02-51-135Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 64390,
+  "error": null,
+  "variance": {
+    "min": 36,
+    "max": 68,
+    "spread": 32,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.deepseek.com/",
+    "finalUrl": "https://www.deepseek.com/en/",
+    "redirect": {
+      "from": "https://www.deepseek.com/",
+      "to": "https://www.deepseek.com/en",
+      "chain": [
+        {
+          "url": "https://www.deepseek.com/",
+          "status": 200
+        },
+        {
+          "url": "https://www.deepseek.com/en/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 48,
+      "accessibility": 54,
+      "best-practices": 92,
+      "seo": 80,
+      "agentic-browsing": 25
+    },
+    "timings": {
+      "fcp": 1206,
+      "lcp": 6930,
+      "si": 3146,
+      "tbt": 1834,
+      "tti": 8273,
+      "cls": 0,
+      "ttfb": 606,
+      "maxPotentialFid": 664,
+      "serverResponseTime": 4,
+      "networkRtt": 255.8,
+      "networkServerLatency": 297.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 62.9,
+      "elementRenderDelay": 1087.3
+    },
+    "weight": {
+      "total": 845517,
+      "requests": 72,
+      "mainDocument": 28240,
+      "byType": {
+        "total": {
+          "bytes": 635168,
+          "requests": 71
+        },
+        "script": {
+          "bytes": 359251,
+          "requests": 40
+        },
+        "image": {
+          "bytes": 139087,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 63114,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 48782,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 19244,
+          "requests": 7
+        },
+        "other": {
+          "bytes": 5690,
+          "requests": 12
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 84475,
+          "requests": 12
+        }
+      },
+      "scripts": 40,
+      "stylesheets": 7,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 84475,
+      "mainThreadMs": 30.3,
+      "top": [
+        {
+          "entity": "volccdn.com",
+          "bytes": 79726,
+          "mainThreadMs": 29.9,
+          "byType": {
+            "script": 79726
+          },
+          "typedBytes": 79726
+        },
+        {
+          "entity": "volces.com",
+          "bytes": 4749,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "other": 4749
+          },
+          "typedBytes": 4749
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4994.2,
+      "byGroup": {
+        "other": 3596.5,
+        "scriptEvaluation": 920.5,
+        "scriptParseCompile": 275.1,
+        "styleLayout": 134.3,
+        "parseHTML": 26.8,
+        "paintCompositeRender": 21,
+        "garbageCollection": 19.9
+      },
+      "bootupMs": 1072.6,
+      "longTasks": 10,
+      "longestTaskMs": 664
+    },
+    "dom": {
+      "elements": 251,
+      "depth": 15,
+      "maxChildren": 23
+    },
+    "waste": {
+      "unusedJsBytes": 311796,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 22380,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 196210.14999999997,
+      "poorlyCachedCount": 47
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 6,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "document-title",
+          "title": "Document doesn't have a `<title>` element",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "html-has-lang",
+          "title": "`<html>` element does not have a `[lang]` attribute",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "charset",
+          "title": "Charset declaration is missing or occurs too late in the HTML",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 7,
+      "failing": [
+        {
+          "id": "document-title",
+          "title": "Document doesn't have a `<title>` element",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 1356.2,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 31
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2554,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-28T21:11:43.111Z",
+      "runtimeMs": 9028.2
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.9,
+    "elementRenderDelay": 4023.6
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "amazons3",
+      "name": "Amazon S3",
+      "icon": "Amazon",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AmazonS3",
+      "via": "1.1 317e34db72356fbec872f4f5021e4c9c.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "IoUjxO9_d-4wFKhnGlVRWAdYGwjYEdr4BvhFEVPEjjUubY--tcOXzw=="
+    },
+    "violations": 8,
+    "passes": 355,
+    "incomplete": 7,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".md\\:hidden.w-10.h-10",
+            "snippet": "<button class=\"md:hidden flex items-center justify-center w-10 h-10 text-ds-primary\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 6h18M3 12h18M3 18h18\" stroke=\"currentColor…"
+          },
+          {
+            "selector": ".ds-mobile-menu-header > .w-10.h-10.text-ds-primary",
+            "snippet": "<button class=\"flex items-center justify-center w-10 h-10 text-ds-primary\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 6l12 12M6 18L18 6\" stroke=\"currentColor\" stroke-widt…"
+          },
+          {
+            "selector": ".ds-hero-send-btn",
+            "snippet": "<button type=\"button\" class=\"ds-hero-send-btn flex-shrink-0 flex items-center justify-center w-9 h-9 rounded-full overflow-hidden border-none bg-[var(--ds-color-brand-medium-reverse)] text-white curs…"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".shrink-0.text-\\[var\\(--ds-color-brand-medium-reverse\\)\\][href$=\"en/\"]",
+            "snippet": "<a class=\"flex items-center shrink-0 text-[var(--ds-color-brand-medium-reverse)]\" href=\"/en/\">"
+          },
+          {
+            "selector": ".ds-mobile-menu-header > .text-\\[var\\(--ds-color-brand-medium-reverse\\)\\].items-center[href$=\"en/\"]",
+            "snippet": "<a class=\"flex items-center text-[var(--ds-color-brand-medium-reverse)]\" href=\"/en/\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".cookie_banner-title",
+            "snippet": "<div class=\"cookie_banner-title\">Cookie Settings</div>"
+          },
+          {
+            "selector": ".cookie_banner-description",
+            "snippet": "<div class=\"cookie_banner-description\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".cursor-default",
+            "snippet": "<span class=\"w-8 h-8 flex items-center justify-center text-ds-secondary hover:text-ds-primary transition-colors cursor-default\" aria-label=\"WeChat\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "20cf201104aa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "50443",
+          "etag": "W/\"328aaec444de6fd284833bad93f278bf\"",
+          "last-modified": "Fri, 13 Nov 2026 09:26:01 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "20cf201104aa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "50452",
+          "etag": "W/\"328aaec444de6fd284833bad93f278bf\"",
+          "last-modified": "Fri, 13 Nov 2026 09:26:01 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "20cf201104aa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "50464",
+          "etag": "W/\"328aaec444de6fd284833bad93f278bf\"",
+          "last-modified": "Fri, 13 Nov 2026 09:26:01 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "20cf201104aa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "50476",
+          "etag": "W/\"328aaec444de6fd284833bad93f278bf\"",
+          "last-modified": "Fri, 13 Nov 2026 09:26:01 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

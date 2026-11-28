@@ -1,0 +1,321 @@
+{
+  "url": "https://x.ai/",
+  "name": "xAI",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1795900369236,
+  "date": "2026-11-28T21:12:49.236Z",
+  "runId": "2026-11-28T21-02-51-135Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 95618,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://x.ai/",
+    "finalUrl": "https://x.ai/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 37,
+      "accessibility": 87,
+      "best-practices": 54,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1697,
+      "lcp": 19329,
+      "si": 8484,
+      "tbt": 3483,
+      "tti": 20082,
+      "cls": 0.001,
+      "ttfb": 609,
+      "maxPotentialFid": 807,
+      "serverResponseTime": 52,
+      "networkRtt": 57.8,
+      "networkServerLatency": 106.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 70.7,
+      "elementRenderDelay": 2006.5
+    },
+    "weight": {
+      "total": 2958387,
+      "requests": 166,
+      "mainDocument": 36393,
+      "byType": {
+        "total": {
+          "bytes": 2958387,
+          "requests": 166
+        },
+        "script": {
+          "bytes": 2431810,
+          "requests": 76
+        },
+        "image": {
+          "bytes": 151001,
+          "requests": 17
+        },
+        "font": {
+          "bytes": 141559,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 135229,
+          "requests": 60
+        },
+        "stylesheet": {
+          "bytes": 61349,
+          "requests": 8
+        },
+        "document": {
+          "bytes": 37439,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1450514,
+          "requests": 73
+        }
+      },
+      "scripts": 76,
+      "stylesheets": 8,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 14,
+      "bytes": 1427217,
+      "mainThreadMs": 690,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 696863,
+          "mainThreadMs": 442.6,
+          "byType": {
+            "script": 696863
+          },
+          "typedBytes": 696863
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 225176,
+          "mainThreadMs": 31.1,
+          "byType": {
+            "script": 158250,
+            "other": 40864,
+            "image": 26062
+          },
+          "typedBytes": 225176
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 217411,
+          "mainThreadMs": 105,
+          "byType": {
+            "script": 217391,
+            "image": 20
+          },
+          "typedBytes": 217411
+        },
+        {
+          "entity": "TikTok",
+          "bytes": 169672,
+          "mainThreadMs": 63.5,
+          "byType": {
+            "script": 161338,
+            "other": 8334
+          },
+          "typedBytes": 169672
+        },
+        {
+          "entity": "reddit",
+          "bytes": 29376,
+          "mainThreadMs": 13,
+          "byType": {
+            "script": 28622,
+            "other": 754
+          },
+          "typedBytes": 29376
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 28952.3,
+      "byGroup": {
+        "scriptEvaluation": 12209.8,
+        "other": 8509.2,
+        "paintCompositeRender": 4606.2,
+        "styleLayout": 2301.5,
+        "scriptParseCompile": 972.1,
+        "garbageCollection": 277.5,
+        "parseHTML": 76.1
+      },
+      "bootupMs": 12640.4,
+      "longTasks": 20,
+      "longestTaskMs": 807
+    },
+    "dom": {
+      "elements": 1157,
+      "depth": 15,
+      "maxChildren": 34
+    },
+    "waste": {
+      "unusedJsBytes": 759572,
+      "unusedCssBytes": 64141,
+      "legacyJsBytes": 63519,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 302,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 364412.80041666667,
+      "poorlyCachedCount": 14
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 32,
+      "failingNodes": 9,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 29
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 14
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 14,
+      "baselineLimitedFeatures": 80
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2533.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-28T21:12:50.527Z",
+      "runtimeMs": 68771.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Attention Required! | Cloudflare",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a61c61c748359b27-IAD",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "13053bbe988f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1\n1"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
