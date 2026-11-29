@@ -1,0 +1,322 @@
+{
+  "url": "https://cloudcannon.com/",
+  "name": "cloudcannon.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1795919058993,
+  "date": "2026-11-29T02:24:18.993Z",
+  "runId": "2026-11-29T02-14-46-767Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 25074,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://cloudcannon.com/",
+    "finalUrl": "https://cloudcannon.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1076,
+      "lcp": 1076,
+      "si": 1076,
+      "tbt": 73,
+      "tti": 5574,
+      "cls": 0,
+      "ttfb": 476,
+      "maxPotentialFid": 175,
+      "serverResponseTime": 27,
+      "networkRtt": 0.5,
+      "networkServerLatency": 63.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 28.2,
+      "elementRenderDelay": 99.6
+    },
+    "weight": {
+      "total": 739312,
+      "requests": 52,
+      "mainDocument": 37936,
+      "byType": {
+        "total": {
+          "bytes": 739312,
+          "requests": 52
+        },
+        "script": {
+          "bytes": 427124,
+          "requests": 5
+        },
+        "image": {
+          "bytes": 211542,
+          "requests": 34
+        },
+        "document": {
+          "bytes": 37936,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 28517,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 23333,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 10860,
+          "requests": 8
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 577189,
+          "requests": 30
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 577189,
+      "mainThreadMs": 86,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 339043,
+          "mainThreadMs": 72.4,
+          "byType": {
+            "script": 339043
+          },
+          "typedBytes": 339043
+        },
+        {
+          "entity": "imgix",
+          "bytes": 194656,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 194656
+          },
+          "typedBytes": 194656
+        },
+        {
+          "entity": "LinkedIn Ads",
+          "bytes": 22532,
+          "mainThreadMs": 6.3,
+          "byType": {
+            "script": 21933,
+            "image": 332,
+            "other": 267
+          },
+          "typedBytes": 22532
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 20958,
+          "mainThreadMs": 7.3,
+          "byType": {
+            "script": 20875,
+            "other": 83
+          },
+          "typedBytes": 20958
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 928.1,
+      "byGroup": {
+        "scriptEvaluation": 407.5,
+        "other": 309,
+        "styleLayout": 82.3,
+        "scriptParseCompile": 64.1,
+        "parseHTML": 29.9,
+        "paintCompositeRender": 22.9,
+        "garbageCollection": 12.4
+      },
+      "bootupMs": 413.1,
+      "longTasks": 4,
+      "longestTaskMs": 175
+    },
+    "dom": {
+      "elements": 1115,
+      "depth": 17,
+      "maxChildren": 44
+    },
+    "waste": {
+      "unusedJsBytes": 176372,
+      "unusedCssBytes": 17891,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 24761.45,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 22,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 6
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 31
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4064,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T02:24:36.439Z",
+      "runtimeMs": 7093.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "alpine"
+      ],
+      "markVersions": {
+        "alpine": "3.14.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a61e2859eb92812b-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 1,
+    "passes": 991,
+    "incomplete": 37,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".emoji-heading-qaRpxGs73KwbGwylVwge > .mb-9.text-4xl",
+            "snippet": "<h2 class=\"font-bold text-4xl mb-9\"></h2>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "fb4ea152b4c5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT",
+          "last-modified": "Thu, 26 Nov 2026 10:14:33 GMT"
+        }
+      },
+      {
+        "hash": "fb4ea152b4c5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "978",
+          "cf-cache-status": "HIT",
+          "last-modified": "Thu, 26 Nov 2026 10:14:33 GMT"
+        }
+      },
+      {
+        "hash": "fb4ea152b4c5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "985",
+          "cf-cache-status": "HIT",
+          "last-modified": "Thu, 26 Nov 2026 10:14:33 GMT"
+        }
+      },
+      {
+        "hash": "fb4ea152b4c5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "991",
+          "cf-cache-status": "HIT",
+          "etag": "\"c41626405ecc2f1d06c3af835066a125\"",
+          "last-modified": "Thu, 26 Nov 2026 10:14:33 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
