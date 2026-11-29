@@ -1,0 +1,367 @@
+{
+  "url": "https://castmill.com/",
+  "name": "castmill.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1795919112829,
+  "date": "2026-11-29T02:25:12.829Z",
+  "runId": "2026-11-29T02-14-50-876Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 25050,
+  "error": null,
+  "variance": {
+    "min": 79,
+    "max": 82,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://castmill.com/",
+    "finalUrl": "https://castmill.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 82,
+      "accessibility": 96,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2327,
+      "lcp": 4355,
+      "si": 2327,
+      "tbt": 0,
+      "tti": 4355,
+      "cls": 0,
+      "ttfb": 605,
+      "maxPotentialFid": 43,
+      "serverResponseTime": 5,
+      "networkRtt": 0.1,
+      "networkServerLatency": 199.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 6.4,
+      "resourceLoadDelay": 65.1,
+      "resourceLoadDuration": 11.8,
+      "elementRenderDelay": 45.8
+    },
+    "weight": {
+      "total": 1360869,
+      "requests": 25,
+      "mainDocument": 9614,
+      "byType": {
+        "total": {
+          "bytes": 1360869,
+          "requests": 25
+        },
+        "image": {
+          "bytes": 1106283,
+          "requests": 12
+        },
+        "script": {
+          "bytes": 183667,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 51054,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 10251,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 9614,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 250405,
+          "requests": 12
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 2,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 250405,
+      "mainThreadMs": 35.8,
+      "top": [
+        {
+          "entity": "Amazon Web Services",
+          "bytes": 143660,
+          "mainThreadMs": 12,
+          "byType": {
+            "script": 143660
+          },
+          "typedBytes": 143660
+        },
+        {
+          "entity": "chaport.com",
+          "bytes": 87063,
+          "mainThreadMs": 22.5,
+          "byType": {
+            "script": 38087,
+            "stylesheet": 40529,
+            "other": 7095,
+            "image": 1352
+          },
+          "typedBytes": 87063
+        },
+        {
+          "entity": "tyloprint.se",
+          "bytes": 17762,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 17762
+          },
+          "typedBytes": 17762
+        },
+        {
+          "entity": "Plausible",
+          "bytes": 1920,
+          "mainThreadMs": 1.3,
+          "byType": {
+            "script": 1920
+          },
+          "typedBytes": 1920
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 527.4,
+      "byGroup": {
+        "other": 215.3,
+        "scriptEvaluation": 126.8,
+        "styleLayout": 103.1,
+        "parseHTML": 31.6,
+        "scriptParseCompile": 27,
+        "paintCompositeRender": 23.6
+      },
+      "bootupMs": 135.1,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 283,
+      "depth": 13,
+      "maxChildren": 8
+    },
+    "waste": {
+      "unusedJsBytes": 100854,
+      "unusedCssBytes": 38792,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 2412,
+      "renderBlockingMs": 1679,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 1006927.5,
+      "poorlyCachedCount": 12
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 28,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 5
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 24
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2510.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T02:25:22.140Z",
+      "runtimeMs": 7125
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "e833b538e0cb27c5846c6c2a636a5ccf227bdf0a",
+      "x-github-request-id": "1C14:34DEAF:3B0A4BF:408A0A8:6B0B8D0A",
+      "x-served-by": "cache-iad-kcgs7200044-IAD"
+    },
+    "violations": 6,
+    "passes": 461,
+    "incomplete": 8,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".py-6 > .ml-10.space-x-4 > .inline-block.hover\\:bg-opacity-75[href$=\"app.castmill.com\"]",
+            "snippet": "<a href=\"https://app.castmill.com\" class=\"inline-block bg-blue-500 py-2 px-4 border border-transparent rounded-md text-base font-medium text-white hover:bg-opacity-75\">Sign in</a>"
+          },
+          {
+            "selector": ".py-3",
+            "snippet": "<a href=\"https://app.castmill.com\" class=\"py-3 px-4 inline-block bg-blue-500 py-2 px-4 border border-transparent rounded-md text-base font-medium text-white hover:bg-opacity-75\">Start free trial</a>"
+          },
+          {
+            "selector": ".text-blue-100",
+            "snippet": "<p class=\"text-base font-medium text-blue-100\">CEO at Tylöprint</p>"
+          },
+          {
+            "selector": ".ml-10.space-x-4.mt-4 > .inline-block.hover\\:bg-opacity-75[href$=\"app.castmill.com\"]",
+            "snippet": "<a href=\"https://app.castmill.com\" class=\"inline-block bg-blue-500 py-2 px-4 border border-transparent rounded-md text-base font-medium text-white hover:bg-opacity-75\">Start Free Trial</a>"
+          },
+          {
+            "selector": "button",
+            "snippet": "<button type=\"submit\" class=\"w-full bg-blue-500 border border-transparent rounded-md py-2 px-4 flex items-center justify-center text-base font-medium text-white hover:bg-blue-600 focus:outline-none f…"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".h-16",
+            "snippet": "<div class=\"dark:bg-slate-900 bg-white h-16 mb-32 sm:mb-30 mt-4 pt-8 flex flex-col justify-center items-center text-center\" aria-labelledby=\"cta\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "bf8adbabca7d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"64c8b999-a86f\"",
+          "last-modified": "Tue, 01 Aug 2023 07:51:53 GMT",
+          "x-cache": "MISS",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "bf8adbabca7d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7",
+          "etag": "W/\"64c8b999-a86f\"",
+          "last-modified": "Tue, 01 Aug 2023 07:51:53 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "bf8adbabca7d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "15",
+          "etag": "W/\"64c8b999-a86f\"",
+          "last-modified": "Tue, 01 Aug 2023 07:51:53 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "bf8adbabca7d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "19",
+          "etag": "W/\"64c8b999-a86f\"",
+          "last-modified": "Tue, 01 Aug 2023 07:51:53 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
