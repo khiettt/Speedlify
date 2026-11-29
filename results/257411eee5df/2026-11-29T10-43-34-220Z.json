@@ -1,0 +1,474 @@
+{
+  "url": "https://blades.dev/",
+  "name": "blades.ninja",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1795949014220,
+  "date": "2026-11-29T10:43:34.220Z",
+  "runId": "2026-11-29T10-40-00-765Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 30120,
+  "error": null,
+  "variance": {
+    "min": 99,
+    "max": 99,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://blades.dev/",
+    "finalUrl": "https://blades.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 77,
+      "best-practices": 96,
+      "seo": 82,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1694,
+      "lcp": 1694,
+      "si": 1694,
+      "tbt": 90,
+      "tti": 5428,
+      "cls": 0.001,
+      "ttfb": 630,
+      "maxPotentialFid": 194,
+      "serverResponseTime": 30,
+      "networkRtt": 0.8,
+      "networkServerLatency": 136.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 32.2,
+      "elementRenderDelay": 143.6
+    },
+    "weight": {
+      "total": 529745,
+      "requests": 83,
+      "mainDocument": 6686,
+      "byType": {
+        "total": {
+          "bytes": 512820,
+          "requests": 82
+        },
+        "script": {
+          "bytes": 319477,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 115778,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 36081,
+          "requests": 36
+        },
+        "stylesheet": {
+          "bytes": 32895,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 7377,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 1212,
+          "requests": 34
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 504912,
+          "requests": 80
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 4,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 503391,
+      "mainThreadMs": 84.8,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 309301,
+          "mainThreadMs": 75.4,
+          "byType": {
+            "script": 309301
+          },
+          "typedBytes": 309301
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 153236,
+          "mainThreadMs": 5.3,
+          "byType": {
+            "stylesheet": 31673,
+            "script": 5785,
+            "font": 115778
+          },
+          "typedBytes": 153236
+        },
+        {
+          "entity": "gstatic.com",
+          "bytes": 30081,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 30081
+          },
+          "typedBytes": 30081
+        },
+        {
+          "entity": "zgo.at",
+          "bytes": 4391,
+          "mainThreadMs": 4.1,
+          "byType": {
+            "script": 4391
+          },
+          "typedBytes": 4391
+        },
+        {
+          "entity": "palletsprojects.com",
+          "bytes": 2867,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 2867
+          },
+          "typedBytes": 2867
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1397.4,
+      "byGroup": {
+        "other": 526.2,
+        "scriptEvaluation": 362,
+        "styleLayout": 356.7,
+        "scriptParseCompile": 55.4,
+        "paintCompositeRender": 44.5,
+        "parseHTML": 37.9,
+        "garbageCollection": 14.6
+      },
+      "bootupMs": 392.8,
+      "longTasks": 4,
+      "longestTaskMs": 194
+    },
+    "dom": {
+      "elements": 671,
+      "depth": 12,
+      "maxChildren": 22
+    },
+    "waste": {
+      "unusedJsBytes": 146243,
+      "unusedCssBytes": 18199,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 913,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 20325.72833333333,
+      "poorlyCachedCount": 36
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 26,
+      "failingNodes": 57,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 34
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 10
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "object-alt",
+          "title": "`<object>` elements do not have alternate text",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 5
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 34
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 5,
+      "baselineLimitedFeatures": 37
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3986,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T10:43:53.695Z",
+      "runtimeMs": 8459
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "build-awesome",
+      "name": "Build Awesome",
+      "icon": "BuildAwesome",
+      "version": null,
+      "source": "meta",
+      "raw": "Build Awesome One Starter (https://starter.buildawesome.one/)"
+    },
+    "probe": {
+      "metas": [
+        "Build Awesome One Starter (https://starter.buildawesome.one/)"
+      ],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M8KEF5GR7DRW7C6BTB6X2ABF"
+    },
+    "violations": 48,
+    "passes": 1181,
+    "incomplete": 13,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 34,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "p > a[title=\"github.com\"][target=\"_blank\"][rel=\"noopener noreferrer\"] > i > img",
+            "snippet": "<img src=\"https://www.google.com/s2/favicons?domain=github.com&amp;sz=64\">"
+          },
+          {
+            "selector": "dd:nth-child(2) > a[href$=\"authlib.org/\"][title=\"authlib.org\"][target=\"_blank\"] > i > img",
+            "snippet": "<img src=\"https://www.google.com/s2/favicons?domain=authlib.org&amp;sz=64\">"
+          },
+          {
+            "selector": "dd:nth-child(5) > a[title=\"github.com\"][target=\"_blank\"][rel=\"noopener noreferrer\"] > i > img",
+            "snippet": "<img src=\"https://www.google.com/s2/favicons?domain=github.com&amp;sz=64\">"
+          },
+          {
+            "selector": "a[title=\"www.netlify.com\"] > i > img",
+            "snippet": "<img src=\"https://www.google.com/s2/favicons?domain=www.netlify.com&amp;sz=64\">"
+          },
+          {
+            "selector": "dd:nth-child(11) > a[title=\"buildawesome.one\"][href$=\"buildawesome.one/\"][target=\"_blank\"] > i > img",
+            "snippet": "<img src=\"https://www.google.com/s2/favicons?domain=buildawesome.one&amp;sz=64\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "td:nth-child(1) > dl > .faded",
+            "snippet": "<dd class=\"faded\">From standalone CSS helpers ...</dd>"
+          },
+          {
+            "selector": ".curved",
+            "snippet": "<dd class=\"faded curved\">... and fork of original Pico:</dd>"
+          },
+          {
+            "selector": "li:nth-child(6) > ul > li:nth-child(6) > a[href$=\"ninja/\"] > sub",
+            "snippet": "<sub style=\"\">(experimental add-ons)</sub>"
+          },
+          {
+            "selector": "nav > p:nth-child(1) > a:nth-child(1)",
+            "snippet": "<a href=\"//github.com/open-sveti/blades/blob/main/LICENSE.md\">MIT</a>"
+          },
+          {
+            "selector": "nav > p:nth-child(1) > a:nth-child(2)",
+            "snippet": "<a href=\"//github.com/open-sveti/blades/blob/main/CODE_OF_CONDUCT.md\">Code of Conduct</a>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "ul:nth-child(3) > li:nth-child(1) > a",
+            "snippet": "<a href=\"https://github.com/open-sveti/blades\"><i class=\"fa-brands fa-github fa-lg\"></i></a>"
+          },
+          {
+            "selector": "li:nth-child(2) > a[href$=\"BladesCSS\"]",
+            "snippet": "<a href=\"https://codepen.io/BladesCSS\"><i class=\"fa-brands fa-codepen fa-lg\"></i></a>"
+          },
+          {
+            "selector": "li:nth-child(3) > a[href$=\"BladesCSS\"]",
+            "snippet": "<a href=\"https://x.com/BladesCSS\"><i class=\"fa-brands fa-x-twitter fa-lg\"></i></a>"
+          },
+          {
+            "selector": "ul:nth-child(3) > li:nth-child(4) > a",
+            "snippet": "<a href=\"https://bsky.app/profile/blades.dev\"><i class=\"fa-brands fa-bluesky\"></i></a>"
+          },
+          {
+            "selector": "a[data-tooltip=\"NEW\"]",
+            "snippet": "<a href=\"https://mastodon.social/@BladesCSS\" data-tooltip=\"NEW\" data-placement=\"left\"><i class=\"fa-brands fa-mastodon fa-lg\"></i></a>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "header > nav",
+            "snippet": "<nav>"
+          }
+        ]
+      },
+      {
+        "id": "object-alt",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<object> elements must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/object-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "object",
+            "snippet": "<object data=\"https://buildawesome.one/gh-content.svg\" class=\"dark-auto\"></object>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "ff271f87e7c6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"64e37c8ac58fe170a13188c41007fc2d-ssl\""
+        }
+      },
+      {
+        "hash": "ff271f87e7c6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "10",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535990",
+          "etag": "W/\"64e37c8ac58fe170a13188c41007fc2d-ssl\""
+        }
+      },
+      {
+        "hash": "ff271f87e7c6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "18",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535982",
+          "etag": "W/\"64e37c8ac58fe170a13188c41007fc2d-ssl\""
+        }
+      },
+      {
+        "hash": "ff271f87e7c6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535974",
+          "etag": "W/\"64e37c8ac58fe170a13188c41007fc2d-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

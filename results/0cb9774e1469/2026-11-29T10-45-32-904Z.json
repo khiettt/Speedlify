@@ -1,0 +1,445 @@
+{
+  "url": "https://declos.ca/",
+  "name": "declos.ca",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1795949132904,
+  "date": "2026-11-29T10:45:32.904Z",
+  "runId": "2026-11-29T10-40-00-765Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 40494,
+  "error": null,
+  "variance": {
+    "min": 76,
+    "max": 96,
+    "spread": 20,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://declos.ca/",
+    "finalUrl": "https://declos.ca/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 95,
+      "accessibility": 69,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 24
+    },
+    "timings": {
+      "fcp": 2178,
+      "lcp": 2178,
+      "si": 2834,
+      "tbt": 73,
+      "tti": 5437,
+      "cls": 0.07,
+      "ttfb": 512,
+      "maxPotentialFid": 123,
+      "serverResponseTime": 85,
+      "networkRtt": 24.5,
+      "networkServerLatency": 62.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 164.3,
+      "elementRenderDelay": 381.6
+    },
+    "weight": {
+      "total": 3150419,
+      "requests": 51,
+      "mainDocument": 7811,
+      "byType": {
+        "total": {
+          "bytes": 3150421,
+          "requests": 48
+        },
+        "other": {
+          "bytes": 1570569,
+          "requests": 10
+        },
+        "image": {
+          "bytes": 644820,
+          "requests": 16
+        },
+        "script": {
+          "bytes": 334602,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 269749,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 240044,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 78423,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 12214,
+          "requests": 8
+        },
+        "third-party": {
+          "bytes": 2190492,
+          "requests": 22
+        }
+      },
+      "scripts": 10,
+      "stylesheets": 8,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 7,
+      "bytes": 337050,
+      "mainThreadMs": 94.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 183255,
+          "mainThreadMs": 59.3,
+          "byType": {
+            "script": 183255
+          },
+          "typedBytes": 183255
+        },
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 84393,
+          "mainThreadMs": 17.5,
+          "byType": {
+            "script": 81617,
+            "stylesheet": 2776
+          },
+          "typedBytes": 84393
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 49566,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 1102,
+            "font": 48464
+          },
+          "typedBytes": 49566
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10479,
+          "mainThreadMs": 17.1,
+          "byType": {
+            "script": 10479
+          },
+          "typedBytes": 10479
+        },
+        {
+          "entity": "Vimeo",
+          "bytes": 8768,
+          "mainThreadMs": 0.8,
+          "byType": {
+            "script": 8768
+          },
+          "typedBytes": 8768
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2405.4,
+      "byGroup": {
+        "other": 1013,
+        "styleLayout": 696.9,
+        "scriptEvaluation": 346,
+        "paintCompositeRender": 216.5,
+        "scriptParseCompile": 72.7,
+        "parseHTML": 37.4,
+        "garbageCollection": 23
+      },
+      "bootupMs": 405.8,
+      "longTasks": 4,
+      "longestTaskMs": 123
+    },
+    "dom": {
+      "elements": 248,
+      "depth": 11,
+      "maxChildren": 22
+    },
+    "waste": {
+      "unusedJsBytes": 123396,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 20968,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 32316,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2211,
+      "renderBlockingCount": 10,
+      "poorlyCachedBytes": 14627,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 15,
+      "failingNodes": 30,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 15
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 11
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 11
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 53
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3730.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T10:45:34.176Z",
+      "runtimeMs": 13893.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a62106e19ca4ace2-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 35,
+    "passes": 321,
+    "incomplete": 40,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 15,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".toggle-button",
+            "snippet": "<a href=\"#\" class=\"toggle-button\"> <span class=\"bar\"></span> <span class=\"bar\"></span> <span class=\"bar\"></span> </a>"
+          },
+          {
+            "selector": ".logoVG[href$=\"vitamin.games/\"][target=\"_blank\"]:nth-child(1)",
+            "snippet": "<a class=\"logoVG\" target=\"_blank\" href=\"https://vitamin.games/\"><img src=\"/assets/images/logos/VitaminGamesNormal.svg\"></a>"
+          },
+          {
+            "selector": ".logoXPAV[href$=\"xpav.ca/\"][target=\"_blank\"]:nth-child(2)",
+            "snippet": "<a class=\"logoXPAV\" target=\"_blank\" href=\"https://xpav.ca/\"><img src=\"/assets/images/logos/XPAV_Exp_Blanc.svg\"></a>"
+          },
+          {
+            "selector": ".logo50N[target=\"_blank\"]:nth-child(3)",
+            "snippet": "<a class=\"logo50N\" target=\"_blank\" href=\"https://www.fiftynorthevents.com/\"><img src=\"/assets/images/logos/50N_logo.svg\"></a>"
+          },
+          {
+            "selector": ".logoBouillant[href$=\"bouillant.ca/\"][target=\"_blank\"]:nth-child(4)",
+            "snippet": "<a class=\"logoBouillant\" target=\"_blank\" href=\"https://bouillant.ca/\"><img src=\"/assets/images/logos/BouillantLogo.png\"></a>"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 11,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".logoVG[href$=\"vitamin.games/\"][target=\"_blank\"]:nth-child(1) > img",
+            "snippet": "<img src=\"/assets/images/logos/VitaminGamesNormal.svg\">"
+          },
+          {
+            "selector": ".logoXPAV[href$=\"xpav.ca/\"][target=\"_blank\"]:nth-child(2) > img",
+            "snippet": "<img src=\"/assets/images/logos/XPAV_Exp_Blanc.svg\">"
+          },
+          {
+            "selector": ".logo50N[target=\"_blank\"]:nth-child(3) > img",
+            "snippet": "<img src=\"/assets/images/logos/50N_logo.svg\">"
+          },
+          {
+            "selector": ".logoBouillant[href$=\"bouillant.ca/\"][target=\"_blank\"]:nth-child(4) > img",
+            "snippet": "<img src=\"/assets/images/logos/BouillantLogo.png\">"
+          },
+          {
+            "selector": ".logoUST[target=\"_blank\"]:nth-child(5) > img",
+            "snippet": "<img src=\"/assets/images/logos/UnstandardStudioLogo.svg\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 5,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".alex-headshot-container",
+            "snippet": "<div class=\"alex-headshot-container\"><img class=\"alex-headshot\" src=\"/assets/images/Alexandre_circle_blanc.png\" alt=\"Headshot picture of Alexandre Declos\"></div>"
+          },
+          {
+            "selector": "#header",
+            "snippet": "<h1 class=\"index-heading\" style=\"text-align: center;\" id=\"header\">Hey! I'm <span style=\"font-weight: 800;\"> Alexandre Declos</span>, I'm a<br> <span id=\"animated-word\">Graphic Designer</span></h1>"
+          },
+          {
+            "selector": "#index-heading-container > div:nth-child(3)",
+            "snippet": "<div style=\"align-content: center;display: flex;justify-content: center;\"> <div id=\"show-demo\" class=\"btn-blue demoreel-btn\" style=\"width: fit-content; cursor: pointer\"> <h2 style=\"margin-bottom: 0;\"…"
+          },
+          {
+            "selector": "#demoreel-video",
+            "snippet": "<video id=\"demoreel-video\" autoplay=\"\" loop=\"\" muted=\"\" poster=\"\"> <source src=\"assets/ShowComp23Dark.mp4\" type=\"video/mp4\"> </video>"
+          },
+          {
+            "selector": "body > h3",
+            "snippet": "<h3 style=\"text-align: center; opacity: 0.3; padding-bottom:18px;\">scroll to read more</h3>"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div:nth-child(2) > ul",
+            "snippet": "<ul>"
+          },
+          {
+            "selector": ".footer-content > div > div:nth-child(3) > ul",
+            "snippet": "<ul>"
+          },
+          {
+            "selector": "div:nth-child(4) > ul",
+            "snippet": "<ul> <lh>Pages</lh> <li><a href=\"/\">Home</a></li> <li><a href=\"/cv\">CV</a></li> <li><a href=\"/projects\">Projects</a></li> <li><a href=\"/blog\">Blog</a></li> <li><a href=\"/links\">Links</a></li> </ul>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "body > h3",
+            "snippet": "<h3 style=\"text-align: center; opacity: 0.3; padding-bottom:18px;\">scroll to read more</h3>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "ad8e80711158",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "ad8e80711158",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "ad8e80711158",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "ad8e80711158",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
