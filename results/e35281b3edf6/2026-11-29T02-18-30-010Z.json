@@ -1,0 +1,353 @@
+{
+  "url": "https://aphera.co/",
+  "name": "aphera.co",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1795918710010,
+  "date": "2026-11-29T02:18:30.010Z",
+  "runId": "2026-11-29T02-14-51-606Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 31367,
+  "error": null,
+  "variance": {
+    "min": 74,
+    "max": 87,
+    "spread": 13,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://aphera.co/",
+    "finalUrl": "https://aphera.co/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 74,
+      "accessibility": 90,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1697,
+      "lcp": 14733,
+      "si": 1781,
+      "tbt": 0,
+      "tti": 14733,
+      "cls": 0,
+      "ttfb": 633,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 366,
+      "networkRtt": 8,
+      "networkServerLatency": 131.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 367.7,
+      "resourceLoadDelay": 25.6,
+      "resourceLoadDuration": 37,
+      "elementRenderDelay": 57.4
+    },
+    "weight": {
+      "total": 17743995,
+      "requests": 56,
+      "mainDocument": 9628,
+      "byType": {
+        "total": {
+          "bytes": 17743995,
+          "requests": 56
+        },
+        "image": {
+          "bytes": 14874333,
+          "requests": 40
+        },
+        "media": {
+          "bytes": 2631965,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 150096,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 43510,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 30876,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 9628,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 3587,
+          "requests": 4
+        },
+        "third-party": {
+          "bytes": 36922,
+          "requests": 6
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 36922,
+      "mainThreadMs": 6.9,
+      "top": [
+        {
+          "entity": "paddle.com",
+          "bytes": 18089,
+          "mainThreadMs": 1.9,
+          "byType": {
+            "script": 17126,
+            "stylesheet": 963
+          },
+          "typedBytes": 18089
+        },
+        {
+          "entity": "profitwell.com",
+          "bytes": 13491,
+          "mainThreadMs": 2.6,
+          "byType": {
+            "script": 13491
+          },
+          "typedBytes": 13491
+        },
+        {
+          "entity": "umami.is",
+          "bytes": 5342,
+          "mainThreadMs": 2.4,
+          "byType": {
+            "script": 4719,
+            "other": 623
+          },
+          "typedBytes": 5342
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 808.8,
+      "byGroup": {
+        "other": 512.1,
+        "styleLayout": 120.6,
+        "scriptEvaluation": 68.3,
+        "paintCompositeRender": 67.7,
+        "parseHTML": 19.9,
+        "scriptParseCompile": 14.5,
+        "garbageCollection": 5.8
+      },
+      "bootupMs": 29.4,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 362,
+      "depth": 11,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 22074,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2962,
+      "unminifiedCssBytes": 7691,
+      "renderBlockingMs": 1214,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 21474.399999999998,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 28,
+      "failingNodes": 26,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 16
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 8
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 26
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3440.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T02:18:51.337Z",
+      "runtimeMs": 9379.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "bunny",
+      "name": "Bunny CDN",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "BunnyCDN-OG1-1358"
+    },
+    "violations": 11,
+    "passes": 761,
+    "incomplete": 58,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 8,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".gallery-carousel-caption",
+            "snippet": "<p class=\"gallery-carousel-caption\">Developed with Aphera</p>"
+          },
+          {
+            "selector": ".home-pillars-subhead",
+            "snippet": "<p class=\"text-center home-pillars-subhead\">Fast because it’s keyboard-driven. Yours with every preference saved.</p>"
+          },
+          {
+            "selector": ".press-mention",
+            "snippet": "<p class=\"text-center press-mention\">As mentioned in <a href=\"https://petapixel.com/2026/08/21/aphera-is-a-raw-editor-for-photographers-who-chase-feeling-over-formula/\">PetaPixel</a> and <a href=\"htt…"
+          },
+          {
+            "selector": "time[datetime=\"2026-11-20T17:00:00.000Z\"]",
+            "snippet": "<time datetime=\"2026-11-20T17:00:00.000Z\">November 20, 2026</time>"
+          },
+          {
+            "selector": "time[datetime=\"2026-11-04T17:00:00.000Z\"]",
+            "snippet": "<time datetime=\"2026-11-04T17:00:00.000Z\">November 4, 2026</time>"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".press-mention > a:nth-child(1)",
+            "snippet": "<a href=\"https://petapixel.com/2026/08/21/aphera-is-a-raw-editor-for-photographers-who-chase-feeling-over-formula/\">PetaPixel</a>"
+          },
+          {
+            "selector": ".press-mention > a:nth-child(2)",
+            "snippet": "<a href=\"https://www.theverge.com/tech/967544/best-apps-gadgets-reading-installer\">The Verge</a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".reveal-panel > .container",
+            "snippet": "<div class=\"container\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "6c1ca7b0ab26",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 24 Nov 2026 04:37:46 GMT"
+        }
+      },
+      {
+        "hash": "6c1ca7b0ab26",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 24 Nov 2026 04:37:46 GMT"
+        }
+      },
+      {
+        "hash": "6c1ca7b0ab26",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 24 Nov 2026 04:37:46 GMT"
+        }
+      },
+      {
+        "hash": "6c1ca7b0ab26",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 24 Nov 2026 04:37:46 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

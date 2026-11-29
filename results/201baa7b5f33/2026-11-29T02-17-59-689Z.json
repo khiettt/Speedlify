@@ -1,0 +1,358 @@
+{
+  "url": "https://any.digital/",
+  "name": "any.digital",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1795918679689,
+  "date": "2026-11-29T02:17:59.689Z",
+  "runId": "2026-11-29T02-14-51-606Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 27321,
+  "error": null,
+  "variance": {
+    "min": 66,
+    "max": 77,
+    "spread": 11,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://any.digital/",
+    "finalUrl": "https://any.digital/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 71,
+      "accessibility": 94,
+      "best-practices": 96,
+      "seo": 82,
+      "agentic-browsing": 66
+    },
+    "timings": {
+      "fcp": 2498,
+      "lcp": 2498,
+      "si": 3064,
+      "tbt": 260,
+      "tti": 7201,
+      "cls": 0.354,
+      "ttfb": 630,
+      "maxPotentialFid": 138,
+      "serverResponseTime": 30,
+      "networkRtt": 0.9,
+      "networkServerLatency": 166.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 31.4,
+      "elementRenderDelay": 146.4
+    },
+    "weight": {
+      "total": 979170,
+      "requests": 81,
+      "mainDocument": 11735,
+      "byType": {
+        "total": {
+          "bytes": 977476,
+          "requests": 80
+        },
+        "script": {
+          "bytes": 836921,
+          "requests": 49
+        },
+        "stylesheet": {
+          "bytes": 85056,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 22575,
+          "requests": 6
+        },
+        "image": {
+          "bytes": 21061,
+          "requests": 17
+        },
+        "document": {
+          "bytes": 11735,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 128,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 855998,
+          "requests": 67
+        }
+      },
+      "scripts": 49,
+      "stylesheets": 5,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 7,
+      "bytes": 855729,
+      "mainThreadMs": 145.4,
+      "top": [
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 394336,
+          "mainThreadMs": 70.7,
+          "byType": {
+            "script": 394336
+          },
+          "typedBytes": 394336
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 309291,
+          "mainThreadMs": 59.6,
+          "byType": {
+            "script": 309291
+          },
+          "typedBytes": 309291
+        },
+        {
+          "entity": "Unpkg",
+          "bytes": 119619,
+          "mainThreadMs": 11,
+          "byType": {
+            "script": 119619
+          },
+          "typedBytes": 119619
+        },
+        {
+          "entity": "shields.io",
+          "bytes": 17294,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 17294
+          },
+          "typedBytes": 17294
+        },
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 10440,
+          "mainThreadMs": 2.5,
+          "byType": {
+            "script": 9308,
+            "stylesheet": 1132
+          },
+          "typedBytes": 10440
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3757.2,
+      "byGroup": {
+        "other": 1903.4,
+        "scriptEvaluation": 1335.7,
+        "styleLayout": 170,
+        "scriptParseCompile": 120.1,
+        "paintCompositeRender": 83.4,
+        "parseHTML": 77.9,
+        "garbageCollection": 66.7
+      },
+      "bootupMs": 1360.3,
+      "longTasks": 11,
+      "longestTaskMs": 138
+    },
+    "dom": {
+      "elements": 508,
+      "depth": 17,
+      "maxChildren": 19
+    },
+    "waste": {
+      "unusedJsBytes": 236580,
+      "unusedCssBytes": 67570,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 3629,
+      "renderBlockingCount": 7,
+      "poorlyCachedBytes": 38815.11666666667,
+      "poorlyCachedCount": 42
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 23,
+      "failingNodes": 15,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 15
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 15
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 43
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3476.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T02:18:18.319Z",
+      "runtimeMs": 7922.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "alpine"
+      ],
+      "markVersions": {
+        "alpine": "3.11.1"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M8JHHCM0TK4S5NWYVTVRYHVG"
+    },
+    "violations": 15,
+    "passes": 408,
+    "incomplete": 17,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 15,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".label[data-id=\"L_EBB_EB_0\"][transform=\"translate(-23.5, -13.5)\"] > foreignobject[width=\"47\"][height=\"27\"] > .labelBkg > .edgeLabel > p > img",
+            "snippet": "<img src=\"https://img.shields.io/npm/dependency-version/@anyblades/eleventy-blades-base/@anyblades/eleventy-blades?label=\">"
+          },
+          {
+            "selector": ".label[data-id=\"L_S_EBB_0\"][transform=\"translate(-100, -12)\"] > foreignobject[width=\"200\"] > .labelBkg > .edgeLabel > p > img",
+            "snippet": "<img src=\"https://img.shields.io/github/package-json/dependency-version/anyblades/subtle/@anyblades/eleventy-blades-base?filename=.11ty/package.json&amp;label=\">"
+          },
+          {
+            "selector": "foreignobject[width=\"163\"] > .labelBkg > .edgeLabel > p > img",
+            "snippet": "<img src=\"https://img.shields.io/github/package-json/dependency-version/anyblades/buildawesome-starters/@anyblades/eleventy-blades-base?label=\">"
+          },
+          {
+            "selector": ".label[data-id=\"L_BN_EBB_0\"][transform=\"translate(-100, -12)\"] > foreignobject[width=\"200\"] > .labelBkg > .edgeLabel > p > img",
+            "snippet": "<img src=\"https://img.shields.io/github/package-json/dependency-version/anyblades/blades.ninja/@anyblades/eleventy-blades-base?filename=.11ty/package.json&amp;label=\">"
+          },
+          {
+            "selector": ".label[data-id=\"L_EBB_B__0\"][transform=\"translate(-23.5, -13.5)\"] > foreignobject[width=\"47\"][height=\"27\"] > .labelBkg > .edgeLabel > p > img",
+            "snippet": "<img src=\"https://img.shields.io/npm/dependency-version/@anyblades/eleventy-blades-base/@anyblades/blades?label=\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "9538220f74b2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"d029d45fcf054f8feb5a745606333a40-ssl\""
+        }
+      },
+      {
+        "hash": "9538220f74b2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535991",
+          "etag": "W/\"d029d45fcf054f8feb5a745606333a40-ssl\""
+        }
+      },
+      {
+        "hash": "9538220f74b2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "17",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535983",
+          "etag": "W/\"d029d45fcf054f8feb5a745606333a40-ssl\""
+        }
+      },
+      {
+        "hash": "9538220f74b2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535976",
+          "etag": "W/\"d029d45fcf054f8feb5a745606333a40-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
