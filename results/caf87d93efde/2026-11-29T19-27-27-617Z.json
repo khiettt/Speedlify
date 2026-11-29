@@ -1,0 +1,338 @@
+{
+  "url": "https://devsites.netlify.app/",
+  "name": "devsites.netlify.app",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1795980447617,
+  "date": "2026-11-29T19:27:27.617Z",
+  "runId": "2026-11-29T19-24-20-209Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 21185,
+  "error": null,
+  "variance": {
+    "min": 98,
+    "max": 99,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://devsites.netlify.app/",
+    "finalUrl": "https://devsites.netlify.app/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1719,
+      "lcp": 1719,
+      "si": 1719,
+      "tbt": 0,
+      "tti": 1719,
+      "cls": 0.001,
+      "ttfb": 625,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 25,
+      "networkRtt": 0.1,
+      "networkServerLatency": 148.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 27.5,
+      "elementRenderDelay": 135.5
+    },
+    "weight": {
+      "total": 218871,
+      "requests": 18,
+      "mainDocument": 2026,
+      "byType": {
+        "total": {
+          "bytes": 218871,
+          "requests": 18
+        },
+        "font": {
+          "bytes": 160085,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 22930,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 21955,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 11009,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 2026,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 866,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 192682,
+          "requests": 12
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 3,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 192682,
+      "mainThreadMs": 6.6,
+      "top": [
+        {
+          "entity": "FontAwesome CDN",
+          "bytes": 103363,
+          "mainThreadMs": 4.2,
+          "byType": {
+            "script": 5853,
+            "font": 77449,
+            "other": 20061
+          },
+          "typedBytes": 103363
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 83546,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 910,
+            "font": 82636
+          },
+          "typedBytes": 83546
+        },
+        {
+          "entity": "zgo.at",
+          "bytes": 4525,
+          "mainThreadMs": 2.3,
+          "byType": {
+            "script": 4525
+          },
+          "typedBytes": 4525
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 866,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 866
+          },
+          "typedBytes": 866
+        },
+        {
+          "entity": "goatcounter.com",
+          "bytes": 382,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 382
+          },
+          "typedBytes": 382
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 286.8,
+      "byGroup": {
+        "other": 127.6,
+        "styleLayout": 73.8,
+        "scriptEvaluation": 55.4,
+        "parseHTML": 15,
+        "paintCompositeRender": 9.6,
+        "scriptParseCompile": 5.4
+      },
+      "bootupMs": 15.5,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 102,
+      "depth": 13,
+      "maxChildren": 5
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 31738,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 4065,
+      "renderBlockingMs": 1719,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 5890.825,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 21,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 5
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2568,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T19:27:35.887Z",
+      "runtimeMs": 6082.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M8MCE73HDEZTS8CKHFQREPDZ"
+    },
+    "violations": 3,
+    "passes": 190,
+    "incomplete": 0,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "article > a[href$=\"bulma/\"]",
+            "snippet": "<a href=\"/bulma/\"> </a>"
+          },
+          {
+            "selector": "article > a[href$=\"mdn-web-docs/\"]",
+            "snippet": "<a href=\"/mdn-web-docs/\"> </a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "section",
+            "snippet": "<section class=\"hero is-light\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c097f931b755",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"d5ff1fe66afe07c887d35339c0a9c9bf-ssl\""
+        }
+      },
+      {
+        "hash": "c097f931b755",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535994",
+          "etag": "W/\"d5ff1fe66afe07c887d35339c0a9c9bf-ssl\""
+        }
+      },
+      {
+        "hash": "c097f931b755",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "13",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535987",
+          "etag": "W/\"d5ff1fe66afe07c887d35339c0a9c9bf-ssl\""
+        }
+      },
+      {
+        "hash": "c097f931b755",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535982",
+          "etag": "W/\"d5ff1fe66afe07c887d35339c0a9c9bf-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

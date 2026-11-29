@@ -1,0 +1,237 @@
+{
+  "url": "https://dryan.com/",
+  "name": "dryan.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1795980570696,
+  "date": "2026-11-29T19:29:30.696Z",
+  "runId": "2026-11-29T19-24-20-209Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 40545,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://dryan.com/",
+    "finalUrl": "https://dryan.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 97,
+      "accessibility": 100,
+      "best-practices": 81,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1095,
+      "lcp": 2474,
+      "si": 2076,
+      "tbt": 28,
+      "tti": 2848,
+      "cls": 0,
+      "ttfb": 632,
+      "maxPotentialFid": 106,
+      "serverResponseTime": 447,
+      "networkRtt": 24.1,
+      "networkServerLatency": 182.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 543.5,
+      "resourceLoadDelay": 274.2,
+      "resourceLoadDuration": 231.7,
+      "elementRenderDelay": 13.2
+    },
+    "weight": {
+      "total": 352137,
+      "requests": 25,
+      "mainDocument": 10128,
+      "byType": {
+        "total": {
+          "bytes": 352137,
+          "requests": 25
+        },
+        "image": {
+          "bytes": 177769,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 72662,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 62773,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 21896,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 10128,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 6909,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 43568,
+          "requests": 2
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 5,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 43568,
+      "mainThreadMs": 13.5,
+      "top": [
+        {
+          "entity": "dryan.tech",
+          "bytes": 33090,
+          "mainThreadMs": 6.2,
+          "byType": {
+            "script": 33090
+          },
+          "typedBytes": 33090
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10478,
+          "mainThreadMs": 7.3,
+          "byType": {
+            "script": 10478
+          },
+          "typedBytes": 10478
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 750.1,
+      "byGroup": {
+        "scriptEvaluation": 295.3,
+        "other": 225.2,
+        "styleLayout": 140.5,
+        "paintCompositeRender": 42.6,
+        "parseHTML": 25.4,
+        "scriptParseCompile": 17.7,
+        "garbageCollection": 3.4
+      },
+      "bootupMs": 262,
+      "longTasks": 2,
+      "longestTaskMs": 106
+    },
+    "dom": {
+      "elements": 622,
+      "depth": 14,
+      "maxChildren": 23
+    },
+    "waste": {
+      "unusedJsBytes": 26392,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10483,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 3354,
+      "renderBlockingMs": 153,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 222147.65833333338,
+      "poorlyCachedCount": 16
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 22,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 59
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2538.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-29T19:29:31.947Z",
+      "runtimeMs": 9147.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6240666ff9b2707-DFW",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "bb6b32124ab6",
+        "nonce": "5ce48a63900b",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
