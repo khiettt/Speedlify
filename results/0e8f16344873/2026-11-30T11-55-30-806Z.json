@@ -1,0 +1,423 @@
+{
+  "url": "https://jerseycitybitcoin.com/",
+  "name": "jerseycitybitcoin.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796039730806,
+  "date": "2026-11-30T11:55:30.806Z",
+  "runId": "2026-11-30T11-50-50-316Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 20488,
+  "error": null,
+  "variance": {
+    "min": 99,
+    "max": 100,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://jerseycitybitcoin.com/",
+    "finalUrl": "https://jerseycitybitcoin.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 74,
+      "best-practices": 77,
+      "seo": 82,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1535,
+      "lcp": 1535,
+      "si": 1535,
+      "tbt": 57,
+      "tti": 5006,
+      "cls": 0.03,
+      "ttfb": 465,
+      "maxPotentialFid": 89,
+      "serverResponseTime": 15,
+      "networkRtt": 0.1,
+      "networkServerLatency": 45.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 16.4,
+      "elementRenderDelay": 60.8
+    },
+    "weight": {
+      "total": 465302,
+      "requests": 24,
+      "mainDocument": 3257,
+      "byType": {
+        "total": {
+          "bytes": 464186,
+          "requests": 23
+        },
+        "script": {
+          "bytes": 346099,
+          "requests": 8
+        },
+        "font": {
+          "bytes": 101274,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 12221,
+          "requests": 8
+        },
+        "document": {
+          "bytes": 3257,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1335,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 443904,
+          "requests": 11
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 8,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 443904,
+      "mainThreadMs": 73.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 303529,
+          "mainThreadMs": 57.3,
+          "byType": {
+            "script": 303529
+          },
+          "typedBytes": 303529
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 102552,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 1278,
+            "font": 101274
+          },
+          "typedBytes": 102552
+        },
+        {
+          "entity": "Clarity",
+          "bytes": 26887,
+          "mainThreadMs": 11,
+          "byType": {
+            "script": 26602,
+            "other": 285
+          },
+          "typedBytes": 26887
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 5.3,
+          "byType": {
+            "script": 10351
+          },
+          "typedBytes": 10351
+        },
+        {
+          "entity": "bitpay.com",
+          "bytes": 585,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 585
+          },
+          "typedBytes": 585
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 547.5,
+      "byGroup": {
+        "scriptEvaluation": 291.8,
+        "other": 122,
+        "styleLayout": 57.5,
+        "scriptParseCompile": 51.3,
+        "garbageCollection": 10.7,
+        "parseHTML": 7.9,
+        "paintCompositeRender": 6.4
+      },
+      "bootupMs": 308.1,
+      "longTasks": 2,
+      "longestTaskMs": 89
+    },
+    "dom": {
+      "elements": 118,
+      "depth": 9,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 149673,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10356,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 920,
+      "renderBlockingCount": 9,
+      "poorlyCachedBytes": 14436.800000000003,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 17,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "html-has-lang",
+          "title": "`<html>` element does not have a `[lang]` attribute",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 5
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 19
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3529.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-30T11:55:45.033Z",
+      "runtimeMs": 5940.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a629aa556cb73b1e-IAD",
+      "server": "cloudflare",
+      "x-nf-request-id": "01M8P4ZCB8017KF1ERYYMP6WXX"
+    },
+    "violations": 5,
+    "passes": 190,
+    "incomplete": 14,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".Footer-source",
+            "snippet": "<p class=\"Footer-source\"> Source available on Github → <a href=\"https://github.com/Jersey-City-Bitcoin/JerseyCityBitcoin\" target=\"_blank\" rel=\"noopener nofollow\">Jersey-City-Bitcoin/JerseyCityBitcoin…"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".Nav-stamp",
+            "snippet": "<a class=\"Nav-stamp\" href=\"/\" aria-label=\"Jersey City Bitcoin home\">JC BTC</a>"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"contact-us/\"]",
+            "snippet": "<a href=\"/contact-us/\">here</a>"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "26e4bb2a32a2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "26e4bb2a32a2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535994",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "26e4bb2a32a2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "13",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535987",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "26e4bb2a32a2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "17",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535983",
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
