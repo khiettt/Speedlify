@@ -1,0 +1,333 @@
+{
+  "url": "https://www.salesforce.com/",
+  "name": "Salesforce",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1796004474755,
+  "date": "2026-11-30T02:07:54.755Z",
+  "runId": "2026-11-30T02-00-03-911Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 156592,
+  "error": null,
+  "variance": {
+    "min": 31,
+    "max": 32,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.salesforce.com/",
+    "finalUrl": "https://www.salesforce.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 32,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2615,
+      "lcp": 24351,
+      "si": 10607,
+      "tbt": 6854,
+      "tti": 44851,
+      "cls": 0.041,
+      "ttfb": 671,
+      "maxPotentialFid": 2240,
+      "serverResponseTime": 86,
+      "networkRtt": 9.4,
+      "networkServerLatency": 304.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 87.7,
+      "elementRenderDelay": 3100.1
+    },
+    "weight": {
+      "total": 10530994,
+      "requests": 358,
+      "mainDocument": 133227,
+      "byType": {
+        "total": {
+          "bytes": 10529669,
+          "requests": 356
+        },
+        "script": {
+          "bytes": 4619854,
+          "requests": 114
+        },
+        "image": {
+          "bytes": 4172897,
+          "requests": 131
+        },
+        "media": {
+          "bytes": 844579,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 461913,
+          "requests": 82
+        },
+        "font": {
+          "bytes": 168617,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 134920,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 126889,
+          "requests": 19
+        },
+        "third-party": {
+          "bytes": 10529669,
+          "requests": 356
+        }
+      },
+      "scripts": 115,
+      "stylesheets": 19,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 23,
+      "bytes": 9109952,
+      "mainThreadMs": 2442.9,
+      "top": [
+        {
+          "entity": "ctfassets.net",
+          "bytes": 2631636,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 2631636
+          },
+          "typedBytes": 2631636
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 2267286,
+          "mainThreadMs": 661.9,
+          "byType": {
+            "script": 2267286
+          },
+          "typedBytes": 2267286
+        },
+        {
+          "entity": "sfdcstatic.com",
+          "bytes": 1517308,
+          "mainThreadMs": 1580.8,
+          "byType": {
+            "script": 1189490,
+            "stylesheet": 73786,
+            "font": 168617,
+            "image": 65785,
+            "other": 1648
+          },
+          "typedBytes": 1499326
+        },
+        {
+          "entity": "Vidyard",
+          "bytes": 1425195,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1425195
+          },
+          "typedBytes": 1425195
+        },
+        {
+          "entity": "sfdcdigital.com",
+          "bytes": 860341,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 844579,
+            "other": 7256,
+            "image": 8506
+          },
+          "typedBytes": 860341
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 19555.5,
+      "byGroup": {
+        "scriptEvaluation": 12029.6,
+        "other": 3647.5,
+        "styleLayout": 1482,
+        "scriptParseCompile": 1281.7,
+        "parseHTML": 417.5,
+        "paintCompositeRender": 403.4,
+        "garbageCollection": 293.8
+      },
+      "bootupMs": 12836.2,
+      "longTasks": 20,
+      "longestTaskMs": 2240
+    },
+    "dom": {
+      "elements": 7887,
+      "depth": 24,
+      "maxChildren": 32
+    },
+    "waste": {
+      "unusedJsBytes": 2062459,
+      "unusedCssBytes": 105756,
+      "legacyJsBytes": 28152,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 6685,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2788,
+      "renderBlockingCount": 13,
+      "poorlyCachedBytes": 2168560.234727226,
+      "poorlyCachedCount": 32
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 31,
+      "failingNodes": 7,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 7
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 22
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 20
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 7
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 75
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2310,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-30T02:08:50.183Z",
+      "runtimeMs": 26852.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.4,
+    "elementRenderDelay": 15759.4
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Access Denied",
+    "host": {
+      "id": "akamai",
+      "name": "Akamai",
+      "icon": "Akamai",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AkamaiGHost"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "51138dff0ddc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"1363d9-XHjBJxXxEUsGPg6dYuyovhrGrUM\""
+        }
+      },
+      {
+        "hash": "10fd3f6c7544",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"13649d-eKXKILc6Jp2dPrgzhrMgFcrS4M0\""
+        }
+      },
+      {
+        "hash": "e1930c55ef35",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"13649d-eKXKILc6Jp2dPrgzhrMgFcrS4M0\""
+        }
+      },
+      {
+        "hash": "5f7a52c9bd22",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"13649d-eKXKILc6Jp2dPrgzhrMgFcrS4M0\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
