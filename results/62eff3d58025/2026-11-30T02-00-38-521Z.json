@@ -1,0 +1,382 @@
+{
+  "url": "https://tanstack.com/",
+  "name": "TanStack",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1796004038521,
+  "date": "2026-11-30T02:00:38.521Z",
+  "runId": "2026-11-30T02-00-04-508Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 131422,
+  "error": null,
+  "variance": {
+    "min": 51,
+    "max": 63,
+    "spread": 12,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tanstack.com/",
+    "finalUrl": "https://tanstack.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 61,
+      "accessibility": 92,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1887,
+      "lcp": 3613,
+      "si": 3337,
+      "tbt": 1716,
+      "tti": 9077,
+      "cls": 0.031,
+      "ttfb": 464,
+      "maxPotentialFid": 819,
+      "serverResponseTime": 113,
+      "networkRtt": 14.2,
+      "networkServerLatency": 199
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 178,
+      "elementRenderDelay": 206.2
+    },
+    "weight": {
+      "total": 3103106,
+      "requests": 121,
+      "mainDocument": 61157,
+      "byType": {
+        "total": {
+          "bytes": 3072340,
+          "requests": 108
+        },
+        "media": {
+          "bytes": 1691286,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 901117,
+          "requests": 55
+        },
+        "font": {
+          "bytes": 180572,
+          "requests": 5
+        },
+        "image": {
+          "bytes": 134401,
+          "requests": 28
+        },
+        "stylesheet": {
+          "bytes": 76846,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 61157,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 26961,
+          "requests": 16
+        },
+        "third-party": {
+          "bytes": 122686,
+          "requests": 13
+        }
+      },
+      "scripts": 55,
+      "stylesheets": 2,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 122686,
+      "mainThreadMs": 7.1,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 108714,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 1548,
+            "font": 107166
+          },
+          "typedBytes": 108714
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10478,
+          "mainThreadMs": 5.5,
+          "byType": {
+            "script": 10478
+          },
+          "typedBytes": 10478
+        },
+        {
+          "entity": "namethathost.com",
+          "bytes": 1926,
+          "mainThreadMs": 1.3,
+          "byType": {
+            "script": 1426,
+            "other": 500
+          },
+          "typedBytes": 1926
+        },
+        {
+          "entity": "Sentry",
+          "bytes": 706,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 706
+          },
+          "typedBytes": 706
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 555,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 555
+          },
+          "typedBytes": 555
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 10679.5,
+      "byGroup": {
+        "other": 3373.6,
+        "styleLayout": 3206.9,
+        "scriptEvaluation": 3069.7,
+        "paintCompositeRender": 673.4,
+        "garbageCollection": 226.1,
+        "scriptParseCompile": 66.6,
+        "parseHTML": 63.2
+      },
+      "bootupMs": 3076.9,
+      "longTasks": 17,
+      "longestTaskMs": 819
+    },
+    "dom": {
+      "elements": 2106,
+      "depth": 19,
+      "maxChildren": 157
+    },
+    "waste": {
+      "unusedJsBytes": 275300,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10483,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1416,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 1695477.2,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 31,
+      "failingNodes": 103,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 101
+        },
+        {
+          "id": "aria-command-name",
+          "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 79
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2905.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-30T02:00:39.779Z",
+      "runtimeMs": 21273.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.8,
+    "elementRenderDelay": 2412.6
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "vite",
+      "name": "Vite",
+      "icon": "Vite",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "vite"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a62645808f34531f-SEA",
+      "server": "cloudflare"
+    },
+    "violations": 3,
+    "passes": 2909,
+    "incomplete": 2,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-command-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "ARIA commands must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#base-ui-\\:R3",
+            "snippet": "<span style=\"position:fixed;left:0;top:0;width:1px;height:1px;\" role=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-:R3\"></span>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".max-w-\\[960px\\] > .text-4xl.font-\\[500\\].leading-\\[1\\.05\\]",
+            "snippet": "<h3 class=\"text-center text-4xl font-[500] leading-[1.05] tracking-[-0.8px] sm:text-5xl lg:text-[64px]\">Why TanStack?</h3>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[aria-label=\"TanStack\"]",
+            "snippet": "<a aria-label=\"TanStack\" class=\"inline-flex items-center cursor-pointer active\" href=\"/\" data-status=\"active\" aria-current=\"page\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f6fc6bcc16da",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "9a90295e5bd0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "dd108850e7e8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "e468b4966f00",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "62c8dce39d56",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
