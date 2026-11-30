@@ -1,0 +1,344 @@
+{
+  "url": "https://www.fastly.com/",
+  "name": "Fastly",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1796006140131,
+  "date": "2026-11-30T02:35:40.131Z",
+  "runId": "2026-11-30T02-00-03-241Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 121112,
+  "error": null,
+  "partialErrors": [
+    "NO_FCP: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)",
+    "NO_FCP: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://www.fastly.com/",
+    "finalUrl": "https://www.fastly.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 43,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1083,
+      "lcp": 14637,
+      "si": 6394,
+      "tbt": 1597,
+      "tti": 14707,
+      "cls": 0,
+      "ttfb": 633,
+      "maxPotentialFid": 494,
+      "serverResponseTime": 1,
+      "networkRtt": 61.9,
+      "networkServerLatency": 100
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 8.9,
+      "resourceLoadDelay": 244,
+      "resourceLoadDuration": 3.8,
+      "elementRenderDelay": 2439.4
+    },
+    "weight": {
+      "total": 1935576,
+      "requests": 146,
+      "mainDocument": 43716,
+      "byType": {
+        "total": {
+          "bytes": 1928644,
+          "requests": 143
+        },
+        "script": {
+          "bytes": 1297205,
+          "requests": 35
+        },
+        "image": {
+          "bytes": 518201,
+          "requests": 59
+        },
+        "document": {
+          "bytes": 43716,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 29809,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 27011,
+          "requests": 11
+        },
+        "other": {
+          "bytes": 12702,
+          "requests": 36
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 654055,
+          "requests": 68
+        }
+      },
+      "scripts": 35,
+      "stylesheets": 11,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 21,
+      "bytes": 653877,
+      "mainThreadMs": 178.1,
+      "top": [
+        {
+          "entity": "Pendo",
+          "bytes": 204537,
+          "mainThreadMs": 25.1,
+          "byType": {
+            "script": 204075,
+            "other": 364,
+            "image": 98
+          },
+          "typedBytes": 204537
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 187011,
+          "mainThreadMs": 64.4,
+          "byType": {
+            "script": 186991,
+            "image": 20
+          },
+          "typedBytes": 187011
+        },
+        {
+          "entity": "intellimize.co",
+          "bytes": 117629,
+          "mainThreadMs": 29.9,
+          "byType": {
+            "script": 114622,
+            "other": 3007
+          },
+          "typedBytes": 117629
+        },
+        {
+          "entity": "Bizible",
+          "bytes": 26174,
+          "mainThreadMs": 7.8,
+          "byType": {
+            "script": 25780,
+            "image": 394
+          },
+          "typedBytes": 26174
+        },
+        {
+          "entity": "6sc.co",
+          "bytes": 23494,
+          "mainThreadMs": 8.9,
+          "byType": {
+            "script": 22018,
+            "other": 282,
+            "image": 1194
+          },
+          "typedBytes": 23494
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4918.8,
+      "byGroup": {
+        "scriptEvaluation": 3054.1,
+        "other": 949.2,
+        "scriptParseCompile": 420,
+        "styleLayout": 290.7,
+        "parseHTML": 105.3,
+        "paintCompositeRender": 70.9,
+        "garbageCollection": 28.6
+      },
+      "bootupMs": 3275.6,
+      "longTasks": 17,
+      "longestTaskMs": 494
+    },
+    "dom": {
+      "elements": 1534,
+      "depth": 16,
+      "maxChildren": 19
+    },
+    "waste": {
+      "unusedJsBytes": 340666,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10867,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2500,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 10,
+      "poorlyCachedBytes": 402724.0729166667,
+      "poorlyCachedCount": 14
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 30,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 29
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 6
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 4
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 6,
+      "baselineLimitedFeatures": 60
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2346,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-30T02:36:46.970Z",
+      "runtimeMs": 11884.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.9,
+    "resourceLoadDelay": 1074,
+    "resourceLoadDuration": 1173.5,
+    "elementRenderDelay": 46.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "Artisanal bits",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Artisanal bits",
+      "x-served-by": "cache-iad-khef600090-IAD"
+    },
+    "violations": 1,
+    "passes": 1123,
+    "incomplete": 27,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "._internal_wrryh_31",
+            "snippet": "<div class=\"_internal_wrryh_31 _dismissible_wrryh_61\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e6e59806691f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Sun, 29 Nov 2026 16:13:42 GMT",
+          "x-cache": "MISS, HIT, HIT"
+        }
+      },
+      {
+        "hash": "e6e59806691f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Sun, 29 Nov 2026 16:13:42 GMT",
+          "x-cache": "MISS, HIT, HIT"
+        }
+      },
+      {
+        "hash": "e6e59806691f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
