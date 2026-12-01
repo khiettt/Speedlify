@@ -1,0 +1,365 @@
+{
+  "url": "https://cssdaily.dev/",
+  "name": "cssdaily.dev",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796160832816,
+  "date": "2026-12-01T21:33:52.816Z",
+  "runId": "2026-12-01T21-29-40-063Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 202245,
+  "error": null,
+  "variance": {
+    "min": 89,
+    "max": 100,
+    "spread": 11,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://cssdaily.dev/",
+    "finalUrl": "https://cssdaily.dev/challenge/2026-12-01/",
+    "redirect": {
+      "from": "https://cssdaily.dev/",
+      "to": "https://cssdaily.dev/challenge/2026-12-01",
+      "chain": [
+        {
+          "url": "https://cssdaily.dev/",
+          "status": 200
+        },
+        {
+          "url": "https://cssdaily.dev/challenge/2026-12-01/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 90,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1007,
+      "lcp": 2334,
+      "si": 1461,
+      "tbt": 361,
+      "tti": 3192,
+      "cls": 0.007,
+      "ttfb": 486,
+      "maxPotentialFid": 431,
+      "serverResponseTime": 64,
+      "networkRtt": 18.8,
+      "networkServerLatency": 69.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 66.6,
+      "resourceLoadDelay": 5.7,
+      "resourceLoadDuration": 216.4,
+      "elementRenderDelay": 2.7
+    },
+    "weight": {
+      "total": 1772970,
+      "requests": 37,
+      "mainDocument": 13085,
+      "byType": {
+        "total": {
+          "bytes": 1772970,
+          "requests": 37
+        },
+        "font": {
+          "bytes": 1400077,
+          "requests": 9
+        },
+        "script": {
+          "bytes": 302431,
+          "requests": 12
+        },
+        "image": {
+          "bytes": 45037,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 14640,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 8079,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 2706,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1424310,
+          "requests": 17
+        }
+      },
+      "scripts": 12,
+      "stylesheets": 5,
+      "fonts": 9
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 1493193,
+      "mainThreadMs": 7.1,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 1440348,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "stylesheet": 40271,
+            "font": 1400077
+          },
+          "typedBytes": 1440348
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 52809,
+          "mainThreadMs": 6.5,
+          "byType": {
+            "script": 52809
+          },
+          "typedBytes": 52809
+        },
+        {
+          "entity": "cloudflareinsights.com",
+          "bytes": 36,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 36
+          },
+          "typedBytes": 36
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1558.3,
+      "byGroup": {
+        "scriptEvaluation": 726.3,
+        "other": 390.9,
+        "styleLayout": 210.2,
+        "parseHTML": 181.7,
+        "paintCompositeRender": 22,
+        "garbageCollection": 14.9,
+        "scriptParseCompile": 12.2
+      },
+      "bootupMs": 675.3,
+      "longTasks": 5,
+      "longestTaskMs": 431
+    },
+    "dom": {
+      "elements": 1235,
+      "depth": 16,
+      "maxChildren": 37
+    },
+    "waste": {
+      "unusedJsBytes": 118764,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 20966,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 4191.2,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 25,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 5
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 839.4,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 27
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3817,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:33:53.969Z",
+      "runtimeMs": 6921.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a63536f6cc870841-DFW",
+      "server": "cloudflare"
+    },
+    "violations": 7,
+    "passes": 325,
+    "incomplete": 13,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".\\[\\[data-difficulty\\=medium\\]_\\&\\]\\:flex > .w-full.p-4.\\[\\[data-layout\\=columns\\]_\\&\\]\\:flex-row > .mb-4.flex-shrink-0.\\[\\[data-layout\\=columns\\]_\\&\\]\\:flex-col > div:nth-child(2) > .gap-2.mb-2.h-8 > .text-xs.flex > .px-2.py-1.capitalize:nth-child(2)",
+            "snippet": "<button class=\"px-2 py-1 capitalize text-gray-500 hover:text-white\">overlay</button>"
+          },
+          {
+            "selector": ".\\[\\[data-difficulty\\=medium\\]_\\&\\]\\:flex > .w-full.p-4.\\[\\[data-layout\\=columns\\]_\\&\\]\\:flex-row > .mb-4.flex-shrink-0.\\[\\[data-layout\\=columns\\]_\\&\\]\\:flex-col > div:nth-child(2) > .gap-2.mb-2.h-8 > .text-xs.flex > .px-2.py-1.capitalize:nth-child(3)",
+            "snippet": "<button class=\"px-2 py-1 capitalize text-gray-500 hover:text-white\">diff</button>"
+          },
+          {
+            "selector": ".ͼ17 > .cm-scroller > .cm-content[aria-label=\"CSS editor\"][data-language=\"css\"] > .cm-line:nth-child(2) > .ͼq",
+            "snippet": "<span class=\"ͼq\">--ink</span>"
+          },
+          {
+            "selector": ".ͼ17 > .cm-scroller > .cm-content[aria-label=\"CSS editor\"][data-language=\"css\"] > .cm-line:nth-child(3) > .ͼq",
+            "snippet": "<span class=\"ͼq\">--muted</span>"
+          },
+          {
+            "selector": ".ͼ17 > .cm-scroller > .cm-content[aria-label=\"CSS editor\"][data-language=\"css\"] > .cm-line:nth-child(4) > .ͼq",
+            "snippet": "<span class=\"ͼq\">--paper</span>"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" class=\"dark\" data-layout=\"rows\" data-difficulty=\"medium\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ͼ17 > .cm-scroller",
+            "snippet": "<div tabindex=\"-1\" class=\"cm-scroller\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "dba36bed2ea5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "dba36bed2ea5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "dba36bed2ea5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

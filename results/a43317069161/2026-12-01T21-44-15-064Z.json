@@ -1,0 +1,314 @@
+{
+  "url": "https://littlewebsite.co/",
+  "name": "littlewebsite.co",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796161455064,
+  "date": "2026-12-01T21:44:15.064Z",
+  "runId": "2026-12-01T21-29-40-063Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 25670,
+  "error": null,
+  "variance": {
+    "min": 74,
+    "max": 75,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://littlewebsite.co/",
+    "finalUrl": "https://littlewebsite.co/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 74,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 957,
+      "lcp": 6364,
+      "si": 4081,
+      "tbt": 145,
+      "tti": 6378,
+      "cls": 0,
+      "ttfb": 626,
+      "maxPotentialFid": 180,
+      "serverResponseTime": 28,
+      "networkRtt": 8.6,
+      "networkServerLatency": 222.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 29.7,
+      "elementRenderDelay": 437.4
+    },
+    "weight": {
+      "total": 2733669,
+      "requests": 49,
+      "mainDocument": 31029,
+      "byType": {
+        "total": {
+          "bytes": 2731721,
+          "requests": 48
+        },
+        "other": {
+          "bytes": 2083204,
+          "requests": 11
+        },
+        "script": {
+          "bytes": 447165,
+          "requests": 28
+        },
+        "image": {
+          "bytes": 82535,
+          "requests": 4
+        },
+        "font": {
+          "bytes": 79773,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 31029,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 8015,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2206137,
+          "requests": 18
+        }
+      },
+      "scripts": 28,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 2206137,
+      "mainThreadMs": 13,
+      "top": [
+        {
+          "entity": "mux.com",
+          "bytes": 2111710,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "other": 2081329,
+            "image": 30381
+          },
+          "typedBytes": 2111710
+        },
+        {
+          "entity": "sanity.io",
+          "bytes": 52154,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 52154
+          },
+          "typedBytes": 52154
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 26364,
+          "mainThreadMs": 4.9,
+          "byType": {
+            "script": 26364
+          },
+          "typedBytes": 26364
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 5.1,
+          "byType": {
+            "script": 10351
+          },
+          "typedBytes": 10351
+        },
+        {
+          "entity": "umami.is",
+          "bytes": 5361,
+          "mainThreadMs": 2.5,
+          "byType": {
+            "script": 4717,
+            "other": 644
+          },
+          "typedBytes": 5361
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2855.6,
+      "byGroup": {
+        "scriptEvaluation": 1418.2,
+        "other": 684.5,
+        "styleLayout": 585.7,
+        "paintCompositeRender": 81.2,
+        "parseHTML": 45.7,
+        "garbageCollection": 25.5,
+        "scriptParseCompile": 14.8
+      },
+      "bootupMs": 1372,
+      "longTasks": 2,
+      "longestTaskMs": 180
+    },
+    "dom": {
+      "elements": 793,
+      "depth": 17,
+      "maxChildren": 20
+    },
+    "waste": {
+      "unusedJsBytes": 151527,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10356,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 11996.099999999999,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 23,
+      "failingNodes": 7,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 7
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 68
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3977.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:44:25.056Z",
+      "runtimeMs": 7366.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a635463c3be8f0a9-DFW",
+      "server": "cloudflare"
+    },
+    "violations": 0,
+    "passes": 262,
+    "incomplete": 2,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "bf9d412c1552",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "bf9d412c1552",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "bf9d412c1552",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "bf9d412c1552",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
