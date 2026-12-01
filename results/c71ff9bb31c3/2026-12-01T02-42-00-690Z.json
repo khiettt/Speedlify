@@ -1,0 +1,310 @@
+{
+  "url": "https://gerencialeite.com.br/",
+  "name": "gerencialeite.com.br",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796092920690,
+  "date": "2026-12-01T02:42:00.690Z",
+  "runId": "2026-12-01T02-32-29-969Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23783,
+  "error": null,
+  "variance": {
+    "min": 89,
+    "max": 96,
+    "spread": 7,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://gerencialeite.com.br/",
+    "finalUrl": "https://gerencialeite.com.br/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 96,
+      "accessibility": 95,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 802,
+      "lcp": 1804,
+      "si": 802,
+      "tbt": 218,
+      "tti": 4480,
+      "cls": 0,
+      "ttfb": 604,
+      "maxPotentialFid": 204,
+      "serverResponseTime": 4,
+      "networkRtt": 0.1,
+      "networkServerLatency": 52.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 6.1,
+      "resourceLoadDelay": 9.3,
+      "resourceLoadDuration": 7,
+      "elementRenderDelay": 42.1
+    },
+    "weight": {
+      "total": 652078,
+      "requests": 23,
+      "mainDocument": 4766,
+      "byType": {
+        "total": {
+          "bytes": 651579,
+          "requests": 21
+        },
+        "script": {
+          "bytes": 390350,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 251625,
+          "requests": 15
+        },
+        "document": {
+          "bytes": 4766,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 4108,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 730,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 390367,
+          "requests": 4
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 390367,
+      "mainThreadMs": 144,
+      "top": [
+        {
+          "entity": "Facebook",
+          "bytes": 218402,
+          "mainThreadMs": 82.4,
+          "byType": {
+            "script": 218385,
+            "image": 17
+          },
+          "typedBytes": 218402
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 171965,
+          "mainThreadMs": 61.6,
+          "byType": {
+            "script": 171965
+          },
+          "typedBytes": 171965
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 908.5,
+      "byGroup": {
+        "scriptEvaluation": 486.8,
+        "other": 177.7,
+        "scriptParseCompile": 129.8,
+        "styleLayout": 75.7,
+        "paintCompositeRender": 16.6,
+        "parseHTML": 11.2,
+        "garbageCollection": 10.7
+      },
+      "bootupMs": 611.4,
+      "longTasks": 4,
+      "longestTaskMs": 204
+    },
+    "dom": {
+      "elements": 183,
+      "depth": 9,
+      "maxChildren": 12
+    },
+    "waste": {
+      "unusedJsBytes": 160502,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10865,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 192923.75,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 10
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2511.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T02:42:10.292Z",
+      "runtimeMs": 6750.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M8QQPPJP6S8YC71EEBJPYHMF"
+    },
+    "violations": 2,
+    "passes": 300,
+    "incomplete": 70,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "p:nth-child(3) > a[href$=\"produto/\"]",
+            "snippet": "<a href=\"/produto/\">Conheça o Gerencia leite</a>"
+          },
+          {
+            "selector": "p:nth-child(3) > a[href$=\"planos/\"]",
+            "snippet": "<a href=\"/planos/\">Temos um plano feito para você</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "63e2dbc4af67",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"e2d3b1ad7a8371456f227c46f5300cf7-ssl\""
+        }
+      },
+      {
+        "hash": "63e2dbc4af67",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "etag": "W/\"e2d3b1ad7a8371456f227c46f5300cf7-ssl\""
+        }
+      },
+      {
+        "hash": "63e2dbc4af67",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "15",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535985",
+          "etag": "W/\"e2d3b1ad7a8371456f227c46f5300cf7-ssl\""
+        }
+      },
+      {
+        "hash": "63e2dbc4af67",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535980",
+          "etag": "W/\"e2d3b1ad7a8371456f227c46f5300cf7-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
