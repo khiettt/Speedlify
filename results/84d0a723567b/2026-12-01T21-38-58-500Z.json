@@ -1,0 +1,331 @@
+{
+  "url": "https://fomr.io/",
+  "name": "fomr.io",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796161138500,
+  "date": "2026-12-01T21:38:58.500Z",
+  "runId": "2026-12-01T21-29-40-844Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 52804,
+  "error": null,
+  "variance": {
+    "min": 73,
+    "max": 94,
+    "spread": 21,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://fomr.io/",
+    "finalUrl": "https://fomr.io/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 91,
+      "accessibility": 97,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1089,
+      "lcp": 3189,
+      "si": 1776,
+      "tbt": 166,
+      "tti": 4920,
+      "cls": 0,
+      "ttfb": 639,
+      "maxPotentialFid": 366,
+      "serverResponseTime": 42,
+      "networkRtt": 9,
+      "networkServerLatency": 152.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 43,
+      "resourceLoadDelay": 23.5,
+      "resourceLoadDuration": 131,
+      "elementRenderDelay": 49.3
+    },
+    "weight": {
+      "total": 2304276,
+      "requests": 99,
+      "mainDocument": 37182,
+      "byType": {
+        "total": {
+          "bytes": 2300740,
+          "requests": 97
+        },
+        "other": {
+          "bytes": 1498780,
+          "requests": 36
+        },
+        "script": {
+          "bytes": 479931,
+          "requests": 29
+        },
+        "font": {
+          "bytes": 159866,
+          "requests": 7
+        },
+        "image": {
+          "bytes": 98876,
+          "requests": 21
+        },
+        "document": {
+          "bytes": 37975,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 25312,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1864021,
+          "requests": 31
+        }
+      },
+      "scripts": 29,
+      "stylesheets": 2,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 6700,
+      "mainThreadMs": 0.2,
+      "top": [
+        {
+          "entity": "cloudflarestream.com",
+          "bytes": 3926,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 3926
+          },
+          "typedBytes": 3926
+        },
+        {
+          "entity": "Sentry",
+          "bytes": 2774,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "script": 2774
+          },
+          "typedBytes": 2774
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2166.4,
+      "byGroup": {
+        "other": 852.1,
+        "scriptEvaluation": 650.6,
+        "styleLayout": 326,
+        "paintCompositeRender": 211.3,
+        "parseHTML": 81.4,
+        "scriptParseCompile": 23.2,
+        "garbageCollection": 21.8
+      },
+      "bootupMs": 607,
+      "longTasks": 3,
+      "longestTaskMs": 366
+    },
+    "dom": {
+      "elements": 1763,
+      "depth": 20,
+      "maxChildren": 24
+    },
+    "waste": {
+      "unusedJsBytes": 289562,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 11040,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 361444.29620275967,
+      "poorlyCachedCount": 9
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 31,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 49
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4252.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:39:17.046Z",
+      "runtimeMs": 16219.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6353f093a20fb27-BNA",
+      "server": "cloudflare"
+    },
+    "violations": 10,
+    "passes": 2052,
+    "incomplete": 174,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 9,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-2xl.gap-8 > li:nth-child(1)",
+            "snippet": "<li><a class=\"link-header\" href=\"/features\" data-umami-event=\"NavigationClicked\" data-umami-event-destination=\"features\" data-umami-event-source=\"header\">Features</a></li>"
+          },
+          {
+            "selector": ".text-2xl.gap-8 > li:nth-child(2)",
+            "snippet": "<li><a class=\"link-header\" href=\"/templates\" data-umami-event=\"NavigationClicked\" data-umami-event-destination=\"templates\" data-umami-event-source=\"header\">Templates</a></li>"
+          },
+          {
+            "selector": ".text-2xl.gap-8 > li:nth-child(3)",
+            "snippet": "<li><a class=\"link-header\" href=\"/pricing\" data-umami-event=\"NavigationClicked\" data-umami-event-destination=\"pricing\" data-umami-event-source=\"header\">Pricing</a></li>"
+          },
+          {
+            "selector": ".auth-guest-content:nth-child(4)",
+            "snippet": "<li class=\"auth-guest-content\"><a class=\"link-header\" href=\"https://fomr.io/app/sign-in\" data-umami-event=\"NavigationClicked\" data-umami-event-destination=\"sign_in\" data-umami-event-source=\"header\">S…"
+          },
+          {
+            "selector": ".auth-guest-content:nth-child(5)",
+            "snippet": "<li class=\"auth-guest-content\"><a class=\"link-button\" href=\"https://fomr.io/app/guest/new\" data-umami-event=\"GuestEditorCtaClicked\" data-umami-event-source=\"header\"> Create form </a></li>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#smart-forms > .max-w-\\(--breakpoint-lg\\).py-2.mx-auto > feature-slideshow > .grid-cols-1.gap-x-8.gap-y-12 > .lg\\:pt-4.lg\\:pr-4.astro-cllvj4y3 > .lg\\:max-w-lg.astro-cllvj4y3 > .text-base\\/7.text-secondary.text-left",
+            "snippet": "<p class=\"text-base/7 font-semibold text-secondary text-left\">Conditional logic</p>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8af5f2b58595",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 01 Dec 2026 21:39:00 GMT"
+        }
+      },
+      {
+        "hash": "8af5f2b58595",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1758",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 01 Dec 2026 21:39:00 GMT"
+        }
+      },
+      {
+        "hash": "8af5f2b58595",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1775",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 01 Dec 2026 21:39:00 GMT"
+        }
+      },
+      {
+        "hash": "8af5f2b58595",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1786",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 01 Dec 2026 21:39:00 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,428 @@
+{
+  "url": "https://happyplates.com/",
+  "name": "happyplates.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796161247414,
+  "date": "2026-12-01T21:40:47.414Z",
+  "runId": "2026-12-01T21-29-40-844Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 33842,
+  "error": null,
+  "variance": {
+    "min": 83,
+    "max": 86,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://happyplates.com/",
+    "finalUrl": "https://happyplates.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 86,
+      "accessibility": 92,
+      "best-practices": 100,
+      "seo": 85,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1376,
+      "lcp": 4076,
+      "si": 1666,
+      "tbt": 79,
+      "tti": 9594,
+      "cls": 0,
+      "ttfb": 626,
+      "maxPotentialFid": 125,
+      "serverResponseTime": 20,
+      "networkRtt": 1.4,
+      "networkServerLatency": 226.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 21.2,
+      "resourceLoadDelay": 34.3,
+      "resourceLoadDuration": 24.4,
+      "elementRenderDelay": 75.3
+    },
+    "weight": {
+      "total": 1665427,
+      "requests": 127,
+      "mainDocument": 100605,
+      "byType": {
+        "total": {
+          "bytes": 1665427,
+          "requests": 127
+        },
+        "script": {
+          "bytes": 699770,
+          "requests": 85
+        },
+        "image": {
+          "bytes": 422227,
+          "requests": 12
+        },
+        "font": {
+          "bytes": 222233,
+          "requests": 8
+        },
+        "other": {
+          "bytes": 188071,
+          "requests": 18
+        },
+        "document": {
+          "bytes": 100971,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 32155,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 618708,
+          "requests": 19
+        }
+      },
+      "scripts": 85,
+      "stylesheets": 2,
+      "fonts": 8
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 522666,
+      "mainThreadMs": 45.7,
+      "top": [
+        {
+          "entity": "Cookie-Script.com",
+          "bytes": 278251,
+          "mainThreadMs": 26.9,
+          "byType": {
+            "script": 105682,
+            "other": 172569
+          },
+          "typedBytes": 278251
+        },
+        {
+          "entity": "happycart.io",
+          "bytes": 203004,
+          "mainThreadMs": 8.6,
+          "byType": {
+            "script": 116000,
+            "font": 86318,
+            "other": 686
+          },
+          "typedBytes": 203004
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 41355,
+          "mainThreadMs": 10.2,
+          "byType": {
+            "script": 41355
+          },
+          "typedBytes": 41355
+        },
+        {
+          "entity": "Sentry",
+          "bytes": 56,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 56
+          },
+          "typedBytes": 56
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1768.5,
+      "byGroup": {
+        "other": 697.4,
+        "scriptEvaluation": 635.1,
+        "styleLayout": 193.5,
+        "paintCompositeRender": 76.9,
+        "scriptParseCompile": 66.5,
+        "parseHTML": 65.6,
+        "garbageCollection": 33.5
+      },
+      "bootupMs": 597.1,
+      "longTasks": 4,
+      "longestTaskMs": 125
+    },
+    "dom": {
+      "elements": 1595,
+      "depth": 23,
+      "maxChildren": 17
+    },
+    "waste": {
+      "unusedJsBytes": 114865,
+      "unusedCssBytes": 17590,
+      "legacyJsBytes": 3738,
+      "duplicatedJsBytes": 13443,
+      "unminifiedJsBytes": 12684,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 241388.60833333334,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 33,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 34
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4163.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:40:59.691Z",
+      "runtimeMs": 10313.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react",
+        "solid"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "cle1::fra1::xl7bm-1796161278952-81226b2c49d3"
+    },
+    "violations": 21,
+    "passes": 1717,
+    "incomplete": 10,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "nodes": 12,
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".inset-0.absolute > a > .rounded-4.bg-buttermilk-100[data-id=\"tag-card-background\"] > .md\\:hidden.object-cover[alt=\"Rezepte für Weihnachtskekse\"]",
+            "snippet": "<img style=\"position:absolute;he...\" loading=\"lazy\" class=\"md:hidden object-cov...\" sizes=\"(min-width: 1312px) ...\" alt=\"Rezepte für Weihnach...\" srcset=\"https://assets.happy...\" src=\"https://assets.…"
+          },
+          {
+            "selector": ".inset-0.absolute > a > .rounded-4.bg-buttermilk-100[data-id=\"tag-card-background\"] > .md\\:hidden.object-cover[alt=\"Weihnachtsmarkt Rezepte\"]",
+            "snippet": "<img style=\"position:absolute;he...\" loading=\"lazy\" class=\"md:hidden object-cov...\" sizes=\"(min-width: 1312px) ...\" alt=\"Weihnachtsmarkt Reze...\" srcset=\"https://assets.happy...\" src=\"https://assets.…"
+          },
+          {
+            "selector": ".inset-0.absolute > a > .rounded-4.bg-buttermilk-100[data-id=\"tag-card-background\"] > .md\\:hidden.object-cover[alt=\"Desserts für Weihnachten\"]",
+            "snippet": "<img style=\"position:absolute;he...\" loading=\"lazy\" class=\"md:hidden object-cov...\" sizes=\"(min-width: 1312px) ...\" alt=\"Desserts für Weihnac...\" srcset=\"https://assets.happy...\" src=\"https://assets.…"
+          },
+          {
+            "selector": ".inset-0.absolute > a > .rounded-4.bg-buttermilk-100[data-id=\"tag-card-background\"] > .md\\:hidden.object-cover[alt=\"Wärmende Suppen & Eintöpfe\"]",
+            "snippet": "<img style=\"position:absolute;he...\" loading=\"lazy\" class=\"md:hidden object-cov...\" sizes=\"(min-width: 1312px) ...\" alt=\"Wärmende Suppen & Ei...\" srcset=\"https://assets.happy...\" src=\"https://assets.…"
+          },
+          {
+            "selector": ".h-full.w-full[data-cy=\"recipe-card\"]:nth-child(1) > .group.h-full > .mt-16.relative > .mt-auto[href$=\"plachutta\"] > .mt-auto.w-full.relative > .flex-shrink-0.h-32.w-32 > .aspect-h-1.aspect-w-1.h-32 > img[alt=\"Plachutta Restaurants\"][height=\"32\"][width=\"32\"]",
+            "snippet": "<img height=\"32\" width=\"32\" class=\"object-cover\" sizes=\"(min-width: 1312px) ...\" alt=\"Plachutta Restaurant...\" loading=\"lazy\" srcset=\"https://assets.happy...\" src=\"https://assets.happy...\">"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".swiper-slide:nth-child(1) > .group[rel=\"noopener noreferrer\"][target=\"_blank\"] > .rounded-2.aspect-h-1.aspect-w-1 > .object-cover[loading=\"lazy\"]",
+            "snippet": "<img style=\"position:absolute;he...\" class=\"object-cover\" sizes=\"(min-width: 1312px) ...\" loading=\"lazy\" srcset=\"https://assets.happy...\" src=\"https://assets.happy...\">"
+          },
+          {
+            "selector": ".swiper-slide:nth-child(2) > .group[rel=\"noopener noreferrer\"][target=\"_blank\"] > .rounded-2.aspect-h-1.aspect-w-1 > .object-cover[loading=\"lazy\"]",
+            "snippet": "<img style=\"position:absolute;he...\" class=\"object-cover\" sizes=\"(min-width: 1312px) ...\" loading=\"lazy\" srcset=\"https://assets.happy...\" src=\"https://assets.happy...\">"
+          },
+          {
+            "selector": ".swiper-slide:nth-child(3) > .group[rel=\"noopener noreferrer\"][target=\"_blank\"] > .rounded-2.aspect-h-1.aspect-w-1 > .object-cover[loading=\"lazy\"]",
+            "snippet": "<img style=\"position:absolute;he...\" class=\"object-cover\" sizes=\"(min-width: 1312px) ...\" loading=\"lazy\" srcset=\"https://assets.happy...\" src=\"https://assets.happy...\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".mb-40.md\\:mb-0.items-center > div:nth-child(2)",
+            "snippet": "<div><p class=\"text-24 md:text-40 leading-[120%] font-serif text-spinach lg:pr-80\">Frische Inspiration per E-Mail</p></div>"
+          },
+          {
+            "selector": ".md\\:flex.w-full > label",
+            "snippet": "<label class=\"block relative flex-1\">"
+          },
+          {
+            "selector": "form > .mt-16",
+            "snippet": "<div class=\"mt-16\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "astro-island[uid=\"105grj\"] > .mt-64.md\\:mt-104.bg-white > .container.\\@container > .md\\:mb-32.mb-24 > .justify-between.items-center.flex > .flex-inline",
+            "snippet": "<a class=\"flex-inline\" href=\"/c/2575/rezepte-fuer-weihnachtskekse\">"
+          },
+          {
+            "selector": "astro-island[uid=\"ZkcAJa\"] > .mt-64.md\\:mt-104.bg-white > .container.\\@container > .md\\:mb-32.mb-24 > .justify-between.items-center.flex > .flex-inline",
+            "snippet": "<a class=\"flex-inline\" href=\"/c/2591/weihnachtsmenue-rezepte\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".horizontal-scroll-on-mobile",
+            "snippet": "<ul class=\"horizontal-scroll-on-mobile w-full text-center md:flex md:justify-between\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "00d237078268",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "68",
+          "x-vercel-cache": "STALE"
+        }
+      },
+      {
+        "hash": "00d237078268",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "00d237078268",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "19",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "00d237078268",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "28",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

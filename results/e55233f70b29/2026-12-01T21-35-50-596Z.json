@@ -1,0 +1,310 @@
+{
+  "url": "https://design.visa.com/",
+  "name": "design.visa.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796160950596,
+  "date": "2026-12-01T21:35:50.596Z",
+  "runId": "2026-12-01T21-29-40-844Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 33016,
+  "error": null,
+  "variance": {
+    "min": 67,
+    "max": 72,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://design.visa.com/",
+    "finalUrl": "https://design.visa.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 69,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 3566,
+      "lcp": 6240,
+      "si": 3872,
+      "tbt": 30,
+      "tti": 6769,
+      "cls": 0,
+      "ttfb": 689,
+      "maxPotentialFid": 68,
+      "serverResponseTime": 376,
+      "networkRtt": 0,
+      "networkServerLatency": 174.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 377.3,
+      "resourceLoadDelay": 434.2,
+      "resourceLoadDuration": 86.2,
+      "elementRenderDelay": 26.6
+    },
+    "weight": {
+      "total": 1095521,
+      "requests": 67,
+      "mainDocument": 360972,
+      "byType": {
+        "total": {
+          "bytes": 1094898,
+          "requests": 66
+        },
+        "script": {
+          "bytes": 540838,
+          "requests": 47
+        },
+        "document": {
+          "bytes": 360972,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 106793,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 57677,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 28618,
+          "requests": 11
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 188906,
+          "requests": 5
+        }
+      },
+      "scripts": 47,
+      "stylesheets": 4,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 188906,
+      "mainThreadMs": 56.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 131244,
+          "mainThreadMs": 18.9,
+          "byType": {
+            "script": 131244
+          },
+          "typedBytes": 131244
+        },
+        {
+          "entity": "Cookie Reports",
+          "bytes": 57662,
+          "mainThreadMs": 37.6,
+          "byType": {
+            "script": 54428,
+            "image": 3234
+          },
+          "typedBytes": 57662
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1557,
+      "byGroup": {
+        "other": 617.3,
+        "scriptEvaluation": 467.2,
+        "styleLayout": 201.5,
+        "parseHTML": 143.1,
+        "scriptParseCompile": 49,
+        "paintCompositeRender": 42.7,
+        "garbageCollection": 36.2
+      },
+      "bootupMs": 507.4,
+      "longTasks": 5,
+      "longestTaskMs": 102
+    },
+    "dom": {
+      "elements": 4838,
+      "depth": 16,
+      "maxChildren": 921
+    },
+    "waste": {
+      "unusedJsBytes": 97965,
+      "unusedCssBytes": 24734,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1377,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 416743.2,
+      "poorlyCachedCount": 64
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 30,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 33
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4116.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:36:12.796Z",
+      "runtimeMs": 9811.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "5.16.3",
+      "source": "meta",
+      "raw": "Astro v5.16.3"
+    },
+    "probe": {
+      "metas": [
+        "Astro v5.16.3"
+      ],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6353a03de459007-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 1,
+    "passes": 695,
+    "incomplete": 2,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#visa-nova-home-experience",
+            "snippet": "<a href=\"/\" class=\"layout__nav--logo v-link-unstyled\" aria-label=\"Visa Nova Home Experience\" id=\"visa-nova-home-experience\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "0ec724117d43",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Wed, 01 Apr 2026 21:13:32 GMT"
+        }
+      },
+      {
+        "hash": "bbb7637645c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Wed, 01 Apr 2026 21:14:32 GMT"
+        }
+      },
+      {
+        "hash": "bbb7637645c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Wed, 01 Apr 2026 21:14:32 GMT"
+        }
+      },
+      {
+        "hash": "bbb7637645c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Wed, 01 Apr 2026 21:14:32 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

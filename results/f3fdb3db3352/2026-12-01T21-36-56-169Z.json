@@ -1,0 +1,325 @@
+{
+  "url": "https://developers.cloudflare.com/",
+  "name": "developers.cloudflare.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796161016169,
+  "date": "2026-12-01T21:36:56.169Z",
+  "runId": "2026-12-01T21-29-40-844Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 30371,
+  "error": null,
+  "variance": {
+    "min": 83,
+    "max": 85,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://developers.cloudflare.com/",
+    "finalUrl": "https://developers.cloudflare.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 85,
+      "accessibility": 93,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 98
+    },
+    "timings": {
+      "fcp": 1155,
+      "lcp": 4267,
+      "si": 1562,
+      "tbt": 21,
+      "tti": 4352,
+      "cls": 0.014,
+      "ttfb": 705,
+      "maxPotentialFid": 85,
+      "serverResponseTime": 78,
+      "networkRtt": 19.2,
+      "networkServerLatency": 105.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 114.9,
+      "elementRenderDelay": 581.3
+    },
+    "weight": {
+      "total": 508085,
+      "requests": 40,
+      "mainDocument": 32903,
+      "byType": {
+        "total": {
+          "bytes": 505517,
+          "requests": 39
+        },
+        "script": {
+          "bytes": 226546,
+          "requests": 19
+        },
+        "font": {
+          "bytes": 92025,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 69367,
+          "requests": 7
+        },
+        "other": {
+          "bytes": 50092,
+          "requests": 8
+        },
+        "stylesheet": {
+          "bytes": 34584,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 32903,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 11628,
+          "requests": 3
+        }
+      },
+      "scripts": 19,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 11628,
+      "mainThreadMs": 8.3,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10489,
+          "mainThreadMs": 8.2,
+          "byType": {
+            "script": 10489
+          },
+          "typedBytes": 10489
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 1139,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 280,
+            "image": 859
+          },
+          "typedBytes": 1139
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1415.8,
+      "byGroup": {
+        "other": 556.1,
+        "styleLayout": 333,
+        "scriptEvaluation": 281.7,
+        "paintCompositeRender": 123.3,
+        "scriptParseCompile": 73.7,
+        "parseHTML": 35.1,
+        "garbageCollection": 12.8
+      },
+      "bootupMs": 313.2,
+      "longTasks": 3,
+      "longestTaskMs": 85
+    },
+    "dom": {
+      "elements": 1821,
+      "depth": 23,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 66489,
+      "unusedCssBytes": 10392,
+      "legacyJsBytes": 18893,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 24616.699999999997,
+      "poorlyCachedCount": 21
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 30,
+      "failingNodes": 35,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 31
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 4
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 59
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4154,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:36:57.365Z",
+      "runtimeMs": 9301.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.7",
+      "source": "meta",
+      "raw": "Astro v7.4.7"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.7",
+        "Nimbus v0.2.2"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6353ba10c93510a-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 31,
+    "passes": 1316,
+    "incomplete": 16,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 31,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-primary-foreground.hover\\:bg-primary-hover[href$=\"get-started/\"]",
+            "snippet": "<a href=\"/fundamentals/get-st...\" data-nb-button=\"\" class=\"group inline-flex w-...\">"
+          },
+          {
+            "selector": ".mt-0",
+            "snippet": "<p class=\"text-muted-foreground mt-0 mb-2 max-w-[50ch] text-sm leading-relaxed text-pretty md:text-base\">Paste into any AI coding agent to install Cloudflare agent tooling:</p>"
+          },
+          {
+            "selector": ".group\\/card.p-6.no-underline:nth-child(6) > .tracking-widest.text-primary.mb-4",
+            "snippet": "<span class=\"text-primary mb-4 font-mono text-xs tracking-widest uppercase\">Security</span>"
+          },
+          {
+            "selector": ".group\\/card.p-6.no-underline:nth-child(7) > .tracking-widest.text-primary.mb-4",
+            "snippet": "<span class=\"text-primary mb-4 font-mono text-xs tracking-widest uppercase\">Security</span>"
+          },
+          {
+            "selector": ".group\\/card.p-6.no-underline:nth-child(8) > .tracking-widest.text-primary.mb-4",
+            "snippet": "<span class=\"text-primary mb-4 font-mono text-xs tracking-widest uppercase\">Security</span>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "6600aec374b6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "6600aec374b6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "6600aec374b6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "6600aec374b6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

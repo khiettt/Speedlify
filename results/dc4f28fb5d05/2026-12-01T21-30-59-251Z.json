@@ -1,0 +1,349 @@
+{
+  "url": "https://atmosphereconf.org/",
+  "name": "atmosphereconf.org",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796160659251,
+  "date": "2026-12-01T21:30:59.251Z",
+  "runId": "2026-12-01T21-29-40-844Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 45863,
+  "error": null,
+  "variance": {
+    "min": 89,
+    "max": 89,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://atmosphereconf.org/",
+    "finalUrl": "https://atmosphereconf.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 89,
+      "accessibility": 96,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2170,
+      "lcp": 3407,
+      "si": 2170,
+      "tbt": 61,
+      "tti": 9032,
+      "cls": 0.003,
+      "ttfb": 475,
+      "maxPotentialFid": 149,
+      "serverResponseTime": 278,
+      "networkRtt": 5.2,
+      "networkServerLatency": 131.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 279.5,
+      "resourceLoadDelay": 8.7,
+      "resourceLoadDuration": 25.3,
+      "elementRenderDelay": 138.4
+    },
+    "weight": {
+      "total": 2058766,
+      "requests": 61,
+      "mainDocument": 109582,
+      "byType": {
+        "total": {
+          "bytes": 2058766,
+          "requests": 58
+        },
+        "image": {
+          "bytes": 1213951,
+          "requests": 11
+        },
+        "script": {
+          "bytes": 627718,
+          "requests": 32
+        },
+        "document": {
+          "bytes": 111538,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 48418,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 45592,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 11549,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 926916,
+          "requests": 29
+        }
+      },
+      "scripts": 32,
+      "stylesheets": 6,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 906423,
+      "mainThreadMs": 85.3,
+      "top": [
+        {
+          "entity": "tito.io",
+          "bytes": 309031,
+          "mainThreadMs": 43.2,
+          "byType": {
+            "script": 286636,
+            "stylesheet": 15308,
+            "other": 7087
+          },
+          "typedBytes": 309031
+        },
+        {
+          "entity": "Stripe",
+          "bytes": 277094,
+          "mainThreadMs": 42,
+          "byType": {
+            "script": 277094
+          },
+          "typedBytes": 277094
+        },
+        {
+          "entity": "bsky.app",
+          "bytes": 271243,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 271243
+          },
+          "typedBytes": 271243
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 49055,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 637,
+            "font": 48418
+          },
+          "typedBytes": 49055
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2665.3,
+      "byGroup": {
+        "other": 1100.1,
+        "styleLayout": 565.7,
+        "paintCompositeRender": 474.1,
+        "scriptEvaluation": 349.4,
+        "scriptParseCompile": 113.5,
+        "parseHTML": 51,
+        "garbageCollection": 11.5
+      },
+      "bootupMs": 364.6,
+      "longTasks": 3,
+      "longestTaskMs": 149
+    },
+    "dom": {
+      "elements": 1242,
+      "depth": 14,
+      "maxChildren": 127
+    },
+    "waste": {
+      "unusedJsBytes": 290462,
+      "unusedCssBytes": 11524,
+      "legacyJsBytes": 10908,
+      "duplicatedJsBytes": 1935,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 945,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 618193.7454861111,
+      "poorlyCachedCount": 21
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 34,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "autocomplete-valid",
+          "title": "`autocomplete` attributes are not used correctly",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 55
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4231,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:31:15.771Z",
+      "runtimeMs": 14104.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "vue",
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a63533486ef9751b-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 2,
+    "passes": 1327,
+    "incomplete": 58,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "autocomplete-valid",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "autocomplete attribute must be used correctly",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/autocomplete-valid?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#news-identifier",
+            "snippet": "<input id=\"news-identifier\" name=\"identifier\" type=\"text\" class=\"cmb-input postcard-f...\" placeholder=\"you@atmosphere.web\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" aria-controls…"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".mb-4",
+            "snippet": "<p class=\"mt-10 mb-4 eyebrow text-steel\" data-astro-cid-y5bcqoyn=\"\">Platinum</p>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8333e3a74a05",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8333e3a74a05",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8333e3a74a05",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8333e3a74a05",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,339 @@
+{
+  "url": "https://hypertext.tv/",
+  "name": "hypertext.tv",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796161330819,
+  "date": "2026-12-01T21:42:10.819Z",
+  "runId": "2026-12-01T21-29-40-844Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 294823,
+  "error": null,
+  "variance": {
+    "min": 43,
+    "max": 60,
+    "spread": 17,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://hypertext.tv/",
+    "finalUrl": "https://hypertext.tv/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 44,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1004,
+      "lcp": 4587,
+      "si": 34796,
+      "tbt": 134162,
+      "tti": 176139,
+      "cls": 0.001,
+      "ttfb": 502,
+      "maxPotentialFid": 1283,
+      "serverResponseTime": 273,
+      "networkRtt": 12.9,
+      "networkServerLatency": 52
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 287.2,
+      "elementRenderDelay": 139.9
+    },
+    "weight": {
+      "total": 919252,
+      "requests": 28,
+      "mainDocument": 10113,
+      "byType": {
+        "total": {
+          "bytes": 915212,
+          "requests": 24
+        },
+        "other": {
+          "bytes": 643677,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 241801,
+          "requests": 17
+        },
+        "stylesheet": {
+          "bytes": 10513,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 10113,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 9108,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 10330,
+          "requests": 1
+        }
+      },
+      "scripts": 17,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 10330,
+      "mainThreadMs": 5.2,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10330,
+          "mainThreadMs": 5.2,
+          "byType": {
+            "script": 10330
+          },
+          "typedBytes": 10330
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 177351.3,
+      "byGroup": {
+        "other": 172342.7,
+        "scriptEvaluation": 2962.2,
+        "styleLayout": 1448.2,
+        "paintCompositeRender": 485.4,
+        "garbageCollection": 99.3,
+        "parseHTML": 8.6,
+        "scriptParseCompile": 5
+      },
+      "bootupMs": 2800.6,
+      "longTasks": 20,
+      "longestTaskMs": 1283
+    },
+    "dom": {
+      "elements": 314,
+      "depth": 13,
+      "maxChildren": 28
+    },
+    "waste": {
+      "unusedJsBytes": 49313,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10335,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 163,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 4132,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 25,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 5
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 43
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4239,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:44:08.017Z",
+      "runtimeMs": 57540.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.3.8",
+      "source": "meta",
+      "raw": "Astro v7.3.8"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.3.8"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a63546dbacdba1fd-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 8,
+    "passes": 393,
+    "incomplete": 43,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "tbody:nth-child(3) > tr[data-href=\"/ch/05\"][aria-label=\"Go to Poetry\"][role=\"link\"]",
+            "snippet": "<tr data-href=\"/ch/05\" tabindex=\"0\" role=\"link\" aria-label=\"Go to Poetry\" data-astro-cid-lcdefpme=\"\">"
+          },
+          {
+            "selector": "tbody:nth-child(3) > tr[data-href=\"/ch/06\"][aria-label=\"Go to Single-Use\"][role=\"link\"]",
+            "snippet": "<tr data-href=\"/ch/06\" tabindex=\"0\" role=\"link\" aria-label=\"Go to Single-Use\" data-astro-cid-lcdefpme=\"\">"
+          },
+          {
+            "selector": "tbody:nth-child(3) > tr[data-href=\"/ch/07\"][aria-label=\"Go to Explorables\"][role=\"link\"]",
+            "snippet": "<tr data-href=\"/ch/07\" tabindex=\"0\" role=\"link\" aria-label=\"Go to Explorables\" data-astro-cid-lcdefpme=\"\">"
+          },
+          {
+            "selector": "tbody:nth-child(3) > tr[data-href=\"/ch/08\"][aria-label=\"Go to Archives\"][role=\"link\"]",
+            "snippet": "<tr data-href=\"/ch/08\" tabindex=\"0\" role=\"link\" aria-label=\"Go to Archives\" data-astro-cid-lcdefpme=\"\">"
+          },
+          {
+            "selector": "tbody:nth-child(3) > tr[data-href=\"/ch/09\"][aria-label=\"Go to Misc\"][role=\"link\"]",
+            "snippet": "<tr data-href=\"/ch/09\" tabindex=\"0\" role=\"link\" aria-label=\"Go to Misc\" data-astro-cid-lcdefpme=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-main-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Main landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".guide",
+            "snippet": "<main class=\"guide\" data-astro-cid-lcdefpme=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".television",
+            "snippet": "<main class=\"television\" data-astro-cid-m3i4aqc2=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".television",
+            "snippet": "<main class=\"television\" data-astro-cid-m3i4aqc2=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d62e858b3fca",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "5fb5fcf5a8a9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "847d6c7b547e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "ed4daa559f4a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

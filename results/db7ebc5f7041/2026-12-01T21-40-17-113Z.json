@@ -1,0 +1,398 @@
+{
+  "url": "https://geoportal-krajowy.pl/",
+  "name": "geoportal-krajowy.pl",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796161217113,
+  "date": "2026-12-01T21:40:17.113Z",
+  "runId": "2026-12-01T21-29-40-844Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 27299,
+  "error": null,
+  "variance": {
+    "min": 62,
+    "max": 65,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://geoportal-krajowy.pl/",
+    "finalUrl": "https://geoportal-krajowy.pl/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 65,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 3896,
+      "lcp": 7173,
+      "si": 4391,
+      "tbt": 121,
+      "tti": 8653,
+      "cls": 0.027,
+      "ttfb": 731,
+      "maxPotentialFid": 145,
+      "serverResponseTime": 129,
+      "networkRtt": 0.3,
+      "networkServerLatency": 130.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 130.2,
+      "resourceLoadDelay": 128.9,
+      "resourceLoadDuration": 390.9,
+      "elementRenderDelay": 23.2
+    },
+    "weight": {
+      "total": 1839125,
+      "requests": 74,
+      "mainDocument": 14787,
+      "byType": {
+        "total": {
+          "bytes": 1837626,
+          "requests": 73
+        },
+        "script": {
+          "bytes": 944080,
+          "requests": 39
+        },
+        "image": {
+          "bytes": 799122,
+          "requests": 15
+        },
+        "font": {
+          "bytes": 40802,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 22885,
+          "requests": 12
+        },
+        "stylesheet": {
+          "bytes": 15950,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 14787,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 826836,
+          "requests": 21
+        }
+      },
+      "scripts": 39,
+      "stylesheets": 4,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 826878,
+      "mainThreadMs": 151.1,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 371800,
+          "mainThreadMs": 85.3,
+          "byType": {
+            "script": 371800
+          },
+          "typedBytes": 371800
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 251419,
+          "mainThreadMs": 54.1,
+          "byType": {
+            "script": 251402,
+            "image": 17
+          },
+          "typedBytes": 251419
+        },
+        {
+          "entity": "Tawk.to",
+          "bytes": 144932,
+          "mainThreadMs": 11.6,
+          "byType": {
+            "script": 129656,
+            "other": 15276
+          },
+          "typedBytes": 144932
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 41606,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 804,
+            "font": 40802
+          },
+          "typedBytes": 41606
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 16800,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 16800
+          },
+          "typedBytes": 16800
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1238.1,
+      "byGroup": {
+        "scriptEvaluation": 643.2,
+        "other": 314.8,
+        "scriptParseCompile": 107.7,
+        "styleLayout": 90,
+        "paintCompositeRender": 42,
+        "parseHTML": 21.6,
+        "garbageCollection": 18.8
+      },
+      "bootupMs": 707.4,
+      "longTasks": 5,
+      "longestTaskMs": 145
+    },
+    "dom": {
+      "elements": 510,
+      "depth": 13,
+      "maxChildren": 21
+    },
+    "waste": {
+      "unusedJsBytes": 406027,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 21530,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 792,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 222706.36666666667,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 24,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 6
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 24
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4373.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:40:35.156Z",
+      "runtimeMs": 7918.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "vue"
+      ],
+      "markVersions": {
+        "vue": "3.5.26"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "OpenResty",
+      "detailIcon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "openresty/1.31.8.1",
+      "via": "1.1 Caddy"
+    },
+    "violations": 63,
+    "passes": 709,
+    "incomplete": 14,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 57,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#rejestr-cen-nieruchomosci",
+            "snippet": "<section style=\"\" class=\"overflow-x-clip bg-white border-b-2 border-dashed border-accent py-10 md:py-20\" id=\"rejestr-cen-nieruchomosci\">"
+          },
+          {
+            "selector": "#baza-wiedzy > .container.px-4.md\\:px-8 > .max-w-screen-md.md\\:text-center.mx-auto > h2",
+            "snippet": "<h2 class=\"font-bold mb-5 md:mb-10 text-secondary text-3xl md:text-6xl\"><!--[-->Baza wiedzy<!--]--></h2>"
+          },
+          {
+            "selector": ".border-b.last\\:border-none.md\\:hover\\:bg-secondary:nth-child(1) > .p-3.md\\:p-4.justify-between > h3",
+            "snippet": "<h3>Raport zdjęć satelitarnych</h3>"
+          },
+          {
+            "selector": ".border-b.last\\:border-none.md\\:hover\\:bg-secondary:nth-child(2) > .p-3.md\\:p-4.justify-between > h3",
+            "snippet": "<h3>Porównaj mapy - narzędzie do porównania różnych kompozycji mapowych</h3>"
+          },
+          {
+            "selector": ".border-b.last\\:border-none.md\\:hover\\:bg-secondary:nth-child(3) > .p-3.md\\:p-4.justify-between > h3",
+            "snippet": "<h3>Wyszukiwanie działek po powierzchni- filtr działek</h3>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".md\\:mb-16.mb-4 > .button[href$=\"na-mapie\"][aria-label=\"Zobacz Geoportal\"]",
+            "snippet": "<a href=\"/na-mapie\" class=\"button relative inline-block border-2 border-dashed font-bold border-primary text-primary py-5 px-7\" aria-label=\"Zobacz Geoportal\" data-v-a5b9c6e8=\"\"><!--[-->Przejdź do map…"
+          },
+          {
+            "selector": ".container.px-4.md\\:px-8 > .max-w-screen-lg.md\\:text-center.mx-auto:nth-child(2) > .button.border-2[aria-label=\"Zobacz Geoportal\"]",
+            "snippet": "<a href=\"/na-mapie#tool=map-toolbar-aerial-photo\" class=\"button relative inline-block border-2 border-dashed font-bold border-primary text-primary w-full md:w-auto py-5 px-7\" aria-label=\"Zobacz Geopo…"
+          },
+          {
+            "selector": "a[aria-label=\"Zobacz tematy\"]",
+            "snippet": "<a href=\"https://geoportal-krajowy.pl/pomoc\" class=\"button relative inline-block border-2 border-dashed font-bold border-primary text-primary py-5 px-7\" aria-label=\"Zobacz tematy\" data-v-a5b9c6e8=\"\">…"
+          },
+          {
+            "selector": "a[href$=\"na-mapie#map=solarmap\"]",
+            "snippet": "<a href=\"/na-mapie#map=solarmap\" class=\"button relative inline-block border-2 border-dashed font-bold border-primary text-primary block mx-auto md:inline-block md:mx-0 py-5 px-7\" aria-label=\"Zobacz G…"
+          },
+          {
+            "selector": "a[href$=\"na-mapie#map=geomap\"]",
+            "snippet": "<a href=\"/na-mapie#map=geomap\" class=\"button relative inline-block border-2 border-dashed font-bold border-primary text-primary block mx-auto md:inline-block md:mx-0 py-5 px-7\" aria-label=\"Zobacz Geo…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e7dacae441e9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6b07faaa-ffbf-zstd\"",
+          "last-modified": "Thu, 26 Nov 2026 09:23:54 GMT"
+        }
+      },
+      {
+        "hash": "e7dacae441e9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6b07faaa-ffbf-zstd\"",
+          "last-modified": "Thu, 26 Nov 2026 09:23:54 GMT"
+        }
+      },
+      {
+        "hash": "e7dacae441e9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6b07faaa-ffbf-zstd\"",
+          "last-modified": "Thu, 26 Nov 2026 09:23:54 GMT"
+        }
+      },
+      {
+        "hash": "e7dacae441e9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6b07faaa-ffbf-zstd\"",
+          "last-modified": "Thu, 26 Nov 2026 09:23:54 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
