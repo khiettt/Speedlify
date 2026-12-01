@@ -1,0 +1,375 @@
+{
+  "url": "https://catchintent.com/",
+  "name": "catchintent.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796160724256,
+  "date": "2026-12-01T21:32:04.256Z",
+  "runId": "2026-12-01T21-29-56-041Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 226126,
+  "error": null,
+  "variance": {
+    "min": 45,
+    "max": 53,
+    "spread": 8,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://catchintent.com/",
+    "finalUrl": "https://catchintent.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 52,
+      "accessibility": 92,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1132,
+      "lcp": 4202,
+      "si": 5170,
+      "tbt": 15539,
+      "tti": 26938,
+      "cls": 0.037,
+      "ttfb": 532,
+      "maxPotentialFid": 340,
+      "serverResponseTime": 122,
+      "networkRtt": 73,
+      "networkServerLatency": 287.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 123.8,
+      "elementRenderDelay": 632.1
+    },
+    "weight": {
+      "total": 2707697,
+      "requests": 87,
+      "mainDocument": 25499,
+      "byType": {
+        "total": {
+          "bytes": 2704413,
+          "requests": 82
+        },
+        "other": {
+          "bytes": 1624272,
+          "requests": 19
+        },
+        "script": {
+          "bytes": 305260,
+          "requests": 22
+        },
+        "font": {
+          "bytes": 267738,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 261694,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 198960,
+          "requests": 31
+        },
+        "stylesheet": {
+          "bytes": 46489,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2047710,
+          "requests": 38
+        }
+      },
+      "scripts": 26,
+      "stylesheets": 3,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 142377,
+      "mainThreadMs": 60.1,
+      "top": [
+        {
+          "entity": "akashrajpurohit.com",
+          "bytes": 83231,
+          "mainThreadMs": 53.6,
+          "byType": {
+            "script": 82079,
+            "other": 1152
+          },
+          "typedBytes": 83231
+        },
+        {
+          "entity": "pravatar.cc",
+          "bytes": 33597,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 33597
+          },
+          "typedBytes": 33597
+        },
+        {
+          "entity": "ticketping.com",
+          "bytes": 12043,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 11121,
+            "other": 922
+          },
+          "typedBytes": 12043
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 6.4,
+          "byType": {
+            "script": 10351
+          },
+          "typedBytes": 10351
+        },
+        {
+          "entity": "kelviq.com",
+          "bytes": 3155,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 3155
+          },
+          "typedBytes": 3155
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 23197.5,
+      "byGroup": {
+        "other": 21373.3,
+        "scriptEvaluation": 1042.1,
+        "styleLayout": 594.6,
+        "paintCompositeRender": 121.2,
+        "parseHTML": 40.3,
+        "scriptParseCompile": 26
+      },
+      "bootupMs": 1005.2,
+      "longTasks": 20,
+      "longestTaskMs": 340
+    },
+    "dom": {
+      "elements": 1586,
+      "depth": 18,
+      "maxChildren": 20
+    },
+    "waste": {
+      "unusedJsBytes": 77177,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 19874,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 46584.825233796306,
+      "poorlyCachedCount": 6
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 29,
+      "failingNodes": 14,
+      "failing": [
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 12
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 94
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3487.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:32:40.595Z",
+      "runtimeMs": 33419
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a635365019eb0d87-PDX",
+      "server": "cloudflare"
+    },
+    "violations": 13,
+    "passes": 1684,
+    "incomplete": 92,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 12,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".w-\\[82vw\\].max-w-\\[440px\\].snap-start:nth-child(1) > .grid-cols-1.p-4.sm\\:p-6 > .lg\\:rounded-xl.lg\\:bg-\\[oklch\\(0\\.985_0\\.018_88\\)\\].lg\\:p-4 > .shadow-\\[0_1px_2px_rgba\\(45\\,38\\,22\\,0\\.04\\)\\].rounded-xl.border-black\\/\\[0\\.08\\] > div:nth-child(2) > .h-\\[60px\\].hover\\:bg-black\\/\\[0\\.02\\].border-black\\/\\[0\\.06\\]:nth-child(1) > .bg-\\[var\\(--mk-accent\\)\\].size-1\\.5[aria-label=\"Unread\"]",
+            "snippet": "<span class=\"size-1.5 shrink-0 rounded-full bg-[var(--mk-accent)]\" aria-label=\"Unread\"></span>"
+          },
+          {
+            "selector": ".w-\\[82vw\\].max-w-\\[440px\\].snap-start:nth-child(1) > .grid-cols-1.p-4.sm\\:p-6 > .lg\\:rounded-xl.lg\\:bg-\\[oklch\\(0\\.985_0\\.018_88\\)\\].lg\\:p-4 > .shadow-\\[0_1px_2px_rgba\\(45\\,38\\,22\\,0\\.04\\)\\].rounded-xl.border-black\\/\\[0\\.08\\] > div:nth-child(2) > .h-\\[60px\\].hover\\:bg-black\\/\\[0\\.02\\].border-black\\/\\[0\\.06\\]:nth-child(2) > .bg-\\[var\\(--mk-accent\\)\\].size-1\\.5[aria-label=\"Unread\"]",
+            "snippet": "<span class=\"size-1.5 shrink-0 rounded-full bg-[var(--mk-accent)]\" aria-label=\"Unread\"></span>"
+          },
+          {
+            "selector": ".w-\\[82vw\\].max-w-\\[440px\\].snap-start:nth-child(1) > .grid-cols-1.p-4.sm\\:p-6 > .lg\\:rounded-xl.lg\\:bg-\\[oklch\\(0\\.985_0\\.018_88\\)\\].lg\\:p-4 > .shadow-\\[0_1px_2px_rgba\\(45\\,38\\,22\\,0\\.04\\)\\].rounded-xl.border-black\\/\\[0\\.08\\] > div:nth-child(2) > .h-\\[60px\\].hover\\:bg-black\\/\\[0\\.02\\].border-black\\/\\[0\\.06\\]:nth-child(3) > .bg-\\[var\\(--mk-accent\\)\\].size-1\\.5[aria-label=\"Unread\"]",
+            "snippet": "<span class=\"size-1.5 shrink-0 rounded-full bg-[var(--mk-accent)]\" aria-label=\"Unread\"></span>"
+          },
+          {
+            "selector": ".w-\\[82vw\\].max-w-\\[440px\\].snap-start:nth-child(1) > .grid-cols-1.p-4.sm\\:p-6 > .lg\\:rounded-xl.lg\\:bg-\\[oklch\\(0\\.985_0\\.018_88\\)\\].lg\\:p-4 > .shadow-\\[0_1px_2px_rgba\\(45\\,38\\,22\\,0\\.04\\)\\].rounded-xl.border-black\\/\\[0\\.08\\] > div:nth-child(2) > .h-\\[60px\\].hover\\:bg-black\\/\\[0\\.02\\].border-black\\/\\[0\\.06\\]:nth-child(4) > .bg-\\[var\\(--mk-accent\\)\\].size-1\\.5[aria-label=\"Unread\"]",
+            "snippet": "<span class=\"size-1.5 shrink-0 rounded-full bg-[var(--mk-accent)]\" aria-label=\"Unread\"></span>"
+          },
+          {
+            "selector": ".w-\\[82vw\\].max-w-\\[440px\\].snap-start:nth-child(1) > .grid-cols-1.p-4.sm\\:p-6 > .lg\\:rounded-xl.lg\\:bg-\\[oklch\\(0\\.985_0\\.018_88\\)\\].lg\\:p-4 > .shadow-\\[0_1px_2px_rgba\\(45\\,38\\,22\\,0\\.04\\)\\].rounded-xl.border-black\\/\\[0\\.08\\] > div:nth-child(2) > .h-\\[60px\\].hover\\:bg-black\\/\\[0\\.02\\].border-black\\/\\[0\\.06\\]:nth-child(5) > .bg-\\[var\\(--mk-accent\\)\\].size-1\\.5[aria-label=\"Unread\"]",
+            "snippet": "<span class=\"size-1.5 shrink-0 rounded-full bg-[var(--mk-accent)]\" aria-label=\"Unread\"></span>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".w-\\[82vw\\].max-w-\\[440px\\].snap-start:nth-child(1) > .grid-cols-1.p-4.sm\\:p-6 > .lg\\:rounded-xl.lg\\:bg-\\[oklch\\(0\\.985_0\\.018_88\\)\\].lg\\:p-4 > .shadow-\\[0_1px_2px_rgba\\(45\\,38\\,22\\,0\\.04\\)\\].rounded-xl.border-black\\/\\[0\\.08\\] > .tracking-\\[0\\.12em\\].h-9.bg-\\[var\\(--mk-bg\\)\\] > .text-\\[var\\(--mk-text-faint\\)\\].ml-auto",
+            "snippet": "<span class=\"ml-auto text-[var(--mk-text-faint)]\">Sorted by recency</span>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7bcc6a83b055",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "7bcc6a83b055",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "7bcc6a83b055",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "7bcc6a83b055",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

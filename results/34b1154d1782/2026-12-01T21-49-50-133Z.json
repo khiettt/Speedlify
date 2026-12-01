@@ -1,0 +1,331 @@
+{
+  "url": "https://mi-6.co.jp/",
+  "name": "mi-6.co.jp",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796161790133,
+  "date": "2026-12-01T21:49:50.133Z",
+  "runId": "2026-12-01T21-29-56-041Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 32013,
+  "error": null,
+  "variance": {
+    "min": 55,
+    "max": 58,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://mi-6.co.jp/",
+    "finalUrl": "https://mi-6.co.jp/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 57,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2587,
+      "lcp": 19195,
+      "si": 3980,
+      "tbt": 499,
+      "tti": 19562,
+      "cls": 0.048,
+      "ttfb": 616,
+      "maxPotentialFid": 222,
+      "serverResponseTime": 8,
+      "networkRtt": 3.7,
+      "networkServerLatency": 121.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 9.2,
+      "resourceLoadDelay": 9.9,
+      "resourceLoadDuration": 21.5,
+      "elementRenderDelay": 2549.3
+    },
+    "weight": {
+      "total": 4599462,
+      "requests": 224,
+      "mainDocument": 36724,
+      "byType": {
+        "total": {
+          "bytes": 4596326,
+          "requests": 223
+        },
+        "image": {
+          "bytes": 2314203,
+          "requests": 142
+        },
+        "script": {
+          "bytes": 1020423,
+          "requests": 20
+        },
+        "font": {
+          "bytes": 889784,
+          "requests": 40
+        },
+        "other": {
+          "bytes": 192608,
+          "requests": 12
+        },
+        "stylesheet": {
+          "bytes": 142567,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 36741,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3714255,
+          "requests": 172
+        }
+      },
+      "scripts": 20,
+      "stylesheets": 7,
+      "fonts": 41
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 3714164,
+      "mainThreadMs": 263.7,
+      "top": [
+        {
+          "entity": "microcms-assets.io",
+          "bytes": 1726976,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1726976
+          },
+          "typedBytes": 1726976
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 908536,
+          "mainThreadMs": 2.5,
+          "byType": {
+            "stylesheet": 91250,
+            "font": 817286
+          },
+          "typedBytes": 908536
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 676216,
+          "mainThreadMs": 151.9,
+          "byType": {
+            "script": 676216
+          },
+          "typedBytes": 676216
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 219007,
+          "mainThreadMs": 66,
+          "byType": {
+            "script": 219007
+          },
+          "typedBytes": 219007
+        },
+        {
+          "entity": "Hubspot",
+          "bytes": 103106,
+          "mainThreadMs": 41.7,
+          "byType": {
+            "script": 100938,
+            "other": 1343,
+            "image": 825
+          },
+          "typedBytes": 103106
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4672.7,
+      "byGroup": {
+        "other": 1872.6,
+        "scriptEvaluation": 1310.6,
+        "styleLayout": 1040.3,
+        "scriptParseCompile": 197.3,
+        "paintCompositeRender": 169.1,
+        "parseHTML": 44.5,
+        "garbageCollection": 38.3
+      },
+      "bootupMs": 1384.4,
+      "longTasks": 12,
+      "longestTaskMs": 222
+    },
+    "dom": {
+      "elements": 1445,
+      "depth": 19,
+      "maxChildren": 52
+    },
+    "waste": {
+      "unusedJsBytes": 412637,
+      "unusedCssBytes": 113780,
+      "legacyJsBytes": 24282,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 9437,
+      "renderBlockingMs": 3970,
+      "renderBlockingCount": 7,
+      "poorlyCachedBytes": 290017.5208333334,
+      "poorlyCachedCount": 8
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 29,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 49
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3530.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:50:01.915Z",
+      "runtimeMs": 9356.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.5",
+      "source": "meta",
+      "raw": "Astro v7.4.5"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.5"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "amazons3",
+      "name": "Amazon S3",
+      "icon": "Amazon",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AmazonS3",
+      "via": "1.1 02f1a759e4ec9fab6fc17c080dd851dc.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "BdSV6a2nOFp2FPCDLfs9vp6Sz06dLWt5tUQRSrG9M6LBpg11c8H0xw=="
+    },
+    "violations": 0,
+    "passes": 1329,
+    "incomplete": 27,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "28d6fe7b6b33",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "76548",
+          "etag": "W/\"b004ff96b7e9863694eaf1d584b749ff\"",
+          "last-modified": "Tue, 01 Dec 2026 00:33:19 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "28d6fe7b6b33",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "76558",
+          "etag": "W/\"b004ff96b7e9863694eaf1d584b749ff\"",
+          "last-modified": "Tue, 01 Dec 2026 00:33:19 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "28d6fe7b6b33",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "76568",
+          "etag": "W/\"b004ff96b7e9863694eaf1d584b749ff\"",
+          "last-modified": "Tue, 01 Dec 2026 00:33:19 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "28d6fe7b6b33",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "76576",
+          "etag": "W/\"b004ff96b7e9863694eaf1d584b749ff\"",
+          "last-modified": "Tue, 01 Dec 2026 00:33:19 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
