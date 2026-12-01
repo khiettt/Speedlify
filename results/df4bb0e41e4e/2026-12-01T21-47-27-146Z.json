@@ -1,0 +1,418 @@
+{
+  "url": "https://pricefinder.travelodge.co.uk/",
+  "name": "pricefinder.travelodge.co.uk",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796161647146,
+  "date": "2026-12-01T21:47:27.146Z",
+  "runId": "2026-12-01T21-29-51-733Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 36468,
+  "error": null,
+  "variance": {
+    "min": 66,
+    "max": 75,
+    "spread": 9,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://pricefinder.travelodge.co.uk/",
+    "finalUrl": "https://pricefinder.travelodge.co.uk/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 71,
+      "accessibility": 91,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2124,
+      "lcp": 5009,
+      "si": 2124,
+      "tbt": 360,
+      "tti": 6904,
+      "cls": 0,
+      "ttfb": 621,
+      "maxPotentialFid": 154,
+      "serverResponseTime": 22,
+      "networkRtt": 0.1,
+      "networkServerLatency": 165.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 23.9,
+      "elementRenderDelay": 246.7
+    },
+    "weight": {
+      "total": 813203,
+      "requests": 38,
+      "mainDocument": 8970,
+      "byType": {
+        "total": {
+          "bytes": 812253,
+          "requests": 35
+        },
+        "script": {
+          "bytes": 602354,
+          "requests": 21
+        },
+        "font": {
+          "bytes": 103206,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 73389,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 13541,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 10793,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 8970,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 322005,
+          "requests": 5
+        }
+      },
+      "scripts": 21,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 322005,
+      "mainThreadMs": 47.9,
+      "top": [
+        {
+          "entity": "Dynamic Yield",
+          "bytes": 321949,
+          "mainThreadMs": 47.9,
+          "byType": {
+            "script": 286897,
+            "other": 35052
+          },
+          "typedBytes": 321949
+        },
+        {
+          "entity": "Sentry",
+          "bytes": 56,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 56
+          },
+          "typedBytes": 56
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2044.7,
+      "byGroup": {
+        "scriptEvaluation": 1025.8,
+        "other": 390.1,
+        "styleLayout": 233,
+        "paintCompositeRender": 190,
+        "scriptParseCompile": 124.1,
+        "parseHTML": 61.9,
+        "garbageCollection": 19.8
+      },
+      "bootupMs": 1118.6,
+      "longTasks": 8,
+      "longestTaskMs": 154
+    },
+    "dom": {
+      "elements": 6378,
+      "depth": 13,
+      "maxChildren": 67
+    },
+    "waste": {
+      "unusedJsBytes": 178504,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 5584,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1373,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 314814.92500000005,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 31,
+      "failingNodes": 391,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 383
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 45
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3560.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:47:51.144Z",
+      "runtimeMs": 9964.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "5.8.1",
+      "source": "meta",
+      "raw": "Astro v5.8.1"
+    },
+    "probe": {
+      "metas": [
+        "Astro v5.8.1"
+      ],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M8SS8CRZDVPEJ54QCW0AX0A6"
+    },
+    "violations": 394,
+    "passes": 6813,
+    "incomplete": 23,
+    "violationRules": 6,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 384,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#search-hotel-button",
+            "snippet": "<button data-slot=\"popover-trigger\" class=\"items-center justify...\" id=\"search-hotel-button\" aria-label=\"open destination sea...\" data-search-input=\"true\" type=\"button\" aria-haspopup=\"dialog\" aria-ex…"
+          },
+          {
+            "selector": "button[data-group-button=\"city centre\"]",
+            "snippet": "<button class=\"bg-white rounded-sm ...\" data-group-button=\"city centre\" aria-label=\"city centre destinat...\">"
+          },
+          {
+            "selector": "button[data-other-button=\"true\"]",
+            "snippet": "<button data-slot=\"popover-trigger\" class=\"whitespace-nowrap fo...\" aria-label=\"regions destination ...\" data-other-button=\"true\" type=\"button\" aria-haspopup=\"dialog\" aria-expanded=\"false\" aria-contr…"
+          },
+          {
+            "selector": ".inline-flex",
+            "snippet": "<button data-slot=\"popover-trigger\" class=\"inline-flex items-ce...\" aria-label=\"search by calendar d...\" type=\"button\" aria-haspopup=\"dialog\" aria-expanded=\"false\" aria-controls=\"radix-«r3»\" data-sta…"
+          },
+          {
+            "selector": ".sm\\:gap-8 > .justify-evenly[onclick=\"openFilters()\"][aria-label=\"Filter\"]",
+            "snippet": "<button class=\"flex text-center rounded-sm hover:cursor-pointer justify-evenly items-center text-white gap-2\" onclick=\"openFilters()\" aria-label=\"Filter\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".lg\\:text-lg",
+            "snippet": "<div class=\"text-white bg-gray-450 py-2 lg:text-lg font-bold uppercase text-center rounded-t-md\">Destination</div>"
+          },
+          {
+            "selector": ".rounded-l-md",
+            "snippet": "<div class=\"bg-gray-450 text-white rounded-l-md xl:rounded-r-md xl:rounded-b-none py-2 px-1 xl:text-lg font-bold w-full text-center uppercase xl:border-b-1 border-white text-nowrap\"> Show Rates From …"
+          },
+          {
+            "selector": ".xl\\:text-black",
+            "snippet": "<span class=\"font-normal text-sky-150 xl:text-black xl:text-lg\">01 Dec</span>"
+          },
+          {
+            "selector": ".ensBannerContent > .ensPrivPolicy[href$=\"privacy-policy/\"]",
+            "snippet": "<a class=\"ensPrivPolicy\" href=\"/about/privacy-policy/\">privacy policy</a>"
+          },
+          {
+            "selector": "#ensModalLink",
+            "snippet": "<span id=\"ensModalLink\" role=\"button\" class=\"ensModalLink\" aria-label=\"Cookie Consent Tool\" tabindex=\"0\">manage your preferences</span>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".flex-row.text-xl.text-black > h6",
+            "snippet": "<h6 class=\"content-center w-full\">Filter</h6>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".bg-gradient-to-b",
+            "snippet": "<nav class=\"bg-gradient-to-b from-blue-850 to-blue-950 border-b-4 border-teal-550 py-1 md:py-2.5\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">"
+          }
+        ]
+      },
+      {
+        "id": "nested-interactive",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Interactive controls must not be nested",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-header-col=\"8\"]",
+            "snippet": "<div class=\"ph group/priceheader...\" data-header-col=\"8\" role=\"button\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e96db34588a8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "825",
+          "cache-status": "\"Netlify Durable\"; hit; ttl=74\n\"Netlify Edge\"; fwd=stale; fwd-status=200; ttl=-4485; stored",
+          "last-modified": "Tue, 01 Dec 2026 21:33:43 GMT"
+        }
+      },
+      {
+        "hash": "e96db34588a8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "837",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=63",
+          "last-modified": "Tue, 01 Dec 2026 21:33:43 GMT"
+        }
+      },
+      {
+        "hash": "e96db34588a8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "848",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=52",
+          "last-modified": "Tue, 01 Dec 2026 21:33:43 GMT"
+        }
+      },
+      {
+        "hash": "abffcfd20cd0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=43"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

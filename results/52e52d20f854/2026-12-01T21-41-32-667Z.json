@@ -1,0 +1,276 @@
+{
+  "url": "https://fluent2.microsoft.design/",
+  "name": "fluent2.microsoft.design",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796161292667,
+  "date": "2026-12-01T21:41:32.667Z",
+  "runId": "2026-12-01T21-29-51-733Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 29269,
+  "error": null,
+  "variance": {
+    "min": 56,
+    "max": 68,
+    "spread": 12,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://fluent2.microsoft.design/",
+    "finalUrl": "https://fluent2.microsoft.design/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 56,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 29
+    },
+    "timings": {
+      "fcp": 2515,
+      "lcp": 5215,
+      "si": 2515,
+      "tbt": 0,
+      "tti": 5215,
+      "cls": 0.531,
+      "ttfb": 697,
+      "maxPotentialFid": 42,
+      "serverResponseTime": 113,
+      "networkRtt": 4.7,
+      "networkServerLatency": 111.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 114.5,
+      "resourceLoadDelay": 222.3,
+      "resourceLoadDuration": 20.5,
+      "elementRenderDelay": 42.7
+    },
+    "weight": {
+      "total": 7162488,
+      "requests": 106,
+      "mainDocument": 145479,
+      "byType": {
+        "total": {
+          "bytes": 7144935,
+          "requests": 104
+        },
+        "image": {
+          "bytes": 6424109,
+          "requests": 39
+        },
+        "script": {
+          "bytes": 368276,
+          "requests": 55
+        },
+        "font": {
+          "bytes": 183533,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 145479,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 23418,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 120,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 6999456,
+          "requests": 103
+        }
+      },
+      "scripts": 55,
+      "stylesheets": 2,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 6999456,
+      "mainThreadMs": 58.5,
+      "top": [
+        {
+          "entity": "Azure Web Services",
+          "bytes": 6815803,
+          "mainThreadMs": 58.4,
+          "byType": {
+            "script": 368276,
+            "stylesheet": 23418,
+            "image": 6424109
+          },
+          "typedBytes": 6815803
+        },
+        {
+          "entity": "s-microsoft.com",
+          "bytes": 183533,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 183533
+          },
+          "typedBytes": 183533
+        },
+        {
+          "entity": "azure.com",
+          "bytes": 120,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 120
+          },
+          "typedBytes": 120
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2342.5,
+      "byGroup": {
+        "other": 920.8,
+        "styleLayout": 689.3,
+        "paintCompositeRender": 357.2,
+        "scriptEvaluation": 316.9,
+        "parseHTML": 22.3,
+        "garbageCollection": 18.3,
+        "scriptParseCompile": 17.6
+      },
+      "bootupMs": 300.7,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 813,
+      "depth": 14,
+      "maxChildren": 47
+    },
+    "waste": {
+      "unusedJsBytes": 22352,
+      "unusedCssBytes": 11303,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 918,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 1084428.47384375,
+      "poorlyCachedCount": 101
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 28,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": null,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 29
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3530.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:41:52.696Z",
+      "runtimeMs": 8427.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 0,
+    "passes": 553,
+    "incomplete": 26,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8d4c5796c113",
+        "nonce": "cb7ebcaa1226",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "8d4c5796c113",
+        "nonce": "c372e76ec9fb",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "8d4c5796c113",
+        "nonce": "22e73ab5176a",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "8d4c5796c113",
+        "nonce": "d33c9e4ef31c",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

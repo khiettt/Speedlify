@@ -1,0 +1,379 @@
+{
+  "url": "https://codetv.dev/series/learn-with-jason/s8",
+  "name": "codetv.dev",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796160942005,
+  "date": "2026-12-01T21:35:42.005Z",
+  "runId": "2026-12-01T21-29-51-733Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 25334,
+  "error": null,
+  "variance": {
+    "min": 77,
+    "max": 90,
+    "spread": 13,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://codetv.dev/series/learn-with-jason/s8",
+    "finalUrl": "https://codetv.dev/series/learn-with-jason/s8",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 89,
+      "accessibility": 94,
+      "best-practices": 69,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1871,
+      "lcp": 3530,
+      "si": 1871,
+      "tbt": 111,
+      "tti": 6228,
+      "cls": 0.022,
+      "ttfb": 754,
+      "maxPotentialFid": 171,
+      "serverResponseTime": 30,
+      "networkRtt": 118.7,
+      "networkServerLatency": 154.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 132.6,
+      "resourceLoadDelay": 262.2,
+      "resourceLoadDuration": 40.9,
+      "elementRenderDelay": 13.2
+    },
+    "weight": {
+      "total": 2243721,
+      "requests": 64,
+      "mainDocument": 12581,
+      "byType": {
+        "total": {
+          "bytes": 2232196,
+          "requests": 61
+        },
+        "image": {
+          "bytes": 1602349,
+          "requests": 24
+        },
+        "script": {
+          "bytes": 499600,
+          "requests": 22
+        },
+        "font": {
+          "bytes": 98103,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 12581,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 10899,
+          "requests": 8
+        },
+        "stylesheet": {
+          "bytes": 8664,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1967217,
+          "requests": 30
+        }
+      },
+      "scripts": 24,
+      "stylesheets": 5,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 1967217,
+      "mainThreadMs": 65.7,
+      "top": [
+        {
+          "entity": "Cloudinary",
+          "bytes": 1601895,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1601895
+          },
+          "typedBytes": 1601895
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 262782,
+          "mainThreadMs": 64,
+          "byType": {
+            "script": 262762,
+            "image": 20
+          },
+          "typedBytes": 262782
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 99112,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 1009,
+            "font": 98103
+          },
+          "typedBytes": 99112
+        },
+        {
+          "entity": "Fathom Analytics",
+          "bytes": 3213,
+          "mainThreadMs": 1.6,
+          "byType": {
+            "script": 2779,
+            "image": 434
+          },
+          "typedBytes": 3213
+        },
+        {
+          "entity": "on.aws",
+          "bytes": 215,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 215
+          },
+          "typedBytes": 215
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1080.3,
+      "byGroup": {
+        "scriptEvaluation": 469.8,
+        "other": 277.4,
+        "styleLayout": 159.7,
+        "scriptParseCompile": 95.5,
+        "paintCompositeRender": 39.2,
+        "parseHTML": 25.7,
+        "garbageCollection": 13
+      },
+      "bootupMs": 471.2,
+      "longTasks": 3,
+      "longestTaskMs": 171
+    },
+    "dom": {
+      "elements": 408,
+      "depth": 9,
+      "maxChildren": 19
+    },
+    "waste": {
+      "unusedJsBytes": 226669,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10867,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 949,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 354490.4333333334,
+      "poorlyCachedCount": 12
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 22,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "select-name",
+          "title": "Select elements do not have associated label elements.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 39
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3511.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:35:43.178Z",
+      "runtimeMs": 8218.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.2.2",
+      "source": "meta",
+      "raw": "Astro v7.2.2"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.2.2"
+      ],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M8SRJK15C7EPXG6WFS8YVZ2R"
+    },
+    "violations": 2,
+    "passes": 875,
+    "incomplete": 5,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" data-astro-cid-q6cgz77h=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "select-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Select element must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#collection-selector",
+            "snippet": "<select id=\"collection-selector\" style=\"--bg: url(https://res.cloudinary.com/jlengstorf/image/upload/q_auto/ar_16:9,c_fill,w_1280/lwj-card?_a=BAMAPqiw0);\" data-astro-cid-ljfvu7sp=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8e8ab0b87999",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "24703",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31511297",
+          "etag": "W/\"27e95bbd7d3091ec404ae2795bb4b580-ssl\""
+        }
+      },
+      {
+        "hash": "8e8ab0b87999",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "24711",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31511289",
+          "etag": "W/\"27e95bbd7d3091ec404ae2795bb4b580-ssl\""
+        }
+      },
+      {
+        "hash": "8e8ab0b87999",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "24718",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31511282",
+          "etag": "W/\"27e95bbd7d3091ec404ae2795bb4b580-ssl\""
+        }
+      },
+      {
+        "hash": "225a62f6c081",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31511275",
+          "etag": "W/\"27e95bbd7d3091ec404ae2795bb4b580-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

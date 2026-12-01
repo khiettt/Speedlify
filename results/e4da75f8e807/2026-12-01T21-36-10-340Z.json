@@ -1,0 +1,317 @@
+{
+  "url": "https://conference.matrix.org/",
+  "name": "conference.matrix.org",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796160970340,
+  "date": "2026-12-01T21:36:10.340Z",
+  "runId": "2026-12-01T21-29-51-733Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 24487,
+  "error": null,
+  "variance": {
+    "min": 82,
+    "max": 92,
+    "spread": 10,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://conference.matrix.org/",
+    "finalUrl": "https://conference.matrix.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 92,
+      "accessibility": 93,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1807,
+      "lcp": 3207,
+      "si": 1807,
+      "tbt": 0,
+      "tti": 3207,
+      "cls": 0,
+      "ttfb": 657,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 128,
+      "networkRtt": 0.4,
+      "networkServerLatency": 249.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 129.5,
+      "resourceLoadDelay": 180.7,
+      "resourceLoadDuration": 67.7,
+      "elementRenderDelay": 15.6
+    },
+    "weight": {
+      "total": 547444,
+      "requests": 24,
+      "mainDocument": 5778,
+      "byType": {
+        "total": {
+          "bytes": 547444,
+          "requests": 24
+        },
+        "image": {
+          "bytes": 463917,
+          "requests": 16
+        },
+        "script": {
+          "bytes": 64390,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 11947,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 5778,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1412,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 72122,
+          "requests": 3
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 3,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 72122,
+      "mainThreadMs": 5.9,
+      "top": [
+        {
+          "entity": "pretix.eu",
+          "bytes": 70203,
+          "mainThreadMs": 5.1,
+          "byType": {
+            "script": 61742,
+            "stylesheet": 8461
+          },
+          "typedBytes": 70203
+        },
+        {
+          "entity": "Plausible",
+          "bytes": 1919,
+          "mainThreadMs": 0.8,
+          "byType": {
+            "script": 1919
+          },
+          "typedBytes": 1919
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 327.9,
+      "byGroup": {
+        "other": 194.3,
+        "styleLayout": 46.3,
+        "scriptEvaluation": 26.1,
+        "paintCompositeRender": 22.4,
+        "scriptParseCompile": 16.6,
+        "parseHTML": 11.9,
+        "garbageCollection": 10.4
+      },
+      "bootupMs": 13.2,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 191,
+      "depth": 9,
+      "maxChildren": 9
+    },
+    "waste": {
+      "unusedJsBytes": 53641,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1000,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 70421.703375,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 15,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "html-has-lang",
+          "title": "`<html>` element does not have a `[lang]` attribute",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 25
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3583,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-01T21:36:27.383Z",
+      "runtimeMs": 6980.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "5.13.7",
+      "source": "meta",
+      "raw": "Astro v5.13.7"
+    },
+    "probe": {
+      "metas": [
+        "Astro v5.13.7"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6353a60991e816e-PDX",
+      "server": "cloudflare"
+    },
+    "violations": 2,
+    "passes": 364,
+    "incomplete": 9,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".content-grid",
+            "snippet": "<div class=\"content-grid\" data-astro-cid-sz7xmlte=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7b2e4bb7284e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "7b2e4bb7284e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "7b2e4bb7284e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "7b2e4bb7284e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
