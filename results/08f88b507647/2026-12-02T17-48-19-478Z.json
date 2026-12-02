@@ -1,0 +1,386 @@
+{
+  "url": "https://www.michelin.com/",
+  "name": "www.michelin.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796233699478,
+  "date": "2026-12-02T17:48:19.478Z",
+  "runId": "2026-12-02T17-34-08-003Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 31827,
+  "error": null,
+  "variance": {
+    "min": 59,
+    "max": 61,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.michelin.com/",
+    "finalUrl": "https://www.michelin.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 59,
+      "accessibility": 92,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 4204,
+      "lcp": 7030,
+      "si": 4204,
+      "tbt": 328,
+      "tti": 8445,
+      "cls": 0.012,
+      "ttfb": 860,
+      "maxPotentialFid": 249,
+      "serverResponseTime": 638,
+      "networkRtt": 4.9,
+      "networkServerLatency": 259.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 639.7,
+      "resourceLoadDelay": 225.9,
+      "resourceLoadDuration": 12.9,
+      "elementRenderDelay": 342.8
+    },
+    "weight": {
+      "total": 2683871,
+      "requests": 99,
+      "mainDocument": 251472,
+      "byType": {
+        "total": {
+          "bytes": 2679293,
+          "requests": 98
+        },
+        "image": {
+          "bytes": 944058,
+          "requests": 9
+        },
+        "script": {
+          "bytes": 521125,
+          "requests": 72
+        },
+        "other": {
+          "bytes": 453682,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 406330,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 251472,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 102626,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1497039,
+          "requests": 88
+        }
+      },
+      "scripts": 72,
+      "stylesheets": 5,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 1497039,
+      "mainThreadMs": 151.8,
+      "top": [
+        {
+          "entity": "cloudimg.io",
+          "bytes": 1137627,
+          "mainThreadMs": 42.9,
+          "byType": {
+            "script": 162802,
+            "stylesheet": 30767,
+            "image": 944058
+          },
+          "typedBytes": 1137627
+        },
+        {
+          "entity": "Didomi",
+          "bytes": 234840,
+          "mainThreadMs": 50.5,
+          "byType": {
+            "script": 234405,
+            "other": 435
+          },
+          "typedBytes": 234840
+        },
+        {
+          "entity": "Mouseflow",
+          "bytes": 55686,
+          "mainThreadMs": 8.3,
+          "byType": {
+            "script": 55686
+          },
+          "typedBytes": 55686
+        },
+        {
+          "entity": "Kameleoon",
+          "bytes": 40939,
+          "mainThreadMs": 40.4,
+          "byType": {
+            "script": 40614,
+            "other": 325
+          },
+          "typedBytes": 40939
+        },
+        {
+          "entity": "XiTi",
+          "bytes": 27618,
+          "mainThreadMs": 9.7,
+          "byType": {
+            "script": 27618
+          },
+          "typedBytes": 27618
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2490.5,
+      "byGroup": {
+        "scriptEvaluation": 972,
+        "other": 827.6,
+        "styleLayout": 316.1,
+        "scriptParseCompile": 133.1,
+        "paintCompositeRender": 117.1,
+        "parseHTML": 89.3,
+        "garbageCollection": 35.3
+      },
+      "bootupMs": 995.6,
+      "longTasks": 6,
+      "longestTaskMs": 249
+    },
+    "dom": {
+      "elements": 990,
+      "depth": 25,
+      "maxChildren": 21
+    },
+    "waste": {
+      "unusedJsBytes": 143994,
+      "unusedCssBytes": 93532,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1667,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 593078.3753549298,
+      "poorlyCachedCount": 88
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 32,
+      "failingNodes": 7,
+      "failing": [
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "charset",
+          "title": "Charset declaration is missing or occurs too late in the HTML",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 50
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3025,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:48:40.189Z",
+      "runtimeMs": 9251
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "svelte",
+        "preact"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 10,
+    "passes": 672,
+    "incomplete": 10,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ds__slider-pager-counter",
+            "snippet": "<div class=\"ds__slider-pager-counter\" aria-label=\"Diapositive 1 sur 4\" aria-live=\"polite\" aria-atomic=\"true\"><div aria-hidden=\"true\"><span>1</span><span>4</span></div></div>"
+          },
+          {
+            "selector": "span[aria-current=\"true\"]",
+            "snippet": "<span data-ui-icon-alone=\"false\" class=\"ds__btn\" aria-label=\"Diapositive 1 sur 4\" aria-current=\"true\"><!--[!--><!--[!--><!--]--> <!----><!----><!--[--><span class=\"ds__slider-pager-progress-bar\" styl…"
+          },
+          {
+            "selector": "span[aria-label=\"Diapositive 2 sur 4\"]",
+            "snippet": "<span data-ui-icon-alone=\"false\" class=\"ds__btn\" aria-label=\"Diapositive 2 sur 4\"><!--[!--><!--[!--><!--]--> <!----><!----><!--[!--><!--]--><!----><!----> <!--[!--><!--]--><!--]--><!----></span>"
+          },
+          {
+            "selector": "span[aria-label=\"Diapositive 3 sur 4\"]",
+            "snippet": "<span data-ui-icon-alone=\"false\" class=\"ds__btn\" aria-label=\"Diapositive 3 sur 4\"><!--[!--><!--[!--><!--]--> <!----><!----><!--[!--><!--]--><!----><!----> <!--[!--><!--]--><!--]--><!----></span>"
+          },
+          {
+            "selector": "span[aria-label=\"Diapositive 4 sur 4\"]",
+            "snippet": "<span data-ui-icon-alone=\"false\" class=\"ds__btn\" aria-label=\"Diapositive 4 sur 4\"><!--[!--><!--[!--><!--]--> <!----><!----><!--[!--><!--]--><!----><!----> <!--[!--><!--]--><!--]--><!----></span>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ds__layout-skip-links",
+            "snippet": "<div class=\"ds__layout-skip-links\">"
+          },
+          {
+            "selector": ".ds__slider-viewport-navigation-wrapper",
+            "snippet": "<div class=\"ds__slider-viewport-navigation-wrapper\" data-ui-grid-pattern=\"1\">"
+          },
+          {
+            "selector": "ul[data-ui-pager=\"true\"]",
+            "snippet": "<ul class=\"ds__list\" data-ui-inline=\"false\" data-ui-marker=\"false\" data-ui-pager=\"true\">"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 2,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ds__btn-nav-wrapper > .ds__btn-icon[aria-label=\"\"][data-ui-icon-alone=\"true\"]",
+            "snippet": "<button data-ui-size=\"sm\" data-ui-icon-alone=\"true\" class=\"ds__btn-icon\" aria-label=\"\" type=\"button\" aria-expanded=\"false\">"
+          },
+          {
+            "selector": ".ds__search > .ds__btn-icon[aria-label=\"\"][data-ui-icon-alone=\"true\"]",
+            "snippet": "<button data-ui-size=\"sm\" data-ui-icon-alone=\"true\" class=\"ds__btn-icon\" aria-label=\"\" type=\"button\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f8a24a6b3bac",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "CONFIG_NOCACHE"
+        }
+      },
+      {
+        "hash": "ccbd5f67c8ad",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "CONFIG_NOCACHE"
+        }
+      },
+      {
+        "hash": "9e1cbe05d3c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "CONFIG_NOCACHE"
+        }
+      },
+      {
+        "hash": "71b83c8a5ffe",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "CONFIG_NOCACHE"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

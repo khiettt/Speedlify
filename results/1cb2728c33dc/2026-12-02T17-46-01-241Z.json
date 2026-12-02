@@ -1,0 +1,334 @@
+{
+  "url": "https://www.hyggein.com/",
+  "name": "www.hyggein.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796233561241,
+  "date": "2026-12-02T17:46:01.241Z",
+  "runId": "2026-12-02T17-34-08-003Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 28048,
+  "error": null,
+  "variance": {
+    "min": 77,
+    "max": 77,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.hyggein.com/",
+    "finalUrl": "https://www.hyggein.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 77,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 997,
+      "lcp": 6452,
+      "si": 997,
+      "tbt": 13,
+      "tti": 6452,
+      "cls": 0.014,
+      "ttfb": 451,
+      "maxPotentialFid": 63,
+      "serverResponseTime": 42,
+      "networkRtt": 8.4,
+      "networkServerLatency": 792.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 44.1,
+      "resourceLoadDelay": 43.9,
+      "resourceLoadDuration": 43.1,
+      "elementRenderDelay": 204.1
+    },
+    "weight": {
+      "total": 1914046,
+      "requests": 151,
+      "mainDocument": 23417,
+      "byType": {
+        "total": {
+          "bytes": 1914047,
+          "requests": 150
+        },
+        "image": {
+          "bytes": 1325813,
+          "requests": 10
+        },
+        "other": {
+          "bytes": 323776,
+          "requests": 108
+        },
+        "script": {
+          "bytes": 174746,
+          "requests": 28
+        },
+        "font": {
+          "bytes": 48881,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 23417,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 17414,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 336705,
+          "requests": 7
+        }
+      },
+      "scripts": 29,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 15704,
+      "mainThreadMs": 9.4,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 7.4,
+          "byType": {
+            "script": 10351
+          },
+          "typedBytes": 10351
+        },
+        {
+          "entity": "umami.is",
+          "bytes": 5353,
+          "mainThreadMs": 2,
+          "byType": {
+            "script": 4715,
+            "other": 638
+          },
+          "typedBytes": 5353
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1029.5,
+      "byGroup": {
+        "other": 388.5,
+        "scriptEvaluation": 356.7,
+        "styleLayout": 187.7,
+        "paintCompositeRender": 38.9,
+        "parseHTML": 35.1,
+        "scriptParseCompile": 14.8,
+        "garbageCollection": 7.9
+      },
+      "bootupMs": 329,
+      "longTasks": 1,
+      "longestTaskMs": 63
+    },
+    "dom": {
+      "elements": 1053,
+      "depth": 15,
+      "maxChildren": 12
+    },
+    "waste": {
+      "unusedJsBytes": 65185,
+      "unusedCssBytes": 14769,
+      "legacyJsBytes": 10356,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 4455.406076388889,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 22,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 4
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 44
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2927,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:46:11.846Z",
+      "runtimeMs": 8175.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "svelte",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "cf-ray": "a63c26b12d5a1f56-LAX",
+      "server": "cloudflare",
+      "x-vercel-id": "sfo1::55j66-1796233587390-031042fefb08"
+    },
+    "violations": 5,
+    "passes": 1322,
+    "incomplete": 6,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".w-\\[1\\.6rem\\].h-\\[1\\.25rem\\][target=\"_blank\"]:nth-child(1)",
+            "snippet": "<a href=\"https://www.instagram.com/hyggeinnature\" class=\"h-[1.25rem] w-[1.6rem]\" target=\"_blank\"><svg class=\"h-5 w-5\" height=\"1em\" viewBox=\"0 0 24 24\" width=\"1em\" data-icon=\"tabler:brand-instagram\"><…"
+          },
+          {
+            "selector": ".w-\\[1\\.6rem\\].h-\\[1\\.25rem\\][target=\"_blank\"]:nth-child(2)",
+            "snippet": "<a href=\"https://www.facebook.com/hyggein\" class=\"h-[1.25rem] w-[1.6rem]\" target=\"_blank\">"
+          },
+          {
+            "selector": ".items-center[href=\"/\"]",
+            "snippet": "<a href=\"/\" class=\"flex items-center\">"
+          },
+          {
+            "selector": ".text-xl.inline-block[href=\"/\"]",
+            "snippet": "<a href=\"/\" class=\"font-bold inline-block text-xl\"><svg class=\"text-5xl\" height=\"1em\" viewBox=\"0 0 86 37\" width=\"2.33em\" data-icon=\"logo\"><use href=\"#ai:local:logo\"></use></svg></a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".dark\\:text-slate-400.hover\\:underline[href$=\"bundle-up-save\"]",
+            "snippet": "<a href=\"/pages/bundle-up-save\" class=\"font-medium dark:text-slate-400 hover:underline text-muted\">Bundle Your Favorites &amp; Enjoy Free Shipping Today!</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "49cccf5994f4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "63487",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Wed, 02 Dec 2026 00:07:55 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "49cccf5994f4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "63496",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Wed, 02 Dec 2026 00:07:55 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "49cccf5994f4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "63504",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Wed, 02 Dec 2026 00:07:55 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "49cccf5994f4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "etag": "\"575389e6768adc3e42fcd2b43cec3c56\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

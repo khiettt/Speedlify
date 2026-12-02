@@ -1,0 +1,367 @@
+{
+  "url": "https://www.ricola.com/en-ca",
+  "name": "www.ricola.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796233850788,
+  "date": "2026-12-02T17:50:50.788Z",
+  "runId": "2026-12-02T17-34-08-003Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 38356,
+  "error": null,
+  "variance": {
+    "min": 67,
+    "max": 71,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.ricola.com/en-ca",
+    "finalUrl": "https://www.ricola.com/en-ca/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 71,
+      "accessibility": 97,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2223,
+      "lcp": 6538,
+      "si": 3645,
+      "tbt": 194,
+      "tti": 10325,
+      "cls": 0,
+      "ttfb": 636,
+      "maxPotentialFid": 175,
+      "serverResponseTime": 27,
+      "networkRtt": 0.4,
+      "networkServerLatency": 174.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 126.8,
+      "resourceLoadDelay": 40.4,
+      "resourceLoadDuration": 4.2,
+      "elementRenderDelay": 223.9
+    },
+    "weight": {
+      "total": 6403915,
+      "requests": 146,
+      "mainDocument": 72561,
+      "byType": {
+        "total": {
+          "bytes": 6399739,
+          "requests": 126
+        },
+        "media": {
+          "bytes": 3843575,
+          "requests": 14
+        },
+        "image": {
+          "bytes": 1352417,
+          "requests": 38
+        },
+        "script": {
+          "bytes": 964432,
+          "requests": 60
+        },
+        "font": {
+          "bytes": 122308,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 73203,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 32729,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 11075,
+          "requests": 8
+        },
+        "third-party": {
+          "bytes": 5753582,
+          "requests": 69
+        }
+      },
+      "scripts": 60,
+      "stylesheets": 1,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 9860647,
+      "mainThreadMs": 228.3,
+      "top": [
+        {
+          "entity": "mux.com",
+          "bytes": 8598074,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 646834,
+            "media": 7951240
+          },
+          "typedBytes": 8598074
+        },
+        {
+          "entity": "DatoCMS",
+          "bytes": 704888,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 704888
+          },
+          "typedBytes": 704888
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 371029,
+          "mainThreadMs": 134.4,
+          "byType": {
+            "script": 371029
+          },
+          "typedBytes": 371029
+        },
+        {
+          "entity": "Usercentrics CMP",
+          "bytes": 186557,
+          "mainThreadMs": 93.9,
+          "byType": {
+            "script": 176888,
+            "other": 8974,
+            "image": 695
+          },
+          "typedBytes": 186557
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 57,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 57
+          },
+          "typedBytes": 57
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2836,
+      "byGroup": {
+        "scriptEvaluation": 1396.8,
+        "other": 883.9,
+        "scriptParseCompile": 181.1,
+        "styleLayout": 171,
+        "parseHTML": 112.8,
+        "paintCompositeRender": 58.9,
+        "garbageCollection": 31.5
+      },
+      "bootupMs": 1402.9,
+      "longTasks": 8,
+      "longestTaskMs": 175
+    },
+    "dom": {
+      "elements": 1013,
+      "depth": 22,
+      "maxChildren": 24
+    },
+    "waste": {
+      "unusedJsBytes": 369552,
+      "unusedCssBytes": 27489,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1506,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 1585077.9375000002,
+      "poorlyCachedCount": 13
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 30,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 785.9,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 42
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2970,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:51:16.003Z",
+      "runtimeMs": 11162.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "vue"
+      ],
+      "markVersions": {
+        "vue": "3.5.44"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M8VY3MK02ZXBM81YYS9WAP1E"
+    },
+    "violations": 3,
+    "passes": 994,
+    "incomplete": 15,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ArticleTeaserSection--item[data-v-e210bc5c=\"\"]:nth-child(1) > .ArticleTeaser[data-v-e210bc5c=\"\"][data-v-afc98dd5=\"\"]",
+            "snippet": "<a class=\"ArticleTeaser\" data-element-detail=\"Ricola delivers solid results in 2024\" href=\"/en-ca/about/press-releases/ricola-delivers-solid-results-in-2024/\" aria-label=\"Ricola delivers solid result…"
+          },
+          {
+            "selector": ".ArticleTeaserSection--item[data-v-e210bc5c=\"\"]:nth-child(2) > .ArticleTeaser[data-v-e210bc5c=\"\"][data-v-afc98dd5=\"\"]",
+            "snippet": "<a class=\"ArticleTeaser\" data-element-detail=\"Ricola and Swiss-Ski join forces\" href=\"/en-ca/about/press-releases/ricola-and-swiss-ski-join-forces/\" aria-label=\"Ricola and Swiss-Ski join forces, Lauf…"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".SiteFooter--serviceNav",
+            "snippet": "<ul class=\"SiteFooter--serviceNav\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "79b77ae73cd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"cc2903101f3aae15a1a41159c038197a-ssl\""
+        }
+      },
+      {
+        "hash": "79b77ae73cd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "12",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535988",
+          "etag": "W/\"cc2903101f3aae15a1a41159c038197a-ssl\""
+        }
+      },
+      {
+        "hash": "79b77ae73cd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "24",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535976",
+          "etag": "W/\"cc2903101f3aae15a1a41159c038197a-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,395 @@
+{
+  "url": "https://www.nsae.org.np/",
+  "name": "www.nsae.org.np",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796233788913,
+  "date": "2026-12-02T17:49:48.913Z",
+  "runId": "2026-12-02T17-34-08-003Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23773,
+  "error": null,
+  "variance": {
+    "min": 95,
+    "max": 97,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.nsae.org.np/",
+    "finalUrl": "https://www.nsae.org.np/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 96,
+      "accessibility": 86,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 995,
+      "lcp": 2333,
+      "si": 1262,
+      "tbt": 185,
+      "tti": 2336,
+      "cls": 0,
+      "ttfb": 610,
+      "maxPotentialFid": 234,
+      "serverResponseTime": 9,
+      "networkRtt": 0,
+      "networkServerLatency": 10.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 10.3,
+      "resourceLoadDelay": 8,
+      "resourceLoadDuration": 24.7,
+      "elementRenderDelay": 199.6
+    },
+    "weight": {
+      "total": 15596190,
+      "requests": 35,
+      "mainDocument": 16136,
+      "byType": {
+        "total": {
+          "bytes": 15596190,
+          "requests": 35
+        },
+        "media": {
+          "bytes": 14676218,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 660371,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 136575,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 71904,
+          "requests": 22
+        },
+        "stylesheet": {
+          "bytes": 21739,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 16136,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 13247,
+          "requests": 3
+        },
+        "third-party": {
+          "bytes": 14676218,
+          "requests": 1
+        }
+      },
+      "scripts": 22,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 14676218,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "sanity.io",
+          "bytes": 14676218,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 14676218
+          },
+          "typedBytes": 14676218
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1625.6,
+      "byGroup": {
+        "other": 888.1,
+        "styleLayout": 350.9,
+        "scriptEvaluation": 267.6,
+        "paintCompositeRender": 80.2,
+        "parseHTML": 26.9,
+        "scriptParseCompile": 6.5,
+        "garbageCollection": 5.5
+      },
+      "bootupMs": 267.5,
+      "longTasks": 3,
+      "longestTaskMs": 234
+    },
+    "dom": {
+      "elements": 443,
+      "depth": 12,
+      "maxChildren": 17
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 816373.2499999999,
+      "poorlyCachedCount": 30
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 26,
+      "failingNodes": 12,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 58
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3030.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:50:05.599Z",
+      "runtimeMs": 6657.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.13",
+      "source": "meta",
+      "raw": "Astro v7.4.13"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.13"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "ee34a8a6c6b7d0fa5f59ff146e5f4733a82311db",
+      "x-github-request-id": "3F80:2F440C:1A6BD:1D794:6B105A3E",
+      "x-served-by": "cache-hhr-khhr2060025-HHR"
+    },
+    "violations": 11,
+    "passes": 567,
+    "incomplete": 7,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".hover\\:text-background\\! > .relative",
+            "snippet": "<span class=\"relative\">Home</span>"
+          },
+          {
+            "selector": ".mb-4.gap-4.items-center > .border-transparent.\\[a\\&\\]\\:hover\\:bg-primary\\/90.w-fit",
+            "snippet": "<span class=\"inline-flex w-fit sh...\" data-slot=\"badge\">"
+          },
+          {
+            "selector": ".max-w-xs",
+            "snippet": "<p class=\"mt-4 max-w-xs text-muted-foreground\">Supporting the community through resources, career guidance, and active engagement.</p>"
+          },
+          {
+            "selector": ".rounded-md.hover\\:bg-primary\\/90[href$=\"donate\"]",
+            "snippet": "<a class=\"inline-flex shrink-0...\" data-slot=\"button\" href=\"/donate\">"
+          },
+          {
+            "selector": ".sm\\:flex > p",
+            "snippet": "<p class=\"text-xs text-muted-foreground\">© 2026 NSAE. All rights reserved.</p>"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "span[aria-label=\"Nepalese Society of\"]",
+            "snippet": "<span class=\"subtitle-lines inline-block pb-3 text-white/80 js:invisible\" aria-label=\"Nepalese Society of\" style=\"opacity: 1; visibility: inherit;\">"
+          },
+          {
+            "selector": "span[aria-label=\"Agricultural Engineers\"]",
+            "snippet": "<span class=\"subtitle-lines inline-block pb-3 text-white/80 js:invisible\" aria-label=\"Agricultural Engineers\" style=\"opacity: 1; visibility: inherit;\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".pt-6 > div > .text-white\\/70",
+            "snippet": "<h3 class=\"mb-2 font-mono text-xs tracking-widest text-white/70 uppercase\">Objective</h3>"
+          },
+          {
+            "selector": ".hover\\:border-foreground\\/20.min-h-\\[200px\\].md\\:p-8:nth-child(1) > div:nth-child(2) > .md\\:text-6xl",
+            "snippet": "<h3 class=\"mb-2 font-sans text-5xl font-medium tracking-tight md:text-6xl\">575</h3>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".h-16",
+            "snippet": "<a href=\"https://ee-eu.kobotoolbox.org/x/Twh4OJxL\" target=\"_blank\" class=\"relative z-10 flex h-16 w-16 items-center justify-center rounded-full bg-primary text-primary-foreground transition-transform…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8bbabacb80a8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"6b0ef160-11ccd\"",
+          "last-modified": "Tue, 01 Dec 2026 16:10:08 GMT",
+          "x-cache": "MISS",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "8bbabacb80a8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "etag": "W/\"6b0ef160-11ccd\"",
+          "last-modified": "Tue, 01 Dec 2026 16:10:08 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "8bbabacb80a8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "15",
+          "etag": "W/\"6b0ef160-11ccd\"",
+          "last-modified": "Tue, 01 Dec 2026 16:10:08 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "8bbabacb80a8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "19",
+          "etag": "W/\"6b0ef160-11ccd\"",
+          "last-modified": "Tue, 01 Dec 2026 16:10:08 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
