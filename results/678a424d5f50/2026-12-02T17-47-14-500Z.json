@@ -1,0 +1,601 @@
+{
+  "url": "https://www.vg.no/valg/norge/2025/resultater/st",
+  "name": "www.vg.no",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796233634500,
+  "date": "2026-12-02T17:47:14.500Z",
+  "runId": "2026-12-02T17-34-02-174Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 49774,
+  "error": null,
+  "variance": {
+    "min": 84,
+    "max": 86,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.vg.no/valg/norge/2025/resultater/st",
+    "finalUrl": "https://www.vg.no/valg/norge/2025/resultater/st",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 85,
+      "accessibility": 77,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1361,
+      "lcp": 1361,
+      "si": 4448,
+      "tbt": 491,
+      "tti": 11587,
+      "cls": 0.045,
+      "ttfb": 611,
+      "maxPotentialFid": 349,
+      "serverResponseTime": 123,
+      "networkRtt": 0.1,
+      "networkServerLatency": 241.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 124.5,
+      "elementRenderDelay": 72.9
+    },
+    "weight": {
+      "total": 1734997,
+      "requests": 156,
+      "mainDocument": 21673,
+      "byType": {
+        "total": {
+          "bytes": 1734997,
+          "requests": 155
+        },
+        "script": {
+          "bytes": 785226,
+          "requests": 108
+        },
+        "font": {
+          "bytes": 431186,
+          "requests": 6
+        },
+        "image": {
+          "bytes": 259020,
+          "requests": 25
+        },
+        "other": {
+          "bytes": 136013,
+          "requests": 11
+        },
+        "stylesheet": {
+          "bytes": 99467,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 24085,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 127429,
+          "requests": 22
+        }
+      },
+      "scripts": 108,
+      "stylesheets": 3,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 174109,
+      "mainThreadMs": 17.5,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 93392,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 93392
+          },
+          "typedBytes": 93392
+        },
+        {
+          "entity": "schibsted.com",
+          "bytes": 37468,
+          "mainThreadMs": 5.5,
+          "byType": {
+            "script": 29264,
+            "image": 8204
+          },
+          "typedBytes": 37468
+        },
+        {
+          "entity": "medietall.no",
+          "bytes": 31911,
+          "mainThreadMs": 12,
+          "byType": {
+            "script": 31701,
+            "other": 210
+          },
+          "typedBytes": 31911
+        },
+        {
+          "entity": "vgc.no",
+          "bytes": 11020,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 11020
+          },
+          "typedBytes": 11020
+        },
+        {
+          "entity": "schibsted.no",
+          "bytes": 318,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 318
+          },
+          "typedBytes": 318
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 5644.7,
+      "byGroup": {
+        "scriptEvaluation": 1867.9,
+        "other": 1497.6,
+        "styleLayout": 1355.7,
+        "paintCompositeRender": 629.7,
+        "parseHTML": 165.4,
+        "garbageCollection": 66.6,
+        "scriptParseCompile": 61.8
+      },
+      "bootupMs": 1803.3,
+      "longTasks": 11,
+      "longestTaskMs": 349
+    },
+    "dom": {
+      "elements": 7762,
+      "depth": 25,
+      "maxChildren": 169
+    },
+    "waste": {
+      "unusedJsBytes": 302064,
+      "unusedCssBytes": 70763,
+      "legacyJsBytes": 48259,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 3336,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 450,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 199896.1,
+      "poorlyCachedCount": 16
+    },
+    "accessibility": {
+      "failingCount": 8,
+      "applicableCount": 36,
+      "failingNodes": 27,
+      "failing": [
+        {
+          "id": "dlitem",
+          "title": "Definition list items are not wrapped in `<dl>` elements",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "listitem",
+          "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "aria-input-field-name",
+          "title": "ARIA input fields do not have accessible names",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "aria-allowed-attr",
+          "title": "`[aria-*]` attributes do not match their roles",
+          "weight": 10,
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "title": "`[aria-*]` attributes do not have valid values",
+          "weight": 10,
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 5
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 62
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4226.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:47:46.083Z",
+      "runtimeMs": 14909.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx",
+      "via": "1.1 b7f525be96cecf61bbec66a423b622b0.cloudfront.net (CloudFront), 1.1 fc3a0acebfeebc65f60bb3804fd1a4a4.cloudfront.net (C",
+      "x-amz-cf-id": "RY8Euic1s-ZJR7qIn6PFSb1GFMWEHZoFCztimxvCTdl04lIMy5_Sow=="
+    },
+    "violations": 43,
+    "passes": 9070,
+    "incomplete": 50,
+    "violationRules": 11,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "nested-interactive",
+        "impact": "serious",
+        "nodes": 9,
+        "help": "Interactive controls must not be nested",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".checkboxes.left.svelte-1abd1ft > .size-small[role=\"checkbox\"][type=\"button\"]:nth-child(1)",
+            "snippet": "<button type=\"button\" role=\"checkbox\" class=\"root size-small svelte-1p5a0di\" aria-checked=\"true\">"
+          },
+          {
+            "selector": ".checkboxes.left.svelte-1abd1ft > .size-small[role=\"checkbox\"][type=\"button\"]:nth-child(2)",
+            "snippet": "<button type=\"button\" role=\"checkbox\" class=\"root size-small svelte-1p5a0di\" aria-checked=\"true\">"
+          },
+          {
+            "selector": ".checkboxes.left.svelte-1abd1ft > .size-small[role=\"checkbox\"][type=\"button\"]:nth-child(3)",
+            "snippet": "<button type=\"button\" role=\"checkbox\" class=\"root size-small svelte-1p5a0di\" aria-checked=\"true\">"
+          },
+          {
+            "selector": ".checkboxes.left.svelte-1abd1ft > .size-small[role=\"checkbox\"][type=\"button\"]:nth-child(4)",
+            "snippet": "<button type=\"button\" role=\"checkbox\" class=\"root size-small svelte-1p5a0di\" aria-checked=\"true\">"
+          },
+          {
+            "selector": ".size-small[role=\"checkbox\"][type=\"button\"]:nth-child(5)",
+            "snippet": "<button type=\"button\" role=\"checkbox\" class=\"root size-small svelte-1p5a0di\" aria-checked=\"true\">"
+          }
+        ]
+      },
+      {
+        "id": "dlitem",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "<dt> and <dd> elements must be contained by a <dl>",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/dlitem?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".svelte-11smdvu:nth-child(1) > dt",
+            "snippet": "<dt class=\"title svelte-11smdvu\">Opptalt</dt>"
+          },
+          {
+            "selector": ".svelte-11smdvu:nth-child(1) > .content",
+            "snippet": "<dd class=\"content svelte-11smdvu\"><!--[0--><div class=\"value tnum svelte-1jwfc0b\"><span class=\"root svelte-4dmjhm\"><!--[0--><number-flow-svelte></number-flow-svelte><!--]--></span><!----></div><!---…"
+          },
+          {
+            "selector": ".svelte-11smdvu:nth-child(2) > dt",
+            "snippet": "<dt class=\"title svelte-11smdvu\">Sist oppdatert</dt>"
+          },
+          {
+            "selector": ".svelte-11smdvu:nth-child(2) > .content",
+            "snippet": "<dd class=\"content svelte-11smdvu\"><!--[0--><div class=\"value svelte-1jwfc0b\"><!--[0--><time datetime=\"2025-09-17T09:02:58\">17. september 2025</time><!--]--><!----></div><!----><!--]--></dd>"
+          },
+          {
+            "selector": ".svelte-11smdvu:nth-child(3) > dt",
+            "snippet": "<dt class=\"title svelte-11smdvu\">Fremmøte</dt>"
+          }
+        ]
+      },
+      {
+        "id": "listitem",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "<li> elements must be contained in a <ul> or <ol>",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".container:nth-child(2) > .split-view[data-astro-cid-to3mjrot=\"\"] > div[data-astro-cid-to3mjrot=\"\"]:nth-child(2) > .section-tip[data-astro-cid-to3mjrot=\"\"] > astro-island[uid=\"Z20agkh\"][client=\"only\"][await-children=\"\"] > .expandable.section-explainer[aria-label=\"VG forklarer\"] > .list.svelte-cq4exz > astro-slot > .section-explainer-item.svelte-qshcly:nth-child(1)",
+            "snippet": "<li class=\"section-explainer-item svelte-qshcly\"> <span data-astro-cid-to3mjrot=\"\">85 er det «magiske» tallet:</span> Det er 169 plasser på Stortinget. Man må ha støtte fra minst 85 representanter fo…"
+          },
+          {
+            "selector": "astro-island[uid=\"1oNN72\"] > .expandable.section-explainer[aria-label=\"VG forklarer\"] > .list.svelte-cq4exz > astro-slot > .section-explainer-item.svelte-qshcly:nth-child(1)",
+            "snippet": "<li class=\"section-explainer-item svelte-qshcly\"> <span data-astro-cid-to3mjrot=\"\">Viktig grense:</span> Om et parti klarer sperregrensen eller ikke, kan avgjøre hele valget – og bestemme hvem som få…"
+          },
+          {
+            "selector": ".container:nth-child(4) > .split-view[data-astro-cid-to3mjrot=\"\"] > div[data-astro-cid-to3mjrot=\"\"]:nth-child(2) > .section-tip[data-astro-cid-to3mjrot=\"\"] > astro-island[uid=\"Z20agkh\"][client=\"only\"][await-children=\"\"] > .expandable.section-explainer[aria-label=\"VG forklarer\"] > .list.svelte-cq4exz > astro-slot > .section-explainer-item.svelte-qshcly:nth-child(1)",
+            "snippet": "<li class=\"section-explainer-item svelte-qshcly\">"
+          },
+          {
+            "selector": "astro-island[uid=\"Z280rYC\"] > .section-explainer.svelte-cq4exz[role=\"note\"] > .list.svelte-cq4exz > astro-slot > .section-explainer-item.svelte-qshcly:nth-child(1)",
+            "snippet": "<li class=\"section-explainer-item svelte-qshcly\">"
+          },
+          {
+            "selector": "astro-island[uid=\"Z280rYC\"] > .section-explainer.svelte-cq4exz[role=\"note\"] > .list.svelte-cq4exz > astro-slot > .section-explainer-item.svelte-qshcly:nth-child(2)",
+            "snippet": "<li class=\"section-explainer-item svelte-qshcly\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 6,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".page-title",
+            "snippet": "<h1 class=\"page-title\"> <span class=\"sr-only\"> Resultater for stortingsvalget 2025 </span> Stortingsvalget 2025 </h1>"
+          },
+          {
+            "selector": ".live-ticker",
+            "snippet": "<div class=\"live-ticker\">"
+          },
+          {
+            "selector": ".title-parent",
+            "snippet": "<div class=\"title-parent svelte-154ivqj\">"
+          },
+          {
+            "selector": ".root > .select-container[aria-haspopup=\"listbox\"][aria-labelledby=\"select-label\"] > label",
+            "snippet": "<label class=\"sr-only svelte-8wiidj\" for=\"breadcrumb-area-children-select\">Velg fra nedtrekksmeny</label>"
+          },
+          {
+            "selector": ".container[data-astro-cid-jo6i4kqk=\"\"]",
+            "snippet": "<section class=\"container\" data-astro-cid-jo6i4kqk=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".container:nth-child(2) > .split-view[data-astro-cid-to3mjrot=\"\"] > div[data-astro-cid-to3mjrot=\"\"]:nth-child(2) > .section-tip[data-astro-cid-to3mjrot=\"\"] > astro-island[uid=\"Z20agkh\"][client=\"only\"][await-children=\"\"] > .expandable.section-explainer[aria-label=\"VG forklarer\"] > .list.svelte-cq4exz",
+            "snippet": "<ul class=\"list svelte-cq4exz\">"
+          },
+          {
+            "selector": "astro-island[uid=\"1oNN72\"] > .expandable.section-explainer[aria-label=\"VG forklarer\"] > .list.svelte-cq4exz",
+            "snippet": "<ul class=\"list svelte-cq4exz\">"
+          },
+          {
+            "selector": ".container:nth-child(4) > .split-view[data-astro-cid-to3mjrot=\"\"] > div[data-astro-cid-to3mjrot=\"\"]:nth-child(2) > .section-tip[data-astro-cid-to3mjrot=\"\"] > astro-island[uid=\"Z20agkh\"][client=\"only\"][await-children=\"\"] > .expandable.section-explainer[aria-label=\"VG forklarer\"] > .list.svelte-cq4exz",
+            "snippet": "<ul class=\"list svelte-cq4exz\">"
+          },
+          {
+            "selector": "astro-island[uid=\"Z280rYC\"] > .section-explainer.svelte-cq4exz[role=\"note\"] > .list.svelte-cq4exz",
+            "snippet": "<ul class=\"list svelte-cq4exz\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-input-field-name",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "ARIA input fields must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-input-field-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".root > .select-container[aria-haspopup=\"listbox\"][aria-labelledby=\"select-label\"]",
+            "snippet": "<div role=\"combobox\" aria-haspopup=\"listbox\" aria-labelledby=\"select-label\" class=\"select-container svelte-8wiidj\" aria-expanded=\"false\" aria-controls=\"breadcrumb-area-children-select-listbox\" aria-d…"
+          },
+          {
+            "selector": "div[aria-controls=\"map-coloring-select-listbox\"]",
+            "snippet": "<div class=\"select-container svelte-8wiidj\" role=\"combobox\" aria-haspopup=\"listbox\" aria-labelledby=\"select-label\" aria-expanded=\"false\" aria-controls=\"map-coloring-select-listbox\" aria-disabled=\"fal…"
+          },
+          {
+            "selector": "div[aria-controls=\"ordering-select-listbox\"]",
+            "snippet": "<div role=\"combobox\" aria-haspopup=\"listbox\" aria-labelledby=\"select-label\" class=\"select-container svelte-8wiidj\" aria-expanded=\"false\" aria-controls=\"ordering-select-listbox\" aria-disabled=\"false\" …"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "nodes": 2,
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".inner > .svelte-on9ow0.root > .box.clip.svelte-on9ow0",
+            "snippet": "<div class=\"box svelte-on9ow0 clip\" aria-expanded=\"false\" style=\"--max-height: 400px; --gradient-position-from-bottom: 250px;\">"
+          },
+          {
+            "selector": ".has-group-title > .svelte-on9ow0.root > .box.clip.svelte-on9ow0",
+            "snippet": "<div class=\"box svelte-on9ow0 clip\" aria-expanded=\"false\" style=\"--max-height: 400px; --gradient-position-from-bottom: 250px;\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-valid-attr-value",
+        "impact": "critical",
+        "nodes": 2,
+        "help": "ARIA attributes must conform to valid values",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".control-view > .tabs.svelte-8zp7mz[role=\"tablist\"] > .selected.tab-button[aria-controls=\"tab-panel-0\"]",
+            "snippet": "<button class=\"tab-button svelte-8zp7mz selected\" role=\"tab\" aria-selected=\"true\" aria-controls=\"tab-panel-0\" tabindex=\"0\">%</button>"
+          },
+          {
+            "selector": ".controls.svelte-n35yrv > .tabs.svelte-8zp7mz[role=\"tablist\"] > .selected.tab-button[aria-controls=\"tab-panel-0\"]",
+            "snippet": "<button role=\"tab\" aria-controls=\"tab-panel-0\" class=\"tab-button svelte-8zp7mz selected\" aria-selected=\"true\" tabindex=\"0\">Parti</button>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".svelte-1odusx9.party-icon > svelte-css-wrapper > .SP.svelte-1jqx7wb.size-",
+            "snippet": "<div class=\"root size- SP svelte-1jqx7wb\" style=\"background-color: var(--bg, var(--color-party-SP, var(--color-party-OTHER))); color: var(--color, var(--color-party-text-SP, #ffffff));\">Sp</div>"
+          },
+          {
+            "selector": ".svelte-1odusx9.party-icon > svelte-css-wrapper > .SV.svelte-1jqx7wb.size-",
+            "snippet": "<div class=\"root size- SV svelte-1jqx7wb\" style=\"background-color: var(--bg, var(--color-party-SV, var(--color-party-OTHER))); color: var(--color, var(--color-party-text-SV, #ffffff));\">SV</div>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".container:nth-child(2) > .split-view[data-astro-cid-to3mjrot=\"\"] > div[data-astro-cid-to3mjrot=\"\"]:nth-child(2) > .section-tip[data-astro-cid-to3mjrot=\"\"] > astro-island[uid=\"Z20agkh\"][client=\"only\"][await-children=\"\"] > .expandable.section-explainer[aria-label=\"VG forklarer\"] > h4",
+            "snippet": "<h4 class=\"title svelte-cq4exz\">VG forklarer</h4>"
+          },
+          {
+            "selector": "astro-island[uid=\"1oNN72\"] > .expandable.section-explainer[aria-label=\"VG forklarer\"] > h4",
+            "snippet": "<h4 class=\"title svelte-cq4exz\">VG forklarer</h4>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "91ed939eb8ec",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "3f79a0eccdc2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "80",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "546bd89951ac",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "4616a640d602",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "63",
+          "x-cache": "Miss from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

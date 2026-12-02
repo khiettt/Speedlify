@@ -1,0 +1,342 @@
+{
+  "url": "https://www.aftonbladet.se/",
+  "name": "www.aftonbladet.se",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796232953186,
+  "date": "2026-12-02T17:35:53.186Z",
+  "runId": "2026-12-02T17-34-02-174Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 36604,
+  "error": null,
+  "variance": {
+    "min": 74,
+    "max": 78,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.aftonbladet.se/",
+    "finalUrl": "https://www.aftonbladet.se/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 75,
+      "accessibility": 97,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 95
+    },
+    "timings": {
+      "fcp": 1297,
+      "lcp": 5422,
+      "si": 3580,
+      "tbt": 71,
+      "tti": 8802,
+      "cls": 0.102,
+      "ttfb": 462,
+      "maxPotentialFid": 160,
+      "serverResponseTime": 346,
+      "networkRtt": 11.1,
+      "networkServerLatency": 117.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 347.5,
+      "resourceLoadDelay": 18.9,
+      "resourceLoadDuration": 31.3,
+      "elementRenderDelay": 75.8
+    },
+    "weight": {
+      "total": 1653836,
+      "requests": 148,
+      "mainDocument": 75988,
+      "byType": {
+        "total": {
+          "bytes": 1620014,
+          "requests": 145
+        },
+        "script": {
+          "bytes": 815040,
+          "requests": 83
+        },
+        "image": {
+          "bytes": 285447,
+          "requests": 23
+        },
+        "font": {
+          "bytes": 256808,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 155168,
+          "requests": 27
+        },
+        "document": {
+          "bytes": 78402,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 29149,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 735579,
+          "requests": 54
+        }
+      },
+      "scripts": 83,
+      "stylesheets": 4,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 9,
+      "bytes": 782801,
+      "mainThreadMs": 58.2,
+      "top": [
+        {
+          "entity": "vgc.no",
+          "bytes": 268827,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 268827
+          },
+          "typedBytes": 268827
+        },
+        {
+          "entity": "schibsted.media",
+          "bytes": 171504,
+          "mainThreadMs": 13.2,
+          "byType": {
+            "script": 171504
+          },
+          "typedBytes": 171504
+        },
+        {
+          "entity": "schibsted.tech",
+          "bytes": 119470,
+          "mainThreadMs": 35.6,
+          "byType": {
+            "script": 118973,
+            "other": 497
+          },
+          "typedBytes": 119470
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 93392,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 93392
+          },
+          "typedBytes": 93392
+        },
+        {
+          "entity": "Bing Ads",
+          "bytes": 66982,
+          "mainThreadMs": 9.3,
+          "byType": {
+            "script": 66982
+          },
+          "typedBytes": 66982
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2225.9,
+      "byGroup": {
+        "scriptEvaluation": 895.7,
+        "other": 680.7,
+        "styleLayout": 274.4,
+        "parseHTML": 181.1,
+        "scriptParseCompile": 101.5,
+        "paintCompositeRender": 68.5,
+        "garbageCollection": 23.9
+      },
+      "bootupMs": 787.3,
+      "longTasks": 2,
+      "longestTaskMs": 160
+    },
+    "dom": {
+      "elements": 1872,
+      "depth": 18,
+      "maxChildren": 153
+    },
+    "waste": {
+      "unusedJsBytes": 372008,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 50441,
+      "duplicatedJsBytes": 13997,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 323033.0833333333,
+      "poorlyCachedCount": 30
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 33,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "listitem",
+          "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+          "weight": 7,
+          "nodes": 10
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 7
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 7,
+      "baselineLimitedFeatures": 57
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4201.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:36:05.833Z",
+      "runtimeMs": 10654.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "via": "1.1 317e34db72356fbec872f4f5021e4c9c.cloudfront.net (CloudFront), 1.1 5a0e8b615e213d3d5cc20b095e088b16.cloudfront.net (C",
+      "x-amz-cf-id": "nT4rIzAppN7O6biKGjiq4fPa9Lx9eKytN_G6S3gHHxJNENq4NeR3Qw=="
+    },
+    "violations": 10,
+    "passes": 2027,
+    "incomplete": 10,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "listitem",
+        "impact": "serious",
+        "nodes": 10,
+        "help": "<li> elements must be contained in a <ul> or <ol>",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "track-element[data-track-id=\"teaser:2481:1510030\"] > ._entry_rtu7u_1",
+            "snippet": "<li class=\"_entry_rtu7u_1\">"
+          },
+          {
+            "selector": "track-element[data-track-id=\"teaser:2481:1510029\"] > ._entry_rtu7u_1",
+            "snippet": "<li class=\"_entry_rtu7u_1\">"
+          },
+          {
+            "selector": "track-element[data-track-id=\"teaser:2481:1510028\"] > ._entry_rtu7u_1",
+            "snippet": "<li class=\"_entry_rtu7u_1\">"
+          },
+          {
+            "selector": "track-element[data-track-id=\"teaser:2481:1510026\"] > ._entry_rtu7u_1",
+            "snippet": "<li class=\"_entry_rtu7u_1\">"
+          },
+          {
+            "selector": "track-element[data-track-id=\"teaser:2481:1510025\"] > ._entry_rtu7u_1",
+            "snippet": "<li class=\"_entry_rtu7u_1\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b12214b91358",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "0f7aec5046d2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "9d55994201b3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "9d55994201b3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "x-cache": "Hit from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
