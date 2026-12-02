@@ -1,0 +1,529 @@
+{
+  "url": "https://reflectivetechconsulting.com/jamstack-eleventy-custom",
+  "name": "hidegh.github.io",
+  "group": "11ty-starters",
+  "groupName": "Build Awesome Starters",
+  "timestamp": 1796234497085,
+  "date": "2026-12-02T18:01:37.085Z",
+  "runId": "2026-12-02T17-34-06-215Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 27741,
+  "error": null,
+  "variance": {
+    "min": 79,
+    "max": 81,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://reflectivetechconsulting.com/jamstack-eleventy-custom",
+    "finalUrl": "https://reflectivetechconsulting.com/jamstack-eleventy-custom/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 80,
+      "accessibility": 76,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2939,
+      "lcp": 4381,
+      "si": 2939,
+      "tbt": 0,
+      "tti": 4381,
+      "cls": 0.001,
+      "ttfb": 658,
+      "maxPotentialFid": 40,
+      "serverResponseTime": 159,
+      "networkRtt": 14.4,
+      "networkServerLatency": 57.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 414.8,
+      "elementRenderDelay": 347.2
+    },
+    "weight": {
+      "total": 519494,
+      "requests": 45,
+      "mainDocument": 16608,
+      "byType": {
+        "total": {
+          "bytes": 519494,
+          "requests": 35
+        },
+        "font": {
+          "bytes": 194742,
+          "requests": 4
+        },
+        "script": {
+          "bytes": 103605,
+          "requests": 15
+        },
+        "stylesheet": {
+          "bytes": 97001,
+          "requests": 11
+        },
+        "other": {
+          "bytes": 70920,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 36618,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 16608,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 348522,
+          "requests": 25
+        }
+      },
+      "scripts": 15,
+      "stylesheets": 11,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 348522,
+      "mainThreadMs": 17.7,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 215264,
+          "mainThreadMs": 6.8,
+          "byType": {
+            "stylesheet": 21774,
+            "script": 42433,
+            "font": 151057
+          },
+          "typedBytes": 215264
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 87440,
+          "mainThreadMs": 10.7,
+          "byType": {
+            "script": 56219,
+            "stylesheet": 31221
+          },
+          "typedBytes": 87440
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 45818,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 2133,
+            "font": 43685
+          },
+          "typedBytes": 45818
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1316.3,
+      "byGroup": {
+        "other": 407.9,
+        "paintCompositeRender": 380.7,
+        "styleLayout": 222.8,
+        "scriptEvaluation": 193,
+        "parseHTML": 64.5,
+        "scriptParseCompile": 24.7,
+        "garbageCollection": 22.8
+      },
+      "bootupMs": 147.8,
+      "longTasks": 2,
+      "longestTaskMs": 116
+    },
+    "dom": {
+      "elements": 1029,
+      "depth": 19,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 65787,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 7280,
+      "renderBlockingMs": 6367,
+      "renderBlockingCount": 23,
+      "poorlyCachedBytes": 76773.63333333333,
+      "poorlyCachedCount": 7
+    },
+    "accessibility": {
+      "failingCount": 9,
+      "applicableCount": 36,
+      "failingNodes": 80,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 43
+        },
+        {
+          "id": "aria-progressbar-name",
+          "title": "ARIA `progressbar` elements do not have accessible names.",
+          "weight": 7,
+          "nodes": 14
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 11
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 6
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "aria-command-name",
+          "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 850.8,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 21
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4062.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T18:01:38.312Z",
+      "runtimeMs": 9332.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {
+        "fontawesome": "6.2.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "b10456a71626b40f3e4a71d120e25e52ce5b8f89",
+      "x-github-request-id": "A4EA:1D26DD:178869:1AA490:6B105CFE",
+      "x-served-by": "cache-dfw-kdfw8210157-DFW"
+    },
+    "violations": 79,
+    "passes": 2286,
+    "incomplete": 7,
+    "violationRules": 9,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 43,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".cc-link",
+            "snippet": "<a aria-label=\"learn more about cookies\" role=\"button\" tabindex=\"0\" class=\"cc-link\" href=\"/jamstack-eleventy-custom/cookies.html\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Learn more</a>"
+          },
+          {
+            "selector": ".cc-allow",
+            "snippet": "<a aria-label=\"allow cookies\" role=\"button\" tabindex=\"0\" class=\"cc-btn cc-allow\">Allow cookies</a>"
+          },
+          {
+            "selector": ".navbar-light > .container-fluid > .navbar-brand[href=\"#\"]",
+            "snippet": "<a class=\"navbar-brand\" href=\"#\">Navbar</a>"
+          },
+          {
+            "selector": ".disabled.btn-primary.btn",
+            "snippet": "<button type=\"button\" class=\"btn btn-primary disabled\">Primary</button>"
+          },
+          {
+            "selector": ".disabled.btn-secondary.btn",
+            "snippet": "<button type=\"button\" class=\"btn btn-secondary disabled\">Secondary</button>"
+          }
+        ]
+      },
+      {
+        "id": "aria-progressbar-name",
+        "impact": "serious",
+        "nodes": 14,
+        "help": "ARIA progressbar nodes must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-progressbar-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".bs-component:nth-child(3) > .progress > .progress-bar[role=\"progressbar\"][aria-valuemin=\"0\"]",
+            "snippet": "<div class=\"progress-bar\" role=\"progressbar\" style=\"width: 25%;\" aria-valuenow=\"25\" aria-valuemin=\"0\" aria-valuemax=\"100\"></div>"
+          },
+          {
+            "selector": ".bs-component:nth-child(5) > .progress:nth-child(1) > .bg-success.progress-bar[role=\"progressbar\"]",
+            "snippet": "<div class=\"progress-bar bg-success\" role=\"progressbar\" style=\"width: 25%;\" aria-valuenow=\"25\" aria-valuemin=\"0\" aria-valuemax=\"100\"></div>"
+          },
+          {
+            "selector": ".progress:nth-child(2) > .bg-info.progress-bar[role=\"progressbar\"]",
+            "snippet": "<div class=\"progress-bar bg-info\" role=\"progressbar\" style=\"width: 50%;\" aria-valuenow=\"50\" aria-valuemin=\"0\" aria-valuemax=\"100\"></div>"
+          },
+          {
+            "selector": ".progress:nth-child(3) > .bg-warning.progress-bar[role=\"progressbar\"]",
+            "snippet": "<div class=\"progress-bar bg-warning\" role=\"progressbar\" style=\"width: 75%;\" aria-valuenow=\"75\" aria-valuemin=\"0\" aria-valuemax=\"100\"></div>"
+          },
+          {
+            "selector": ".progress:nth-child(4) > .bg-danger.progress-bar[role=\"progressbar\"]",
+            "snippet": "<div class=\"progress-bar bg-danger\" role=\"progressbar\" style=\"width: 100%;\" aria-valuenow=\"100\" aria-valuemin=\"0\" aria-valuemax=\"100\"></div>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 11,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#btnGroupDrop1",
+            "snippet": "<button id=\"btnGroupDrop1\" type=\"button\" class=\"btn btn-primary dropdown-toggle\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"></button>"
+          },
+          {
+            "selector": "#btnGroupDrop2",
+            "snippet": "<button id=\"btnGroupDrop2\" type=\"button\" class=\"btn btn-success dropdown-toggle\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"></button>"
+          },
+          {
+            "selector": "#btnGroupDrop3",
+            "snippet": "<button id=\"btnGroupDrop3\" type=\"button\" class=\"btn btn-info dropdown-toggle\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"></button>"
+          },
+          {
+            "selector": "#btnGroupDrop4",
+            "snippet": "<button id=\"btnGroupDrop4\" type=\"button\" class=\"btn btn-danger dropdown-toggle\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\"></button>"
+          },
+          {
+            "selector": ".alert-warning > .btn-close[data-bs-dismiss=\"alert\"][type=\"button\"]",
+            "snippet": "<button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"alert\"></button>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 6,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".alert-heading",
+            "snippet": "<h4 class=\"alert-heading\">Warning!</h4>"
+          },
+          {
+            "selector": "#progress-basic",
+            "snippet": "<h3 id=\"progress-basic\">Basic</h3>"
+          },
+          {
+            "selector": ".align-items-start.flex-column.list-group-item-action:nth-child(1) > .w-100.justify-content-between.d-flex > h5",
+            "snippet": "<h5 class=\"mb-1\">List group item heading</h5>"
+          },
+          {
+            "selector": ".bg-primary.text-white.card > .card-body > .card-title",
+            "snippet": "<h4 class=\"card-title\">Primary card title</h4>"
+          },
+          {
+            "selector": ".card-body:nth-child(2) > h5",
+            "snippet": "<h5 class=\"card-title\">Special title treatment</h5>"
+          }
+        ]
+      },
+      {
+        "id": "aria-command-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "ARIA commands must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".border-0",
+            "snippet": "<a type=\"button\" role=\"button\" class=\"btn border-0 me-2 d-lg-none\" data-bs-toggle=\"collapse\" data-bs-target=\"#blog-search-bar\"> <!-- d-sm-none = hide if above sm --> <i class=\"fa-solid fa-magnifying-…"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img",
+            "snippet": "<img src=\"/jamstack-eleventy-custom/assets/logo.png\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".cc-deny",
+            "snippet": "<a aria-label=\"deny cookies\" role=\"button\" tabindex=\"0\" class=\"cc-btn cc-deny\">Decline</a>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#navbar-main",
+            "snippet": "<nav id=\"navbar-main\" class=\"navbar-main navbar navbar-expand-lg\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href=\"/\"]",
+            "snippet": "<a class=\"navbar-brand d-flex align-items-center\" href=\"/\"> <div class=\"d-flex flex-column\"> <img src=\"/jamstack-eleventy-custom/assets/logo.png\"> <span class=\"navbar-brand-subtitle align-self-center…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "cea1907bf576",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"655e0798-15760\"",
+          "last-modified": "Wed, 22 Nov 2023 13:52:24 GMT",
+          "x-cache": "MISS",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "cea1907bf576",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "etag": "W/\"655e0798-15760\"",
+          "last-modified": "Wed, 22 Nov 2023 13:52:24 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "cea1907bf576",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "17",
+          "etag": "W/\"655e0798-15760\"",
+          "last-modified": "Wed, 22 Nov 2023 13:52:24 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

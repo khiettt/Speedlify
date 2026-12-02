@@ -1,0 +1,293 @@
+{
+  "url": "https://theguardian.engineering/",
+  "name": "theguardian.engineering",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796233364310,
+  "date": "2026-12-02T17:42:44.310Z",
+  "runId": "2026-12-02T17-34-06-215Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 20084,
+  "error": null,
+  "variance": {
+    "min": 91,
+    "max": 99,
+    "spread": 8,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://theguardian.engineering/",
+    "finalUrl": "https://theguardian.engineering/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1526,
+      "lcp": 1526,
+      "si": 1526,
+      "tbt": 0,
+      "tti": 1526,
+      "cls": 0.043,
+      "ttfb": 613,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 12,
+      "networkRtt": 0.5,
+      "networkServerLatency": 22.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 13.6,
+      "resourceLoadDelay": 18,
+      "resourceLoadDuration": 15,
+      "elementRenderDelay": 33.5
+    },
+    "weight": {
+      "total": 2342001,
+      "requests": 19,
+      "mainDocument": 7281,
+      "byType": {
+        "total": {
+          "bytes": 2341113,
+          "requests": 18
+        },
+        "image": {
+          "bytes": 2222006,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 81817,
+          "requests": 4
+        },
+        "script": {
+          "bytes": 21519,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 8490,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 7281,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 111216,
+          "requests": 6
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 2,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 111216,
+      "mainThreadMs": 0.6,
+      "top": [
+        {
+          "entity": "guim.co.uk",
+          "bytes": 111216,
+          "mainThreadMs": 0.6,
+          "byType": {
+            "stylesheet": 694,
+            "image": 28705,
+            "font": 81817
+          },
+          "typedBytes": 111216
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 359.4,
+      "byGroup": {
+        "other": 184.8,
+        "styleLayout": 80.3,
+        "scriptEvaluation": 60.7,
+        "paintCompositeRender": 17.1,
+        "parseHTML": 12.1,
+        "scriptParseCompile": 4.4
+      },
+      "bootupMs": 47,
+      "longTasks": 1,
+      "longestTaskMs": 61
+    },
+    "dom": {
+      "elements": 129,
+      "depth": 9,
+      "maxChildren": 8
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 912,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 2037397.9999999998,
+      "poorlyCachedCount": 11
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 15,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 18
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4168,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:42:52.204Z",
+      "runtimeMs": 5851.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "9e8ce6db9caaa0b0362923209233eb317cf89d20",
+      "x-github-request-id": "DFE2:2B39ED:18222F:1A55D5:6B105894",
+      "x-served-by": "cache-chi-kmdw8640046-CHI"
+    },
+    "violations": 0,
+    "passes": 286,
+    "incomplete": 44,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "9b3d5ae19306",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"6b102145-61d9\"",
+          "last-modified": "Wed, 02 Dec 2026 13:46:45 GMT",
+          "x-cache": "MISS",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "9b3d5ae19306",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6",
+          "etag": "W/\"6b102145-61d9\"",
+          "last-modified": "Wed, 02 Dec 2026 13:46:45 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "9b3d5ae19306",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "12",
+          "etag": "W/\"6b102145-61d9\"",
+          "last-modified": "Wed, 02 Dec 2026 13:46:45 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "9b3d5ae19306",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "15",
+          "etag": "W/\"6b102145-61d9\"",
+          "last-modified": "Wed, 02 Dec 2026 13:46:45 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,305 @@
+{
+  "url": "https://six.locomotive.ca/",
+  "name": "six.locomotive.ca",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796232970851,
+  "date": "2026-12-02T17:36:10.851Z",
+  "runId": "2026-12-02T17-34-06-215Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 239744,
+  "error": null,
+  "variance": {
+    "min": 32,
+    "max": 36,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://six.locomotive.ca/",
+    "finalUrl": "https://six.locomotive.ca/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 36,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 934,
+      "lcp": 11987,
+      "si": 10916,
+      "tbt": 97891,
+      "tti": 106820,
+      "cls": 0,
+      "ttfb": 634,
+      "maxPotentialFid": 10000,
+      "serverResponseTime": 17,
+      "networkRtt": 10.1,
+      "networkServerLatency": 154
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 18.8,
+      "elementRenderDelay": 22038.3
+    },
+    "weight": {
+      "total": 1531381,
+      "requests": 50,
+      "mainDocument": 6246,
+      "byType": {
+        "total": {
+          "bytes": 1531389,
+          "requests": 28
+        },
+        "other": {
+          "bytes": 772893,
+          "requests": 11
+        },
+        "font": {
+          "bytes": 342491,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 280329,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 117062,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 9585,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 6246,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 2783,
+          "requests": 6
+        },
+        "third-party": {
+          "bytes": 81504,
+          "requests": 14
+        }
+      },
+      "scripts": 9,
+      "stylesheets": 1,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 3845361,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "Vimeo",
+          "bytes": 3769338,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 3769338
+          },
+          "typedBytes": 3769338
+        },
+        {
+          "entity": "Unpkg",
+          "bytes": 75689,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 75689
+          },
+          "typedBytes": 75689
+        },
+        {
+          "entity": "Cloudinary",
+          "bytes": 334,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 334
+          },
+          "typedBytes": 334
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 172231.6,
+      "byGroup": {
+        "other": 167325.8,
+        "scriptEvaluation": 4122.1,
+        "styleLayout": 371.3,
+        "paintCompositeRender": 232.4,
+        "garbageCollection": 152.9,
+        "parseHTML": 24.1,
+        "scriptParseCompile": 3
+      },
+      "bootupMs": 4092,
+      "longTasks": 20,
+      "longestTaskMs": 10000
+    },
+    "dom": {
+      "elements": 544,
+      "depth": 15,
+      "maxChildren": 12
+    },
+    "waste": {
+      "unusedJsBytes": 115135,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 26,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 29
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4039.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:38:50.164Z",
+      "runtimeMs": 78857
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "4.9.2",
+      "source": "meta",
+      "raw": "Astro v4.9.2"
+    },
+    "probe": {
+      "metas": [
+        "Astro v4.9.2"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "cle1::98ql7-1796233208038-ff00a5115ac8"
+    },
+    "violations": 0,
+    "passes": 453,
+    "incomplete": 34,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "831df63703f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "168832",
+          "etag": "W/\"a23ba0b8bae79caa21ebcb0174ff6844\"",
+          "last-modified": "Mon, 30 Nov 2026 18:42:20 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "831df63703f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "168910",
+          "etag": "W/\"a23ba0b8bae79caa21ebcb0174ff6844\"",
+          "last-modified": "Mon, 30 Nov 2026 18:42:20 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "831df63703f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "168990",
+          "etag": "W/\"a23ba0b8bae79caa21ebcb0174ff6844\"",
+          "last-modified": "Mon, 30 Nov 2026 18:42:20 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "831df63703f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"a23ba0b8bae79caa21ebcb0174ff6844\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

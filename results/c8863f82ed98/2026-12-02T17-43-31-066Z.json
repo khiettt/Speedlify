@@ -1,0 +1,395 @@
+{
+  "url": "https://tuta.com/",
+  "name": "tuta.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796233411066,
+  "date": "2026-12-02T17:43:31.066Z",
+  "runId": "2026-12-02T17-34-06-215Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 29679,
+  "error": null,
+  "variance": {
+    "min": 68,
+    "max": 84,
+    "spread": 16,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tuta.com/",
+    "finalUrl": "https://tuta.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 70,
+      "accessibility": 85,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 40
+    },
+    "timings": {
+      "fcp": 2523,
+      "lcp": 5673,
+      "si": 3587,
+      "tbt": 0,
+      "tti": 5673,
+      "cls": 0.137,
+      "ttfb": 723,
+      "maxPotentialFid": 25,
+      "serverResponseTime": 244,
+      "networkRtt": 0,
+      "networkServerLatency": 123.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 246.7,
+      "resourceLoadDelay": 124.7,
+      "resourceLoadDuration": 491.2,
+      "elementRenderDelay": 20.4
+    },
+    "weight": {
+      "total": 2134643,
+      "requests": 65,
+      "mainDocument": 253042,
+      "byType": {
+        "total": {
+          "bytes": 2134643,
+          "requests": 65
+        },
+        "script": {
+          "bytes": 1041510,
+          "requests": 36
+        },
+        "other": {
+          "bytes": 459741,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 253042,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 201445,
+          "requests": 15
+        },
+        "font": {
+          "bytes": 109905,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 69000,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 36,
+      "stylesheets": 7,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 1265.2,
+      "byGroup": {
+        "other": 595.5,
+        "styleLayout": 227.9,
+        "scriptEvaluation": 227.2,
+        "paintCompositeRender": 147.2,
+        "parseHTML": 47.9,
+        "garbageCollection": 11.1,
+        "scriptParseCompile": 8.4
+      },
+      "bootupMs": 216,
+      "longTasks": 1,
+      "longestTaskMs": 73
+    },
+    "dom": {
+      "elements": 1041,
+      "depth": 17,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 136348,
+      "unusedCssBytes": 27454,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 450,
+      "renderBlockingCount": 7,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 27,
+      "failingNodes": 27,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 18
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 5
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 3
+        },
+        {
+          "id": "select-name",
+          "title": "Select elements do not have associated label elements.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 27
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4059,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:43:51.084Z",
+      "runtimeMs": 9016.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "solid"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 29,
+    "passes": 1067,
+    "incomplete": 14,
+    "violationRules": 6,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 18,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#product-view-tab-1 > .product-view-tab__content--mobile.product-view-tab__content > span:nth-child(2)",
+            "snippet": "<span>Tuta Calendar</span>"
+          },
+          {
+            "selector": "div[data-hk=\"s4000200\"] > strong",
+            "snippet": "<strong>End-to-end encryption guarantees your privacy</strong>"
+          },
+          {
+            "selector": "#main-usp-tab-1 > p",
+            "snippet": "<p>Green</p>"
+          },
+          {
+            "selector": "#main-usp-tab-1 > small",
+            "snippet": "<small>Renewable energy</small>"
+          },
+          {
+            "selector": "#main-usp-tab-2 > p",
+            "snippet": "<p>Ad-free</p>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 5,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-hk=\"s150001\"] > .selected[data-index=\"0\"]",
+            "snippet": "<button data-index=\"0\" class=\"selected\"></button>"
+          },
+          {
+            "selector": "div[data-hk=\"s150001\"] > button[data-index=\"1\"]",
+            "snippet": "<button data-index=\"1\" class=\"\"></button>"
+          },
+          {
+            "selector": "div[data-hk=\"s150001\"] > button[data-index=\"2\"]",
+            "snippet": "<button data-index=\"2\" class=\"\"></button>"
+          },
+          {
+            "selector": "div[data-hk=\"s150001\"] > button[data-index=\"3\"]",
+            "snippet": "<button data-index=\"3\" class=\"\"></button>"
+          },
+          {
+            "selector": "div[data-hk=\"s150001\"] > button[data-index=\"4\"]",
+            "snippet": "<button data-index=\"4\" class=\"\"></button>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".story-top-left > .story--half.story > .story__content > .story__title",
+            "snippet": "<h4 class=\"story__title\">Sustainability for a better future</h4>"
+          },
+          {
+            "selector": "#index-box-privacy > .box__content > .box__title",
+            "snippet": "<h4 class=\"box__title\">German Privacy</h4>"
+          },
+          {
+            "selector": ".audience__content--business > .audience__name",
+            "snippet": "<h4 class=\"audience__name\">Business</h4>"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".header__hamburger",
+            "snippet": "<button class=\"header__hamburger\" aria-label=\"menu\" role=\"menu\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "astro-island[uid=\"jy7il\"]",
+            "snippet": "<astro-island uid=\"jy7il\" data-solid-render-id=\"s0\" component-url=\"/assets/PSABannerWra...\" component-export=\"PSABannerWrap\" renderer-url=\"/assets/client.DZHvc...\" props=\"{\"showPsaBanner\":[0,...\" cli…"
+          }
+        ]
+      },
+      {
+        "id": "select-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Select element must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "select",
+            "snippet": "<select data-hk=\"s2000a2720\" class=\"language-selector\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e5e794363b3a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"///+Xb2WEJg/////4snqus\"",
+          "last-modified": "Wed, 02 Dec 2026 12:19:49 GMT"
+        }
+      },
+      {
+        "hash": "e5e794363b3a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"///+Xb2WEJg/////4snqus\"",
+          "last-modified": "Wed, 02 Dec 2026 12:19:49 GMT"
+        }
+      },
+      {
+        "hash": "e5e794363b3a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"///+Xb2WEJg/////4snqus\"",
+          "last-modified": "Wed, 02 Dec 2026 12:19:49 GMT"
+        }
+      },
+      {
+        "hash": "e5e794363b3a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"///+Xb2WEJg/////4snqus\"",
+          "last-modified": "Wed, 02 Dec 2026 12:19:49 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
