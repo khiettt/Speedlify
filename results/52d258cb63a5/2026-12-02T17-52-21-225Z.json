@@ -1,0 +1,317 @@
+{
+  "url": "https://www.toshin-dev.co.jp/",
+  "name": "www.toshin-dev.co.jp",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796233941225,
+  "date": "2026-12-02T17:52:21.225Z",
+  "runId": "2026-12-02T17-34-09-578Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 42851,
+  "error": null,
+  "variance": {
+    "min": 56,
+    "max": 61,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.toshin-dev.co.jp/",
+    "finalUrl": "https://www.toshin-dev.co.jp/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 61,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1882,
+      "lcp": 11289,
+      "si": 2591,
+      "tbt": 503,
+      "tti": 11484,
+      "cls": 0,
+      "ttfb": 489,
+      "maxPotentialFid": 218,
+      "serverResponseTime": 26,
+      "networkRtt": 0.3,
+      "networkServerLatency": 55.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 27.9,
+      "resourceLoadDelay": 39.8,
+      "resourceLoadDuration": 119.6,
+      "elementRenderDelay": 496
+    },
+    "weight": {
+      "total": 33719650,
+      "requests": 83,
+      "mainDocument": 25765,
+      "byType": {
+        "total": {
+          "bytes": 33719650,
+          "requests": 83
+        },
+        "image": {
+          "bytes": 32605724,
+          "requests": 22
+        },
+        "font": {
+          "bytes": 496791,
+          "requests": 22
+        },
+        "script": {
+          "bytes": 478288,
+          "requests": 25
+        },
+        "stylesheet": {
+          "bytes": 59264,
+          "requests": 8
+        },
+        "other": {
+          "bytes": 53818,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 25765,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 32373729,
+          "requests": 30
+        }
+      },
+      "scripts": 25,
+      "stylesheets": 8,
+      "fonts": 22
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 32373729,
+      "mainThreadMs": 20.5,
+      "top": [
+        {
+          "entity": "microcms-assets.io",
+          "bytes": 31756328,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 31756328
+          },
+          "typedBytes": 31756328
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 528764,
+          "mainThreadMs": 2.2,
+          "byType": {
+            "stylesheet": 31973,
+            "font": 496791
+          },
+          "typedBytes": 528764
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 88637,
+          "mainThreadMs": 18.3,
+          "byType": {
+            "script": 88637
+          },
+          "typedBytes": 88637
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 7908.8,
+      "byGroup": {
+        "other": 5566.7,
+        "scriptEvaluation": 1492,
+        "styleLayout": 520.3,
+        "paintCompositeRender": 140.2,
+        "garbageCollection": 90.1,
+        "parseHTML": 56.4,
+        "scriptParseCompile": 43.1
+      },
+      "bootupMs": 1452.5,
+      "longTasks": 20,
+      "longestTaskMs": 218
+    },
+    "dom": {
+      "elements": 1277,
+      "depth": 21,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 219630,
+      "unusedCssBytes": 31875,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 3399,
+      "renderBlockingMs": 1094,
+      "renderBlockingCount": 8,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 39
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2536,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:52:49.723Z",
+      "runtimeMs": 13016.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a63c305239c2f291-EWR",
+      "server": "cloudflare"
+    },
+    "violations": 2,
+    "passes": 236,
+    "incomplete": 7,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#btn-skip-firstview",
+            "snippet": "<button id=\"btn-skip-firstview\" class=\"_btnSkip_11oxw_334\" aria-label=\"メッセージの演出をスキップしてコンテンツに移動する\"><span aria-hidden=\"true\">SKIP</span></button>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".banner",
+            "snippet": "<a href=\"https://www.takashimaya.co.jp/urbancultureaward/awards_2026/\" target=\"_blank\" class=\"banner\" data-astro-cid-dffodgks=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f18652d143d8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "f18652d143d8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "f18652d143d8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "f18652d143d8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

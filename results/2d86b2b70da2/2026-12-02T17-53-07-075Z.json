@@ -1,0 +1,343 @@
+{
+  "url": "https://www.uswitch.com/",
+  "name": "www.uswitch.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796233987075,
+  "date": "2026-12-02T17:53:07.075Z",
+  "runId": "2026-12-02T17-34-09-578Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 44672,
+  "error": null,
+  "variance": {
+    "min": 76,
+    "max": 93,
+    "spread": 17,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.uswitch.com/",
+    "finalUrl": "https://www.uswitch.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 92,
+      "accessibility": 97,
+      "best-practices": 54,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1958,
+      "lcp": 1958,
+      "si": 1958,
+      "tbt": 268,
+      "tti": 9788,
+      "cls": 0.004,
+      "ttfb": 608,
+      "maxPotentialFid": 181,
+      "serverResponseTime": 6,
+      "networkRtt": 0.9,
+      "networkServerLatency": 18
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 7.7,
+      "elementRenderDelay": 103.1
+    },
+    "weight": {
+      "total": 2067977,
+      "requests": 368,
+      "mainDocument": 203629,
+      "byType": {
+        "total": {
+          "bytes": 2067978,
+          "requests": 366
+        },
+        "script": {
+          "bytes": 1022492,
+          "requests": 310
+        },
+        "image": {
+          "bytes": 488307,
+          "requests": 19
+        },
+        "other": {
+          "bytes": 278101,
+          "requests": 25
+        },
+        "document": {
+          "bytes": 203629,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 38434,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 37015,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 9198,
+          "requests": 6
+        }
+      },
+      "scripts": 311,
+      "stylesheets": 9,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 9198,
+      "mainThreadMs": 1.1,
+      "top": [
+        {
+          "entity": "Builder",
+          "bytes": 5450,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 5450
+          },
+          "typedBytes": 5450
+        },
+        {
+          "entity": "rvu.co.uk",
+          "bytes": 1958,
+          "mainThreadMs": 1.1,
+          "byType": {
+            "script": 1958
+          },
+          "typedBytes": 1958
+        },
+        {
+          "entity": "Trust Pilot",
+          "bytes": 1714,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1714
+          },
+          "typedBytes": 1714
+        },
+        {
+          "entity": "Sentry",
+          "bytes": 76,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 76
+          },
+          "typedBytes": 76
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4550.7,
+      "byGroup": {
+        "scriptEvaluation": 2224.5,
+        "other": 1748.2,
+        "styleLayout": 233.1,
+        "scriptParseCompile": 125.2,
+        "parseHTML": 117.9,
+        "garbageCollection": 62.1,
+        "paintCompositeRender": 39.5
+      },
+      "bootupMs": 1754.7,
+      "longTasks": 15,
+      "longestTaskMs": 181
+    },
+    "dom": {
+      "elements": 1750,
+      "depth": 27,
+      "maxChildren": 70
+    },
+    "waste": {
+      "unusedJsBytes": 178790,
+      "unusedCssBytes": 12468,
+      "legacyJsBytes": 23318,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 6,
+      "poorlyCachedBytes": 14020.652083333334,
+      "poorlyCachedCount": 7
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 31,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "listitem",
+          "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 61
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2567,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-02T17:53:23.975Z",
+      "runtimeMs": 13534.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "qwik",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 2,
+    "passes": 1639,
+    "incomplete": 2,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "listitem",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<li> elements must be contained in a <ul> or <ol>",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "._wrapper_1todp_1",
+            "snippet": "<li class=\"_wrapper_1todp_1\" data-nerd=\"true\" data-nerd-type=\"element\" data-nerd-clickable=\"true\" data-nerd-clickable-...=\"true\" data-nerd-props=\"{\"element_name\":\"bro...\" data-nerd-x-id=\"9730883c-0bb…"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".uhdr-skip",
+            "snippet": "<a href=\"#us-main-content\" tabindex=\"0\" class=\"uhdr-skip\"> Skip to main content </a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "054fb8773daf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "585"
+        }
+      },
+      {
+        "hash": "054fb8773daf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "601"
+        }
+      },
+      {
+        "hash": "054fb8773daf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "615"
+        }
+      },
+      {
+        "hash": "c30fd1e97d22",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "28"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
