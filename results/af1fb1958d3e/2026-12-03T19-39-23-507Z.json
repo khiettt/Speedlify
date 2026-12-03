@@ -1,0 +1,289 @@
+{
+  "url": "https://www.cointracker.com/",
+  "name": "www.cointracker.io",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796326763507,
+  "date": "2026-12-03T19:39:23.507Z",
+  "runId": "2026-12-03T19-39-18-379Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 55114,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 54,
+    "max": 64,
+    "spread": 10,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.cointracker.com/",
+    "finalUrl": "https://www.cointracker.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 54,
+      "accessibility": 95,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2314,
+      "lcp": 8314,
+      "si": 3064,
+      "tbt": 778,
+      "tti": 8550,
+      "cls": 0.018,
+      "ttfb": 664,
+      "maxPotentialFid": 441,
+      "serverResponseTime": 97,
+      "networkRtt": 15.8,
+      "networkServerLatency": 63.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 98.6,
+      "resourceLoadDelay": 13.2,
+      "resourceLoadDuration": 84.9,
+      "elementRenderDelay": 419.6
+    },
+    "weight": {
+      "total": 1519113,
+      "requests": 64,
+      "mainDocument": 115360,
+      "byType": {
+        "total": {
+          "bytes": 1519113,
+          "requests": 49
+        },
+        "script": {
+          "bytes": 875716,
+          "requests": 23
+        },
+        "image": {
+          "bytes": 208518,
+          "requests": 10
+        },
+        "font": {
+          "bytes": 203609,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 115360,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 96012,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 19898,
+          "requests": 8
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 61971,
+          "requests": 7
+        }
+      },
+      "scripts": 23,
+      "stylesheets": 3,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 61971,
+      "mainThreadMs": 0.5,
+      "top": [
+        {
+          "entity": "sanity.io",
+          "bytes": 60737,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 60737
+          },
+          "typedBytes": 60737
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 1234,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "stylesheet": 1234
+          },
+          "typedBytes": 1234
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 5780.4,
+      "byGroup": {
+        "scriptEvaluation": 1796.8,
+        "other": 1447.4,
+        "styleLayout": 1360.8,
+        "paintCompositeRender": 659.4,
+        "parseHTML": 281.2,
+        "garbageCollection": 186,
+        "scriptParseCompile": 48.8
+      },
+      "bootupMs": 1832.3,
+      "longTasks": 16,
+      "longestTaskMs": 441
+    },
+    "dom": {
+      "elements": 2410,
+      "depth": 20,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 416569,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 9054,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1678,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 886694.1599999998,
+      "poorlyCachedCount": 30
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 31,
+      "failingNodes": 33,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 30
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 10
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 4
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 10,
+      "baselineLimitedFeatures": 64
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2554.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-03T19:39:41.942Z",
+      "runtimeMs": 18274.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6450abc0ee7e5ec-IAD",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "04d5c8cae259",
+        "nonce": "375f5da72a92",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "124579c16237",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "x-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

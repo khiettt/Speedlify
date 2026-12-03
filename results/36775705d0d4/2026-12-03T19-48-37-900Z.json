@@ -1,0 +1,310 @@
+{
+  "url": "https://normadesign.it/",
+  "name": "normadesign.it",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796327317900,
+  "date": "2026-12-03T19:48:37.900Z",
+  "runId": "2026-12-03T19-39-18-379Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 24920,
+  "error": null,
+  "variance": {
+    "min": 80,
+    "max": 97,
+    "spread": 17,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://normadesign.it/",
+    "finalUrl": "https://normadesign.it/en/",
+    "redirect": {
+      "from": "https://normadesign.it/",
+      "to": "https://normadesign.it/en",
+      "chain": [
+        {
+          "url": "https://normadesign.it/",
+          "status": 302
+        },
+        {
+          "url": "https://normadesign.it/en",
+          "status": 308
+        },
+        {
+          "url": "https://normadesign.it/en/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        302,
+        308
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 2
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 80,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 842,
+      "lcp": 5527,
+      "si": 914,
+      "tbt": 0,
+      "tti": 5670,
+      "cls": 0,
+      "ttfb": 502,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 23,
+      "networkRtt": 0.1,
+      "networkServerLatency": 52.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 123.1,
+      "elementRenderDelay": 210.7
+    },
+    "weight": {
+      "total": 1325540,
+      "requests": 30,
+      "mainDocument": 7655,
+      "byType": {
+        "total": {
+          "bytes": 1325540,
+          "requests": 28
+        },
+        "image": {
+          "bytes": 745726,
+          "requests": 18
+        },
+        "font": {
+          "bytes": 557874,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 11341,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 7655,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 2944,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 756077,
+          "requests": 19
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 0,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 756077,
+      "mainThreadMs": 7.9,
+      "top": [
+        {
+          "entity": "prismic.io",
+          "bytes": 745726,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 745726
+          },
+          "typedBytes": 745726
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 7.9,
+          "byType": {
+            "script": 10351
+          },
+          "typedBytes": 10351
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 355.1,
+      "byGroup": {
+        "other": 195.4,
+        "scriptEvaluation": 63.2,
+        "styleLayout": 56.9,
+        "paintCompositeRender": 26.8,
+        "parseHTML": 10.5,
+        "scriptParseCompile": 2.2
+      },
+      "bootupMs": 37.2,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 258,
+      "depth": 10,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10356,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 4437.404583333334,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 26,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 5
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 802.3,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 14
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2483.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-03T19:48:55.057Z",
+      "runtimeMs": 7322.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "2.0.1",
+      "source": "meta",
+      "raw": "Eleventy v2.0.1"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v2.0.1"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a645179bccf212e7-ATL",
+      "server": "cloudflare"
+    },
+    "violations": 1,
+    "passes": 481,
+    "incomplete": 0,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "landmark-contentinfo-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Contentinfo landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-contentinfo-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "footer",
+            "snippet": "<footer>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "0b6d6af4020e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "EXPIRED",
+          "last-modified": "Thu, 03 Dec 2026 19:48:39 GMT"
+        }
+      },
+      {
+        "hash": "0b6d6af4020e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "EXPIRED",
+          "last-modified": "Thu, 03 Dec 2026 19:48:47 GMT"
+        }
+      },
+      {
+        "hash": "0b6d6af4020e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "EXPIRED",
+          "last-modified": "Thu, 03 Dec 2026 19:48:55 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
