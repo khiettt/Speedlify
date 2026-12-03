@@ -1,0 +1,279 @@
+{
+  "url": "https://mikka.md/",
+  "name": "mikka.md",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796327617562,
+  "date": "2026-12-03T19:53:37.562Z",
+  "runId": "2026-12-03T19-39-12-043Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 24655,
+  "error": null,
+  "variance": {
+    "min": 94,
+    "max": 98,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://mikka.md/",
+    "finalUrl": "https://h15n.org/",
+    "redirect": {
+      "from": "https://mikka.md/",
+      "to": "https://h15n.org/",
+      "chain": [
+        {
+          "url": "https://mikka.md/",
+          "status": 301
+        },
+        {
+          "url": "https://h15n.org/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1992,
+      "lcp": 1992,
+      "si": 1992,
+      "tbt": 0,
+      "tti": 1992,
+      "cls": 0,
+      "ttfb": 756,
+      "maxPotentialFid": 22,
+      "serverResponseTime": 165,
+      "networkRtt": 0,
+      "networkServerLatency": 155.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 318.8,
+      "elementRenderDelay": 272.1
+    },
+    "weight": {
+      "total": 289388,
+      "requests": 19,
+      "mainDocument": 4776,
+      "byType": {
+        "total": {
+          "bytes": 289388,
+          "requests": 19
+        },
+        "image": {
+          "bytes": 206388,
+          "requests": 8
+        },
+        "font": {
+          "bytes": 34334,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 24439,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 13747,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 5704,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 4776,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 38,
+          "requests": 1
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 289350,
+      "mainThreadMs": 4,
+      "top": [
+        {
+          "entity": "h15n.org",
+          "bytes": 289350,
+          "mainThreadMs": 4,
+          "byType": {
+            "document": 4776,
+            "stylesheet": 13747,
+            "script": 5704,
+            "image": 206388,
+            "font": 34334,
+            "other": 24401
+          },
+          "typedBytes": 289350
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 223,
+      "byGroup": {
+        "other": 131.1,
+        "styleLayout": 50.2,
+        "scriptEvaluation": 17.5,
+        "paintCompositeRender": 11.9,
+        "parseHTML": 8.2,
+        "scriptParseCompile": 4.2
+      },
+      "bootupMs": 5.6,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 117,
+      "depth": 10,
+      "maxChildren": 6
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 10924,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 4772,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 260173,
+      "poorlyCachedCount": 16
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 24,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 901,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 22
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3040,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-03T19:53:54.950Z",
+      "runtimeMs": 7134.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "Caddy",
+      "detailIcon": "Caddy",
+      "source": "server"
+    },
+    "headers": {
+      "server": "Caddy"
+    },
+    "violations": 0,
+    "passes": 263,
+    "incomplete": 2,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d1a982dcce48",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"tpbxsd9vb\"",
+          "last-modified": "Mon, 30 Nov 2026 19:21:49 GMT"
+        }
+      },
+      {
+        "hash": "d1a982dcce48",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"tpbxsd9vb\"",
+          "last-modified": "Mon, 30 Nov 2026 19:21:49 GMT"
+        }
+      },
+      {
+        "hash": "d1a982dcce48",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"tpbxsd9vb\"",
+          "last-modified": "Mon, 30 Nov 2026 19:21:49 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
