@@ -1,0 +1,332 @@
+{
+  "url": "https://mlcommons.org/",
+  "name": "mlcommons.org",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796380365853,
+  "date": "2026-12-04T10:32:45.853Z",
+  "runId": "2026-12-04T10-20-18-766Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 272043,
+  "error": null,
+  "partialErrors": [
+    "NO_FCP: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)"
+  ],
+  "variance": {
+    "min": 60,
+    "max": 64,
+    "spread": 4,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://mlcommons.org/",
+    "finalUrl": "https://mlcommons.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 60,
+      "accessibility": 88,
+      "best-practices": 96,
+      "seo": 85,
+      "agentic-browsing": 25
+    },
+    "timings": {
+      "fcp": 3700,
+      "lcp": 6550,
+      "si": 15099,
+      "tbt": 43,
+      "tti": 6550,
+      "cls": 0,
+      "ttfb": 2200,
+      "maxPotentialFid": 76,
+      "serverResponseTime": 592,
+      "networkRtt": 25.8,
+      "networkServerLatency": 1599.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 593.5,
+      "resourceLoadDelay": 9.6,
+      "resourceLoadDuration": 267.6,
+      "elementRenderDelay": 8860
+    },
+    "weight": {
+      "total": 1454593,
+      "requests": 116,
+      "mainDocument": 35019,
+      "byType": {
+        "total": {
+          "bytes": 1454593,
+          "requests": 115
+        },
+        "image": {
+          "bytes": 932306,
+          "requests": 82
+        },
+        "script": {
+          "bytes": 355404,
+          "requests": 21
+        },
+        "stylesheet": {
+          "bytes": 73825,
+          "requests": 6
+        },
+        "font": {
+          "bytes": 57695,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 35019,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 344,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 254611,
+          "requests": 9
+        }
+      },
+      "scripts": 21,
+      "stylesheets": 6,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 254315,
+      "mainThreadMs": 38.2,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 166234,
+          "mainThreadMs": 38,
+          "byType": {
+            "script": 166234
+          },
+          "typedBytes": 166234
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 59625,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1930,
+            "font": 57695
+          },
+          "typedBytes": 59625
+        },
+        {
+          "entity": "cloudflare.com",
+          "bytes": 28408,
+          "mainThreadMs": 0,
+          "byType": {
+            "script": 28408
+          },
+          "typedBytes": 28408
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 48,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 48
+          },
+          "typedBytes": 48
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4981.8,
+      "byGroup": {
+        "other": 2489,
+        "scriptEvaluation": 1032,
+        "styleLayout": 729.2,
+        "paintCompositeRender": 538.4,
+        "parseHTML": 75.9,
+        "garbageCollection": 60.8,
+        "scriptParseCompile": 56.6
+      },
+      "bootupMs": 1039.1,
+      "longTasks": 3,
+      "longestTaskMs": 76
+    },
+    "dom": {
+      "elements": 877,
+      "depth": 15,
+      "maxChildren": 68
+    },
+    "waste": {
+      "unusedJsBytes": 119948,
+      "unusedCssBytes": 56686,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 23041,
+      "renderBlockingMs": 1965,
+      "renderBlockingCount": 10,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 29,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "skip-link",
+          "title": "Skip links are not focusable.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 33
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3427.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-04T10:33:15.094Z",
+      "runtimeMs": 85088.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a64a29b9dd745ee5-PDX",
+      "server": "cloudflare",
+      "x-powered-by": "WP Engine"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": null,
+    "top": [],
+    "error": "Page/Frame is not ready"
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "535faee84c1a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "199",
+          "cf-cache-status": "HIT",
+          "last-modified": "Fri, 04 Dec 2026 10:30:31 GMT",
+          "x-cache": "HIT: 1"
+        }
+      },
+      {
+        "hash": "535faee84c1a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "228",
+          "cf-cache-status": "HIT",
+          "last-modified": "Fri, 04 Dec 2026 10:30:31 GMT",
+          "x-cache": "HIT: 1"
+        }
+      },
+      {
+        "hash": "535faee84c1a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "345",
+          "cf-cache-status": "HIT",
+          "last-modified": "Fri, 04 Dec 2026 10:30:31 GMT",
+          "x-cache": "HIT: 1"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

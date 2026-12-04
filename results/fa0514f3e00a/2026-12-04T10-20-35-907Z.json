@@ -1,0 +1,430 @@
+{
+  "url": "https://www.wearewild.com/",
+  "name": "www.wearewild.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796379635907,
+  "date": "2026-12-04T10:20:35.907Z",
+  "runId": "2026-12-04T10-20-18-766Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 100880,
+  "error": null,
+  "variance": {
+    "min": 24,
+    "max": 39,
+    "spread": 15,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.wearewild.com/",
+    "finalUrl": "https://wearewild.com/",
+    "redirect": {
+      "from": "https://www.wearewild.com/",
+      "to": "https://wearewild.com/",
+      "chain": [
+        {
+          "url": "https://www.wearewild.com/",
+          "status": 301
+        },
+        {
+          "url": "https://wearewild.com/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 39,
+      "accessibility": 91,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 3939,
+      "lcp": 8820,
+      "si": 6960,
+      "tbt": 1011,
+      "tti": 22208,
+      "cls": 0,
+      "ttfb": 610,
+      "maxPotentialFid": 424,
+      "serverResponseTime": 8,
+      "networkRtt": 2.5,
+      "networkServerLatency": 191.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 20.1,
+      "resourceLoadDelay": 20.8,
+      "resourceLoadDuration": 109.8,
+      "elementRenderDelay": 105.8
+    },
+    "weight": {
+      "total": 4124940,
+      "requests": 451,
+      "mainDocument": 109043,
+      "byType": {
+        "total": {
+          "bytes": 4120525,
+          "requests": 450
+        },
+        "script": {
+          "bytes": 2118465,
+          "requests": 290
+        },
+        "image": {
+          "bytes": 1419926,
+          "requests": 66
+        },
+        "font": {
+          "bytes": 274640,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 147838,
+          "requests": 37
+        },
+        "document": {
+          "bytes": 122378,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 37278,
+          "requests": 49
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1318532,
+          "requests": 83
+        }
+      },
+      "scripts": 290,
+      "stylesheets": 37,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 15,
+      "bytes": 1219936,
+      "mainThreadMs": 438.2,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 744686,
+          "mainThreadMs": 203.8,
+          "byType": {
+            "script": 744686
+          },
+          "typedBytes": 744686
+        },
+        {
+          "entity": "recart.com",
+          "bytes": 234302,
+          "mainThreadMs": 135.5,
+          "byType": {
+            "script": 223996,
+            "stylesheet": 8683,
+            "other": 1623
+          },
+          "typedBytes": 234302
+        },
+        {
+          "entity": "pandect.es",
+          "bytes": 73478,
+          "mainThreadMs": 26.3,
+          "byType": {
+            "script": 73094,
+            "other": 384
+          },
+          "typedBytes": 73478
+        },
+        {
+          "entity": "Kameleoon",
+          "bytes": 67848,
+          "mainThreadMs": 35.2,
+          "byType": {
+            "script": 67523,
+            "other": 325
+          },
+          "typedBytes": 67848
+        },
+        {
+          "entity": "getelevar.com",
+          "bytes": 26885,
+          "mainThreadMs": 2.9,
+          "byType": {
+            "script": 26347,
+            "other": 538
+          },
+          "typedBytes": 26885
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 7512.2,
+      "byGroup": {
+        "scriptEvaluation": 3480.9,
+        "other": 2243.1,
+        "styleLayout": 859.9,
+        "scriptParseCompile": 325.7,
+        "paintCompositeRender": 264.4,
+        "parseHTML": 194.9,
+        "garbageCollection": 143.4
+      },
+      "bootupMs": 3385,
+      "longTasks": 16,
+      "longestTaskMs": 424
+    },
+    "dom": {
+      "elements": 6554,
+      "depth": 29,
+      "maxChildren": 122
+    },
+    "waste": {
+      "unusedJsBytes": 512421,
+      "unusedCssBytes": 51506,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 3034,
+      "renderBlockingCount": 37,
+      "poorlyCachedBytes": 299163.031111111,
+      "poorlyCachedCount": 27
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 27,
+      "failingNodes": 12,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 8
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 759.1,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 72
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3498,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-04T10:21:57.981Z",
+      "runtimeMs": 15286.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "htmx",
+        "alpine"
+      ],
+      "markVersions": {
+        "htmx": "2.0.7",
+        "alpine": "3.15.12"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "bunny",
+      "name": "Bunny CDN",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "BunnyCDN-WA1-1431"
+    },
+    "violations": 13,
+    "passes": 2272,
+    "incomplete": 16,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 8,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[aria-label=\"Get Started Link\"]",
+            "snippet": "<a aria-label=\"Get Started Link\" href=\"https://wearewild.co...\" rel=\"noopener noreferrer\" target=\"_self\" class=\"PrimitiveLink HeroHo...\" direction=\"left\" has-dark-theme=\"true\" is-inline=\"false\" paral…"
+          },
+          {
+            "selector": "a[aria-label=\"Get Started link\"]",
+            "snippet": "<a aria-label=\"Get Started link\" href=\"https://wearewild.co...\" rel=\"noopener noreferrer\" target=\"_self\" class=\"PrimitiveLink HeroHo...\" direction=\"left\" has-dark-theme=\"true\" is-inline=\"false\" paral…"
+          },
+          {
+            "selector": "a[kameleoonlistener-qn1n=\"true\"]",
+            "snippet": "<a aria-label=\"Roll On Antiperspirant\" href=\"https://wearewild.com/products/roll-on-antiperspirant\" rel=\"noopener noreferrer\" target=\"_self\" class=\"PrimitiveLink ContentCategoriesBlock__category Cont…"
+          },
+          {
+            "selector": "a[aria-label=\"Stick Deodorant\"]",
+            "snippet": "<a aria-label=\"Stick Deodorant\" href=\"/products/deodorant\" class=\"PrimitiveLink ContentCategoriesBlock__category ContentCategoriesBlock__category\" data-astro-prefetch=\"\" data-kameleoon-dynamic-class-…"
+          },
+          {
+            "selector": "a[aria-label=\"Get Started Deodorant\"]",
+            "snippet": "<a aria-label=\"Get Started Deodorant\" href=\"/products/deodorant\" class=\"PrimitiveLink\" size=\"large\" title=\"Ready to go Wild?\" copy=\"Refillable natural body care delivered straight to your door 🏠\" st…"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".product-card--out-of-stock > .product-card__link.product-card__link--disabled[x-bind=\"itemLinkTagBindings\"] > .product-card__details[data-astro-cid-7lkz3yu7=\"\"] > .font-bold.product-card__category.type-subtitle",
+            "snippet": "<div class=\"type-subtitle font-bold product-card__category\" data-astro-cid-7lkz3yu7=\"\">Harry Potter Ravenclaw Roll On Mega Bundle</div>"
+          },
+          {
+            "selector": ".product-card--out-of-stock > .product-card__link.product-card__link--disabled[x-bind=\"itemLinkTagBindings\"] > .product-card__details[data-astro-cid-7lkz3yu7=\"\"] > .product-card__name.type-body-small[data-astro-cid-7lkz3yu7=\"\"]",
+            "snippet": "<div class=\"type-body-small product-card__name\" data-astro-cid-7lkz3yu7=\"\">1 Ravenclaw Roll On Case &amp; 1 Ravenclaw Antiperspirant Refill, 1 Ravenclaw Lip balm Case, 1 Ravenclaw Lip Balm Refill, 1 …"
+          },
+          {
+            "selector": ".product-card--out-of-stock > .product-card__link.product-card__link--disabled[x-bind=\"itemLinkTagBindings\"] > .product-card__details[data-astro-cid-7lkz3yu7=\"\"] > .prices[data-astro-cid-7lkz3yu7=\"\"] > .price:nth-child(2)",
+            "snippet": "<span class=\"price\" data-price-id=\"full-price-CNtZasgpS3OF05ESCWWklw\">£51.48</span>"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[width=\"2113\"]",
+            "snippet": "<img class=\"object-cover MediaPicture__el\" decoding=\"sync\" loading=\"eager\" src=\"https://cdn-image.wearewild.com/1794845678-wild-hp_harrypotter_landingpageukrow_1_desktop.jpg\" width=\"2113\" height=\"142…"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".sticky-link-picker__list",
+            "snippet": "<div class=\"sticky-link-picker__list\" x-ref=\"stack\" x-bind:class=\"!showItems && 'sticky-link-picker__list--hidden'\" data-astro-cid-dpkhswjj=\"\" data-kameleoon-dynamic-class-5w55=\"true\" kameleoonlisten…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "ccd7ff795421",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "84948139a862",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "84948139a862",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
