@@ -1,0 +1,399 @@
+{
+  "url": "https://spyrath.dev/",
+  "name": "spyrath.dev",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796413591460,
+  "date": "2026-12-04T19:46:31.460Z",
+  "runId": "2026-12-04T19-46-30-377Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 31276,
+  "error": null,
+  "variance": {
+    "min": 75,
+    "max": 75,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://spyrath.dev/",
+    "finalUrl": "https://spyrath.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 75,
+      "accessibility": 94,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 49
+    },
+    "timings": {
+      "fcp": 1708,
+      "lcp": 6173,
+      "si": 3640,
+      "tbt": 43,
+      "tti": 8230,
+      "cls": 0.058,
+      "ttfb": 472,
+      "maxPotentialFid": 76,
+      "serverResponseTime": 155,
+      "networkRtt": 0.9,
+      "networkServerLatency": 478.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 156.2,
+      "resourceLoadDelay": 14,
+      "resourceLoadDuration": 31,
+      "elementRenderDelay": 77.1
+    },
+    "weight": {
+      "total": 2347861,
+      "requests": 74,
+      "mainDocument": 26951,
+      "byType": {
+        "total": {
+          "bytes": 2347861,
+          "requests": 68
+        },
+        "font": {
+          "bytes": 1049181,
+          "requests": 10
+        },
+        "script": {
+          "bytes": 722950,
+          "requests": 31
+        },
+        "image": {
+          "bytes": 410065,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 92951,
+          "requests": 10
+        },
+        "document": {
+          "bytes": 55584,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 17130,
+          "requests": 9
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 760117,
+          "requests": 34
+        }
+      },
+      "scripts": 31,
+      "stylesheets": 10,
+      "fonts": 10
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 659002,
+      "mainThreadMs": 137.6,
+      "top": [
+        {
+          "entity": "Google CDN",
+          "bytes": 366518,
+          "mainThreadMs": 66.8,
+          "byType": {
+            "other": 366518
+          },
+          "typedBytes": 366518
+        },
+        {
+          "entity": "Usercentrics CMP",
+          "bytes": 245370,
+          "mainThreadMs": 63.2,
+          "byType": {
+            "script": 231134,
+            "other": 13571,
+            "image": 665
+          },
+          "typedBytes": 245370
+        },
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 35725,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 3503,
+            "font": 32222
+          },
+          "typedBytes": 35725
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 6,
+          "byType": {
+            "script": 10351
+          },
+          "typedBytes": 10351
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 1038,
+          "mainThreadMs": 1.2,
+          "byType": {
+            "script": 1038
+          },
+          "typedBytes": 1038
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1692.8,
+      "byGroup": {
+        "scriptEvaluation": 929.7,
+        "other": 362.1,
+        "styleLayout": 178.1,
+        "scriptParseCompile": 88.1,
+        "parseHTML": 73.8,
+        "paintCompositeRender": 31.6,
+        "garbageCollection": 29.3
+      },
+      "bootupMs": 887,
+      "longTasks": 4,
+      "longestTaskMs": 76
+    },
+    "dom": {
+      "elements": 540,
+      "depth": 27,
+      "maxChildren": 23
+    },
+    "waste": {
+      "unusedJsBytes": 287227,
+      "unusedCssBytes": 19999,
+      "legacyJsBytes": 21539,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1536,
+      "renderBlockingCount": 10,
+      "poorlyCachedBytes": 37815.299999999996,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 31,
+      "failingNodes": 14,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 10
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 4
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 39
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3942.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-04T19:46:43.805Z",
+      "runtimeMs": 8347
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {
+        "fontawesome": "7.2.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a64d52034e2183a7-DFW",
+      "server": "cloudflare"
+    },
+    "violations": 15,
+    "passes": 824,
+    "incomplete": 11,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 10,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h1",
+            "snippet": "<h1><span style=\"color: #3a5c64;\">We Develop Websites That</span><br> Grow With Your Business</h1>"
+          },
+          {
+            "selector": ".pp-button-2-text",
+            "snippet": "<span class=\"pp-button-2-text\">About Us</span>"
+          },
+          {
+            "selector": ".fl-node-61292735e825d > .fl-module-content.fl-node-content > .fl-rich-text > h3",
+            "snippet": "<h3><span style=\"color: #3a5c64;\">We Provide Flexible</span><br> Website Services</h3>"
+          },
+          {
+            "selector": ".fl-node-61291f32d8ad9 > .fl-module-content.fl-node-content > .fl-rich-text > h3",
+            "snippet": "<h3><span style=\"color: #3a5c64;\">Spyrath Dev -</span><br> Website Partnership</h3>"
+          },
+          {
+            "selector": ".fl-node-612926778bf13 > .fl-module-content.fl-node-content > .fl-rich-text > h3",
+            "snippet": "<h3><span style=\"color: #3a5c64;\">Meet </span>The Founder</h3>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#fl-icon-text-61293926350a7 > .fl-icon-text-link.fl-icon-text-wrap[target=\"_self\"]",
+            "snippet": "<a href=\"mailto:louise@louisefindlay.com\" target=\"_self\" class=\"fl-icon-text-link fl-icon-text-wrap\"> </a>"
+          },
+          {
+            "selector": "#fl-icon-text-61293926350a7 > p > .fl-icon-text-link.fl-icon-text-wrap[target=\"_self\"]",
+            "snippet": "<a href=\"mailto:louise@louisefindlay.com\" target=\"_self\" class=\"fl-icon-text-link fl-icon-text-wrap\"></a>"
+          },
+          {
+            "selector": "#fl-icon-text-612939532a4dc > .fl-icon-text-link.fl-icon-text-wrap[target=\"_self\"]",
+            "snippet": "<a href=\"https://www.linkedin.com/in/louise-findlay23\" target=\"_self\" class=\"fl-icon-text-link fl-icon-text-wrap\"> </a>"
+          },
+          {
+            "selector": "#fl-icon-text-612939532a4dc > p > .fl-icon-text-link.fl-icon-text-wrap[target=\"_self\"]",
+            "snippet": "<a href=\"https://www.linkedin.com/in/louise-findlay23\" target=\"_self\" class=\"fl-icon-text-link fl-icon-text-wrap\"></a>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".fl-node-612914e73ad45 > .fl-module-content.fl-node-content > .fl-menu.no-hover > nav",
+            "snippet": "<nav aria-label=\"Navigation Menu\" itemscope=\"itemscope\" itemtype=\"https://schema.org/SiteNavigationElement\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "486e81a03484",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "486e81a03484",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "486e81a03484",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "486e81a03484",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
