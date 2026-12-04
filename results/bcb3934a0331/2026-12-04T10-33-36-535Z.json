@@ -1,0 +1,332 @@
+{
+  "url": "https://printsgram.com/",
+  "name": "printsgram.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796380416535,
+  "date": "2026-12-04T10:33:36.535Z",
+  "runId": "2026-12-04T10-20-05-187Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23581,
+  "error": null,
+  "variance": {
+    "min": 95,
+    "max": 96,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://printsgram.com/",
+    "finalUrl": "https://printsgram.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 95,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1705,
+      "lcp": 1705,
+      "si": 1798,
+      "tbt": 222,
+      "tti": 4263,
+      "cls": 0,
+      "ttfb": 576,
+      "maxPotentialFid": 248,
+      "serverResponseTime": 456,
+      "networkRtt": 5.2,
+      "networkServerLatency": 26.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 575.8,
+      "elementRenderDelay": 121.8
+    },
+    "weight": {
+      "total": 437724,
+      "requests": 16,
+      "mainDocument": 7410,
+      "byType": {
+        "total": {
+          "bytes": 437724,
+          "requests": 16
+        },
+        "script": {
+          "bytes": 324549,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 83116,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 17752,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 7410,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 4897,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 405536,
+          "requests": 9
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 4,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 405536,
+      "mainThreadMs": 101.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 309242,
+          "mainThreadMs": 93.2,
+          "byType": {
+            "script": 309242
+          },
+          "typedBytes": 309242
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 85259,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 2143,
+            "font": 83116
+          },
+          "typedBytes": 85259
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10478,
+          "mainThreadMs": 7.9,
+          "byType": {
+            "script": 10478
+          },
+          "typedBytes": 10478
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 557,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 557
+          },
+          "typedBytes": 557
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 712.2,
+      "byGroup": {
+        "scriptEvaluation": 359.9,
+        "other": 142.3,
+        "styleLayout": 98.1,
+        "scriptParseCompile": 70.2,
+        "parseHTML": 19.5,
+        "garbageCollection": 12.3,
+        "paintCompositeRender": 9.9
+      },
+      "bootupMs": 407.6,
+      "longTasks": 2,
+      "longestTaskMs": 248
+    },
+    "dom": {
+      "elements": 215,
+      "depth": 11,
+      "maxChildren": 9
+    },
+    "waste": {
+      "unusedJsBytes": 144348,
+      "unusedCssBytes": 10415,
+      "legacyJsBytes": 10483,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2438,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 4191.2,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 22,
+      "failingNodes": 16,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 16
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 35
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2837.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-04T10:33:37.800Z",
+      "runtimeMs": 7581.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "3.1.2",
+      "source": "meta",
+      "raw": "Eleventy v3.1.2"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v3.1.2"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a64a27de4903bf6b-ATL",
+      "server": "cloudflare"
+    },
+    "violations": 16,
+    "passes": 342,
+    "incomplete": 12,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 16,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-3xl",
+            "snippet": "<a href=\"/\" class=\"font-pixel text-3xl font-bold text-primary t--ext-transparent bg-clip-text no-underline hover:text-secondary transition-colors duration-150 tracking-tight p-4\">Printsgram</a>"
+          },
+          {
+            "selector": ".mb-6.tracking-\\[0\\.18em\\].uppercase",
+            "snippet": "<span class=\"font-mono text-[0.8rem] tracking-[0.18em] uppercase text-primary block mb-6\">Compare • Decide • Create</span>"
+          },
+          {
+            "selector": ".py-\\[4\\.5rem\\]:nth-child(2) > .site-wrap > .mb-10 > .text-\\[0\\.75rem\\].tracking-\\[0\\.2em\\].mb-\\[0\\.6rem\\]",
+            "snippet": "<span class=\"font-mono text-[0.75rem] tracking-[0.2em] uppercase text-primary block mb-[0.6rem]\">Directory</span>"
+          },
+          {
+            "selector": ".py-\\[1\\.1rem\\].group[href$=\"suppliers/\"] > .items-baseline.gap-5.min-w-0 > .text-\\[1\\.1rem\\].font-semibold.whitespace-nowrap",
+            "snippet": "<span class=\"font-serif text-[1.1rem] font-semibold text-primary whitespace-nowrap\">View complete directory</span>"
+          },
+          {
+            "selector": "label:nth-child(1) > .dark\\:text-gray-400.text-gray-600.text-sm",
+            "snippet": "<span class=\"text-sm text-gray-600 dark:text-gray-400\">I accept the terms and conditions</span>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "0f3c7ec114ea",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Sun, 29 Nov 2026 10:52:03 GMT"
+        }
+      },
+      {
+        "hash": "0f3c7ec114ea",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Sun, 29 Nov 2026 10:52:03 GMT"
+        }
+      },
+      {
+        "hash": "0f3c7ec114ea",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Sun, 29 Nov 2026 10:52:03 GMT"
+        }
+      },
+      {
+        "hash": "0f3c7ec114ea",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Sun, 29 Nov 2026 10:52:03 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,328 @@
+{
+  "url": "https://noteastic.app/",
+  "name": "www.noteastic.app",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796379686191,
+  "date": "2026-12-04T10:21:26.191Z",
+  "runId": "2026-12-04T10-20-05-187Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 25654,
+  "error": null,
+  "variance": {
+    "min": 85,
+    "max": 90,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://noteastic.app/",
+    "finalUrl": "https://noteastic.app/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 90,
+      "accessibility": 94,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1067,
+      "lcp": 2567,
+      "si": 1067,
+      "tbt": 329,
+      "tti": 6366,
+      "cls": 0,
+      "ttfb": 617,
+      "maxPotentialFid": 328,
+      "serverResponseTime": 25,
+      "networkRtt": 1.8,
+      "networkServerLatency": 22.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 27.1,
+      "resourceLoadDelay": 10.5,
+      "resourceLoadDuration": 28.5,
+      "elementRenderDelay": 58.7
+    },
+    "weight": {
+      "total": 1163784,
+      "requests": 31,
+      "mainDocument": 35324,
+      "byType": {
+        "total": {
+          "bytes": 1163784,
+          "requests": 31
+        },
+        "script": {
+          "bytes": 510012,
+          "requests": 11
+        },
+        "image": {
+          "bytes": 424899,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 151127,
+          "requests": 11
+        },
+        "document": {
+          "bytes": 35324,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 28381,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 14041,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 353189,
+          "requests": 9
+        }
+      },
+      "scripts": 11,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 353251,
+      "mainThreadMs": 146.8,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 330320,
+          "mainThreadMs": 133.3,
+          "byType": {
+            "script": 330320
+          },
+          "typedBytes": 330320
+        },
+        {
+          "entity": "reddit",
+          "bytes": 19689,
+          "mainThreadMs": 12.5,
+          "byType": {
+            "script": 19639,
+            "other": 50
+          },
+          "typedBytes": 19689
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 3116,
+          "mainThreadMs": 1,
+          "byType": {
+            "script": 3116
+          },
+          "typedBytes": 3116
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 126,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 64,
+            "other": 62
+          },
+          "typedBytes": 126
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1421.2,
+      "byGroup": {
+        "scriptEvaluation": 739.7,
+        "other": 284.1,
+        "styleLayout": 165.3,
+        "scriptParseCompile": 145.6,
+        "paintCompositeRender": 35.3,
+        "parseHTML": 30.8,
+        "garbageCollection": 20.5
+      },
+      "bootupMs": 846.4,
+      "longTasks": 6,
+      "longestTaskMs": 328
+    },
+    "dom": {
+      "elements": 980,
+      "depth": 15,
+      "maxChildren": 22
+    },
+    "waste": {
+      "unusedJsBytes": 223983,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 20887,
+      "duplicatedJsBytes": 3056,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 110192.30833333332,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 15,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 58
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2822,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-04T10:21:35.737Z",
+      "runtimeMs": 7633.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 2,
+    "passes": 112,
+    "incomplete": 1,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "button[data-cookie-reject=\"\"]",
+            "snippet": "<button type=\"button\" data-cookie-reject=\"\" class=\"btn-accent\">Reject all</button>"
+          },
+          {
+            "selector": "button[data-cookie-accept=\"\"]",
+            "snippet": "<button type=\"button\" data-cookie-accept=\"\" class=\"btn-accent\">Accept all</button>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "813e74f4aa8c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"51876740\"",
+          "last-modified": "Sun, 22 Nov 2026 12:32:07 GMT"
+        }
+      },
+      {
+        "hash": "813e74f4aa8c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"51876740\"",
+          "last-modified": "Sun, 22 Nov 2026 12:32:07 GMT"
+        }
+      },
+      {
+        "hash": "813e74f4aa8c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"51876740\"",
+          "last-modified": "Sun, 22 Nov 2026 12:32:07 GMT"
+        }
+      },
+      {
+        "hash": "813e74f4aa8c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"51876740\"",
+          "last-modified": "Sun, 22 Nov 2026 12:32:07 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
