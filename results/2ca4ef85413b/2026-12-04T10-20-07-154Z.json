@@ -1,0 +1,450 @@
+{
+  "url": "https://goape.co.uk/",
+  "name": "www.goape.co.uk",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1796379607154,
+  "date": "2026-12-04T10:20:07.154Z",
+  "runId": "2026-12-04T10-20-03-057Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 57403,
+  "error": null,
+  "variance": {
+    "min": 58,
+    "max": 77,
+    "spread": 19,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://goape.co.uk/",
+    "finalUrl": "https://goape.co.uk/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 73,
+      "accessibility": 90,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 33
+    },
+    "timings": {
+      "fcp": 1228,
+      "lcp": 1228,
+      "si": 1228,
+      "tbt": 1871,
+      "tti": 28195,
+      "cls": 0,
+      "ttfb": 628,
+      "maxPotentialFid": 754,
+      "serverResponseTime": 31,
+      "networkRtt": 102.9,
+      "networkServerLatency": 300.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 33,
+      "elementRenderDelay": 130.6
+    },
+    "weight": {
+      "total": 6004771,
+      "requests": 237,
+      "mainDocument": 70258,
+      "byType": {
+        "total": {
+          "bytes": 6004771,
+          "requests": 231
+        },
+        "image": {
+          "bytes": 3160074,
+          "requests": 105
+        },
+        "script": {
+          "bytes": 2502091,
+          "requests": 75
+        },
+        "font": {
+          "bytes": 227465,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 70258,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 23243,
+          "requests": 42
+        },
+        "stylesheet": {
+          "bytes": 21640,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 4411935,
+          "requests": 159
+        }
+      },
+      "scripts": 75,
+      "stylesheets": 3,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 27,
+      "bytes": 4409213,
+      "mainThreadMs": 581.2,
+      "top": [
+        {
+          "entity": "DatoCMS",
+          "bytes": 2522639,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 2522639
+          },
+          "typedBytes": 2522639
+        },
+        {
+          "entity": "Google Maps",
+          "bytes": 361343,
+          "mainThreadMs": 45.6,
+          "byType": {
+            "script": 361298,
+            "other": 45
+          },
+          "typedBytes": 361343
+        },
+        {
+          "entity": "Intercom",
+          "bytes": 236743,
+          "mainThreadMs": 66.7,
+          "byType": {
+            "script": 233144,
+            "other": 3599
+          },
+          "typedBytes": 236743
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 208470,
+          "mainThreadMs": 56.7,
+          "byType": {
+            "script": 208451,
+            "image": 19
+          },
+          "typedBytes": 208470
+        },
+        {
+          "entity": "Cookiebot",
+          "bytes": 193016,
+          "mainThreadMs": 100.7,
+          "byType": {
+            "script": 192100,
+            "other": 916
+          },
+          "typedBytes": 193016
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 6533.1,
+      "byGroup": {
+        "scriptEvaluation": 3593.8,
+        "other": 1151.2,
+        "parseHTML": 649,
+        "scriptParseCompile": 618.7,
+        "styleLayout": 357.3,
+        "garbageCollection": 83.3,
+        "paintCompositeRender": 79.8
+      },
+      "bootupMs": 3634.4,
+      "longTasks": 20,
+      "longestTaskMs": 754
+    },
+    "dom": {
+      "elements": 1887,
+      "depth": 21,
+      "maxChildren": 38
+    },
+    "waste": {
+      "unusedJsBytes": 1058854,
+      "unusedCssBytes": 16418,
+      "legacyJsBytes": 39564,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 355418.30462962965,
+      "poorlyCachedCount": 20
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 29,
+      "failingNodes": 16,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 14
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "select-name",
+          "title": "Select elements do not have associated label elements.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 29
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 4
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 61
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2984.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-04T10:20:29.198Z",
+      "runtimeMs": 16972
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.3.8",
+      "source": "meta",
+      "raw": "Astro v7.3.8"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.3.8"
+      ],
+      "marks": [
+        "astro",
+        "react",
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "3.3.3"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a64a14ec699f1db5-DFW",
+      "server": "cloudflare"
+    },
+    "violations": 40,
+    "passes": 2120,
+    "incomplete": 11,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 23,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".mt-0",
+            "snippet": "<section class=\"bg-goblue relative overflow-hidden mt-0 pt-32\">"
+          },
+          {
+            "selector": ".p-12 > h2",
+            "snippet": "<h2 class=\"font-heading uppercase text-white text-5xl text-center\"> Find The Right Adventure <span class=\"text-goteal\">For Your Tribe</span></h2>"
+          },
+          {
+            "selector": ".h-13.relative > .relative.w-full",
+            "snippet": "<div class=\"relative w-full\">"
+          },
+          {
+            "selector": "#youngestParticipant",
+            "snippet": "<select data-slot=\"select\" class=\"appearance-none acce...\" id=\"youngestParticipant\">"
+          },
+          {
+            "selector": ".h-13.focus-visible\\:bg-goorange-lighter[href=\"#\"]",
+            "snippet": "<a href=\"#\" class=\"font-heading transition-all duration-75 inline-block shrink-0 text-center no-underline bg-goorange text-white px-4 py-3 text-2xl hover:bg-goorange-lighter focus-visible:bg-goorange…"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 14,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".mx-auto.max-w-\\[1660px\\].xl\\:px-12 > .gap-0.relative.flex-col > .py-2.gap-2.justify-between > .desktopnav\\:hidden > .gap-4.flex-row.items-center > div[data-book-now-wrapper=\"true\"] > .focus\\:bg-goorange-lighter[aria-haspopup=\"dialog\"][type=\"button\"] > .pt-1",
+            "snippet": "<span class=\"flex flex-col items-center pt-1\">Book Now<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-line…"
+          },
+          {
+            "selector": ".focus-visible\\:bg-goorange-lighter.hover\\:bg-goorange-lighter.py-4",
+            "snippet": "<a href=\"https://goape.co.uk/...\" class=\"font-heading transit...\" style=\"clip-path:polygon(0 ...\">"
+          },
+          {
+            "selector": ".sm\\:gap-8 > .focus-visible\\:bg-goteal-lighter.py-4.hover\\:bg-goteal-lighter",
+            "snippet": "<a href=\"https://goape.co.uk/offers/save-25/\" class=\"font-heading transition-all duration-75 inline-block shrink-0 text-center no-underline bg-goteal text-white px-6 py-4 text-3xl hover:bg-goteal-lig…"
+          },
+          {
+            "selector": "h2 > .text-goteal",
+            "snippet": "<span class=\"text-goteal\">For Your Tribe</span>"
+          },
+          {
+            "selector": "#youngestParticipant",
+            "snippet": "<select data-slot=\"select\" class=\"appearance-none acce...\" id=\"youngestParticipant\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div:nth-child(1) > .tracking-tight.uppercase.font-heading > h6",
+            "snippet": "<h6 class=\"text-3xl text-goteal mb-8\">Adventures</h6>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".mx-auto.max-w-\\[1660px\\].xl\\:px-12 > .gap-0.relative.flex-col > .py-2.gap-2.justify-between > .desktopnav\\:hidden",
+            "snippet": "<nav class=\"desktopnav:hidden z-10 flex flex-row items-center gap-4\">"
+          }
+        ]
+      },
+      {
+        "id": "select-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Select element must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#youngestParticipant",
+            "snippet": "<select data-slot=\"select\" class=\"appearance-none acce...\" id=\"youngestParticipant\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "bc22a83cfeea",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "bc22a83cfeea",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "bc22a83cfeea",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "bc22a83cfeea",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

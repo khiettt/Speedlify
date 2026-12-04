@@ -1,0 +1,518 @@
+{
+  "url": "https://quickchart.io/",
+  "name": "quickchart.io",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796379768190,
+  "date": "2026-12-04T10:22:48.190Z",
+  "runId": "2026-12-04T10-20-03-057Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 26865,
+  "error": null,
+  "variance": {
+    "min": 91,
+    "max": 93,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://quickchart.io/",
+    "finalUrl": "https://quickchart.io/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 91,
+      "accessibility": 67,
+      "best-practices": 100,
+      "seo": 82,
+      "agentic-browsing": 33
+    },
+    "timings": {
+      "fcp": 982,
+      "lcp": 3487,
+      "si": 1010,
+      "tbt": 62,
+      "tti": 5028,
+      "cls": 0.019,
+      "ttfb": 682,
+      "maxPotentialFid": 133,
+      "serverResponseTime": 75,
+      "networkRtt": 0.1,
+      "networkServerLatency": 82.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 77,
+      "resourceLoadDelay": 8.8,
+      "resourceLoadDuration": 237.2,
+      "elementRenderDelay": 21.5
+    },
+    "weight": {
+      "total": 917692,
+      "requests": 36,
+      "mainDocument": 14235,
+      "byType": {
+        "total": {
+          "bytes": 917692,
+          "requests": 36
+        },
+        "image": {
+          "bytes": 456397,
+          "requests": 23
+        },
+        "script": {
+          "bytes": 439381,
+          "requests": 8
+        },
+        "document": {
+          "bytes": 14235,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 4745,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 2934,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 440792,
+          "requests": 8
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 2,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 440792,
+      "mainThreadMs": 91.7,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 321369,
+          "mainThreadMs": 62.8,
+          "byType": {
+            "script": 321369
+          },
+          "typedBytes": 321369
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 60979,
+          "mainThreadMs": 9.3,
+          "byType": {
+            "script": 58579,
+            "stylesheet": 2400
+          },
+          "typedBytes": 60979
+        },
+        {
+          "entity": "Mixpanel",
+          "bytes": 41865,
+          "mainThreadMs": 16.4,
+          "byType": {
+            "script": 41865
+          },
+          "typedBytes": 41865
+        },
+        {
+          "entity": "profitwell.com",
+          "bytes": 13589,
+          "mainThreadMs": 2.2,
+          "byType": {
+            "script": 13589
+          },
+          "typedBytes": 13589
+        },
+        {
+          "entity": "Crisp",
+          "bytes": 2990,
+          "mainThreadMs": 1,
+          "byType": {
+            "script": 2990
+          },
+          "typedBytes": 2990
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 846.4,
+      "byGroup": {
+        "scriptEvaluation": 388.8,
+        "other": 198,
+        "scriptParseCompile": 104.5,
+        "styleLayout": 73.3,
+        "paintCompositeRender": 44,
+        "parseHTML": 27.1,
+        "garbageCollection": 10.6
+      },
+      "bootupMs": 437.7,
+      "longTasks": 4,
+      "longestTaskMs": 133
+    },
+    "dom": {
+      "elements": 1006,
+      "depth": 17,
+      "maxChildren": 94
+    },
+    "waste": {
+      "unusedJsBytes": 210115,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 50006.4745787037,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 7,
+      "applicableCount": 20,
+      "failingNodes": 43,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 23
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 13
+        },
+        {
+          "id": "listitem",
+          "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 23
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 10
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3053,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-04T10:23:06.841Z",
+      "runtimeMs": 7220.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a64a182acb7e5062-DFW",
+      "server": "cloudflare",
+      "x-nf-request-id": "01M9098NPHWA1J72Z2A4RD08NC"
+    },
+    "violations": 72,
+    "passes": 608,
+    "incomplete": 77,
+    "violationRules": 8,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 29,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "ul > a[href$=\"documentation/\"]",
+            "snippet": "<a href=\"/documentation/\"><li>Docs</li></a>"
+          },
+          {
+            "selector": "ul > a[href$=\"gallery/\"]",
+            "snippet": "<a href=\"/gallery/\"><li>Chart Gallery</li></a>"
+          },
+          {
+            "selector": "ul > a[href$=\"pricing/\"]",
+            "snippet": "<a href=\"/pricing/\"><li>Pricing</li></a>"
+          },
+          {
+            "selector": ".header",
+            "snippet": "<div class=\"dark header\">"
+          },
+          {
+            "selector": ".page-container:nth-child(3)",
+            "snippet": "<div class=\"page-container\">"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 23,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"#sandbox\"] > .img-example",
+            "snippet": "<img class=\"img-example\" src=\"https://quickchart.io/chart?bkg=white&amp;c={type:'bar',data:{labels:['Q1','Q2','Q3','Q4'], datasets:[{label:'Users',data:[50,60,70,180]},{label:'Revenue',data:[100,200,…"
+          },
+          {
+            "selector": ".logo-smaller",
+            "snippet": "<img class=\"logo-smaller\" loading=\"lazy\" src=\"/images/logos/google-resized.png\" srcset=\"/images/logos/google-resized@2x.png 2x\">"
+          },
+          {
+            "selector": "img[loading=\"lazy\"]:nth-child(2)",
+            "snippet": "<img loading=\"lazy\" src=\"/images/logos/samsung-resized.png\" srcset=\"/images/logos/samsung-resized@2x.png 2x\">"
+          },
+          {
+            "selector": "img[loading=\"lazy\"]:nth-child(3)",
+            "snippet": "<img loading=\"lazy\" src=\"/images/logos/cisco-resized.png\" srcset=\"/images/logos/cisco-resized@2x.png 2x\">"
+          },
+          {
+            "selector": "img[loading=\"lazy\"]:nth-child(4)",
+            "snippet": "<img loading=\"lazy\" src=\"/images/logos/microsoft_light-resized.png\" srcset=\"/images/logos/microsoft_light-resized@2x.png 2x\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 13,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".demo-render > a[href$=\"#sandbox\"]",
+            "snippet": "<a href=\"#sandbox\"><img class=\"img-example\" src=\"https://quickchart.io/chart?bkg=white&amp;c={type:'bar',data:{labels:['Q1','Q2','Q3','Q4'], datasets:[{label:'Users',data:[50,60,70,180]},{label:'Reve…"
+          },
+          {
+            "selector": ".col:nth-child(1) > a[target=\"_blank\"]",
+            "snippet": "<a target=\"_blank\" href=\"/sandbox/#%7B%0A%20%...\">"
+          },
+          {
+            "selector": ".col:nth-child(2) > a[target=\"_blank\"]",
+            "snippet": "<a target=\"_blank\" href=\"/sandbox/#%7B%0A%20%...\">"
+          },
+          {
+            "selector": ".col:nth-child(3) > a[target=\"_blank\"]",
+            "snippet": "<a target=\"_blank\" href=\"/documentation/reference/labels/#annotation-and-label-plugins\"><img loading=\"lazy\" src=\"/images/homepage/example-3.png\" srcset=\"/images/homepage/example-3@2x.png 2x\"></a>"
+          },
+          {
+            "selector": ".col:nth-child(4) > a[target=\"_blank\"]",
+            "snippet": "<a target=\"_blank\" href=\"/documentation/reference/labels/#annotation-and-label-plugins\"><img loading=\"lazy\" src=\"/images/homepage/example-4.png\" srcset=\"/images/homepage/example-4@2x.png 2x\"></a>"
+          }
+        ]
+      },
+      {
+        "id": "listitem",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "<li> elements must be contained in a <ul> or <ol>",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"documentation/\"] > li",
+            "snippet": "<li>Docs</li>"
+          },
+          {
+            "selector": "a[href$=\"gallery/\"] > li",
+            "snippet": "<li>Chart Gallery</li>"
+          },
+          {
+            "selector": "a[href$=\"pricing/\"] > li",
+            "snippet": "<li>Pricing</li>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".logos-container > p",
+            "snippet": "<p>Trusted by developers and marketers around the world</p>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".nav-links > ul",
+            "snippet": "<ul>"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".tabs",
+            "snippet": "<ul class=\"tabs\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "3ca71e4d63c8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "5854",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31530146",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "3ca71e4d63c8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "5863",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31530137",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "3ca71e4d63c8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "5871",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31530129",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "3ca71e4d63c8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "25929",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31510071",
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
