@@ -1,0 +1,339 @@
+{
+  "url": "https://tampa.dev/",
+  "name": "www.tampadevs.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796503702969,
+  "date": "2026-12-05T20:48:22.969Z",
+  "runId": "2026-12-05T20-41-43-456Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 32193,
+  "error": null,
+  "variance": {
+    "min": 83,
+    "max": 85,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tampa.dev/",
+    "finalUrl": "https://tampa.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 84,
+      "accessibility": 90,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 33
+    },
+    "timings": {
+      "fcp": 1932,
+      "lcp": 4228,
+      "si": 1932,
+      "tbt": 35,
+      "tti": 4363,
+      "cls": 0.009,
+      "ttfb": 478,
+      "maxPotentialFid": 120,
+      "serverResponseTime": 161,
+      "networkRtt": 0.5,
+      "networkServerLatency": 28.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 162.2,
+      "resourceLoadDelay": 10.1,
+      "resourceLoadDuration": 42,
+      "elementRenderDelay": 121.6
+    },
+    "weight": {
+      "total": 896333,
+      "requests": 51,
+      "mainDocument": 23156,
+      "byType": {
+        "total": {
+          "bytes": 896333,
+          "requests": 51
+        },
+        "image": {
+          "bytes": 489742,
+          "requests": 12
+        },
+        "script": {
+          "bytes": 205641,
+          "requests": 27
+        },
+        "font": {
+          "bytes": 146224,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 23156,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 20018,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 11552,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 126091,
+          "requests": 4
+        }
+      },
+      "scripts": 27,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 126091,
+      "mainThreadMs": 21.4,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 73875,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 822,
+            "font": 73053
+          },
+          "typedBytes": 73875
+        },
+        {
+          "entity": "Mixpanel",
+          "bytes": 41865,
+          "mainThreadMs": 8.6,
+          "byType": {
+            "script": 41865
+          },
+          "typedBytes": 41865
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 12.7,
+          "byType": {
+            "script": 10351
+          },
+          "typedBytes": 10351
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1283.7,
+      "byGroup": {
+        "scriptEvaluation": 387.6,
+        "other": 384.6,
+        "styleLayout": 333.9,
+        "paintCompositeRender": 81,
+        "parseHTML": 66.2,
+        "scriptParseCompile": 30.3
+      },
+      "bootupMs": 346.9,
+      "longTasks": 4,
+      "longestTaskMs": 120
+    },
+    "dom": {
+      "elements": 478,
+      "depth": 13,
+      "maxChildren": 15
+    },
+    "waste": {
+      "unusedJsBytes": 61591,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10356,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 906,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 42516.65,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 25,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 4
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 4,
+      "baselineLimitedFeatures": 41
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2551.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-05T20:48:44.850Z",
+      "runtimeMs": 9477.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "reactrouter",
+      "name": "React Router",
+      "icon": "Reactrouter",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "reactrouter",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a655e9fd9e0e9d2e-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 8,
+    "passes": 750,
+    "incomplete": 62,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".td-newsletter__description",
+            "snippet": "<p class=\"td-newsletter__description\">Stay informed with local tech news, upcoming events, job opportunities, and more from Tampa Devs.</p>"
+          },
+          {
+            "selector": ".td-newsletter__footer",
+            "snippet": "<p class=\"td-newsletter__footer\">Visit <a href=\"https://www.tampadevs.com/\">our website</a> to learn more about Tampa Devs' charitable mission.</p>"
+          },
+          {
+            "selector": "a[href$=\"tampadevs.com/\"]",
+            "snippet": "<a href=\"https://www.tampadevs.com/\">our website</a>"
+          },
+          {
+            "selector": ".max-w-2xl",
+            "snippet": "<p class=\"text-gray-300/80 max-w-2xl mx-auto mb-8\">Sign in to RSVP for events, earn badges, get involved, and connect with local community members.</p>"
+          },
+          {
+            "selector": ".hover\\:bg-coral\\/90",
+            "snippet": "<a class=\"inline-flex items-center gap-2 bg-coral hover:bg-coral/90 text-white px-8 py-3 rounded-lg font-semibold transition-all hover:-translate-y-0.5\" href=\"/login\" data-discover=\"true\">Sign In</a>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".lg\\:hidden",
+            "snippet": "<button type=\"button\" class=\"lg:hidden p-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "fa106a8d68d2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "2afaeb6f4327",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "809ac404fa53",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "4095768bffaf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {},
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

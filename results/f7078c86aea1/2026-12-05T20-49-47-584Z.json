@@ -1,0 +1,296 @@
+{
+  "url": "https://www.stephaniewyatt.tel/",
+  "name": "www.stephaniewyatt.tel",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796503787584,
+  "date": "2026-12-05T20:49:47.584Z",
+  "runId": "2026-12-05T20-41-43-456Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 19560,
+  "error": null,
+  "variance": {
+    "min": 99,
+    "max": 99,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.stephaniewyatt.tel/",
+    "finalUrl": "https://www.stephaniewyatt.tel/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 97,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 98
+    },
+    "timings": {
+      "fcp": 873,
+      "lcp": 1616,
+      "si": 873,
+      "tbt": 0,
+      "tti": 1616,
+      "cls": 0.075,
+      "ttfb": 528,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 125,
+      "networkRtt": 11.8,
+      "networkServerLatency": 77.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 165.3,
+      "elementRenderDelay": 47.3
+    },
+    "weight": {
+      "total": 363293,
+      "requests": 10,
+      "mainDocument": 3941,
+      "byType": {
+        "total": {
+          "bytes": 360978,
+          "requests": 9
+        },
+        "image": {
+          "bytes": 255083,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 77699,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 16111,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 7557,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 3941,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 587,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 95734,
+          "requests": 3
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 95734,
+      "mainThreadMs": 5.6,
+      "top": [
+        {
+          "entity": "Bootstrap CDN",
+          "bytes": 85256,
+          "mainThreadMs": 1.1,
+          "byType": {
+            "stylesheet": 7557,
+            "font": 77699
+          },
+          "typedBytes": 85256
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10478,
+          "mainThreadMs": 4.5,
+          "byType": {
+            "script": 10478
+          },
+          "typedBytes": 10478
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 225.7,
+      "byGroup": {
+        "other": 109.6,
+        "scriptEvaluation": 56.3,
+        "styleLayout": 37.1,
+        "parseHTML": 11.6,
+        "paintCompositeRender": 5.7,
+        "scriptParseCompile": 4.1,
+        "garbageCollection": 1.3
+      },
+      "bootupMs": 30.8,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 27,
+      "depth": 6,
+      "maxChildren": 6
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10483,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 5881.1195590277775,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 14,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 11
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2561.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-05T20:49:48.851Z",
+      "runtimeMs": 6320.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {
+        "fontawesome": "4.7.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a655ebd5ba20c5a7-IAD",
+      "server": "cloudflare",
+      "x-nf-request-id": "01M93ZH8DY2EMJH8ANP1GQXP8K"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": null,
+    "top": [],
+    "error": "Page/Frame is not ready"
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "15a36d0fc2ea",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "15a36d0fc2ea",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535994",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "15a36d0fc2ea",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "12",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535988",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "15a36d0fc2ea",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "17",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535983",
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
