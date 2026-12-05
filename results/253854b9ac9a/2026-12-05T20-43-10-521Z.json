@@ -1,0 +1,448 @@
+{
+  "url": "https://tottattoo.com/",
+  "name": "tottattoo.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796503390521,
+  "date": "2026-12-05T20:43:10.521Z",
+  "runId": "2026-12-05T20-41-42-351Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 38400,
+  "error": null,
+  "variance": {
+    "min": 86,
+    "max": 90,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tottattoo.com/",
+    "finalUrl": "https://tottattoo.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 86,
+      "accessibility": 73,
+      "best-practices": 69,
+      "seo": 91,
+      "agentic-browsing": 38
+    },
+    "timings": {
+      "fcp": 1586,
+      "lcp": 2434,
+      "si": 5879,
+      "tbt": 0,
+      "tti": 2434,
+      "cls": 0.153,
+      "ttfb": 634,
+      "maxPotentialFid": 48,
+      "serverResponseTime": 38,
+      "networkRtt": 206.2,
+      "networkServerLatency": 275.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 370,
+      "resourceLoadDelay": 595.7,
+      "resourceLoadDuration": 82.6,
+      "elementRenderDelay": 17
+    },
+    "weight": {
+      "total": 1162917,
+      "requests": 38,
+      "mainDocument": 14315,
+      "byType": {
+        "total": {
+          "bytes": 1162699,
+          "requests": 37
+        },
+        "image": {
+          "bytes": 645822,
+          "requests": 20
+        },
+        "script": {
+          "bytes": 400909,
+          "requests": 11
+        },
+        "stylesheet": {
+          "bytes": 75377,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 21835,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 18756,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 503874,
+          "requests": 21
+        }
+      },
+      "scripts": 11,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 127986,
+      "mainThreadMs": 31.5,
+      "top": [
+        {
+          "entity": "51.la",
+          "bytes": 112893,
+          "mainThreadMs": 9.9,
+          "byType": {
+            "script": 112665,
+            "other": 228
+          },
+          "typedBytes": 112893
+        },
+        {
+          "entity": "Baidu Analytics",
+          "bytes": 12205,
+          "mainThreadMs": 10.8,
+          "byType": {
+            "script": 11906,
+            "image": 299
+          },
+          "typedBytes": 12205
+        },
+        {
+          "entity": "eu.cc",
+          "bytes": 2210,
+          "mainThreadMs": 10.3,
+          "byType": {
+            "script": 2210
+          },
+          "typedBytes": 2210
+        },
+        {
+          "entity": "bdstatic.com",
+          "bytes": 562,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "script": 562
+          },
+          "typedBytes": 562
+        },
+        {
+          "entity": "baidu.com",
+          "bytes": 116,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 116
+          },
+          "typedBytes": 116
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 949.6,
+      "byGroup": {
+        "styleLayout": 397.3,
+        "other": 261.4,
+        "scriptEvaluation": 159.4,
+        "paintCompositeRender": 82.9,
+        "parseHTML": 28.1,
+        "scriptParseCompile": 20.5
+      },
+      "bootupMs": 135.3,
+      "longTasks": 1,
+      "longestTaskMs": 181
+    },
+    "dom": {
+      "elements": 432,
+      "depth": 10,
+      "maxChildren": 17
+    },
+    "waste": {
+      "unusedJsBytes": 56262,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 2452,
+      "renderBlockingMs": 783,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 660780.1715782124,
+      "poorlyCachedCount": 20
+    },
+    "accessibility": {
+      "failingCount": 6,
+      "applicableCount": 25,
+      "failingNodes": 38,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 28
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 2
+        },
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "doctype",
+          "title": "Page lacks the HTML doctype, thus triggering quirks-mode",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 16
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2620,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-05T20:43:11.805Z",
+      "runtimeMs": 17201.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx"
+    },
+    "violations": 35,
+    "passes": 794,
+    "incomplete": 8,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 28,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".episode-item.click-feedback:nth-child(1) > .ep-date",
+            "snippet": "<span class=\"ep-date\">2024-01</span>"
+          },
+          {
+            "selector": ".episode-item.click-feedback:nth-child(2) > .ep-date",
+            "snippet": "<span class=\"ep-date\">2024-01</span>"
+          },
+          {
+            "selector": ".episode-item.click-feedback:nth-child(3) > .ep-date",
+            "snippet": "<span class=\"ep-date\">2024-01</span>"
+          },
+          {
+            "selector": ".episode-item.click-feedback:nth-child(4) > .ep-date",
+            "snippet": "<span class=\"ep-date\">2024-01</span>"
+          },
+          {
+            "selector": ".episode-item.click-feedback:nth-child(5) > .ep-date",
+            "snippet": "<span class=\"ep-date\">2024-02</span>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#bannerDots > .active[data-index=\"0\"]",
+            "snippet": "<button class=\"active\" data-index=\"0\"></button>"
+          },
+          {
+            "selector": "button[data-index=\"1\"]",
+            "snippet": "<button data-index=\"1\"></button>"
+          },
+          {
+            "selector": "button[data-index=\"2\"]",
+            "snippet": "<button data-index=\"2\"></button>"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]:nth-child(3)",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=0\">"
+          },
+          {
+            "selector": "meta[name=\"viewport\"]:nth-child(5)",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes\">"
+          }
+        ]
+      },
+      {
+        "id": "frame-title",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Frames must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#warpperId",
+            "snippet": "<iframe width=\"100%\" height=\"100%\" id=\"warpperId\" src=\"https://3164bgtuiopzl.hctjwdy.com:7269/cc/164?e=c1vxnxp5ae&amp;is_not=1&amp;target=1&amp;ty=3\"> </iframe>"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-bottom > a[href$=\"#banner\"]",
+            "snippet": "<a href=\"#banner\">回到顶部</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "ba73de41d2d7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "ba73de41d2d7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "ba73de41d2d7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "ba73de41d2d7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
