@@ -1,0 +1,357 @@
+{
+  "url": "https://zellwk.com/",
+  "name": "zellwk.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796473397127,
+  "date": "2026-12-05T12:23:17.127Z",
+  "runId": "2026-12-05T12-14-03-778Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 30200,
+  "error": null,
+  "variance": {
+    "min": 74,
+    "max": 75,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://zellwk.com/",
+    "finalUrl": "https://zellwk.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 75,
+      "accessibility": 99,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 40
+    },
+    "timings": {
+      "fcp": 2498,
+      "lcp": 2498,
+      "si": 2498,
+      "tbt": 536,
+      "tti": 8483,
+      "cls": 0.14,
+      "ttfb": 685,
+      "maxPotentialFid": 212,
+      "serverResponseTime": 191,
+      "networkRtt": 0.1,
+      "networkServerLatency": 85.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 192.7,
+      "elementRenderDelay": 182.2
+    },
+    "weight": {
+      "total": 1239736,
+      "requests": 47,
+      "mainDocument": 31690,
+      "byType": {
+        "total": {
+          "bytes": 1239736,
+          "requests": 47
+        },
+        "script": {
+          "bytes": 747100,
+          "requests": 31
+        },
+        "font": {
+          "bytes": 369371,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 58552,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 31690,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 27921,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 5102,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 929849,
+          "requests": 17
+        }
+      },
+      "scripts": 31,
+      "stylesheets": 3,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 929849,
+      "mainThreadMs": 189,
+      "top": [
+        {
+          "entity": "Adobe TypeKit",
+          "bytes": 370592,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 1221,
+            "font": 369371
+          },
+          "typedBytes": 370592
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 217009,
+          "mainThreadMs": 83.3,
+          "byType": {
+            "script": 216992,
+            "image": 17
+          },
+          "typedBytes": 217009
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 184847,
+          "mainThreadMs": 68.2,
+          "byType": {
+            "script": 184847
+          },
+          "typedBytes": 184847
+        },
+        {
+          "entity": "posthog.com",
+          "bytes": 145839,
+          "mainThreadMs": 30,
+          "byType": {
+            "script": 145839
+          },
+          "typedBytes": 145839
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 7.2,
+          "byType": {
+            "script": 10351
+          },
+          "typedBytes": 10351
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1894.6,
+      "byGroup": {
+        "scriptEvaluation": 1130.4,
+        "other": 335.2,
+        "styleLayout": 184.9,
+        "scriptParseCompile": 168.5,
+        "parseHTML": 30.1,
+        "paintCompositeRender": 24.1,
+        "garbageCollection": 21.5
+      },
+      "bootupMs": 1216.9,
+      "longTasks": 8,
+      "longestTaskMs": 212
+    },
+    "dom": {
+      "elements": 267,
+      "depth": 13,
+      "maxChildren": 11
+    },
+    "waste": {
+      "unusedJsBytes": 309088,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 52803,
+      "duplicatedJsBytes": 1401,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1663,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 335613.24166666664,
+      "poorlyCachedCount": 10
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 26,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "svg-img-alt",
+          "title": "SVG elements with an `img` role do not have an accessible text alternative",
+          "weight": 1,
+          "nodes": 8
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 65
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2522.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-05T12:23:37.749Z",
+      "runtimeMs": 8295.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a653061ad94467a6-SJC",
+      "server": "cloudflare",
+      "x-powered-by": "Express"
+    },
+    "violations": 9,
+    "passes": 508,
+    "incomplete": 1,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "svg-img-alt",
+        "impact": "serious",
+        "nodes": 8,
+        "help": "<svg> elements with an img or image role must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "svg[width=\"192\"]",
+            "snippet": "<svg fill=\"none\" width=\"192\" height=\"60\" viewBox=\"0 0 192 60\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\" h-12 simple-svg fill-zgray-400\" style=\"\">"
+          },
+          {
+            "selector": "svg[width=\"194\"]",
+            "snippet": "<svg fill=\"none\" width=\"194\" height=\"60\" viewBox=\"0 0 194 60\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\" h-12 simple-svg fill-zgray-400\" style=\"\">"
+          },
+          {
+            "selector": "svg[width=\"170\"]",
+            "snippet": "<svg fill=\"none\" width=\"170\" height=\"60\" viewBox=\"0 0 170 60\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\" h-12 simple-svg fill-zgray-400\" style=\"\">"
+          },
+          {
+            "selector": "svg[width=\"153\"]",
+            "snippet": "<svg fill=\"none\" width=\"153\" height=\"60\" viewBox=\"0 0 153 60\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\" h-12 simple-svg fill-zgray-400\" style=\"\">"
+          },
+          {
+            "selector": "svg[width=\"140\"]",
+            "snippet": "<svg fill=\"none\" width=\"140\" height=\"60\" viewBox=\"0 0 140 60\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\" h-12 simple-svg fill-zgray-400\" style=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".main-nav",
+            "snippet": "<nav class=\"main-nav horizontal items-center\"><a class=\"logo\" href=\"/\">ZL</a> <div class=\"horizontal gap-4 ml-auto\"><a class=\"link\" href=\"/about/\">About</a> <a class=\"link\" href=\"/blog/\">Articles</a>…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c772286082d7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Mon, 30 Nov 2026 07:19:20 GMT"
+        }
+      },
+      {
+        "hash": "c772286082d7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Mon, 30 Nov 2026 07:19:20 GMT"
+        }
+      },
+      {
+        "hash": "c772286082d7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Mon, 30 Nov 2026 07:19:20 GMT"
+        }
+      },
+      {
+        "hash": "c772286082d7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "etag": "W/\"146f3-1a22b52904a\"",
+          "last-modified": "Mon, 30 Nov 2026 07:19:20 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
