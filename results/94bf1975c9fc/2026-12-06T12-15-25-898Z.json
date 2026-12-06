@@ -1,0 +1,368 @@
+{
+  "url": "https://www.intel.com/",
+  "name": "Intel",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1796559325898,
+  "date": "2026-12-06T12:15:25.898Z",
+  "runId": "2026-12-06T12-10-36-066Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 86335,
+  "error": null,
+  "variance": {
+    "min": 46,
+    "max": 54,
+    "spread": 8,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.intel.com/",
+    "finalUrl": "https://www.intel.com/content/www/us/en/homepage.html",
+    "redirect": {
+      "from": "https://www.intel.com/",
+      "to": "https://www.intel.com/content/www/us/en/homepage.html",
+      "chain": [
+        {
+          "url": "https://www.intel.com/",
+          "status": 301
+        },
+        {
+          "url": "https://www.intel.com/content/www/us/en/homepage.html",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "path",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 52,
+      "accessibility": 96,
+      "best-practices": 58,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1317,
+      "lcp": 12887,
+      "si": 4444,
+      "tbt": 869,
+      "tti": 15265,
+      "cls": 0,
+      "ttfb": 486,
+      "maxPotentialFid": 299,
+      "serverResponseTime": 21,
+      "networkRtt": 0,
+      "networkServerLatency": 88.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 45.2,
+      "resourceLoadDelay": 15.1,
+      "resourceLoadDuration": 70.4,
+      "elementRenderDelay": 944.5
+    },
+    "weight": {
+      "total": 2491452,
+      "requests": 164,
+      "mainDocument": 19788,
+      "byType": {
+        "total": {
+          "bytes": 2490796,
+          "requests": 162
+        },
+        "image": {
+          "bytes": 1274028,
+          "requests": 25
+        },
+        "script": {
+          "bytes": 877707,
+          "requests": 86
+        },
+        "font": {
+          "bytes": 198731,
+          "requests": 7
+        },
+        "other": {
+          "bytes": 83771,
+          "requests": 29
+        },
+        "stylesheet": {
+          "bytes": 36529,
+          "requests": 13
+        },
+        "document": {
+          "bytes": 20030,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1053449,
+          "requests": 34
+        }
+      },
+      "scripts": 86,
+      "stylesheets": 13,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 7,
+      "bytes": 1053470,
+      "mainThreadMs": 209.7,
+      "top": [
+        {
+          "entity": "Adobe Scene7",
+          "bytes": 372048,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 368970,
+            "other": 3078
+          },
+          "typedBytes": 372048
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 327709,
+          "mainThreadMs": 48.5,
+          "byType": {
+            "script": 168371,
+            "other": 72758,
+            "image": 86580
+          },
+          "typedBytes": 327709
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 319252,
+          "mainThreadMs": 112.5,
+          "byType": {
+            "script": 319252
+          },
+          "typedBytes": 319252
+        },
+        {
+          "entity": "Clarity",
+          "bytes": 27206,
+          "mainThreadMs": 44.3,
+          "byType": {
+            "script": 26652,
+            "other": 554
+          },
+          "typedBytes": 27206
+        },
+        {
+          "entity": "Marketo",
+          "bytes": 7210,
+          "mainThreadMs": 4.4,
+          "byType": {
+            "script": 6892,
+            "other": 318
+          },
+          "typedBytes": 7210
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4199.8,
+      "byGroup": {
+        "scriptEvaluation": 2576.4,
+        "other": 802.1,
+        "scriptParseCompile": 409.9,
+        "styleLayout": 228.2,
+        "parseHTML": 92.6,
+        "paintCompositeRender": 46.7,
+        "garbageCollection": 43.7
+      },
+      "bootupMs": 2540.4,
+      "longTasks": 16,
+      "longestTaskMs": 299
+    },
+    "dom": {
+      "elements": 1107,
+      "depth": 27,
+      "maxChildren": 101
+    },
+    "waste": {
+      "unusedJsBytes": 222439,
+      "unusedCssBytes": 42161,
+      "legacyJsBytes": 8905,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2144,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 302,
+      "renderBlockingCount": 13,
+      "poorlyCachedBytes": 624447.2109583333,
+      "poorlyCachedCount": 78
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 27,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 5
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 786,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 39
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2522,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T12:15:54.068Z",
+      "runtimeMs": 11847
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1222.5,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 8612.8,
+    "elementRenderDelay": 16.5
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "akamai",
+      "name": "Akamai",
+      "icon": "Akamai",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AkamaiGHost"
+    },
+    "violations": 1,
+    "passes": 607,
+    "incomplete": 3,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#slide-0 > .cmp-animated-hero__bg-slide-info > .cmp-animated-hero__bg-title[aria-hidden=\"true\"]",
+            "snippet": "<div aria-hidden=\"true\" class=\"cmp-animated-hero__bg-title\" style=\"font-size: 90.8642px;\"> Quantum </div>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "db64bca01133",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"238dc-661e8010f2f0f-gzip\""
+        }
+      },
+      {
+        "hash": "8a319f2ae4ae",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"238dc-661e8010f2f0f-gzip\""
+        }
+      },
+      {
+        "hash": "8a319f2ae4ae",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"238dc-661e8010f2f0f-gzip\""
+        }
+      },
+      {
+        "hash": "8a319f2ae4ae",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"238dc-661e8010f2f0f-gzip\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
