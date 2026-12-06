@@ -1,0 +1,333 @@
+{
+  "url": "https://tinyrumble.com/",
+  "name": "tinyrumble.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796524077374,
+  "date": "2026-12-06T02:27:57.374Z",
+  "runId": "2026-12-06T02-26-17-557Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 25472,
+  "error": null,
+  "variance": {
+    "min": 87,
+    "max": 95,
+    "spread": 8,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tinyrumble.com/",
+    "finalUrl": "https://tinyrumble.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 93,
+      "accessibility": 89,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1933,
+      "lcp": 3079,
+      "si": 1933,
+      "tbt": 0,
+      "tti": 3079,
+      "cls": 0.003,
+      "ttfb": 811,
+      "maxPotentialFid": 18,
+      "serverResponseTime": 79,
+      "networkRtt": 0.1,
+      "networkServerLatency": 211
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 81.1,
+      "resourceLoadDelay": 10.3,
+      "resourceLoadDuration": 593.5,
+      "elementRenderDelay": 48.9
+    },
+    "weight": {
+      "total": 370235,
+      "requests": 23,
+      "mainDocument": 2762,
+      "byType": {
+        "total": {
+          "bytes": 370235,
+          "requests": 22
+        },
+        "image": {
+          "bytes": 266402,
+          "requests": 10
+        },
+        "font": {
+          "bytes": 37552,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 29886,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 25995,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 7638,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 2762,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 62140,
+          "requests": 3
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 3,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 62140,
+      "mainThreadMs": 2.5,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 39347,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 1795,
+            "font": 37552
+          },
+          "typedBytes": 39347
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 22793,
+          "mainThreadMs": 2.2,
+          "byType": {
+            "stylesheet": 22793
+          },
+          "typedBytes": 22793
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 369.5,
+      "byGroup": {
+        "other": 187.5,
+        "styleLayout": 69.4,
+        "scriptEvaluation": 51,
+        "paintCompositeRender": 28.6,
+        "parseHTML": 18.2,
+        "scriptParseCompile": 14.7
+      },
+      "bootupMs": 22.9,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 146,
+      "depth": 10,
+      "maxChildren": 6
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 21338,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1738,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 56666.9,
+      "poorlyCachedCount": 13
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 15,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "html-has-lang",
+          "title": "`<html>` element does not have a `[lang]` attribute",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 5
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 5,
+      "baselineLimitedFeatures": 14
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2451.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T02:28:14.485Z",
+      "runtimeMs": 7678.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "LiteSpeed",
+      "detailIcon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "LiteSpeed"
+    },
+    "violations": 3,
+    "passes": 233,
+    "incomplete": 2,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html>"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "center",
+            "snippet": "<center><font size=\"2\">NS3 <a href=\"https://tinyrumble.com/search/\">Click here</a> NS38</font></center>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "5ef06181d731",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 17 Nov 2026 23:06:39 GMT"
+        }
+      },
+      {
+        "hash": "5ef06181d731",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 17 Nov 2026 23:06:39 GMT"
+        }
+      },
+      {
+        "hash": "5ef06181d731",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 17 Nov 2026 23:06:39 GMT"
+        }
+      },
+      {
+        "hash": "5ef06181d731",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 17 Nov 2026 23:06:39 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

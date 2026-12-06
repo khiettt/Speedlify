@@ -1,0 +1,421 @@
+{
+  "url": "https://bunny.net/",
+  "name": "Bunny",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1796525104352,
+  "date": "2026-12-06T02:45:04.352Z",
+  "runId": "2026-12-06T02-26-17-557Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 122145,
+  "error": null,
+  "variance": {
+    "min": 55,
+    "max": 61,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://bunny.net/",
+    "finalUrl": "https://bunny.net/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 56,
+      "accessibility": 95,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2044,
+      "lcp": 6379,
+      "si": 3031,
+      "tbt": 806,
+      "tti": 12697,
+      "cls": 0.011,
+      "ttfb": 603,
+      "maxPotentialFid": 288,
+      "serverResponseTime": 2,
+      "networkRtt": 0.4,
+      "networkServerLatency": 125.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 3.9,
+      "elementRenderDelay": 452.4
+    },
+    "weight": {
+      "total": 5265944,
+      "requests": 140,
+      "mainDocument": 20112,
+      "byType": {
+        "total": {
+          "bytes": 5265944,
+          "requests": 135
+        },
+        "media": {
+          "bytes": 2865997,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 1144734,
+          "requests": 15
+        },
+        "font": {
+          "bytes": 573107,
+          "requests": 7
+        },
+        "image": {
+          "bytes": 522566,
+          "requests": 94
+        },
+        "stylesheet": {
+          "bytes": 92801,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 41692,
+          "requests": 12
+        },
+        "document": {
+          "bytes": 25047,
+          "requests": 4
+        },
+        "third-party": {
+          "bytes": 3534554,
+          "requests": 17
+        }
+      },
+      "scripts": 15,
+      "stylesheets": 2,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 3498705,
+      "mainThreadMs": 182.8,
+      "top": [
+        {
+          "entity": "b-cdn.net",
+          "bytes": 2865997,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 2865997
+          },
+          "typedBytes": 2865997
+        },
+        {
+          "entity": "Cookiebot",
+          "bytes": 450968,
+          "mainThreadMs": 47.8,
+          "byType": {
+            "script": 450336,
+            "other": 632
+          },
+          "typedBytes": 450968
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 172766,
+          "mainThreadMs": 120.5,
+          "byType": {
+            "script": 172766
+          },
+          "typedBytes": 172766
+        },
+        {
+          "entity": "Trust Pilot",
+          "bytes": 8953,
+          "mainThreadMs": 14.5,
+          "byType": {
+            "script": 8953
+          },
+          "typedBytes": 8953
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 21,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 21
+          },
+          "typedBytes": 21
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4808.2,
+      "byGroup": {
+        "other": 1906.2,
+        "scriptEvaluation": 1427.6,
+        "styleLayout": 641.8,
+        "scriptParseCompile": 424.8,
+        "paintCompositeRender": 179.2,
+        "parseHTML": 168.2,
+        "garbageCollection": 60.3
+      },
+      "bootupMs": 1763.7,
+      "longTasks": 12,
+      "longestTaskMs": 288
+    },
+    "dom": {
+      "elements": 2050,
+      "depth": 22,
+      "maxChildren": 26
+    },
+    "waste": {
+      "unusedJsBytes": 439592,
+      "unusedCssBytes": 96675,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1626,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 49535.92819444444,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 29,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 3
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 34
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2348,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T02:45:49.705Z",
+      "runtimeMs": 21402.8
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.9,
+    "elementRenderDelay": 19066.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "gatsby",
+      "name": "Gatsby",
+      "icon": "Gatsby",
+      "version": "4.25.9",
+      "source": "meta",
+      "raw": "Gatsby 4.25.9"
+    },
+    "probe": {
+      "metas": [
+        "Gatsby 4.25.9"
+      ],
+      "marks": [
+        "gatsby",
+        "react",
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "bunny",
+      "name": "Bunny CDN",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "BunnyCDN-ASB1-1503"
+    },
+    "violations": 13,
+    "passes": 1445,
+    "incomplete": 74,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll",
+            "snippet": "<button id=\"CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll\" class=\"CybotCookiebotDialogBodyButton\" tabindex=\"0\" lang=\"en\">Allow all</button>"
+          },
+          {
+            "selector": "li:nth-child(1) > .numbers-wr > .flex-start.value-holder.items-end > .value:nth-child(1)",
+            "snippet": "<p class=\"value\" style=\"font-size: 7.8rem; line-height: 0.65; color: rgb(253, 141, 50); margin-bottom: 0.1rem;\">24</p>"
+          },
+          {
+            "selector": "li:nth-child(1) > .numbers-wr > .flex-start.value-holder.items-end > .value:nth-child(2)",
+            "snippet": "<p class=\"value\" style=\"font-size: 5.4rem; line-height: 0.65; color: rgb(253, 141, 50); margin-bottom: 0.1rem;\">&nbsp;ms</p>"
+          },
+          {
+            "selector": ".value-holder.items-end.justify-center > .value:nth-child(1)",
+            "snippet": "<p class=\"value\" style=\"font-size: 7.8rem; line-height: 0.65; color: rgb(253, 141, 50); margin-bottom: 0.1rem;\">119</p>"
+          },
+          {
+            "selector": ".ml-\\[-9px\\]",
+            "snippet": "<p class=\"value ml-[-9px]\" style=\"font-size: 7.8rem; line-height: 0.65; color: rgb(253, 141, 50); margin-bottom: 0.1rem;\">1.5</p>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".product.product-8:nth-child(1) > .product--right-bottom.product-wr.has-link > .product-content > h4",
+            "snippet": "<h4>CDN </h4>"
+          },
+          {
+            "selector": ".content-wr > h4",
+            "snippet": "<h4>Unlock every corner of the globe</h4>"
+          },
+          {
+            "selector": ".menu-col.col-lg-3.col-6:nth-child(1) > h4",
+            "snippet": "<h4><a href=\"https://bunny.net\">bunny.net</a></h4>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-theme=\"dark\"] > iframe[loading=\"auto\"] >>> #profile-link",
+            "snippet": "<a id=\"profile-link\" target=\"_blank\" aria-describedby=\"screen-reader-only-rating screen-reader-only-instruction\" href=\"https://www.trustpilot.com/review/bunny.net?utm_medium=trustbox&utm_source=Micro…"
+          },
+          {
+            "selector": "div[data-theme=\"light\"] > iframe[loading=\"auto\"] >>> #profile-link",
+            "snippet": "<a id=\"profile-link\" target=\"_blank\" aria-describedby=\"screen-reader-only-rating screen-reader-only-instruction\" href=\"https://www.trustpilot.com/review/bunny.net?utm_medium=trustbox&utm_source=Micro…"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".case-controller",
+            "snippet": "<div class=\"case-controller\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "60eaf1251e30",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6b12e2d0-13ecf\"",
+          "last-modified": "Fri, 04 Dec 2026 15:57:04 GMT"
+        }
+      },
+      {
+        "hash": "60eaf1251e30",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6b12e2d0-13ecf\"",
+          "last-modified": "Fri, 04 Dec 2026 15:57:04 GMT"
+        }
+      },
+      {
+        "hash": "60eaf1251e30",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6b12e2d0-13ecf\"",
+          "last-modified": "Fri, 04 Dec 2026 15:57:04 GMT"
+        }
+      },
+      {
+        "hash": "60eaf1251e30",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6b12e2d0-13ecf\"",
+          "last-modified": "Fri, 04 Dec 2026 15:57:04 GMT"
+        }
+      },
+      {
+        "hash": "60eaf1251e30",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6b12e2d0-13ecf\"",
+          "last-modified": "Fri, 04 Dec 2026 15:57:04 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

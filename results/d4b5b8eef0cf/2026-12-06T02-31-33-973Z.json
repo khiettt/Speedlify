@@ -1,0 +1,250 @@
+{
+  "url": "https://unbreak.tech/",
+  "name": "unbreak.tech",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796524293973,
+  "date": "2026-12-06T02:31:33.973Z",
+  "runId": "2026-12-06T02-26-17-557Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 29496,
+  "error": null,
+  "partialErrors": [
+    "CHROME_INTERSTITIAL_ERROR: Chrome prevented page load with an interstitial. Make sure you are testing the correct URL and that the server is properly responding to all requests.",
+    "CHROME_INTERSTITIAL_ERROR: Chrome prevented page load with an interstitial. Make sure you are testing the correct URL and that the server is properly responding to all requests."
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://unbreak.tech/",
+    "finalUrl": "https://unbreak.tech/",
+    "redirect": null,
+    "statusCode": "error",
+    "scores": {
+      "performance": 100,
+      "accessibility": 78,
+      "best-practices": 73,
+      "seo": 36,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 905,
+      "lcp": 905,
+      "si": 2808,
+      "tbt": 0,
+      "tti": 905,
+      "cls": 0,
+      "ttfb": 1671,
+      "maxPotentialFid": 46,
+      "serverResponseTime": 6,
+      "networkRtt": 7.4,
+      "networkServerLatency": 11.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 1671,
+      "elementRenderDelay": 56
+    },
+    "weight": {
+      "total": 439598,
+      "requests": 43,
+      "mainDocument": null,
+      "byType": {
+        "total": {
+          "bytes": 431963,
+          "requests": 43
+        },
+        "image": {
+          "bytes": 410858,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 7634,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 6838,
+          "requests": 34
+        },
+        "script": {
+          "bytes": 3953,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 2680,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 414811,
+          "requests": 6
+        }
+      },
+      "scripts": null,
+      "stylesheets": null,
+      "fonts": null
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": null,
+    "dom": {
+      "elements": 43,
+      "depth": 7,
+      "maxChildren": 5
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 2680,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 11,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 4,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "weight": 4.043478260869565,
+          "nodes": 1
+        },
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has unsuccessful HTTP status code",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 754.7,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 15
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2343.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T02:31:51.050Z",
+      "runtimeMs": 13244.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": null,
+    "top": [],
+    "error": "net::ERR_TOO_MANY_REDIRECTS at https://unbreak.tech/"
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "216caa45449f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
