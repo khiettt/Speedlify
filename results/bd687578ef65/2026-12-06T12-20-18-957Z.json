@@ -1,0 +1,372 @@
+{
+  "url": "https://www.perplexity.ai/",
+  "name": "Perplexity",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1796559618957,
+  "date": "2026-12-06T12:20:18.957Z",
+  "runId": "2026-12-06T12-10-32-238Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 100817,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 37,
+    "max": 79,
+    "spread": 42,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.perplexity.ai/",
+    "finalUrl": "https://www.perplexity.ai/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 37,
+      "accessibility": 95,
+      "best-practices": 54,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2564,
+      "lcp": 15632,
+      "si": 5945,
+      "tbt": 2763,
+      "tti": 15639,
+      "cls": 0.001,
+      "ttfb": 615,
+      "maxPotentialFid": 565,
+      "serverResponseTime": 16,
+      "networkRtt": 29.8,
+      "networkServerLatency": 87
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 17.7,
+      "elementRenderDelay": 1627.9
+    },
+    "weight": {
+      "total": 3168566,
+      "requests": 232,
+      "mainDocument": 8272,
+      "byType": {
+        "total": {
+          "bytes": 3164827,
+          "requests": 228
+        },
+        "script": {
+          "bytes": 2050095,
+          "requests": 177
+        },
+        "other": {
+          "bytes": 681340,
+          "requests": 38
+        },
+        "font": {
+          "bytes": 309752,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 77453,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 29978,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 16209,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1287066,
+          "requests": 33
+        }
+      },
+      "scripts": 178,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 605163,
+      "mainThreadMs": 6.8,
+      "top": [
+        {
+          "entity": "eppo.cloud",
+          "bytes": 592625,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 592625
+          },
+          "typedBytes": 592625
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 6.6,
+          "byType": {
+            "script": 10351
+          },
+          "typedBytes": 10351
+        },
+        {
+          "entity": "browser-intake-datadoghq.com",
+          "bytes": 1443,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 1443
+          },
+          "typedBytes": 1443
+        },
+        {
+          "entity": "singular.net",
+          "bytes": 744,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "other": 744
+          },
+          "typedBytes": 744
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 12145.2,
+      "byGroup": {
+        "scriptEvaluation": 9610.9,
+        "other": 1561.2,
+        "garbageCollection": 527.8,
+        "styleLayout": 267.2,
+        "parseHTML": 115,
+        "scriptParseCompile": 42,
+        "paintCompositeRender": 21
+      },
+      "bootupMs": 9265.8,
+      "longTasks": 20,
+      "longestTaskMs": 565
+    },
+    "dom": {
+      "elements": 1615,
+      "depth": 38,
+      "maxChildren": 652
+    },
+    "waste": {
+      "unusedJsBytes": 384857,
+      "unusedCssBytes": 69242,
+      "legacyJsBytes": 10356,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1227,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 560826.9906666668,
+      "poorlyCachedCount": 10
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 25,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "svg-img-alt",
+          "title": "SVG elements with an `img` role do not have an accessible text alternative",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 16,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 7
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 4,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 86
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3024.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T12:20:37.317Z",
+      "runtimeMs": 18679.7
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.9,
+    "elementRenderDelay": 15397.7
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a65b40c45c93f286-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 3,
+    "passes": 235,
+    "incomplete": 7,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".origin-left",
+            "snippet": "<div class=\"origin-left rtl:origin-right\" style=\"display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; opacity: 1; filter: blur(0px); t…"
+          }
+        ]
+      },
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#radix-_r_i_",
+            "snippet": "<h2 id=\"radix-_r_i_\"></h2>"
+          }
+        ]
+      },
+      {
+        "id": "svg-img-alt",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<svg> elements with an img or image role must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "svg[width=\"24\"]",
+            "snippet": "<svg role=\"img\" class=\"inline-flex fill-current shrink-0\" width=\"24\" height=\"24\" stroke-width=\"1.75\"><use xlink:href=\"#pplx-icon-brand-android\"></use></svg>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c17f466a852c",
+        "nonce": "5529ce6634dc",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "9c935f4d8448",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "49",
+          "cf-cache-status": "HIT",
+          "last-modified": "Sat, 05 Dec 2026 17:51:18 GMT"
+        }
+      },
+      {
+        "hash": "9c935f4d8448",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7",
+          "cf-cache-status": "HIT",
+          "last-modified": "Sat, 05 Dec 2026 17:51:18 GMT"
+        }
+      },
+      {
+        "hash": "9c935f4d8448",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "5",
+          "cf-cache-status": "HIT",
+          "last-modified": "Sat, 05 Dec 2026 17:51:18 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
