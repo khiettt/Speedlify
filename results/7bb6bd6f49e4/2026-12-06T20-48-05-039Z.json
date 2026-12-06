@@ -1,0 +1,424 @@
+{
+  "url": "https://pkg.go.dev/",
+  "name": "pkg.go.dev",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1796590085039,
+  "date": "2026-12-06T20:48:05.039Z",
+  "runId": "2026-12-06T20-41-37-134Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 54902,
+  "error": null,
+  "variance": {
+    "min": 97,
+    "max": 98,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://pkg.go.dev/",
+    "finalUrl": "https://pkg.go.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 97,
+      "accessibility": 88,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1103,
+      "lcp": 1253,
+      "si": 1680,
+      "tbt": 183,
+      "tti": 4921,
+      "cls": 0.005,
+      "ttfb": 653,
+      "maxPotentialFid": 187,
+      "serverResponseTime": 51,
+      "networkRtt": 0,
+      "networkServerLatency": 53.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 53,
+      "resourceLoadDelay": 11.4,
+      "resourceLoadDuration": 83.5,
+      "elementRenderDelay": 36.5
+    },
+    "weight": {
+      "total": 574373,
+      "requests": 34,
+      "mainDocument": 34442,
+      "byType": {
+        "total": {
+          "bytes": 568656,
+          "requests": 33
+        },
+        "script": {
+          "bytes": 417665,
+          "requests": 5
+        },
+        "image": {
+          "bytes": 76731,
+          "requests": 24
+        },
+        "stylesheet": {
+          "bytes": 39818,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 34442,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 1
+        },
+        "third-party": {
+          "bytes": 368014,
+          "requests": 4
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 2,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 368035,
+      "mainThreadMs": 127.3,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 347139,
+          "mainThreadMs": 115.7,
+          "byType": {
+            "script": 347139
+          },
+          "typedBytes": 347139
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 20875,
+          "mainThreadMs": 11.6,
+          "byType": {
+            "script": 20875
+          },
+          "typedBytes": 20875
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 21,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 21
+          },
+          "typedBytes": 21
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 978.7,
+      "byGroup": {
+        "scriptEvaluation": 524.3,
+        "other": 314.8,
+        "styleLayout": 52.3,
+        "scriptParseCompile": 49.9,
+        "parseHTML": 18.8,
+        "paintCompositeRender": 18.5
+      },
+      "bootupMs": 551.2,
+      "longTasks": 5,
+      "longestTaskMs": 187
+    },
+    "dom": {
+      "elements": 383,
+      "depth": 13,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 170643,
+      "unusedCssBytes": 25063,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 13719,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 181856.25,
+      "poorlyCachedCount": 29
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 31,
+      "failingNodes": 16,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 6
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 6
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": null,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 14
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2540,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T20:48:14.328Z",
+      "runtimeMs": 8292.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 686,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1208,
+    "elementRenderDelay": 35.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "google",
+      "name": "Google Frontend",
+      "icon": "Google",
+      "source": "server"
+    },
+    "headers": {
+      "server": "Google Frontend",
+      "via": "1.1 google"
+    },
+    "violations": 17,
+    "passes": 581,
+    "incomplete": 2,
+    "violationRules": 6,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 6,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".go-NavigationDrawer-listItem:nth-child(6) > .go-Header-socialIcons > .go-Header-socialIcon:nth-child(1) > img",
+            "snippet": "<img src=\"/static/shared/logo/social/google-groups.svg\">"
+          },
+          {
+            "selector": ".go-NavigationDrawer-listItem:nth-child(6) > .go-Header-socialIcons > .go-Header-socialIcon[href$=\"golang\"]:nth-child(2) > img",
+            "snippet": "<img src=\"/static/shared/logo/social/github.svg\">"
+          },
+          {
+            "selector": ".go-NavigationDrawer-listItem:nth-child(6) > .go-Header-socialIcons > .go-Header-socialIcon[href$=\"golang\"]:nth-child(3) > img",
+            "snippet": "<img src=\"/static/shared/logo/social/twitter.svg\">"
+          },
+          {
+            "selector": ".go-NavigationDrawer-listItem:nth-child(6) > .go-Header-socialIcons > .go-Header-socialIcon:nth-child(4) > img",
+            "snippet": "<img src=\"/static/shared/logo/social/reddit.svg\">"
+          },
+          {
+            "selector": ".go-NavigationDrawer-listItem:nth-child(6) > .go-Header-socialIcons > .go-Header-socialIcon:nth-child(5) > img",
+            "snippet": "<img src=\"/static/shared/logo/social/slack.svg\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".go-NavigationDrawer-listItem:nth-child(6) > .go-Header-socialIcons > .go-Header-socialIcon:nth-child(1)",
+            "snippet": "<a class=\"go-Header-socialIcon\" href=\"https://groups.google.com/g/golang-nuts\" tabindex=\"-1\"><img src=\"/static/shared/logo/social/google-groups.svg\"></a>"
+          },
+          {
+            "selector": ".go-NavigationDrawer-listItem:nth-child(6) > .go-Header-socialIcons > .go-Header-socialIcon[href$=\"golang\"]:nth-child(2)",
+            "snippet": "<a class=\"go-Header-socialIcon\" href=\"https://github.com/golang\" tabindex=\"-1\"><img src=\"/static/shared/logo/social/github.svg\"></a>"
+          },
+          {
+            "selector": ".go-NavigationDrawer-listItem:nth-child(6) > .go-Header-socialIcons > .go-Header-socialIcon[href$=\"golang\"]:nth-child(3)",
+            "snippet": "<a class=\"go-Header-socialIcon\" href=\"https://twitter.com/golang\" tabindex=\"-1\"><img src=\"/static/shared/logo/social/twitter.svg\"></a>"
+          },
+          {
+            "selector": ".go-NavigationDrawer-listItem:nth-child(6) > .go-Header-socialIcons > .go-Header-socialIcon:nth-child(4)",
+            "snippet": "<a class=\"go-Header-socialIcon\" href=\"https://www.reddit.com/r/golang/\" tabindex=\"-1\"><img src=\"/static/shared/logo/social/reddit.svg\"></a>"
+          },
+          {
+            "selector": ".go-NavigationDrawer-listItem:nth-child(6) > .go-Header-socialIcons > .go-Header-socialIcon:nth-child(5)",
+            "snippet": "<a class=\"go-Header-socialIcon\" href=\"https://invite.slack.golangbridge.org/\" tabindex=\"-1\"><img src=\"/static/shared/logo/social/slack.svg\"></a>"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 2,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".js-headerLogo",
+            "snippet": "<a href=\"https://go.dev/\" class=\"js-headerLogo\" data-gtmc=\"nav link\" data-test-id=\"go-header-logo-link\" role=\"heading\" aria-level=\"1\"> <img class=\"go-Header-logo\" src=\"/static/shared/logo/go-white.sv…"
+          },
+          {
+            "selector": "#AutoComplete",
+            "snippet": "<input class=\"go-Input js-searchFo...\" data-test-id=\"homepage-search\" id=\"AutoComplete\" role=\"textbox\" aria-label=\"Search packages or s...\" aria-describedby=\"SearchTipContent\" type=\"search\" name=\"q\" …"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".go-Footer-keyboard",
+            "snippet": "<button class=\"go-Button go-Button--text go-Footer-keyboard js-openShortcuts\" aria-label=\"Shorcuts Modal\"> <img class=\"go-Icon go-Icon--inverted\" height=\"24\" width=\"24\" src=\"/static/shared/icon/keybo…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".go-Header-nav",
+            "snippet": "<nav class=\"go-Header-nav\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".Cookie-notice > div:nth-child(1)",
+            "snippet": "<div>go.dev uses cookies from Google to deliver and enhance the quality of its services and to analyze traffic. <a target=\"_blank\" href=\"https://policies.google.com/technologies/cookies\">Learn more.<…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8b7a6e5c8289",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "8b7a6e5c8289",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "8b7a6e5c8289",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "8b7a6e5c8289",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "8b7a6e5c8289",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

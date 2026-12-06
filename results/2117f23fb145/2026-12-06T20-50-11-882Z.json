@@ -1,0 +1,371 @@
+{
+  "url": "https://railway.com/",
+  "name": "Railway",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1796590211882,
+  "date": "2026-12-06T20:50:11.882Z",
+  "runId": "2026-12-06T20-41-37-134Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 123930,
+  "error": null,
+  "variance": {
+    "min": 35,
+    "max": 37,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://railway.com/",
+    "finalUrl": "https://railway.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 36,
+      "accessibility": 96,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 93
+    },
+    "timings": {
+      "fcp": 2622,
+      "lcp": 9117,
+      "si": 4332,
+      "tbt": 2737,
+      "tti": 18321,
+      "cls": 0.124,
+      "ttfb": 642,
+      "maxPotentialFid": 1025,
+      "serverResponseTime": 119,
+      "networkRtt": 4.9,
+      "networkServerLatency": 100.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 120.6,
+      "resourceLoadDelay": 11.4,
+      "resourceLoadDuration": 71.6,
+      "elementRenderDelay": 213.8
+    },
+    "weight": {
+      "total": 3385146,
+      "requests": 194,
+      "mainDocument": 208790,
+      "byType": {
+        "total": {
+          "bytes": 3379916,
+          "requests": 191
+        },
+        "script": {
+          "bytes": 2349107,
+          "requests": 142
+        },
+        "image": {
+          "bytes": 523719,
+          "requests": 22
+        },
+        "font": {
+          "bytes": 209348,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 208790,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 78372,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 10580,
+          "requests": 14
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 461773,
+          "requests": 26
+        }
+      },
+      "scripts": 144,
+      "stylesheets": 6,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 9,
+      "bytes": 461814,
+      "mainThreadMs": 258.2,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 212348,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 3000,
+            "font": 209348
+          },
+          "typedBytes": 212348
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 162362,
+          "mainThreadMs": 75,
+          "byType": {
+            "script": 162362
+          },
+          "typedBytes": 162362
+        },
+        {
+          "entity": "Osano CMP",
+          "bytes": 77150,
+          "mainThreadMs": 180.9,
+          "byType": {
+            "script": 74295,
+            "other": 2855
+          },
+          "typedBytes": 77150
+        },
+        {
+          "entity": "Fathom Analytics",
+          "bytes": 3211,
+          "mainThreadMs": 0.7,
+          "byType": {
+            "script": 2778,
+            "image": 433
+          },
+          "typedBytes": 3211
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 3114,
+          "mainThreadMs": 0.8,
+          "byType": {
+            "script": 3114
+          },
+          "typedBytes": 3114
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 8466.2,
+      "byGroup": {
+        "scriptEvaluation": 5087.2,
+        "other": 1657,
+        "styleLayout": 965.7,
+        "garbageCollection": 293.6,
+        "paintCompositeRender": 166.8,
+        "parseHTML": 158.5,
+        "scriptParseCompile": 137.4
+      },
+      "bootupMs": 4901.4,
+      "longTasks": 20,
+      "longestTaskMs": 1025
+    },
+    "dom": {
+      "elements": 8389,
+      "depth": 24,
+      "maxChildren": 143
+    },
+    "waste": {
+      "unusedJsBytes": 1079870,
+      "unusedCssBytes": 70084,
+      "legacyJsBytes": 20271,
+      "duplicatedJsBytes": 1401,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1380,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 619213.5916666668,
+      "poorlyCachedCount": 19
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 26,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 9
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 66
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2526.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T20:50:34.410Z",
+      "runtimeMs": 18606.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 596.5,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 7022.2,
+    "elementRenderDelay": 48.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "vite",
+      "name": "Vite",
+      "icon": "Vite",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react",
+        "lit",
+        "vite"
+      ],
+      "markVersions": {
+        "lit": "2.8.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "railway",
+      "name": "Railway",
+      "icon": "Railway",
+      "source": "server"
+    },
+    "headers": {
+      "server": "railway-hikari"
+    },
+    "violations": 2,
+    "passes": 8338,
+    "incomplete": 87,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".opacity-40.sm\\:flex-row.sm\\:items-center > .items-center.flex:nth-child(1) > .leading-6.text-base.font-medium",
+            "snippet": "<div class=\"text-base leading-6 font-medium text-white\">Alternative to</div>"
+          },
+          {
+            "selector": ".w-\\[360px\\].h-\\[246px\\].pt-6:nth-child(1) > .gap-3.items-center.flex > .text-sm.leading-5 > .text-white\\/50",
+            "snippet": "<div class=\"text-white/50\">@thalesgelinger_</div>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d74b49c8f010",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "4d3c0d840c54",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "df9bf69722f8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "e5a521771a51",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "1d79f2c83324",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
