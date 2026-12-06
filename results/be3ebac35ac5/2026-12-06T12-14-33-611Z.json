@@ -1,0 +1,384 @@
+{
+  "url": "https://www.wearedeepspace.com/",
+  "name": "www.wearedeepspace.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796559273611,
+  "date": "2026-12-06T12:14:33.611Z",
+  "runId": "2026-12-06T12-10-32-916Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 50022,
+  "error": null,
+  "variance": {
+    "min": 67,
+    "max": 69,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.wearedeepspace.com/",
+    "finalUrl": "https://www.wearedeepspace.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 69,
+      "accessibility": 94,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1683,
+      "lcp": 1683,
+      "si": 3335,
+      "tbt": 2474,
+      "tti": 12955,
+      "cls": 0.001,
+      "ttfb": 611,
+      "maxPotentialFid": 386,
+      "serverResponseTime": 9,
+      "networkRtt": 0.4,
+      "networkServerLatency": 57.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 10.3,
+      "elementRenderDelay": 94.9
+    },
+    "weight": {
+      "total": 2521246,
+      "requests": 59,
+      "mainDocument": 16660,
+      "byType": {
+        "total": {
+          "bytes": 2518769,
+          "requests": 58
+        },
+        "image": {
+          "bytes": 1482218,
+          "requests": 26
+        },
+        "script": {
+          "bytes": 617807,
+          "requests": 13
+        },
+        "font": {
+          "bytes": 287106,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 83981,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 47516,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 141,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 810037,
+          "requests": 25
+        }
+      },
+      "scripts": 13,
+      "stylesheets": 7,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 743510,
+      "mainThreadMs": 255.1,
+      "top": [
+        {
+          "entity": "Google CDN",
+          "bytes": 360994,
+          "mainThreadMs": 88.6,
+          "byType": {
+            "script": 360994
+          },
+          "typedBytes": 360994
+        },
+        {
+          "entity": "saassurf.com",
+          "bytes": 184544,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 184544
+          },
+          "typedBytes": 184544
+        },
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 128240,
+          "mainThreadMs": 19.7,
+          "byType": {
+            "script": 128240
+          },
+          "typedBytes": 128240
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 36320,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 780,
+            "font": 35540
+          },
+          "typedBytes": 36320
+        },
+        {
+          "entity": "Unpkg",
+          "bytes": 17218,
+          "mainThreadMs": 1.6,
+          "byType": {
+            "stylesheet": 363,
+            "script": 16855
+          },
+          "typedBytes": 17218
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 13255.3,
+      "byGroup": {
+        "other": 9620.2,
+        "scriptEvaluation": 2182.9,
+        "styleLayout": 758.1,
+        "paintCompositeRender": 363.9,
+        "scriptParseCompile": 144,
+        "garbageCollection": 137,
+        "parseHTML": 49.2
+      },
+      "bootupMs": 2276.8,
+      "longTasks": 20,
+      "longestTaskMs": 386
+    },
+    "dom": {
+      "elements": 1112,
+      "depth": 13,
+      "maxChildren": 121
+    },
+    "waste": {
+      "unusedJsBytes": 309955,
+      "unusedCssBytes": 40192,
+      "legacyJsBytes": 5642,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 5767,
+      "renderBlockingMs": 1829,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 3196,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 21,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 27
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3020.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T12:14:50.853Z",
+      "runtimeMs": 14865.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M95MFCRA8CBB4ECMKF8F0B88"
+    },
+    "violations": 6,
+    "passes": 1513,
+    "incomplete": 179,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".tr-delay-1.column-50-100.three-columns:nth-child(2) > .padding-20.content-bg-dark-1-border.dark-blue-shadow > h6",
+            "snippet": "<h6 class=\"subhead-xxs margin-top-20\">Frequent Analytic Reports</h6>"
+          },
+          {
+            "selector": ".margin-bottom-40",
+            "snippet": "<h4 class=\"column-l-r-margin-10 margin-bottom-40 headline-l footer-title\"> We’re in space.<br> <span class=\"text-color-red\">Digital space</span>, that is. </h4>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "body > a[href$=\"#up\"]",
+            "snippet": "<a href=\"#up\" class=\"scroll-to-btn js-headroom js-midnight-color js-smooth-scroll js-pointer-large _mPS2id-h mPS2id-highlight headroom headroom--top headroom--not-bottom\" style=\"position: fixed; top:…"
+          },
+          {
+            "selector": ".to-down",
+            "snippet": "<a href=\"#down\" class=\"scroll-to-btn to-down js-headroom js-midnight-color js-smooth-scroll js-pointer-large js-scroll-btn _mPS2id-h headroom headroom--top headroom--not-bottom\" style=\"position: fixe…"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".preloader__logoload-box",
+            "snippet": "<div class=\"preloader__logoload-box\"> <img class=\"preloader__logo\" src=\"/assets/images/logo/logo-white-vertical.png\" alt=\"logo\"> <div class=\"preloader__pulse\"></div> </div>"
+          },
+          {
+            "selector": "body > canvas",
+            "snippet": "<canvas width=\"412\" height=\"823\" style=\"position: fixed; width: 100%; height: 100%; top: 0px; left: 0px; z-index: 1000; pointer-events: none;\"></canvas>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "a291484e49f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"081f26daf0e3339abff47a0ba7d17a54-ssl\""
+        }
+      },
+      {
+        "hash": "a291484e49f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535985",
+          "etag": "W/\"081f26daf0e3339abff47a0ba7d17a54-ssl\""
+        }
+      },
+      {
+        "hash": "a291484e49f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "31",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535970",
+          "etag": "W/\"081f26daf0e3339abff47a0ba7d17a54-ssl\""
+        }
+      },
+      {
+        "hash": "a291484e49f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535956",
+          "etag": "W/\"081f26daf0e3339abff47a0ba7d17a54-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

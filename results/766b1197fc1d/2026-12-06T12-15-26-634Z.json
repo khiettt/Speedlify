@@ -1,0 +1,385 @@
+{
+  "url": "https://www.simpleerb.com/",
+  "name": "www.simpleerb.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796559326634,
+  "date": "2026-12-06T12:15:26.634Z",
+  "runId": "2026-12-06T12-10-32-916Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 24209,
+  "error": null,
+  "variance": {
+    "min": 81,
+    "max": 95,
+    "spread": 14,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.simpleerb.com/",
+    "finalUrl": "https://www.simpleerb.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 81,
+      "accessibility": 86,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 978,
+      "lcp": 4561,
+      "si": 978,
+      "tbt": 195,
+      "tti": 8469,
+      "cls": 0,
+      "ttfb": 609,
+      "maxPotentialFid": 199,
+      "serverResponseTime": 8,
+      "networkRtt": 0.1,
+      "networkServerLatency": 48.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 9.8,
+      "resourceLoadDelay": 8.7,
+      "resourceLoadDuration": 40.1,
+      "elementRenderDelay": 27.8
+    },
+    "weight": {
+      "total": 1411456,
+      "requests": 20,
+      "mainDocument": 27921,
+      "byType": {
+        "total": {
+          "bytes": 1411456,
+          "requests": 19
+        },
+        "image": {
+          "bytes": 712856,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 645741,
+          "requests": 8
+        },
+        "document": {
+          "bytes": 27938,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 14445,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 10476,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 628571,
+          "requests": 11
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 628575,
+      "mainThreadMs": 181.3,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 371042,
+          "mainThreadMs": 93.6,
+          "byType": {
+            "script": 371042
+          },
+          "typedBytes": 371042
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 218902,
+          "mainThreadMs": 70.2,
+          "byType": {
+            "script": 218902
+          },
+          "typedBytes": 218902
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 20901,
+          "mainThreadMs": 8.1,
+          "byType": {
+            "script": 20875,
+            "other": 26
+          },
+          "typedBytes": 20901
+        },
+        {
+          "entity": "Twitter Online Conversion Tracking",
+          "bytes": 17551,
+          "mainThreadMs": 9.4,
+          "byType": {
+            "script": 17396,
+            "image": 155
+          },
+          "typedBytes": 17551
+        },
+        {
+          "entity": "Twitter Short URL",
+          "bytes": 158,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 158
+          },
+          "typedBytes": 158
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1234.9,
+      "byGroup": {
+        "scriptEvaluation": 718.6,
+        "other": 196.7,
+        "scriptParseCompile": 144.5,
+        "styleLayout": 92.2,
+        "parseHTML": 39.6,
+        "garbageCollection": 23.6,
+        "paintCompositeRender": 19.7
+      },
+      "bootupMs": 774.6,
+      "longTasks": 6,
+      "longestTaskMs": 199
+    },
+    "dom": {
+      "elements": 738,
+      "depth": 13,
+      "maxChildren": 115
+    },
+    "waste": {
+      "unusedJsBytes": 237772,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10864,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 209019.68333333332,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 21,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 7
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 24
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3042.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T12:15:43.023Z",
+      "runtimeMs": 7045.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "2.0.1",
+      "source": "meta",
+      "raw": "Eleventy v2.0.1"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v2.0.1"
+      ],
+      "marks": [
+        "alpine"
+      ],
+      "markVersions": {
+        "alpine": "3.10.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M95MG9BFHSFP9NREDTF0DMS6"
+    },
+    "violations": 3,
+    "passes": 803,
+    "incomplete": 0,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-gray-600",
+            "snippet": "<button @click=\"open = !open\" class=\"text-gray-600 hover:text-gray-900 focus:outline-none p-2\"> <svg class=\"h-6 w-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"> <path stroke-linecap=\"round…"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-violet-500 > span",
+            "snippet": "<span>Book an online Demo</span>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".z-10.text-center.w-full > .text-2xl",
+            "snippet": "<h3 class=\"mt-4 text-2xl tracking-tight font-extrabold text-gray-900 sm:text-4xl\"> Book, Manage and Fill Every Table </h3>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "754296f65518",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "35429",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31500571",
+          "etag": "W/\"e3cb1cb92fb6908a8d8bd4bd9161da84-ssl\""
+        }
+      },
+      {
+        "hash": "754296f65518",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "35437",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31500563",
+          "etag": "W/\"e3cb1cb92fb6908a8d8bd4bd9161da84-ssl\""
+        }
+      },
+      {
+        "hash": "754296f65518",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "35445",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31500555",
+          "etag": "W/\"e3cb1cb92fb6908a8d8bd4bd9161da84-ssl\""
+        }
+      },
+      {
+        "hash": "754296f65518",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31500549",
+          "etag": "W/\"e3cb1cb92fb6908a8d8bd4bd9161da84-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

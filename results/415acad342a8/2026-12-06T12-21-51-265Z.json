@@ -1,0 +1,366 @@
+{
+  "url": "https://riafin.com/",
+  "name": "riafin.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796559711265,
+  "date": "2026-12-06T12:21:51.265Z",
+  "runId": "2026-12-06T12-10-32-916Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 26559,
+  "error": null,
+  "variance": {
+    "min": 84,
+    "max": 87,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://riafin.com/",
+    "finalUrl": "https://riafin.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 86,
+      "accessibility": 88,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 33
+    },
+    "timings": {
+      "fcp": 1681,
+      "lcp": 2738,
+      "si": 1681,
+      "tbt": 381,
+      "tti": 6568,
+      "cls": 0,
+      "ttfb": 609,
+      "maxPotentialFid": 73,
+      "serverResponseTime": 9,
+      "networkRtt": 0.1,
+      "networkServerLatency": 21.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 10.9,
+      "elementRenderDelay": 103.1
+    },
+    "weight": {
+      "total": 208184,
+      "requests": 18,
+      "mainDocument": 21569,
+      "byType": {
+        "total": {
+          "bytes": 207041,
+          "requests": 17
+        },
+        "script": {
+          "bytes": 95475,
+          "requests": 10
+        },
+        "font": {
+          "bytes": 48464,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 32546,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 21569,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 8987,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 49623,
+          "requests": 3
+        }
+      },
+      "scripts": 10,
+      "stylesheets": 3,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 49623,
+      "mainThreadMs": 0.2,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 49389,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 925,
+            "font": 48464
+          },
+          "typedBytes": 49389
+        },
+        {
+          "entity": "Tawk.to",
+          "bytes": 234,
+          "mainThreadMs": 0,
+          "byType": {
+            "script": 234
+          },
+          "typedBytes": 234
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 8157.5,
+      "byGroup": {
+        "other": 5002,
+        "scriptEvaluation": 2873,
+        "styleLayout": 175.2,
+        "garbageCollection": 41.2,
+        "paintCompositeRender": 40.5,
+        "parseHTML": 19.8,
+        "scriptParseCompile": 5.7
+      },
+      "bootupMs": 2876.9,
+      "longTasks": 20,
+      "longestTaskMs": 80
+    },
+    "dom": {
+      "elements": 1185,
+      "depth": 14,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 29308,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 772,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 26,
+      "failingNodes": 11,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 8
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 17
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3076.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T12:22:01.164Z",
+      "runtimeMs": 7414.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M95MW2FFVTZ8Y30RSDHZE2BX"
+    },
+    "violations": 11,
+    "passes": 1989,
+    "incomplete": 57,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 8,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".pricing-note > .text-muted",
+            "snippet": "<p class=\"text-muted\" data-astro-cid-htruwgye=\"\">"
+          },
+          {
+            "selector": ".text-muted > strong",
+            "snippet": "<strong data-astro-cid-htruwgye=\"\">Need an Immediate Quote or Detailed Rate Schedule?</strong>"
+          },
+          {
+            "selector": ".disclaimer-content > p[data-astro-cid-jo6i4kqk=\"\"]:nth-child(1)",
+            "snippet": "<p data-astro-cid-jo6i4kqk=\"\">"
+          },
+          {
+            "selector": ".disclaimer-content > p[data-astro-cid-jo6i4kqk=\"\"]:nth-child(2)",
+            "snippet": "<p data-astro-cid-jo6i4kqk=\"\">"
+          },
+          {
+            "selector": ".disclaimer-content > p[data-astro-cid-jo6i4kqk=\"\"]:nth-child(3)",
+            "snippet": "<p data-astro-cid-jo6i4kqk=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".process-col[data-astro-cid-htruwgye=\"\"]:nth-child(1) > h4",
+            "snippet": "<h4 data-astro-cid-htruwgye=\"\">30-Min Discovery Call</h4>"
+          },
+          {
+            "selector": ".footer-col[data-astro-cid-jo6i4kqk=\"\"]:nth-child(2) > .footer-heading",
+            "snippet": "<h4 class=\"footer-heading\" data-astro-cid-jo6i4kqk=\"\">Navigation</h4>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div:nth-child(3) > div:nth-child(1) > button",
+            "snippet": "<button style=\"background:none;border:none;cursor:pointer;color:var(--text-primary);padding:8px\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7d81a2d8c4d0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"9b62fd4a87cf129b69a0ce33a1281ee7-ssl\""
+        }
+      },
+      {
+        "hash": "7d81a2d8c4d0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535991",
+          "etag": "W/\"9b62fd4a87cf129b69a0ce33a1281ee7-ssl\""
+        }
+      },
+      {
+        "hash": "7d81a2d8c4d0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535984",
+          "etag": "W/\"9b62fd4a87cf129b69a0ce33a1281ee7-ssl\""
+        }
+      },
+      {
+        "hash": "7d81a2d8c4d0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535977",
+          "etag": "W/\"9b62fd4a87cf129b69a0ce33a1281ee7-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
