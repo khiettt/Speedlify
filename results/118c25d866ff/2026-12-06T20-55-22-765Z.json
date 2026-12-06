@@ -1,0 +1,365 @@
+{
+  "url": "https://calgarygroups.ca/",
+  "name": "calgarygroups.ca",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796590522765,
+  "date": "2026-12-06T20:55:22.765Z",
+  "runId": "2026-12-06T20-41-30-873Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 28212,
+  "error": null,
+  "variance": {
+    "min": 69,
+    "max": 94,
+    "spread": 25,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://calgarygroups.ca/",
+    "finalUrl": "https://calgarygroups.ca/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 69,
+      "accessibility": 92,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 27
+    },
+    "timings": {
+      "fcp": 1822,
+      "lcp": 3472,
+      "si": 1822,
+      "tbt": 390,
+      "tti": 3472,
+      "cls": 0.229,
+      "ttfb": 609,
+      "maxPotentialFid": 440,
+      "serverResponseTime": 9,
+      "networkRtt": 0,
+      "networkServerLatency": 33.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 11.4,
+      "elementRenderDelay": 62.4
+    },
+    "weight": {
+      "total": 546644,
+      "requests": 16,
+      "mainDocument": 40249,
+      "byType": {
+        "total": {
+          "bytes": 546644,
+          "requests": 15
+        },
+        "font": {
+          "bytes": 458281,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 40249,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 27525,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 18753,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 957,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 879,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 497506,
+          "requests": 10
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 3,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 497506,
+      "mainThreadMs": 153.3,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 320737,
+          "mainThreadMs": 1.9,
+          "byType": {
+            "stylesheet": 19479,
+            "font": 301258
+          },
+          "typedBytes": 320737
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 158016,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 993,
+            "font": 157023
+          },
+          "typedBytes": 158016
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 18753,
+          "mainThreadMs": 151.3,
+          "byType": {
+            "script": 18753
+          },
+          "typedBytes": 18753
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1772.8,
+      "byGroup": {
+        "scriptEvaluation": 638.7,
+        "styleLayout": 553.1,
+        "other": 290.7,
+        "paintCompositeRender": 168.2,
+        "garbageCollection": 88.7,
+        "parseHTML": 24.4,
+        "scriptParseCompile": 9
+      },
+      "bootupMs": 645.3,
+      "longTasks": 4,
+      "longestTaskMs": 440
+    },
+    "dom": {
+      "elements": 6650,
+      "depth": 10,
+      "maxChildren": 290
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 18409,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1833,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 1875.2999999999997,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 24,
+      "failingNodes": 290,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 289
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 2,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 16
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4376.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T20:55:40.625Z",
+      "runtimeMs": 7964.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": null,
+      "source": "meta",
+      "raw": "Eleventy"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy"
+      ],
+      "marks": [
+        "fontawesome",
+        "alpine"
+      ],
+      "markVersions": {
+        "fontawesome": "6.5.1",
+        "alpine": "3.17.6"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M96J8CMKCK0B6HDTJE6MFV7K"
+    },
+    "violations": 291,
+    "passes": 8607,
+    "incomplete": 326,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 289,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"aawear/\"] > span:nth-child(1)",
+            "snippet": "<span>Learn More</span>"
+          },
+          {
+            "selector": "a[href$=\"alberta-acorn/\"] > span:nth-child(1)",
+            "snippet": "<span>Learn More</span>"
+          },
+          {
+            "selector": "article:nth-child(4) > .mt-4 > .hover\\:bg-brand-orange\\/10.dark\\:hover\\:bg-cyan-400\\/10.dark\\:text-cyan-400 > span:nth-child(1)",
+            "snippet": "<span>Learn More</span>"
+          },
+          {
+            "selector": "article:nth-child(5) > .mt-4 > .hover\\:bg-brand-orange\\/10.dark\\:hover\\:bg-cyan-400\\/10.dark\\:text-cyan-400 > span:nth-child(1)",
+            "snippet": "<span>Learn More</span>"
+          },
+          {
+            "selector": "article:nth-child(6) > .mt-4 > .hover\\:bg-brand-orange\\/10.dark\\:hover\\:bg-cyan-400\\/10.dark\\:text-cyan-400 > span:nth-child(1)",
+            "snippet": "<span>Learn More</span>"
+          }
+        ]
+      },
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "article:nth-child(230) > .items-start.gap-3.flex-wrap > .flex-1.leading-snug.text-lg",
+            "snippet": "<h2 class=\"min-w-0 flex-1 break-words text-lg font-semibold leading-snug\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "article:nth-child(230) > .items-start.gap-3.flex-wrap > .flex-1.leading-snug.text-lg > .block.focus\\:outline-none[x-text=\"org.name\"]",
+            "snippet": "<a class=\"p-name u-url block break-words rounded hover:underline focus:outline-none focus:ring-2 focus:ring-brand-orange/50 dark:focus:ring-brand-cyan/50\" :href=\"org.url\" x-text=\"org.name\" href=\"/con…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7518f7416bd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"0b4539b15b03a6cbfaafb0af4a76269b-ssl\""
+        }
+      },
+      {
+        "hash": "7518f7416bd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "etag": "W/\"0b4539b15b03a6cbfaafb0af4a76269b-ssl\""
+        }
+      },
+      {
+        "hash": "7518f7416bd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535984",
+          "etag": "W/\"0b4539b15b03a6cbfaafb0af4a76269b-ssl\""
+        }
+      },
+      {
+        "hash": "7518f7416bd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "23",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535977",
+          "etag": "W/\"0b4539b15b03a6cbfaafb0af4a76269b-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

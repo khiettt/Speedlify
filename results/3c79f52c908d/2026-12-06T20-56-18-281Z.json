@@ -1,0 +1,263 @@
+{
+  "url": "https://andrewshell.org/",
+  "name": "blog.andrewshell.org",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796590578281,
+  "date": "2026-12-06T20:56:18.281Z",
+  "runId": "2026-12-06T20-41-30-873Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 28559,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 77,
+    "max": 78,
+    "spread": 1,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://andrewshell.org/",
+    "finalUrl": "https://andrewshell.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 77,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 992,
+      "lcp": 6542,
+      "si": 1447,
+      "tbt": 53,
+      "tti": 6542,
+      "cls": 0,
+      "ttfb": 692,
+      "maxPotentialFid": 80,
+      "serverResponseTime": 160,
+      "networkRtt": 39.8,
+      "networkServerLatency": 684.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 506.4,
+      "resourceLoadDelay": 13.3,
+      "resourceLoadDuration": 562.1,
+      "elementRenderDelay": 44.6
+    },
+    "weight": {
+      "total": 1218635,
+      "requests": 17,
+      "mainDocument": 5179,
+      "byType": {
+        "total": {
+          "bytes": 1218635,
+          "requests": 17
+        },
+        "image": {
+          "bytes": 971846,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 173332,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 56748,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 11530,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 5179,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 175314,
+          "requests": 6
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 2,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 175314,
+      "mainThreadMs": 41.4,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 168315,
+          "mainThreadMs": 37.7,
+          "byType": {
+            "script": 167894,
+            "image": 421
+          },
+          "typedBytes": 168315
+        },
+        {
+          "entity": "umami.is",
+          "bytes": 6441,
+          "mainThreadMs": 3.7,
+          "byType": {
+            "script": 5438,
+            "other": 1003
+          },
+          "typedBytes": 6441
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 558,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 558
+          },
+          "typedBytes": 558
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 468.1,
+      "byGroup": {
+        "other": 199.5,
+        "scriptEvaluation": 161.3,
+        "styleLayout": 44.8,
+        "scriptParseCompile": 25.8,
+        "paintCompositeRender": 19.1,
+        "parseHTML": 10.7,
+        "garbageCollection": 6.8
+      },
+      "bootupMs": 169.2,
+      "longTasks": 2,
+      "longestTaskMs": 80
+    },
+    "dom": {
+      "elements": 169,
+      "depth": 10,
+      "maxChildren": 9
+    },
+    "waste": {
+      "unusedJsBytes": 72384,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 2100,
+      "renderBlockingMs": 221,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 311391.2,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 23,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 34
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4036.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T20:56:19.479Z",
+      "runtimeMs": 8952.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "via": "1.1 Caddy"
+    },
+    "violations": 0,
+    "passes": 392,
+    "incomplete": 15,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "66b7c645e1d6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"1960c2c3c2636bd536bc9c9fffffe4d8\""
+        }
+      },
+      {
+        "hash": "66b7c645e1d6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"1960c2c3c2636bd536bc9c9fffffe4d8\""
+        }
+      },
+      {
+        "hash": "66b7c645e1d6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"1960c2c3c2636bd536bc9c9fffffe4d8\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
