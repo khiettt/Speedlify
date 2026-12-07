@@ -1,0 +1,288 @@
+{
+  "url": "https://tdarb.org/",
+  "name": "tdarb.org",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796652812224,
+  "date": "2026-12-07T14:13:32.224Z",
+  "runId": "2026-12-07T13-48-15-771Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23006,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tdarb.org/",
+    "finalUrl": "https://tdarb.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 91,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 975,
+      "lcp": 975,
+      "si": 975,
+      "tbt": 0,
+      "tti": 975,
+      "cls": 0.037,
+      "ttfb": 638,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 37,
+      "networkRtt": 0,
+      "networkServerLatency": 89.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 38.5,
+      "elementRenderDelay": 135.1
+    },
+    "weight": {
+      "total": 28409,
+      "requests": 11,
+      "mainDocument": 2020,
+      "byType": {
+        "total": {
+          "bytes": 28019,
+          "requests": 9
+        },
+        "image": {
+          "bytes": 11841,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 7897,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 5224,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 2020,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1037,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 7296,
+          "requests": 3
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 7296,
+      "mainThreadMs": 1.8,
+      "top": [
+        {
+          "entity": "parity.domains",
+          "bytes": 6259,
+          "mainThreadMs": 1.8,
+          "byType": {
+            "script": 6259
+          },
+          "typedBytes": 6259
+        },
+        {
+          "entity": "namecheap.com",
+          "bytes": 1037,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 1037
+          },
+          "typedBytes": 1037
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 195,
+      "byGroup": {
+        "other": 112.6,
+        "scriptEvaluation": 35.9,
+        "styleLayout": 27.6,
+        "paintCompositeRender": 9.6,
+        "parseHTML": 6.1,
+        "scriptParseCompile": 3.2
+      },
+      "bootupMs": 12.5,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 72,
+      "depth": 9,
+      "maxChildren": 5
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 188,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 18047.841666666667,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "td-has-header",
+          "title": "`<td>` elements in a large `<table>` do not have table headers.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 16
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2944,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-07T14:13:48.289Z",
+      "runtimeMs": 6807.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx/1.28.3"
+    },
+    "violations": 0,
+    "passes": 131,
+    "incomplete": 17,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d7ff1beb6beb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6a6b7712-127a\"",
+          "last-modified": "Thu, 30 Jul 2026 16:08:50 GMT"
+        }
+      },
+      {
+        "hash": "d7ff1beb6beb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6a6b7712-127a\"",
+          "last-modified": "Thu, 30 Jul 2026 16:08:50 GMT"
+        }
+      },
+      {
+        "hash": "d7ff1beb6beb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6a6b7712-127a\"",
+          "last-modified": "Thu, 30 Jul 2026 16:08:50 GMT"
+        }
+      },
+      {
+        "hash": "d7ff1beb6beb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"6a6b7712-127a\"",
+          "last-modified": "Thu, 30 Jul 2026 16:08:50 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
