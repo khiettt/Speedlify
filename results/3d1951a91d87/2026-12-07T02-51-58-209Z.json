@@ -1,0 +1,421 @@
+{
+  "url": "https://www.netlify.com/",
+  "name": "Netlify",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1796611918209,
+  "date": "2026-12-07T02:51:58.209Z",
+  "runId": "2026-12-07T02-40-11-485Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 253909,
+  "error": null,
+  "variance": {
+    "min": 52,
+    "max": 57,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.netlify.com/",
+    "finalUrl": "https://www.netlify.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 52,
+      "accessibility": 97,
+      "best-practices": 73,
+      "seo": 85,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1947,
+      "lcp": 4697,
+      "si": 3382,
+      "tbt": 2463,
+      "tti": 21288,
+      "cls": 0.001,
+      "ttfb": 605,
+      "maxPotentialFid": 828,
+      "serverResponseTime": 94,
+      "networkRtt": 13.1,
+      "networkServerLatency": 238.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 135.6,
+      "elementRenderDelay": 201.6
+    },
+    "weight": {
+      "total": 3259636,
+      "requests": 188,
+      "mainDocument": 39625,
+      "byType": {
+        "total": {
+          "bytes": 3259636,
+          "requests": 187
+        },
+        "script": {
+          "bytes": 2004630,
+          "requests": 68
+        },
+        "image": {
+          "bytes": 551003,
+          "requests": 47
+        },
+        "font": {
+          "bytes": 404787,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 153286,
+          "requests": 57
+        },
+        "stylesheet": {
+          "bytes": 77726,
+          "requests": 10
+        },
+        "document": {
+          "bytes": 68204,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3259636,
+          "requests": 187
+        }
+      },
+      "scripts": 68,
+      "stylesheets": 10,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 13,
+      "bytes": 1886600,
+      "mainThreadMs": 1039.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 787078,
+          "mainThreadMs": 379.8,
+          "byType": {
+            "script": 787078
+          },
+          "typedBytes": 787078
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 361493,
+          "mainThreadMs": 201.3,
+          "byType": {
+            "other": 361493
+          },
+          "typedBytes": 361493
+        },
+        {
+          "entity": "Hubspot",
+          "bytes": 316667,
+          "mainThreadMs": 273.3,
+          "byType": {
+            "script": 312263,
+            "other": 2102,
+            "image": 2302
+          },
+          "typedBytes": 316667
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 190431,
+          "mainThreadMs": 101.5,
+          "byType": {
+            "script": 122180,
+            "other": 45933,
+            "image": 22318
+          },
+          "typedBytes": 190431
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 109542,
+          "mainThreadMs": 12.1,
+          "byType": {
+            "script": 108132,
+            "other": 640,
+            "stylesheet": 642,
+            "image": 128
+          },
+          "typedBytes": 109542
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 20373.6,
+      "byGroup": {
+        "scriptEvaluation": 6295,
+        "other": 5957.2,
+        "styleLayout": 5735.7,
+        "paintCompositeRender": 1419.9,
+        "scriptParseCompile": 681.6,
+        "garbageCollection": 146,
+        "parseHTML": 138.2
+      },
+      "bootupMs": 6474.1,
+      "longTasks": 20,
+      "longestTaskMs": 828
+    },
+    "dom": {
+      "elements": 1553,
+      "depth": 20,
+      "maxChildren": 98
+    },
+    "waste": {
+      "unusedJsBytes": 852490,
+      "unusedCssBytes": 16811,
+      "legacyJsBytes": 33658,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1218,
+      "renderBlockingCount": 10,
+      "poorlyCachedBytes": 447584.8683333334,
+      "poorlyCachedCount": 19
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 32,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 10
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 96
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2511,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-07T02:51:59.487Z",
+      "runtimeMs": 61819.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 686.7,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1253.8,
+    "elementRenderDelay": 3250.8
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.3.8",
+      "source": "meta",
+      "raw": "Astro v7.3.8"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.3.8"
+      ],
+      "marks": [
+        "astro",
+        "preact"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M976W58C2HY8PKA92WA2V8YH"
+    },
+    "violations": 4,
+    "passes": 1040,
+    "incomplete": 174,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#cta-case-studies-marketing-site",
+            "snippet": "<a id=\"cta-case-studies-marketing-site\" class=\"use-case-carousel-face\" href=\"/blog/riot-games-case-study-bandwidth-optimization/\" aria-labelledby=\"cta-case-studies-marketing-site-title cta-case-studi…"
+          },
+          {
+            "selector": ".ot-cookie-policy-link",
+            "snippet": "<a class=\"ot-cookie-policy-link\" href=\"https://www.netlify.com/privacy/\" aria-label=\"More information about your privacy, opens in a new tab\" rel=\"noopener\" target=\"_blank\">Read our Privacy Policy</a>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".make-build",
+            "snippet": "<span class=\"make-build\" data-astro-cid-tkjhxvvp=\"\">Build it</span>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "p[data-astro-cid-2vfgeueo=\"\"]",
+            "snippet": "<p data-astro-cid-2vfgeueo=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "9536832f0621",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "3581",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31532419",
+          "etag": "W/\"d370a160d76689372c8db4610429039d-ssl\""
+        }
+      },
+      {
+        "hash": "9536832f0621",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "3671",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31532329",
+          "etag": "W/\"d370a160d76689372c8db4610429039d-ssl\""
+        }
+      },
+      {
+        "hash": "9536832f0621",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "3738",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31532262",
+          "etag": "W/\"d370a160d76689372c8db4610429039d-ssl\""
+        }
+      },
+      {
+        "hash": "9536832f0621",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "3788",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31532212",
+          "etag": "W/\"d370a160d76689372c8db4610429039d-ssl\""
+        }
+      },
+      {
+        "hash": "9536832f0621",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31532151",
+          "etag": "W/\"d370a160d76689372c8db4610429039d-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
