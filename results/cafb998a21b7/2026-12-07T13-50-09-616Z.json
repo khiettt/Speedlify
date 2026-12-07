@@ -1,0 +1,347 @@
+{
+  "url": "https://extensionworkshop.com/",
+  "name": "extensionworkshop.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796651409616,
+  "date": "2026-12-07T13:50:09.616Z",
+  "runId": "2026-12-07T13-48-00-256Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 29343,
+  "error": null,
+  "variance": {
+    "min": 82,
+    "max": 91,
+    "spread": 9,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://extensionworkshop.com/",
+    "finalUrl": "https://extensionworkshop.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 83,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1265,
+      "lcp": 4410,
+      "si": 2336,
+      "tbt": 132,
+      "tti": 4977,
+      "cls": 0.002,
+      "ttfb": 815,
+      "maxPotentialFid": 116,
+      "serverResponseTime": 131,
+      "networkRtt": 2.8,
+      "networkServerLatency": 214.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 217.5,
+      "resourceLoadDelay": 148.9,
+      "resourceLoadDuration": 273.2,
+      "elementRenderDelay": 34.9
+    },
+    "weight": {
+      "total": 790820,
+      "requests": 42,
+      "mainDocument": 28986,
+      "byType": {
+        "total": {
+          "bytes": 790820,
+          "requests": 42
+        },
+        "script": {
+          "bytes": 273486,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 248266,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 184436,
+          "requests": 29
+        },
+        "stylesheet": {
+          "bytes": 38875,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 28986,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 16771,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 197635,
+          "requests": 5
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 1,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 197635,
+      "mainThreadMs": 63.6,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 167882,
+          "mainThreadMs": 60.1,
+          "byType": {
+            "script": 167882
+          },
+          "typedBytes": 167882
+        },
+        {
+          "entity": "YouTube",
+          "bytes": 17306,
+          "mainThreadMs": 3.3,
+          "byType": {
+            "script": 17306
+          },
+          "typedBytes": 17306
+        },
+        {
+          "entity": "Mozilla",
+          "bytes": 11885,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "other": 11885
+          },
+          "typedBytes": 11885
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 562,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 562
+          },
+          "typedBytes": 562
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1364.3,
+      "byGroup": {
+        "scriptEvaluation": 458.9,
+        "other": 454.3,
+        "styleLayout": 221.5,
+        "paintCompositeRender": 113.5,
+        "scriptParseCompile": 64.9,
+        "parseHTML": 51.3
+      },
+      "bootupMs": 507.3,
+      "longTasks": 4,
+      "longestTaskMs": 116
+    },
+    "dom": {
+      "elements": 1461,
+      "depth": 16,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 104977,
+      "unusedCssBytes": 34045,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 80939.83333333333,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 33,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 4
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 10
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2556.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-07T13:50:10.898Z",
+      "runtimeMs": 9107.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "OpenResty",
+      "detailIcon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "openresty",
+      "via": "1.1 google"
+    },
+    "violations": 5,
+    "passes": 854,
+    "incomplete": 39,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 4,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".medium-12 > .block-link > h4",
+            "snippet": "<h4>Brand new to extensions development?</h4>"
+          },
+          {
+            "selector": ".tile-compact.medium-6.tile-block-link:nth-child(1) > .block-link > h4",
+            "snippet": "<h4>Community Forums</h4>"
+          },
+          {
+            "selector": "#slick-slide10 > div > .no-img.illustrated-tile.large-4 > .block-link > h4",
+            "snippet": "<h4>Developer Spotlight: WebBrain</h4>"
+          },
+          {
+            "selector": ".large-3.small-12.cell > h4",
+            "snippet": "<h4>Twitter</h4>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".mzp-c-footer-primary",
+            "snippet": "<nav class=\"grid-container grid-x grid-padding-x mzp-c-footer-primary\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "11c9a50fdf20",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"fba9de7aaecc334e201cccb8d25a3df2\"",
+          "last-modified": "Wed, 02 Dec 2026 13:50:48 GMT"
+        }
+      },
+      {
+        "hash": "11c9a50fdf20",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"fba9de7aaecc334e201cccb8d25a3df2\"",
+          "last-modified": "Wed, 02 Dec 2026 13:50:48 GMT"
+        }
+      },
+      {
+        "hash": "11c9a50fdf20",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"fba9de7aaecc334e201cccb8d25a3df2\"",
+          "last-modified": "Wed, 02 Dec 2026 13:50:48 GMT"
+        }
+      },
+      {
+        "hash": "11c9a50fdf20",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"fba9de7aaecc334e201cccb8d25a3df2\"",
+          "last-modified": "Wed, 02 Dec 2026 13:50:48 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
