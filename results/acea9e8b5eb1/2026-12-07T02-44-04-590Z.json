@@ -1,0 +1,562 @@
+{
+  "url": "https://bayton.org/",
+  "name": "bayton.org",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796611444590,
+  "date": "2026-12-07T02:44:04.590Z",
+  "runId": "2026-12-07T02-40-10-326Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 66700,
+  "error": null,
+  "variance": {
+    "min": 30,
+    "max": 40,
+    "spread": 10,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://bayton.org/",
+    "finalUrl": "https://bayton.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 31,
+      "accessibility": 84,
+      "best-practices": 96,
+      "seo": 85,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 10985,
+      "lcp": 10985,
+      "si": 10985,
+      "tbt": 1304,
+      "tti": 37485,
+      "cls": 0,
+      "ttfb": 621,
+      "maxPotentialFid": 455,
+      "serverResponseTime": 33,
+      "networkRtt": 0.9,
+      "networkServerLatency": 40.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 34.7,
+      "elementRenderDelay": 609.7
+    },
+    "weight": {
+      "total": 10961154,
+      "requests": 150,
+      "mainDocument": 101242,
+      "byType": {
+        "total": {
+          "bytes": 10959028,
+          "requests": 148
+        },
+        "image": {
+          "bytes": 4545507,
+          "requests": 41
+        },
+        "font": {
+          "bytes": 3329173,
+          "requests": 10
+        },
+        "script": {
+          "bytes": 2424064,
+          "requests": 46
+        },
+        "document": {
+          "bytes": 542325,
+          "requests": 8
+        },
+        "stylesheet": {
+          "bytes": 114722,
+          "requests": 21
+        },
+        "other": {
+          "bytes": 3237,
+          "requests": 22
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3224755,
+          "requests": 108
+        }
+      },
+      "scripts": 47,
+      "stylesheets": 21,
+      "fonts": 10
+    },
+    "thirdParty": {
+      "count": 9,
+      "bytes": 1031666,
+      "mainThreadMs": 999.3,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 513723,
+          "mainThreadMs": 106.2,
+          "byType": {
+            "script": 513723
+          },
+          "typedBytes": 513723
+        },
+        {
+          "entity": "posthog.com",
+          "bytes": 284198,
+          "mainThreadMs": 254.3,
+          "byType": {
+            "script": 283368,
+            "other": 830
+          },
+          "typedBytes": 284198
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 82332,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 82332
+          },
+          "typedBytes": 82332
+        },
+        {
+          "entity": "Sentry",
+          "bytes": 75474,
+          "mainThreadMs": 597.9,
+          "byType": {
+            "script": 75379,
+            "other": 95
+          },
+          "typedBytes": 75474
+        },
+        {
+          "entity": "FontAwesome CDN",
+          "bytes": 33042,
+          "mainThreadMs": 6.8,
+          "byType": {
+            "stylesheet": 33042
+          },
+          "typedBytes": 33042
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 14960.7,
+      "byGroup": {
+        "scriptEvaluation": 5082,
+        "other": 4867.3,
+        "styleLayout": 2601,
+        "paintCompositeRender": 1778.5,
+        "scriptParseCompile": 358.3,
+        "parseHTML": 178.1,
+        "garbageCollection": 95.4
+      },
+      "bootupMs": 5328.5,
+      "longTasks": 20,
+      "longestTaskMs": 455
+    },
+    "dom": {
+      "elements": 788,
+      "depth": 17,
+      "maxChildren": 101
+    },
+    "waste": {
+      "unusedJsBytes": 460682,
+      "unusedCssBytes": 32970,
+      "legacyJsBytes": 40391,
+      "duplicatedJsBytes": 21622,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 3185,
+      "renderBlockingMs": 3224,
+      "renderBlockingCount": 9,
+      "poorlyCachedBytes": 265436.39999999997,
+      "poorlyCachedCount": 12
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 29,
+      "failingNodes": 34,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 23
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 4
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 4
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 65
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2491.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-07T02:44:26.948Z",
+      "runtimeMs": 20729.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "2.0.1",
+      "source": "meta",
+      "raw": "Eleventy v2.0.1"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v2.0.1"
+      ],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a66031386d1ce86d-IAD",
+      "server": "cloudflare",
+      "x-nf-request-id": "01M9767ZT64GXYCW4BQMTWETFE"
+    },
+    "violations": 118,
+    "passes": 1996,
+    "incomplete": 7,
+    "violationRules": 7,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 64,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#home-redesign-projects > .home-redesign-container > .home-redesign-section__intro",
+            "snippet": "<div class=\"home-redesign-section__intro\">"
+          },
+          {
+            "selector": "article:nth-child(1) > .home-redesign-card__body > .home-redesign-card__header > .home-redesign-card__title",
+            "snippet": "<h3 class=\"home-redesign-card__title\"> <a href=\"/projects/managed-settings/\"> Managed Settings </a> </h3>"
+          },
+          {
+            "selector": "#home-redesign-projects > .home-redesign-container > .home-redesign-grid > article:nth-child(1) > .home-redesign-card__body > .home-redesign-card__copy",
+            "snippet": "<p class=\"home-redesign-card__copy\">Limited Settings experiences that keep managed Android estates focused and secure.</p>"
+          },
+          {
+            "selector": "#home-redesign-projects > .home-redesign-container > .home-redesign-grid > article:nth-child(1) > .home-redesign-card__body > .home-redesign-card__tags",
+            "snippet": "<div class=\"home-redesign-card__tags\"> <span class=\"home-redesign-tag\">Products</span> </div>"
+          },
+          {
+            "selector": ".home-redesign-card__action[href$=\"managed-settings/\"]",
+            "snippet": "<a class=\"home-redesign-card__action\" href=\"/projects/managed-settings/\">Go »</a>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 23,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".home-redesign-button--primary.home-redesign-button[href$=\"blog\"]",
+            "snippet": "<a class=\"home-redesign-button home-redesign-button--primary\" href=\"/blog\">Read the blog »</a>"
+          },
+          {
+            "selector": ".home-redesign-button--primary.home-redesign-button[href$=\"android\"]",
+            "snippet": "<a class=\"home-redesign-button home-redesign-button--primary\" href=\"/android\">Read the docs »</a>"
+          },
+          {
+            "selector": ".home-redesign-grid--three.home-redesign-grid:nth-child(2) > article:nth-child(1) > .home-redesign-card__body > .home-redesign-card__meta",
+            "snippet": "<div class=\"home-redesign-card__meta\">23 October 2026</div>"
+          },
+          {
+            "selector": ".home-redesign-grid--three.home-redesign-grid:nth-child(2) > article:nth-child(2) > .home-redesign-card__body > .home-redesign-card__meta",
+            "snippet": "<div class=\"home-redesign-card__meta\">12 October 2026</div>"
+          },
+          {
+            "selector": ".home-redesign-grid--three.home-redesign-grid:nth-child(2) > article:nth-child(3) > .home-redesign-card__body > .home-redesign-card__meta",
+            "snippet": "<div class=\"home-redesign-card__meta\">02 October 2026</div>"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 8,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#EHO-mf4ie6k > iframe >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          },
+          {
+            "selector": "#tsJSwE6dHsA > iframe >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          },
+          {
+            "selector": "#ezb8wJitEmI > iframe >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          },
+          {
+            "selector": "#QbxQbqLvacM > iframe >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          },
+          {
+            "selector": "#OxreOz3PQBM > iframe >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "nodes": 7,
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#EHO-mf4ie6k > iframe >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=EHO-mf4ie6k\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">A…"
+          },
+          {
+            "selector": "#tsJSwE6dHsA > iframe >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=tsJSwE6dHsA\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">M…"
+          },
+          {
+            "selector": "#ezb8wJitEmI > iframe >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=ezb8wJitEmI\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">W…"
+          },
+          {
+            "selector": "#QbxQbqLvacM > iframe >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=QbxQbqLvacM\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">W…"
+          },
+          {
+            "selector": "#OxreOz3PQBM > iframe >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=OxreOz3PQBM\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">A…"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 7,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#EHO-mf4ie6k > iframe >>> .ytmVideoInfoChannelAvatar",
+            "snippet": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspect…"
+          },
+          {
+            "selector": "#tsJSwE6dHsA > iframe >>> .ytmVideoInfoChannelAvatar",
+            "snippet": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspect…"
+          },
+          {
+            "selector": "#ezb8wJitEmI > iframe >>> .ytmVideoInfoChannelAvatar",
+            "snippet": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspect…"
+          },
+          {
+            "selector": "#QbxQbqLvacM > iframe >>> .ytmVideoInfoChannelAvatar",
+            "snippet": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspect…"
+          },
+          {
+            "selector": "#OxreOz3PQBM > iframe >>> .ytmVideoInfoChannelAvatar",
+            "snippet": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspect…"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#bayton_logo > .bayton-logo-dynamic[href=\"/\"]",
+            "snippet": "<a class=\"bayton-logo-dynamic\" href=\"/\">"
+          },
+          {
+            "selector": "a[alt=\"Linkedin\"]",
+            "snippet": "<a href=\"https://linkedin.com/in/jasonbayton\" alt=\"Linkedin\" rel=\"me\"><img src=\"/img/icons/linkedin-brands.svg\"></a>"
+          },
+          {
+            "selector": "a[alt=\"Bluesky\"]",
+            "snippet": "<a href=\"https://bsky.app/profile/jason.bayton.org\" alt=\"Bluesky\" rel=\"me\"><img src=\"/img/icons/bluesky-brands.svg\"></a>"
+          },
+          {
+            "selector": "a[href$=\"jasonbayton\"]:nth-child(3)",
+            "snippet": "<a href=\"https://github.com/jasonbayton\" alt=\"GitHub\" rel=\"me\"><img src=\"/img/icons/github-brands.svg\" width=\"\"></a>"
+          },
+          {
+            "selector": "a[href$=\"ub46Wgu5eC\"]",
+            "snippet": "<a href=\"https://discord.gg/ub46Wgu5eC\" alt=\"Discord\"><img src=\"/img/icons/discord-brands.svg\" style=\"width:28px;\"></a>"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 4,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[src$=\"linkedin-brands.svg\"]",
+            "snippet": "<img src=\"/img/icons/linkedin-brands.svg\">"
+          },
+          {
+            "selector": "img[src$=\"bluesky-brands.svg\"]",
+            "snippet": "<img src=\"/img/icons/bluesky-brands.svg\">"
+          },
+          {
+            "selector": "img[src$=\"github-brands.svg\"]",
+            "snippet": "<img src=\"/img/icons/github-brands.svg\" width=\"\">"
+          },
+          {
+            "selector": "img[src$=\"discord-brands.svg\"]",
+            "snippet": "<img src=\"/img/icons/discord-brands.svg\" style=\"width:28px;\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "598c6c73b963",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1265",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31534735",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "598c6c73b963",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1286",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31534714",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "598c6c73b963",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1307",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31534693",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "598c6c73b963",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1324",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31534676",
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
