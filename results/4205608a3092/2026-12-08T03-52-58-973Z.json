@@ -1,0 +1,454 @@
+{
+  "url": "https://gametime.events/",
+  "name": "gametime.events",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796701978973,
+  "date": "2026-12-08T03:52:58.973Z",
+  "runId": "2026-12-08T03-38-44-267Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 70919,
+  "error": null,
+  "variance": {
+    "min": 49,
+    "max": 53,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://gametime.events/",
+    "finalUrl": "https://gametime.events/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 50,
+      "accessibility": 91,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1225,
+      "lcp": 18507,
+      "si": 5923,
+      "tbt": 846,
+      "tti": 19795,
+      "cls": 0.027,
+      "ttfb": 736,
+      "maxPotentialFid": 319,
+      "serverResponseTime": 201,
+      "networkRtt": 25.7,
+      "networkServerLatency": 136.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 452.1,
+      "resourceLoadDelay": 8.5,
+      "resourceLoadDuration": 495.8,
+      "elementRenderDelay": 335.2
+    },
+    "weight": {
+      "total": 24122013,
+      "requests": 102,
+      "mainDocument": 20216,
+      "byType": {
+        "total": {
+          "bytes": 24122013,
+          "requests": 102
+        },
+        "media": {
+          "bytes": 15745180,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 6308161,
+          "requests": 27
+        },
+        "script": {
+          "bytes": 1717516,
+          "requests": 43
+        },
+        "stylesheet": {
+          "bytes": 132131,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 117538,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 91095,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 10392,
+          "requests": 20
+        },
+        "third-party": {
+          "bytes": 2013640,
+          "requests": 67
+        }
+      },
+      "scripts": 43,
+      "stylesheets": 4,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 702732,
+      "mainThreadMs": 220,
+      "top": [
+        {
+          "entity": "Google CDN",
+          "bytes": 367016,
+          "mainThreadMs": 65,
+          "byType": {
+            "other": 367016
+          },
+          "typedBytes": 367016
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 176034,
+          "mainThreadMs": 48.7,
+          "byType": {
+            "script": 176034
+          },
+          "typedBytes": 176034
+        },
+        {
+          "entity": "FullStory",
+          "bytes": 87599,
+          "mainThreadMs": 41.9,
+          "byType": {
+            "script": 84902,
+            "other": 2697
+          },
+          "typedBytes": 87599
+        },
+        {
+          "entity": "Unpkg",
+          "bytes": 55659,
+          "mainThreadMs": 7.3,
+          "byType": {
+            "script": 55659
+          },
+          "typedBytes": 55659
+        },
+        {
+          "entity": "honeybadger.io",
+          "bytes": 11934,
+          "mainThreadMs": 54.4,
+          "byType": {
+            "script": 11934
+          },
+          "typedBytes": 11934
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4959.1,
+      "byGroup": {
+        "scriptEvaluation": 2064.5,
+        "other": 1353.1,
+        "paintCompositeRender": 787.2,
+        "styleLayout": 306.7,
+        "scriptParseCompile": 198.5,
+        "garbageCollection": 167.4,
+        "parseHTML": 81.5
+      },
+      "bootupMs": 2189.5,
+      "longTasks": 16,
+      "longestTaskMs": 319
+    },
+    "dom": {
+      "elements": 696,
+      "depth": 19,
+      "maxChildren": 17
+    },
+    "waste": {
+      "unusedJsBytes": 307615,
+      "unusedCssBytes": 30865,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 869,
+      "unminifiedJsBytes": 17532,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 157,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 99306.84999999999,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 29,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 6
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 63
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3093,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-08T03:53:00.177Z",
+      "runtimeMs": 16808.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": null,
+      "source": "meta",
+      "raw": "eleventy"
+    },
+    "probe": {
+      "metas": [
+        "eleventy"
+      ],
+      "marks": [
+        "lit",
+        "alpine"
+      ],
+      "markVersions": {
+        "lit": "1.4.1",
+        "alpine": "3.14.9"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M99WJGBSQ0VTEG7ZS9Z16WD2"
+    },
+    "violations": 12,
+    "passes": 1050,
+    "incomplete": 31,
+    "violationRules": 7,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 6,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div:nth-child(4) > div > .modal.modal-hidden > .modal-bg[\\@click=\"closeVideoLightbox()\"]",
+            "snippet": "<button type=\"button\" class=\"modal-bg\" @click=\"closeVideoLightbox()\"></button>"
+          },
+          {
+            "selector": ".sm\\:mb-8 > .hover\\:bg-gray-300.close-button[\\@click=\"closeVideoLightbox()\"]",
+            "snippet": "<button type=\"button\" class=\"close-button hover:bg-gray-300\" @click=\"closeVideoLightbox()\">"
+          },
+          {
+            "selector": ".z-90",
+            "snippet": "<button type=\"button\" class=\"modal-bg z-90\" @click=\"closePackageLightbox()\"></button>"
+          },
+          {
+            "selector": ".large",
+            "snippet": "<button type=\"button\" class=\"sticky top-0 close-button large transition-all shadow-md hover:bg-white\" @click=\"closePackageLightbox()\">"
+          },
+          {
+            "selector": "div:nth-child(2) > div > .modal.modal-hidden > .modal-bg[\\@click=\"closeVideoLightbox()\"]",
+            "snippet": "<button type=\"button\" class=\"modal-bg\" @click=\"closeVideoLightbox()\"></button>"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div:nth-child(2) > iframe[width=\"100%\"][height=\"100%\"][title=\"Embedded YouTube video\"] >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=ypCli_AyPSo\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">G…"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div:nth-child(2) > iframe[width=\"100%\"][height=\"100%\"][title=\"Embedded YouTube video\"] >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          }
+        ]
+      },
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".mb-4.justify-between.items-center > .sm\\:text-3xl",
+            "snippet": "<h1 id=\"modal-title\" class=\"text-2xl leading-none sm:text-3xl font-semibold\"><span x-text=\"lightboxSelectedGame &amp;&amp; lightboxSelectedGame.title\"></span> </h1>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href=\"/\"]",
+            "snippet": "<a href=\"/\" class=\"flex items-center\" aria-label=\"Home\">"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".pb-6 > ul",
+            "snippet": "<ul>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".inline-grid",
+            "snippet": "<div class=\"inline-grid gap-4 grid-cols-1 sm:grid-cols-3\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b69cb26f2f5c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"d6e94f0da7943f4d49735d41d1beb573-ssl\""
+        }
+      },
+      {
+        "hash": "b69cb26f2f5c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "17",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535983",
+          "etag": "W/\"d6e94f0da7943f4d49735d41d1beb573-ssl\""
+        }
+      },
+      {
+        "hash": "b69cb26f2f5c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "33",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535967",
+          "etag": "W/\"d6e94f0da7943f4d49735d41d1beb573-ssl\""
+        }
+      },
+      {
+        "hash": "b69cb26f2f5c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535952",
+          "etag": "W/\"d6e94f0da7943f4d49735d41d1beb573-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
