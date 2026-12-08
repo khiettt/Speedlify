@@ -1,0 +1,347 @@
+{
+  "url": "https://webflow.com/",
+  "name": "Webflow",
+  "group": "builders",
+  "groupName": "Website Builders",
+  "timestamp": 1796744768231,
+  "date": "2026-12-08T15:46:08.231Z",
+  "runId": "2026-12-08T15-40-24-428Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 121131,
+  "error": null,
+  "variance": {
+    "min": 33,
+    "max": 34,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://webflow.com/",
+    "finalUrl": "https://webflow.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 34,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2913,
+      "lcp": 14410,
+      "si": 7266,
+      "tbt": 2680,
+      "tti": 29570,
+      "cls": 0.001,
+      "ttfb": 669,
+      "maxPotentialFid": 571,
+      "serverResponseTime": 60,
+      "networkRtt": 2.3,
+      "networkServerLatency": 76.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 61.4,
+      "resourceLoadDelay": 184.3,
+      "resourceLoadDuration": 31.6,
+      "elementRenderDelay": 163.6
+    },
+    "weight": {
+      "total": 6202824,
+      "requests": 240,
+      "mainDocument": 128557,
+      "byType": {
+        "total": {
+          "bytes": 6202824,
+          "requests": 239
+        },
+        "image": {
+          "bytes": 3437435,
+          "requests": 109
+        },
+        "script": {
+          "bytes": 2311825,
+          "requests": 80
+        },
+        "document": {
+          "bytes": 186606,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 139052,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 87230,
+          "requests": 11
+        },
+        "other": {
+          "bytes": 40676,
+          "requests": 30
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 5970998,
+          "requests": 228
+        }
+      },
+      "scripts": 80,
+      "stylesheets": 11,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 27,
+      "bytes": 5841290,
+      "mainThreadMs": 974.7,
+      "top": [
+        {
+          "entity": "website-files.com",
+          "bytes": 3737085,
+          "mainThreadMs": 65.2,
+          "byType": {
+            "script": 295882,
+            "stylesheet": 35821,
+            "image": 3329075,
+            "font": 75303,
+            "other": 1004
+          },
+          "typedBytes": 3737085
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 553484,
+          "mainThreadMs": 255.2,
+          "byType": {
+            "script": 553484
+          },
+          "typedBytes": 553484
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 366501,
+          "mainThreadMs": 198.4,
+          "byType": {
+            "other": 360995,
+            "script": 5506
+          },
+          "typedBytes": 366501
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 280361,
+          "mainThreadMs": 151.4,
+          "byType": {
+            "script": 280361
+          },
+          "typedBytes": 280361
+        },
+        {
+          "entity": "transcend-cdn.com",
+          "bytes": 163205,
+          "mainThreadMs": 69.7,
+          "byType": {
+            "script": 156019,
+            "stylesheet": 4521,
+            "other": 2665
+          },
+          "typedBytes": 163205
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 10367.6,
+      "byGroup": {
+        "scriptEvaluation": 4887.3,
+        "styleLayout": 2516.4,
+        "other": 1775.5,
+        "scriptParseCompile": 743.6,
+        "paintCompositeRender": 173.8,
+        "parseHTML": 166.4,
+        "garbageCollection": 104.6
+      },
+      "bootupMs": 4974,
+      "longTasks": 20,
+      "longestTaskMs": 571
+    },
+    "dom": {
+      "elements": 3465,
+      "depth": 24,
+      "maxChildren": 50
+    },
+    "waste": {
+      "unusedJsBytes": 1168373,
+      "unusedCssBytes": 17621,
+      "legacyJsBytes": 70462,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2580,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 843718.6355555552,
+      "poorlyCachedCount": 71
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 34,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 21
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 68
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3535,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-08T15:46:26.388Z",
+      "runtimeMs": 15982.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127,
+    "resourceLoadDelay": 1210,
+    "resourceLoadDuration": 8458.3,
+    "elementRenderDelay": 8.7
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "webflow",
+      "name": "Webflow",
+      "icon": "Webflow",
+      "version": null,
+      "source": "meta",
+      "raw": "Webflow"
+    },
+    "probe": {
+      "metas": [
+        "Webflow"
+      ],
+      "marks": [
+        "webflow"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "cf-ray": "a66ce988be9791fa-IAD"
+    },
+    "violations": 0,
+    "passes": 2828,
+    "incomplete": 69,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "793c7f86a8a7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2038",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 08 Dec 2026 15:12:04 GMT"
+        }
+      },
+      {
+        "hash": "793c7f86a8a7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1972",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 08 Dec 2026 15:13:03 GMT"
+        }
+      },
+      {
+        "hash": "793c7f86a8a7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2078",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 08 Dec 2026 15:12:04 GMT"
+        }
+      },
+      {
+        "hash": "793c7f86a8a7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2094",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 08 Dec 2026 15:12:04 GMT"
+        }
+      },
+      {
+        "hash": "793c7f86a8a7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2160",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 08 Dec 2026 15:12:04 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
