@@ -1,0 +1,276 @@
+{
+  "url": "https://www.tesla.com/",
+  "name": "Tesla",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1796701818020,
+  "date": "2026-12-08T03:50:18.020Z",
+  "runId": "2026-12-08T03-38-41-921Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 38019,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 86,
+    "max": 88,
+    "spread": 2,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://www.tesla.com/",
+    "finalUrl": "https://www.tesla.com/",
+    "redirect": null,
+    "statusCode": "error",
+    "scores": {
+      "performance": 86,
+      "accessibility": 73,
+      "best-practices": 88,
+      "seo": 80,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 3278,
+      "lcp": 3278,
+      "si": 3278,
+      "tbt": 0,
+      "tti": 3278,
+      "cls": 0,
+      "ttfb": 503,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 40,
+      "networkRtt": 0,
+      "networkServerLatency": 53.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 43.6,
+      "elementRenderDelay": 26.5
+    },
+    "weight": {
+      "total": 414435,
+      "requests": 11,
+      "mainDocument": 392,
+      "byType": {
+        "total": {
+          "bytes": 413582,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 409053,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 4442,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 87,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 0,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 2270.1,
+      "byGroup": {
+        "scriptEvaluation": 1805.1,
+        "other": 200.5,
+        "garbageCollection": 90.3,
+        "scriptParseCompile": 85.9,
+        "styleLayout": 79,
+        "parseHTML": 6.3,
+        "paintCompositeRender": 2.9
+      },
+      "bootupMs": 1879.7,
+      "longTasks": 8,
+      "longestTaskMs": 375
+    },
+    "dom": {
+      "elements": 5,
+      "depth": 2,
+      "maxChildren": 3
+    },
+    "waste": {
+      "unusedJsBytes": 130996,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 6,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "html-has-lang",
+          "title": "`<html>` element does not have a `[lang]` attribute",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "doctype",
+          "title": "Page lacks the HTML doctype, thus triggering quirks-mode",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "charset",
+          "title": "Charset declaration is missing or occurs too late in the HTML",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 7,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has unsuccessful HTTP status code",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 2903.2,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 94
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2808,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-08T03:50:19.309Z",
+      "runtimeMs": 7561.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Access Denied",
+    "host": {
+      "id": "akamai",
+      "name": "Akamai",
+      "icon": "Akamai",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AkamaiGHost"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7b1b2105df58",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"56de28c489acb928f02a0c67e9182e924f2f4bc882c14dfdf25d5d4bd5313edd\"",
+          "last-modified": "Thu, 06 Aug 2026 15:21:03 GMT"
+        }
+      },
+      {
+        "hash": "f9df9b6b3f17",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"56de28c489acb928f02a0c67e9182e924f2f4bc882c14dfdf25d5d4bd5313edd\"",
+          "last-modified": "Thu, 06 Aug 2026 15:21:03 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
