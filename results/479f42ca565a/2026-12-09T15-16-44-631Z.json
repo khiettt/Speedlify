@@ -1,0 +1,444 @@
+{
+  "url": "https://www.nvidia.com/",
+  "name": "Nvidia",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1796829404631,
+  "date": "2026-12-09T15:16:44.631Z",
+  "runId": "2026-12-09T15-03-07-299Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 113968,
+  "error": null,
+  "variance": {
+    "min": 29,
+    "max": 30,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.nvidia.com/",
+    "finalUrl": "https://www.nvidia.com/en-us/",
+    "redirect": {
+      "from": "https://www.nvidia.com/",
+      "to": "https://www.nvidia.com/en-us",
+      "chain": [
+        {
+          "url": "https://www.nvidia.com/",
+          "status": 307
+        },
+        {
+          "url": "https://www.nvidia.com/en-us/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        307
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 29,
+      "accessibility": 100,
+      "best-practices": 54,
+      "seo": 85,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 6375,
+      "lcp": 15542,
+      "si": 7341,
+      "tbt": 3483,
+      "tti": 19236,
+      "cls": 0,
+      "ttfb": 636,
+      "maxPotentialFid": 2231,
+      "serverResponseTime": 106,
+      "networkRtt": 53.2,
+      "networkServerLatency": 108.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 260.2,
+      "resourceLoadDelay": 426.3,
+      "resourceLoadDuration": 53.6,
+      "elementRenderDelay": 1252.8
+    },
+    "weight": {
+      "total": 4881536,
+      "requests": 144,
+      "mainDocument": 86954,
+      "byType": {
+        "total": {
+          "bytes": 4875166,
+          "requests": 137
+        },
+        "script": {
+          "bytes": 1584415,
+          "requests": 59
+        },
+        "image": {
+          "bytes": 1285844,
+          "requests": 29
+        },
+        "font": {
+          "bytes": 1189148,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 370774,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 215344,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 142687,
+          "requests": 35
+        },
+        "document": {
+          "bytes": 86954,
+          "requests": 1
+        },
+        "third-party": {
+          "bytes": 1164591,
+          "requests": 94
+        }
+      },
+      "scripts": 60,
+      "stylesheets": 5,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 15,
+      "bytes": 1164411,
+      "mainThreadMs": 408.2,
+      "top": [
+        {
+          "entity": "Adobe Tag Manager",
+          "bytes": 343084,
+          "mainThreadMs": 101.8,
+          "byType": {
+            "script": 343084
+          },
+          "typedBytes": 343084
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 247413,
+          "mainThreadMs": 40.2,
+          "byType": {
+            "script": 161718,
+            "other": 74638,
+            "image": 11057
+          },
+          "typedBytes": 247413
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 209307,
+          "mainThreadMs": 61.6,
+          "byType": {
+            "script": 209287,
+            "image": 20
+          },
+          "typedBytes": 209307
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 179230,
+          "mainThreadMs": 131.3,
+          "byType": {
+            "script": 179230
+          },
+          "typedBytes": 179230
+        },
+        {
+          "entity": "Hotjar",
+          "bytes": 102446,
+          "mainThreadMs": 34.9,
+          "byType": {
+            "script": 102213,
+            "other": 233
+          },
+          "typedBytes": 102446
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 9422.5,
+      "byGroup": {
+        "styleLayout": 5437,
+        "scriptEvaluation": 2492.2,
+        "other": 759.2,
+        "scriptParseCompile": 405.9,
+        "parseHTML": 152,
+        "paintCompositeRender": 140.7,
+        "garbageCollection": 35.5
+      },
+      "bootupMs": 2616.9,
+      "longTasks": 20,
+      "longestTaskMs": 2231
+    },
+    "dom": {
+      "elements": 4567,
+      "depth": 29,
+      "maxChildren": 52
+    },
+    "waste": {
+      "unusedJsBytes": 532383,
+      "unusedCssBytes": 217293,
+      "legacyJsBytes": 31318,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 3293,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 12084,
+      "renderBlockingCount": 18,
+      "poorlyCachedBytes": 3575830.1750000003,
+      "poorlyCachedCount": 55
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 31,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 17
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 821.5,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 59
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3759.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-09T15:16:45.861Z",
+      "runtimeMs": 17966.8
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1696.3,
+    "resourceLoadDelay": 21422.5,
+    "resourceLoadDuration": 2952.1,
+    "elementRenderDelay": 91.8
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "akamai",
+      "name": "Akamai",
+      "icon": "Akamai",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AkamaiGHost"
+    },
+    "violations": 10,
+    "passes": 3707,
+    "incomplete": 20,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-tab-name",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "ARIA tab nodes must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-tab-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#progressBox_1",
+            "snippet": "<div class=\"progressBox activeBox\" id=\"progressBox_1\" role=\"tab\" tabindex=\"0\" aria-selected=\"true\" data-theme=\"White\">"
+          },
+          {
+            "selector": "#progressBox_2",
+            "snippet": "<div class=\"progressBox\" id=\"progressBox_2\" role=\"tab\" tabindex=\"-1\" aria-selected=\"false\" data-theme=\"White\">"
+          },
+          {
+            "selector": "#progressBox_3",
+            "snippet": "<div class=\"progressBox\" id=\"progressBox_3\" role=\"tab\" tabindex=\"-1\" aria-selected=\"false\" data-theme=\"White\">"
+          },
+          {
+            "selector": "#progressBox_4",
+            "snippet": "<div class=\"progressBox\" id=\"progressBox_4\" role=\"tab\" tabindex=\"-1\" aria-selected=\"false\" data-theme=\"black\">"
+          },
+          {
+            "selector": "#progressBox_5",
+            "snippet": "<div class=\"progressBox\" id=\"progressBox_5\" role=\"tab\" tabindex=\"-1\" aria-selected=\"false\" data-theme=\"White\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#meganavigation9f2ced74_d38a_4221_8a9a_e15f42324c60",
+            "snippet": "<nav class=\"global-nav global-mega-nav\" id=\"meganavigation9f2ced74_d38a_4221_8a9a_e15f42324c60\">"
+          },
+          {
+            "selector": "#home-wmfg-carousel",
+            "snippet": "<div id=\"home-wmfg-carousel\" class=\"cmp-carousel\" role=\"region\" aria-label=\"Carousel\" aria-roledescription=\"carousel\" data-cmp-variation=\"carousel-home\" data-cmp-autoplay=\"\" data-cmp-delay=\"7000\" dat…"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#nv-cs-item-mob > .nav-cs-link[aria-haspopup=\"dialog\"][aria-controls=\"country-selector-modal\"]",
+            "snippet": "<button type=\"button\" aria-expanded=\"false\" aria-haspopup=\"dialog\" aria-controls=\"country-selector-modal\" aria-label=\"Country Selector\" class=\"nav-cs-link menu-level-1 nav-tool-button\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#nv-non-gpc-text",
+            "snippet": "<p id=\"nv-non-gpc-text\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f9ff909aadb4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"b1eaf-662326a97de5c\"",
+          "last-modified": "Wed, 09 Dec 2026 12:15:36 GMT"
+        }
+      },
+      {
+        "hash": "2d702e06f589",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"b1eaf-662326a97de5c\"",
+          "last-modified": "Wed, 09 Dec 2026 12:15:36 GMT"
+        }
+      },
+      {
+        "hash": "2d702e06f589",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"b1eaf-662326a97de5c\"",
+          "last-modified": "Wed, 09 Dec 2026 12:15:36 GMT"
+        }
+      },
+      {
+        "hash": "2d702e06f589",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"b1eaf-662326a97de5c\"",
+          "last-modified": "Wed, 09 Dec 2026 12:15:36 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

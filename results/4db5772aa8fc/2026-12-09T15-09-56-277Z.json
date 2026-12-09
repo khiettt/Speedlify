@@ -1,0 +1,557 @@
+{
+  "url": "https://www.ibm.com/",
+  "name": "IBM",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1796828996277,
+  "date": "2026-12-09T15:09:56.277Z",
+  "runId": "2026-12-09T15-03-07-299Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 157843,
+  "error": null,
+  "variance": {
+    "min": 19,
+    "max": 35,
+    "spread": 16,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.ibm.com/",
+    "finalUrl": "https://www.ibm.com/us-en",
+    "redirect": {
+      "from": "https://www.ibm.com/",
+      "to": "https://www.ibm.com/us-en",
+      "chain": [
+        {
+          "url": "https://www.ibm.com/",
+          "status": 303
+        },
+        {
+          "url": "https://www.ibm.com/us-en",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        303
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 21,
+      "accessibility": 78,
+      "best-practices": 54,
+      "seo": 92,
+      "agentic-browsing": 39
+    },
+    "timings": {
+      "fcp": 4380,
+      "lcp": 18598,
+      "si": 17424,
+      "tbt": 8762,
+      "tti": 59910,
+      "cls": 0.146,
+      "ttfb": 671,
+      "maxPotentialFid": 1480,
+      "serverResponseTime": 52,
+      "networkRtt": 33.8,
+      "networkServerLatency": 161.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 79.5,
+      "resourceLoadDelay": 1119.9,
+      "resourceLoadDuration": 12.2,
+      "elementRenderDelay": 221.5
+    },
+    "weight": {
+      "total": 11382458,
+      "requests": 443,
+      "mainDocument": 58915,
+      "byType": {
+        "total": {
+          "bytes": 11382461,
+          "requests": 435
+        },
+        "script": {
+          "bytes": 7444309,
+          "requests": 192
+        },
+        "other": {
+          "bytes": 2171308,
+          "requests": 176
+        },
+        "image": {
+          "bytes": 896683,
+          "requests": 35
+        },
+        "font": {
+          "bytes": 519484,
+          "requests": 9
+        },
+        "stylesheet": {
+          "bytes": 286456,
+          "requests": 10
+        },
+        "document": {
+          "bytes": 64221,
+          "requests": 13
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 8529679,
+          "requests": 260
+        }
+      },
+      "scripts": 197,
+      "stylesheets": 10,
+      "fonts": 9
+    },
+    "thirdParty": {
+      "count": 28,
+      "bytes": 8485984,
+      "mainThreadMs": 1338.9,
+      "top": [
+        {
+          "entity": "Kaltura Video Platform",
+          "bytes": 4176775,
+          "mainThreadMs": 374,
+          "byType": {
+            "script": 1947587,
+            "other": 1916758,
+            "stylesheet": 2309,
+            "image": 295424,
+            "font": 14697
+          },
+          "typedBytes": 4176775
+        },
+        {
+          "entity": "IBM Digital Analytics",
+          "bytes": 2878947,
+          "mainThreadMs": 637.6,
+          "byType": {
+            "script": 2705546,
+            "stylesheet": 14610,
+            "other": 2715,
+            "font": 156076
+          },
+          "typedBytes": 2878947
+        },
+        {
+          "entity": "Fastly",
+          "bytes": 393782,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "image": 393782
+          },
+          "typedBytes": 393782
+        },
+        {
+          "entity": "TrustArc",
+          "bytes": 230067,
+          "mainThreadMs": 25.2,
+          "byType": {
+            "script": 67983,
+            "font": 160310,
+            "image": 849,
+            "other": 925
+          },
+          "typedBytes": 230067
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 170507,
+          "mainThreadMs": 68.8,
+          "byType": {
+            "script": 170507
+          },
+          "typedBytes": 170507
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 28410.4,
+      "byGroup": {
+        "styleLayout": 11401.2,
+        "scriptEvaluation": 10970.1,
+        "other": 3307.2,
+        "scriptParseCompile": 1635.8,
+        "paintCompositeRender": 626.8,
+        "garbageCollection": 268.6,
+        "parseHTML": 200.7
+      },
+      "bootupMs": 11710.8,
+      "longTasks": 20,
+      "longestTaskMs": 1480
+    },
+    "dom": {
+      "elements": 3023,
+      "depth": 31,
+      "maxChildren": 75
+    },
+    "waste": {
+      "unusedJsBytes": 2790872,
+      "unusedCssBytes": 1808635,
+      "legacyJsBytes": 154064,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 36981,
+      "unminifiedCssBytes": 72351,
+      "renderBlockingMs": 3793,
+      "renderBlockingCount": 19,
+      "poorlyCachedBytes": 5243421.918174649,
+      "poorlyCachedCount": 115
+    },
+    "accessibility": {
+      "failingCount": 7,
+      "applicableCount": 32,
+      "failingNodes": 17,
+      "failing": [
+        {
+          "id": "aria-required-parent",
+          "title": "`[role]`s are not contained by their required parent element",
+          "weight": 10,
+          "nodes": 11
+        },
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "aria-required-children",
+          "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 31
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 4
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 11
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h2",
+      "legacyHttpRequests": 18,
+      "redirectMs": 820.6,
+      "consoleErrors": 4,
+      "baselineLimitedFeatures": 88
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4072.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-09T15:10:51.767Z",
+      "runtimeMs": 30706.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1694.1,
+    "resourceLoadDelay": 11667.1,
+    "resourceLoadDuration": 1454.9,
+    "elementRenderDelay": 75.6
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "2.8.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "akamai",
+      "name": "Akamai",
+      "icon": "Akamai",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AkamaiGHost"
+    },
+    "violations": 77,
+    "passes": 1428,
+    "incomplete": 32,
+    "violationRules": 9,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 67,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "c4d-masthead-logo",
+            "snippet": "<c4d-masthead-logo data-autoid=\"c4d--masthead-logo\" size=\"\" slot=\"brand\"></c4d-masthead-logo>"
+          },
+          {
+            "selector": ".cds--col-lg-6 > div:nth-child(1)",
+            "snippet": "<div>"
+          },
+          {
+            "selector": ".lead-in",
+            "snippet": "<span class=\"lead-in\">"
+          },
+          {
+            "selector": ".cds--col-lg-8",
+            "snippet": "<div class=\"cds--col-lg-8 leadspace-expanded__column leadspace-expanded__column--media\">"
+          },
+          {
+            "selector": ".cds--col > div:nth-child(1)",
+            "snippet": "<div> <!-- ALN semantic override (h2 → p when eyebrow exists) --> <!-- DEFAULT h2 behavior (non-ALN OR no eyebrow) --> <h5 class=\"expressive-heading-02 \" data-heading-level-original=\"none\" aria-level…"
+          }
+        ]
+      },
+      {
+        "id": "aria-required-parent",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Certain ARIA roles must be contained by particular parents",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[kind=\"primary\"][target=\"_self\"] > c4d-button-group-item",
+            "snippet": "<c4d-button-group-item target=\"_self\" kind=\"primary\" cta-type=\"local\" data-aem-autoid=\"aem--leadspace_cta-0\" data-video-modal-typ...=\"media-center\" href=\"https://www.ibm.com/...\" data-autoid=\"c4d--bu…"
+          },
+          {
+            "selector": "a[kind=\"tertiary\"][target=\"_self\"] > c4d-button-group-item",
+            "snippet": "<c4d-button-group-item target=\"_self\" kind=\"tertiary\" cta-type=\"local\" data-aem-autoid=\"aem--leadspace_cta-1\" data-video-modal-typ...=\"media-center\" href=\"https://www.ibm.com/...\" data-autoid=\"c4d--b…"
+          },
+          {
+            "selector": "c4d-link-list-item-cta",
+            "snippet": "<c4d-link-list-item-cta cta-type=\"local\" icon-placement=\"right\" role=\"listitem\" target=\"_self\" data-video-modal-type=\"media-center\" href=\"https://www.ibm.com/products?lnk=hpfp9us\" data-autoid=\"c4d--l…"
+          }
+        ]
+      },
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "ARIA hidden element must not be focusable or contain focusable elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "c4d-promo-banner .banner-content",
+            "snippet": "<div class=\"banner-content\" part=\"content\" aria-hidden=\"true\"> <slot></slot> </div>"
+          }
+        ]
+      },
+      {
+        "id": "aria-required-children",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Certain ARIA roles must contain particular children",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "c4d-button-group",
+            "snippet": "<c4d-button-group class=\"leadspace-expanded__action leadspace-expanded__action--button-group\" data-autoid=\"c4d--button-group\" role=\"list\" style=\"--c4d--button-group--item-count: 2;\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-banner-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Banner landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-banner-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#truste-consent-track",
+            "snippet": "<div id=\"truste-consent-track\" class=\"tc-track tc-hide ta-show ta-display-block\" role=\"banner\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-banner",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one banner landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#consent_blackbar",
+            "snippet": "<div id=\"consent_blackbar\" role=\"banner\" aria-label=\"consent_blackbar\" lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" style=\"--c4d-sticky-header-height: 49px;\">"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href=\"javascript:void(0)\"]",
+            "snippet": "<a href=\"javascript:void(0)\" onclick=\"truste.eu.clickListener()\">cookie&nbsp;preferences</a>"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "c4d-link-list[type=\"vertical\"] .c4d--link-list__list--vertical",
+            "snippet": "<ul part=\"list\" name=\"list\" class=\" c4d--link-list__list--vertical \"> <slot></slot> </ul>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "09d6ca543702",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"572a7-66234c39e3820-gzip\"",
+          "last-modified": "Wed, 09 Dec 2026 15:03:40 GMT"
+        }
+      },
+      {
+        "hash": "09d6ca543702",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"572a7-66234c39e3820-gzip\"",
+          "last-modified": "Wed, 09 Dec 2026 15:03:40 GMT"
+        }
+      },
+      {
+        "hash": "7fe43788f257",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"584a9-66234d20130fa-gzip\"",
+          "last-modified": "Wed, 09 Dec 2026 15:07:41 GMT"
+        }
+      },
+      {
+        "hash": "7fe43788f257",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"584a9-66234d20130fa-gzip\"",
+          "last-modified": "Wed, 09 Dec 2026 15:07:41 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
