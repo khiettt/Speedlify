@@ -1,0 +1,363 @@
+{
+  "url": "https://nordcraft.com/",
+  "name": "Nordcraft",
+  "group": "builders",
+  "groupName": "Website Builders",
+  "timestamp": 1796882991661,
+  "date": "2026-12-10T06:09:51.661Z",
+  "runId": "2026-12-10T05-48-07-562Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 139150,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 42,
+    "max": 50,
+    "spread": 8,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://nordcraft.com/",
+    "finalUrl": "https://nordcraft.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 42,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2648,
+      "lcp": 13634,
+      "si": 6887,
+      "tbt": 1078,
+      "tti": 21530,
+      "cls": 0,
+      "ttfb": 827,
+      "maxPotentialFid": 584,
+      "serverResponseTime": 750,
+      "networkRtt": 7.7,
+      "networkServerLatency": 185.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 827.1,
+      "resourceLoadDelay": 58.7,
+      "resourceLoadDuration": 69.1,
+      "elementRenderDelay": 1029.4
+    },
+    "weight": {
+      "total": 7364119,
+      "requests": 98,
+      "mainDocument": 282674,
+      "byType": {
+        "total": {
+          "bytes": 7364119,
+          "requests": 93
+        },
+        "media": {
+          "bytes": 4495449,
+          "requests": 14
+        },
+        "font": {
+          "bytes": 1358206,
+          "requests": 10
+        },
+        "image": {
+          "bytes": 737501,
+          "requests": 29
+        },
+        "document": {
+          "bytes": 282674,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 253697,
+          "requests": 29
+        },
+        "script": {
+          "bytes": 168452,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 68140,
+          "requests": 4
+        },
+        "third-party": {
+          "bytes": 46345,
+          "requests": 1
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 4,
+      "fonts": 10
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 46345,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "Cloudinary",
+          "bytes": 46345,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 46345
+          },
+          "typedBytes": 46345
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 7512.3,
+      "byGroup": {
+        "other": 3347.4,
+        "styleLayout": 1751,
+        "scriptEvaluation": 1586.4,
+        "paintCompositeRender": 501.4,
+        "garbageCollection": 166.9,
+        "parseHTML": 155.9,
+        "scriptParseCompile": 3.3
+      },
+      "bootupMs": 1587.2,
+      "longTasks": 20,
+      "longestTaskMs": 584
+    },
+    "dom": {
+      "elements": 8022,
+      "depth": 24,
+      "maxChildren": 112
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 73027,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 304,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 4797828.433333332,
+      "poorlyCachedCount": 45
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 31,
+      "failingNodes": 7,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 7
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 51
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3087,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-10T06:09:52.916Z",
+      "runtimeMs": 23240.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.1,
+    "resourceLoadDelay": 11899.8,
+    "resourceLoadDuration": 1826.9,
+    "elementRenderDelay": 3598.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a67a18684ec64709-IAD",
+      "server": "cloudflare",
+      "x-powered-by": "Nordcraft"
+    },
+    "violations": 12,
+    "passes": 4630,
+    "incomplete": 194,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".exPCoa",
+            "snippet": "<a href=\"/mcp\" aria-label=\"Connect your AI tool to Nordcraft\" data-id=\"0.2.0.3.1.0\" data-node-id=\"root\" class=\"exPCoa nc-apple:ujOUe64FfSmQ9N11xkR3n dHSEef\">"
+          },
+          {
+            "selector": ".eUQUJx",
+            "snippet": "<button type=\"button\" aria-label=\"Editorial theme preview\" data-id=\"0.2.5.1.2.2.0.0.0\" data-node-id=\"root\" class=\"cpWlYF nc-apple-theme-wall:themePreview eUQUJx\">"
+          },
+          {
+            "selector": ".eAsUxx",
+            "snippet": "<button type=\"button\" aria-label=\"Nordcraft theme preview\" aria-pressed=\"true\" data-id=\"0.2.5.1.2.2.0.0.0(1)\" data-node-id=\"root\" class=\"cpWlYF selected nc-apple-theme-wall:themePreview eAsUxx\">"
+          },
+          {
+            "selector": ".dcnrDS",
+            "snippet": "<button type=\"button\" aria-label=\"Studio theme preview\" data-id=\"0.2.5.1.2.2.0.0.0(2)\" data-node-id=\"root\" class=\"cpWlYF nc-apple-theme-wall:themePreview dcnrDS\">"
+          },
+          {
+            "selector": ".LqJVJ",
+            "snippet": "<button type=\"button\" aria-label=\"Botanical theme preview\" data-id=\"0.2.5.1.2.2.0.0.0(3)\" data-node-id=\"root\" class=\"cpWlYF nc-apple-theme-wall:themePreview LqJVJ\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".dYirtx",
+            "snippet": "<div data-id=\"0.2.9.2.1.2\" data-node-id=\"BHVNO8SQw1dHy60MVvQNW\" class=\"dYirtx\">"
+          },
+          {
+            "selector": ".dMenZZ",
+            "snippet": "<div data-id=\"0.2.9.2.1.4.1\" data-node-id=\"k_CIeHo5qNia-v1lQpIk8\" class=\"dMenZZ\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-main-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Main landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#timeline-HaYK8As3m5XZKZDb67BDj",
+            "snippet": "<main id=\"timeline-HaYK8As3m5XZKZDb67BDj\" data-id=\"0.2.7.0[default].1.10.1.1.0\" data-node-id=\"root\" class=\"czjetq website-css-animation-ball:q5SfgtQAHRDUY7Ogz8mBs cqeCJx\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "main[data-id=\"0.2\"]",
+            "snippet": "<main data-id=\"0.2\" data-node-id=\"mainContent\" class=\"bCOrlZ\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "main[data-id=\"0.2\"]",
+            "snippet": "<main data-id=\"0.2\" data-node-id=\"mainContent\" class=\"bCOrlZ\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "2b4e9d6f4798",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "058bd6e75a40",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "bd16467b9da5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "ef56e92170c2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
