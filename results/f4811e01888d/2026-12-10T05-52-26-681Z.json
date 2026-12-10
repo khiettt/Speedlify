@@ -1,0 +1,287 @@
+{
+  "url": "https://maful.web.id/",
+  "name": "maful.web.id",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796881946681,
+  "date": "2026-12-10T05:52:26.681Z",
+  "runId": "2026-12-10T05-48-09-505Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 22107,
+  "error": null,
+  "variance": {
+    "min": 98,
+    "max": 99,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://maful.web.id/",
+    "finalUrl": "https://maful.id/",
+    "redirect": {
+      "from": "https://maful.web.id/",
+      "to": "https://maful.id/",
+      "chain": [
+        {
+          "url": "https://maful.web.id/",
+          "status": 308
+        },
+        {
+          "url": "https://maful.id/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        308
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1795,
+      "lcp": 1795,
+      "si": 1795,
+      "tbt": 82,
+      "tti": 3903,
+      "cls": 0,
+      "ttfb": 495,
+      "maxPotentialFid": 81,
+      "serverResponseTime": 54,
+      "networkRtt": 17.8,
+      "networkServerLatency": 45.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 425.1,
+      "elementRenderDelay": 165.7
+    },
+    "weight": {
+      "total": 138560,
+      "requests": 13,
+      "mainDocument": 9054,
+      "byType": {
+        "total": {
+          "bytes": 134651,
+          "requests": 12
+        },
+        "font": {
+          "bytes": 103474,
+          "requests": 5
+        },
+        "script": {
+          "bytes": 10478,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 9054,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 6018,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 5627,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 10691,
+          "requests": 2
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 1,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 138347,
+      "mainThreadMs": 108.5,
+      "top": [
+        {
+          "entity": "maful.id",
+          "bytes": 127869,
+          "mainThreadMs": 97.5,
+          "byType": {
+            "document": 9054,
+            "stylesheet": 6018,
+            "other": 9323,
+            "font": 103474
+          },
+          "typedBytes": 127869
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10478,
+          "mainThreadMs": 11,
+          "byType": {
+            "script": 10478
+          },
+          "typedBytes": 10478
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4564.3,
+      "byGroup": {
+        "other": 3988.2,
+        "scriptEvaluation": 465.7,
+        "styleLayout": 45.6,
+        "paintCompositeRender": 32,
+        "parseHTML": 14.9,
+        "garbageCollection": 14.1,
+        "scriptParseCompile": 3.8
+      },
+      "bootupMs": 443.3,
+      "longTasks": 20,
+      "longestTaskMs": 81
+    },
+    "dom": {
+      "elements": 141,
+      "depth": 10,
+      "maxChildren": 6
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10483,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 157,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 4191.2,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 823.1,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 40
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2513,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-10T05:52:27.915Z",
+      "runtimeMs": 7016.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.12",
+      "source": "meta",
+      "raw": "Astro v7.4.12"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.12"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "iad1::bqsc7-1796881967314-6bca1d5c3be0"
+    },
+    "violations": 0,
+    "passes": 232,
+    "incomplete": 8,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "6296742a27b8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "6296742a27b8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "6296742a27b8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
