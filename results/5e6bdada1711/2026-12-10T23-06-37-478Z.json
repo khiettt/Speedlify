@@ -1,0 +1,377 @@
+{
+  "url": "https://makotokw.com/",
+  "name": "makotokw.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1796943997478,
+  "date": "2026-12-10T23:06:37.478Z",
+  "runId": "2026-12-10T23-03-07-052Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 27805,
+  "error": null,
+  "variance": {
+    "min": 58,
+    "max": 75,
+    "spread": 17,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://makotokw.com/",
+    "finalUrl": "https://makotokw.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 75,
+      "accessibility": 87,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1559,
+      "lcp": 6910,
+      "si": 1559,
+      "tbt": 74,
+      "tti": 6910,
+      "cls": 0.04,
+      "ttfb": 473,
+      "maxPotentialFid": 105,
+      "serverResponseTime": 189,
+      "networkRtt": 0.1,
+      "networkServerLatency": 46.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 190.7,
+      "resourceLoadDelay": 103.1,
+      "resourceLoadDuration": 26,
+      "elementRenderDelay": 26.3
+    },
+    "weight": {
+      "total": 1138460,
+      "requests": 22,
+      "mainDocument": 2196,
+      "byType": {
+        "total": {
+          "bytes": 1135665,
+          "requests": 20
+        },
+        "font": {
+          "bytes": 365584,
+          "requests": 5
+        },
+        "script": {
+          "bytes": 354412,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 298203,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 73821,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 41449,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 2196,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 262392,
+          "requests": 7
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 3,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 262392,
+      "mainThreadMs": 36.1,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 168820,
+          "mainThreadMs": 30.6,
+          "byType": {
+            "script": 168820
+          },
+          "typedBytes": 168820
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 45583,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 2587,
+            "font": 42996
+          },
+          "typedBytes": 45583
+        },
+        {
+          "entity": "GitHub",
+          "bytes": 28683,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 28683
+          },
+          "typedBytes": 28683
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10330,
+          "mainThreadMs": 5.2,
+          "byType": {
+            "script": 10330
+          },
+          "typedBytes": 10330
+        },
+        {
+          "entity": "Gravatar",
+          "bytes": 8976,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 8976
+          },
+          "typedBytes": 8976
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 584.4,
+      "byGroup": {
+        "scriptEvaluation": 246.8,
+        "other": 169.3,
+        "styleLayout": 84.6,
+        "scriptParseCompile": 45.2,
+        "parseHTML": 15.8,
+        "paintCompositeRender": 14.3,
+        "garbageCollection": 8.3
+      },
+      "bootupMs": 273.7,
+      "longTasks": 3,
+      "longestTaskMs": 105
+    },
+    "dom": {
+      "elements": 222,
+      "depth": 15,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 179052,
+      "unusedCssBytes": 66923,
+      "legacyJsBytes": 21636,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1536,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 332800.3,
+      "poorlyCachedCount": 11
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 25,
+      "failingNodes": 34,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 30
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "aria-roles",
+          "title": "`[role]` values are not valid",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 30
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4283.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-10T23:06:58.171Z",
+      "runtimeMs": 6877.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "vue",
+        "fontawesome"
+      ],
+      "markVersions": {
+        "vue": "3.5.33"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a67fe747589df26d-DTW",
+      "server": "cloudflare"
+    },
+    "violations": 32,
+    "passes": 345,
+    "incomplete": 0,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 30,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".topSubSection-software > div:nth-child(2) > .entry:nth-child(1) > .entry-header > .entry-date",
+            "snippet": "<span class=\"entry-date\">2026</span>"
+          },
+          {
+            "selector": ".topSubSection-software > div:nth-child(2) > .entry:nth-child(2) > .entry-header > .entry-date",
+            "snippet": "<span class=\"entry-date\">2026</span>"
+          },
+          {
+            "selector": ".topSubSection-software > div:nth-child(2) > .entry:nth-child(3) > .entry-header > .entry-date",
+            "snippet": "<span class=\"entry-date\">2019</span>"
+          },
+          {
+            "selector": ".topSubSection-software > div:nth-child(2) > .entry:nth-child(4) > .entry-header > .entry-date",
+            "snippet": "<span class=\"entry-date\">2019</span>"
+          },
+          {
+            "selector": ".topSubSection-software > div:nth-child(2) > .entry:nth-child(5) > .entry-header > .entry-date",
+            "snippet": "<span class=\"entry-date\">2018</span>"
+          }
+        ]
+      },
+      {
+        "id": "aria-roles",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "ARIA roles used must conform to valid values",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-roles?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "footer",
+            "snippet": "<footer class=\"footer\" role=\"footer\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "78fc72615e2e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Wed, 27 May 2026 00:06:54 GMT"
+        }
+      },
+      {
+        "hash": "78fc72615e2e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Wed, 27 May 2026 00:06:54 GMT"
+        }
+      },
+      {
+        "hash": "78fc72615e2e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Wed, 27 May 2026 00:06:54 GMT"
+        }
+      },
+      {
+        "hash": "78fc72615e2e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Wed, 27 May 2026 00:06:54 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
