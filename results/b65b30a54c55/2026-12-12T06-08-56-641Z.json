@@ -1,0 +1,259 @@
+{
+  "url": "https://v8.dev/",
+  "name": "v8.dev",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797055736641,
+  "date": "2026-12-12T06:08:56.641Z",
+  "runId": "2026-12-12T05-57-26-606Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 17891,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://v8.dev/",
+    "finalUrl": "https://v8.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 761,
+      "lcp": 761,
+      "si": 761,
+      "tbt": 0,
+      "tti": 761,
+      "cls": 0,
+      "ttfb": 602,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 2,
+      "networkRtt": 0,
+      "networkServerLatency": 2.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 3.5,
+      "elementRenderDelay": 26.3
+    },
+    "weight": {
+      "total": 17327,
+      "requests": 9,
+      "mainDocument": 1527,
+      "byType": {
+        "total": {
+          "bytes": 17327,
+          "requests": 9
+        },
+        "other": {
+          "bytes": 7817,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 3022,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 3009,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 1952,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 1527,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 103.3,
+      "byGroup": {
+        "other": 60.4,
+        "styleLayout": 16.8,
+        "scriptEvaluation": 15.8,
+        "paintCompositeRender": 4.5,
+        "parseHTML": 4,
+        "scriptParseCompile": 1.8
+      },
+      "bootupMs": 0,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 103,
+      "depth": 8,
+      "maxChildren": 10
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 798.2999999999998,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 16,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 15
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4470,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-12T06:09:08.731Z",
+      "runtimeMs": 5260.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "x-served-by": "cache-chi-kmdw8640091-CHI"
+    },
+    "violations": 1,
+    "passes": 215,
+    "incomplete": 0,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#header > h1",
+            "snippet": "<h1><a href=\"/\">V8</a></h1>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b985239dc55b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"ec22dbc3d2e9a2fbd94893aa6f15f35555a83437a1ac895224e16a40a936d45c-br\"",
+          "last-modified": "Mon, 20 Jul 2026 08:48:53 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "b985239dc55b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"ec22dbc3d2e9a2fbd94893aa6f15f35555a83437a1ac895224e16a40a936d45c-br\"",
+          "last-modified": "Mon, 20 Jul 2026 08:48:53 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "b985239dc55b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"ec22dbc3d2e9a2fbd94893aa6f15f35555a83437a1ac895224e16a40a936d45c-br\"",
+          "last-modified": "Mon, 20 Jul 2026 08:48:53 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "b985239dc55b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"ec22dbc3d2e9a2fbd94893aa6f15f35555a83437a1ac895224e16a40a936d45c-br\"",
+          "last-modified": "Mon, 20 Jul 2026 08:48:53 GMT",
+          "x-cache": "HIT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
