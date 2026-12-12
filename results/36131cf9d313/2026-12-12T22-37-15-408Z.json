@@ -1,0 +1,430 @@
+{
+  "url": "https://www.hairscalpcenter.com/en",
+  "name": "www.hairscalpcenter.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797115035408,
+  "date": "2026-12-12T22:37:15.408Z",
+  "runId": "2026-12-12T22-27-23-335Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 29572,
+  "error": null,
+  "variance": {
+    "min": 73,
+    "max": 75,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.hairscalpcenter.com/en",
+    "finalUrl": "https://www.hairscalpcenter.com/en/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 74,
+      "accessibility": 86,
+      "best-practices": 73,
+      "seo": 83,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1133,
+      "lcp": 5578,
+      "si": 2151,
+      "tbt": 273,
+      "tti": 8260,
+      "cls": 0.048,
+      "ttfb": 628,
+      "maxPotentialFid": 193,
+      "serverResponseTime": 28,
+      "networkRtt": 3,
+      "networkServerLatency": 60
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 130.4,
+      "resourceLoadDelay": 30.3,
+      "resourceLoadDuration": 107.6,
+      "elementRenderDelay": 35.7
+    },
+    "weight": {
+      "total": 1465735,
+      "requests": 44,
+      "mainDocument": 46688,
+      "byType": {
+        "total": {
+          "bytes": 1438355,
+          "requests": 32
+        },
+        "script": {
+          "bytes": 708323,
+          "requests": 7
+        },
+        "image": {
+          "bytes": 527088,
+          "requests": 12
+        },
+        "font": {
+          "bytes": 136752,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 46688,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 11697,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 7807,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 675423,
+          "requests": 11
+        }
+      },
+      "scripts": 7,
+      "stylesheets": 1,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 675485,
+      "mainThreadMs": 185.4,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 515718,
+          "mainThreadMs": 141.8,
+          "byType": {
+            "script": 515718
+          },
+          "typedBytes": 515718
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 156517,
+          "mainThreadMs": 42.5,
+          "byType": {
+            "script": 156500,
+            "image": 17
+          },
+          "typedBytes": 156517
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 3124,
+          "mainThreadMs": 1.1,
+          "byType": {
+            "script": 3124
+          },
+          "typedBytes": 3124
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 126,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 64,
+            "other": 62
+          },
+          "typedBytes": 126
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1640.9,
+      "byGroup": {
+        "scriptEvaluation": 826.3,
+        "other": 352.9,
+        "styleLayout": 173.7,
+        "scriptParseCompile": 153.3,
+        "paintCompositeRender": 61.8,
+        "parseHTML": 39.5,
+        "garbageCollection": 33.3
+      },
+      "bootupMs": 971.7,
+      "longTasks": 7,
+      "longestTaskMs": 193
+    },
+    "dom": {
+      "elements": 1799,
+      "depth": 22,
+      "maxChildren": 18
+    },
+    "waste": {
+      "unusedJsBytes": 296963,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 22364,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 138258.6666666667,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 25,
+      "failingNodes": 18,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 11
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 3
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 5
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 778.2,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 27
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3055.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-12T22:37:35.288Z",
+      "runtimeMs": 8658.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome",
+        "alpine"
+      ],
+      "markVersions": {
+        "alpine": "3.14.9"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M9P6F3CAPG5SMSD934M6BFTK"
+    },
+    "violations": 20,
+    "passes": 1325,
+    "incomplete": 61,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 11,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "p:nth-child(1) > a[href$=\"scalp-micropigmentation/\"]",
+            "snippet": "<a class=\"text-primary hover:underline\" href=\"/en/scalp-micropigmentation/\">Scalp Micro Pigmentation (SMP)</a>"
+          },
+          {
+            "selector": ".hover\\:underline.text-primary:nth-child(3)",
+            "snippet": "<a class=\"text-primary hover:underline\" href=\"/en/scalp-micropigmentation/treatments/smp-for-men/\">men</a>"
+          },
+          {
+            "selector": ".hover\\:underline.text-primary:nth-child(4)",
+            "snippet": "<a class=\"text-primary hover:underline\" href=\"/en/scalp-micropigmentation/treatments/smp-for-women/\">women</a>"
+          },
+          {
+            "selector": ".hover\\:underline.text-primary:nth-child(5)",
+            "snippet": "<a class=\"text-primary hover:underline\" href=\"/en/scalp-micropigmentation/treatments//smp-for-scar-camouflage/\">scars</a>"
+          },
+          {
+            "selector": "p:nth-child(2) > .hover\\:underline.text-primary[href$=\"about-us/\"]",
+            "snippet": "<a class=\"text-primary hover:underline\" href=\"/en/about-us/\">certified</a>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".hover\\:.text-gray-300:nth-child(1)",
+            "snippet": "<a href=\"https://facebook.com/hairscalpcenter\" class=\"text-gray-300 hover:\">"
+          },
+          {
+            "selector": ".hover\\:.text-gray-300:nth-child(2)",
+            "snippet": "<a href=\"https://instagram.com/hairscalpcenterbkk\" class=\"text-gray-300 hover:\">"
+          },
+          {
+            "selector": ".hover\\:.text-gray-300:nth-child(3)",
+            "snippet": "<a href=\"https://www.youtube.com/c/hairscalpcenter\" class=\"text-gray-300 hover:\">"
+          },
+          {
+            "selector": ".hover\\:.text-gray-300[href$=\"qw05emN\"]",
+            "snippet": "<a href=\"https://lin.ee/qw05emN\" class=\"text-gray-300 hover:\">"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".p-2",
+            "snippet": "<button type=\"button\" class=\"bg-white rounded-md ...\" aria-expanded=\"false\" :aria-expanded=\"mobileMenuOpen.toStr...\" @click=\"mobileMenuOpen = !mo...\">"
+          },
+          {
+            "selector": ".xl\\:hidden.justify-end.items-center > .relative:nth-child(1) > .-my-1.focus\\:ring-offset-gray-100[\\@click=\"newsPanelOpen = !newsPanelOpen\"]",
+            "snippet": "<button class=\"-my-1 w-8 h-8 rounded-lg flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-100 focus:ring-primary\" @click=\"newsPanelOpen = !ne…"
+          },
+          {
+            "selector": ".border-transparent[\\@click=\"chatPanelOpen = true\"]",
+            "snippet": "<button class=\"border border-transparent focus:outline-none\" @click=\"chatPanelOpen = true\">"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "nodes": 2,
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".xl\\:grow-0.xl\\:justify-start[href$=\"en/\"] > .w-auto.sm\\:h-10[alt=\"Hair Scalp Center\"]",
+            "snippet": "<img class=\"h-8 w-auto sm:h-10\" src=\"data:image/svg+xml,%...\" alt=\"Hair Scalp Center\">"
+          },
+          {
+            "selector": "a[href=\"/en\"] > .w-auto.sm\\:h-10[alt=\"Hair Scalp Center\"]",
+            "snippet": "<img class=\"h-8 w-auto sm:h-10 m...\" src=\"data:image/svg+xml,%...\" alt=\"Hair Scalp Center\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "764ea2b09bc2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"de1f41cf66893178182db367dfb3e4bc-ssl\""
+        }
+      },
+      {
+        "hash": "764ea2b09bc2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "10",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535991",
+          "etag": "W/\"de1f41cf66893178182db367dfb3e4bc-ssl\""
+        }
+      },
+      {
+        "hash": "764ea2b09bc2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "19",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535982",
+          "etag": "W/\"de1f41cf66893178182db367dfb3e4bc-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

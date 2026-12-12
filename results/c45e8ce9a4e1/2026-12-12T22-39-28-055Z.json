@@ -1,0 +1,349 @@
+{
+  "url": "https://www.usac.ucla.edu/",
+  "name": "usac.ucla.edu",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797115168055,
+  "date": "2026-12-12T22:39:28.055Z",
+  "runId": "2026-12-12T22-27-23-335Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 28795,
+  "error": null,
+  "variance": {
+    "min": 62,
+    "max": 63,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.usac.ucla.edu/",
+    "finalUrl": "https://www.usac.ucla.edu/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 63,
+      "accessibility": 94,
+      "best-practices": 100,
+      "seo": 85,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2660,
+      "lcp": 13209,
+      "si": 4346,
+      "tbt": 284,
+      "tti": 13282,
+      "cls": 0,
+      "ttfb": 703,
+      "maxPotentialFid": 306,
+      "serverResponseTime": 56,
+      "networkRtt": 0.5,
+      "networkServerLatency": 102.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 58,
+      "elementRenderDelay": 597.6
+    },
+    "weight": {
+      "total": 3349003,
+      "requests": 77,
+      "mainDocument": 43260,
+      "byType": {
+        "total": {
+          "bytes": 3349003,
+          "requests": 77
+        },
+        "image": {
+          "bytes": 1712578,
+          "requests": 8
+        },
+        "script": {
+          "bytes": 1319678,
+          "requests": 51
+        },
+        "stylesheet": {
+          "bytes": 166498,
+          "requests": 10
+        },
+        "font": {
+          "bytes": 83510,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 43260,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 23479,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3305660,
+          "requests": 75
+        }
+      },
+      "scripts": 51,
+      "stylesheets": 10,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 3305660,
+      "mainThreadMs": 240.5,
+      "top": [
+        {
+          "entity": "squarespace-cdn.com",
+          "bytes": 1810205,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1712578,
+            "other": 23396,
+            "font": 74231
+          },
+          "typedBytes": 1810205
+        },
+        {
+          "entity": "Squarespace",
+          "bytes": 994143,
+          "mainThreadMs": 194.9,
+          "byType": {
+            "script": 821791,
+            "stylesheet": 163073,
+            "font": 9279
+          },
+          "typedBytes": 994143
+        },
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 347341,
+          "mainThreadMs": 30.3,
+          "byType": {
+            "script": 347341
+          },
+          "typedBytes": 347341
+        },
+        {
+          "entity": "sqspcdn.com",
+          "bytes": 120450,
+          "mainThreadMs": 8.1,
+          "byType": {
+            "script": 117025,
+            "stylesheet": 3425
+          },
+          "typedBytes": 120450
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 33521,
+          "mainThreadMs": 7.2,
+          "byType": {
+            "script": 33521
+          },
+          "typedBytes": 33521
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2628,
+      "byGroup": {
+        "scriptEvaluation": 809,
+        "other": 724.4,
+        "styleLayout": 549.2,
+        "scriptParseCompile": 347.2,
+        "parseHTML": 98.9,
+        "paintCompositeRender": 62.3,
+        "garbageCollection": 37
+      },
+      "bootupMs": 881.4,
+      "longTasks": 10,
+      "longestTaskMs": 306
+    },
+    "dom": {
+      "elements": 981,
+      "depth": 21,
+      "maxChildren": 20
+    },
+    "waste": {
+      "unusedJsBytes": 353225,
+      "unusedCssBytes": 132628,
+      "legacyJsBytes": 91683,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2442,
+      "renderBlockingCount": 8,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 26,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 3
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 48
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2910,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-12T22:39:47.557Z",
+      "runtimeMs": 8415.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {
+        "fontawesome": "5.12.1"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "Squarespace",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Squarespace"
+    },
+    "violations": 3,
+    "passes": 600,
+    "incomplete": 23,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#block-9e081d59ed7413ddee45 > .sqs-block-content > .sqs-text-block-container > .sqs-html-content[data-sqsp-text-block-content=\"\"] > h3",
+            "snippet": "<h3 style=\"white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.8s; transition-delay: 0.158333s;\" data-rte-preserve-empty=\"true\" class=\"preSlide slideIn\">Your <em>voice</em…"
+          },
+          {
+            "selector": "#block-424f2b2c5749b3b10c42 > .sqs-block-content > .sqs-text-block-container > .sqs-html-content[data-sqsp-text-block-content=\"\"] > h4",
+            "snippet": "<h4 style=\"text-align: justify; white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.8s; transition-delay: 0.325s;\" data-rte-preserve-empty=\"true\" class=\"preFade\">"
+          },
+          {
+            "selector": "#block-257b3fdd36147a5d64cb > .sqs-block-content > .sqs-text-block-container > .sqs-html-content[data-sqsp-text-block-content=\"\"] > h3",
+            "snippet": "<h3 style=\"white-space: pre-wrap; transition-timing-function: ease; transition-duration: 0.8s; transition-delay: 0.475s;\" data-rte-preserve-empty=\"true\" class=\"preSlide\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "78bf3123485b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1641",
+          "etag": "W/\"597bef61a9fc15b71e3b5af7adb01dce\""
+        }
+      },
+      {
+        "hash": "78bf3123485b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1650",
+          "etag": "W/\"597bef61a9fc15b71e3b5af7adb01dce\""
+        }
+      },
+      {
+        "hash": "78bf3123485b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1659",
+          "etag": "W/\"597bef61a9fc15b71e3b5af7adb01dce\""
+        }
+      },
+      {
+        "hash": "78bf3123485b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1666",
+          "etag": "W/\"597bef61a9fc15b71e3b5af7adb01dce\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
