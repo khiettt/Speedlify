@@ -1,0 +1,336 @@
+{
+  "url": "https://www.ellyloel.com/",
+  "name": "www.ellyloel.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797115158251,
+  "date": "2026-12-12T22:39:18.251Z",
+  "runId": "2026-12-12T22-27-20-745Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 25601,
+  "error": null,
+  "variance": {
+    "min": 72,
+    "max": 83,
+    "spread": 11,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.ellyloel.com/",
+    "finalUrl": "https://www.ellyloel.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 74,
+      "accessibility": 96,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 77
+    },
+    "timings": {
+      "fcp": 1099,
+      "lcp": 4249,
+      "si": 1539,
+      "tbt": 55,
+      "tti": 4634,
+      "cls": 0.235,
+      "ttfb": 499,
+      "maxPotentialFid": 101,
+      "serverResponseTime": 130,
+      "networkRtt": 0.9,
+      "networkServerLatency": 161.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 131.8,
+      "elementRenderDelay": 221.3
+    },
+    "weight": {
+      "total": 605436,
+      "requests": 42,
+      "mainDocument": 24692,
+      "byType": {
+        "total": {
+          "bytes": 602052,
+          "requests": 41
+        },
+        "font": {
+          "bytes": 319567,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 109201,
+          "requests": 17
+        },
+        "script": {
+          "bytes": 70179,
+          "requests": 7
+        },
+        "image": {
+          "bytes": 45487,
+          "requests": 12
+        },
+        "stylesheet": {
+          "bytes": 32926,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 24692,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 47991,
+          "requests": 16
+        }
+      },
+      "scripts": 7,
+      "stylesheets": 1,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 47991,
+      "mainThreadMs": 9.2,
+      "top": [
+        {
+          "entity": "Cloudinary",
+          "bytes": 26200,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 26200
+          },
+          "typedBytes": 26200
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 20694,
+          "mainThreadMs": 9.1,
+          "byType": {
+            "script": 20694
+          },
+          "typedBytes": 20694
+        },
+        {
+          "entity": "goatcounter.com",
+          "bytes": 1061,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 1061
+          },
+          "typedBytes": 1061
+        },
+        {
+          "entity": "cloudflareinsights.com",
+          "bytes": 36,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 36
+          },
+          "typedBytes": 36
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1048.3,
+      "byGroup": {
+        "scriptEvaluation": 309.6,
+        "styleLayout": 306.7,
+        "other": 276.6,
+        "parseHTML": 73.3,
+        "paintCompositeRender": 47.3,
+        "scriptParseCompile": 17.7,
+        "garbageCollection": 17
+      },
+      "bootupMs": 318.1,
+      "longTasks": 4,
+      "longestTaskMs": 101
+    },
+    "dom": {
+      "elements": 642,
+      "depth": 13,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 25715,
+      "legacyJsBytes": 20704,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2964,
+      "unminifiedCssBytes": 3607,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 8277.6,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 28,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 73
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2782.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-12T22:39:27.936Z",
+      "runtimeMs": 7497.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "3.1.7",
+      "source": "meta",
+      "raw": "Eleventy v3.1.7"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v3.1.7"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a69039ff4c607aa4-LAX",
+      "server": "cloudflare"
+    },
+    "violations": 2,
+    "passes": 1015,
+    "incomplete": 90,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h1",
+            "snippet": "<h1> <span class=\"[ stroke ]\" style=\"--thickness: 0.02em; --fill-color: var(--accent-bg); --stroke-color: var(--accent-border);\">Elly Loel</span> <svg width=\"100%\" viewBox=\"0 0 75 20\"> <text lengthAd…"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".song",
+            "snippet": "<a href=\"https://listenbrainz.org/track/undefined\" class=\"[ song ][ u-url ][ link-icon-start text-decoration-none move-link-styling-to-child ]\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "cf95616da342",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "9d80ca9310bb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "6d87e05dbd31",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "cf95616da342",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
