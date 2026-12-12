@@ -1,0 +1,326 @@
+{
+  "url": "https://webperformancereport.com/",
+  "name": "webperformancereport.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797056868690,
+  "date": "2026-12-12T06:27:48.690Z",
+  "runId": "2026-12-12T05-57-41-222Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 29247,
+  "error": null,
+  "variance": {
+    "min": 87,
+    "max": 88,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://webperformancereport.com/",
+    "finalUrl": "https://webperformancereport.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 87,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 799,
+      "lcp": 4109,
+      "si": 1052,
+      "tbt": 29,
+      "tti": 4129,
+      "cls": 0.004,
+      "ttfb": 612,
+      "maxPotentialFid": 80,
+      "serverResponseTime": 26,
+      "networkRtt": 0.2,
+      "networkServerLatency": 118.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 27.2,
+      "elementRenderDelay": 337.9
+    },
+    "weight": {
+      "total": 519543,
+      "requests": 18,
+      "mainDocument": 11861,
+      "byType": {
+        "total": {
+          "bytes": 517698,
+          "requests": 15
+        },
+        "script": {
+          "bytes": 349421,
+          "requests": 5
+        },
+        "image": {
+          "bytes": 96567,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 35893,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 21975,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 12681,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 1161,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 350861,
+          "requests": 7
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 350041,
+      "mainThreadMs": 64.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 177466,
+          "mainThreadMs": 34.2,
+          "byType": {
+            "script": 177466
+          },
+          "typedBytes": 177466
+        },
+        {
+          "entity": "Cookiebot",
+          "bytes": 162228,
+          "mainThreadMs": 25.8,
+          "byType": {
+            "script": 161608,
+            "other": 620
+          },
+          "typedBytes": 162228
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 4.5,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 774.5,
+      "byGroup": {
+        "scriptEvaluation": 264,
+        "other": 208.9,
+        "styleLayout": 167.7,
+        "scriptParseCompile": 66.7,
+        "paintCompositeRender": 29.5,
+        "parseHTML": 27.2,
+        "garbageCollection": 10.5
+      },
+      "bootupMs": 323.5,
+      "longTasks": 3,
+      "longestTaskMs": 80
+    },
+    "dom": {
+      "elements": 760,
+      "depth": 22,
+      "maxChildren": 25
+    },
+    "waste": {
+      "unusedJsBytes": 127648,
+      "unusedCssBytes": 32920,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 10041,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 39315.404444444444,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 32,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 5
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 5
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 5,
+      "baselineLimitedFeatures": 34
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3462,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-12T06:28:00.997Z",
+      "runtimeMs": 7449.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a68aaaed28f27d62-PDX",
+      "server": "cloudflare",
+      "x-powered-by": "PleskLin"
+    },
+    "violations": 5,
+    "passes": 1159,
+    "incomplete": 2,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[aria-label=\"Get the WebPageTest report\"]",
+            "snippet": "<a href=\"/#Subscribe\" role=\"link\" aria-label=\"Get the WebPageTest report\" class=\"ui-component-card--catalog-cta\">Get the report</a>"
+          },
+          {
+            "selector": "a[href$=\"httpo/#Subscribe\"]",
+            "snippet": "<a href=\"/httpo/#Subscribe\" role=\"link\" aria-label=\"Get the HTTP Observatory report\" class=\"ui-component-card--catalog-cta\">Get the report</a>"
+          },
+          {
+            "selector": "a[href$=\"wave/#Subscribe\"]",
+            "snippet": "<a href=\"/wave/#Subscribe\" role=\"link\" aria-label=\"Get the WAVE report\" class=\"ui-component-card--catalog-cta\">Get the report</a>"
+          },
+          {
+            "selector": "a[aria-label=\"Get the GA4 report\"]",
+            "snippet": "<a href=\"/ga4/\" role=\"link\" aria-label=\"Get the GA4 report\" class=\"ui-component-card--catalog-cta\">Get the report</a>"
+          },
+          {
+            "selector": "a[aria-label=\"Get the Search Console report\"]",
+            "snippet": "<a href=\"/gsc/\" role=\"link\" aria-label=\"Get the Search Console report\" class=\"ui-component-card--catalog-cta\">Get the report</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "3315208ef468",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "49934",
+          "cf-cache-status": "HIT",
+          "last-modified": "Fri, 11 Dec 2026 16:30:38 GMT"
+        }
+      },
+      {
+        "hash": "3315208ef468",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "49945",
+          "cf-cache-status": "HIT",
+          "last-modified": "Fri, 11 Dec 2026 16:30:38 GMT"
+        }
+      },
+      {
+        "hash": "3315208ef468",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "49953",
+          "cf-cache-status": "HIT",
+          "last-modified": "Fri, 11 Dec 2026 16:30:38 GMT"
+        }
+      },
+      {
+        "hash": "3315208ef468",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "49957",
+          "cf-cache-status": "HIT",
+          "last-modified": "Fri, 11 Dec 2026 16:30:38 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
