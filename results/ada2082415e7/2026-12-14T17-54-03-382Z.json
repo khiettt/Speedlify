@@ -1,0 +1,428 @@
+{
+  "url": "https://fossgaming.codeberg.page/",
+  "name": "fossgaming.codeberg.page",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797270843382,
+  "date": "2026-12-14T17:54:03.382Z",
+  "runId": "2026-12-14T17-40-15-328Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 44617,
+  "error": null,
+  "variance": {
+    "min": 82,
+    "max": 96,
+    "spread": 14,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://fossgaming.codeberg.page/",
+    "finalUrl": "https://fossgaming.codeberg.page/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 95,
+      "accessibility": 91,
+      "best-practices": 88,
+      "seo": 91,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2358,
+      "lcp": 2358,
+      "si": 2358,
+      "tbt": 0,
+      "tti": 2358,
+      "cls": 0.02,
+      "ttfb": 832,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 123,
+      "networkRtt": 0.9,
+      "networkServerLatency": 231.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 124.3,
+      "elementRenderDelay": 413.3
+    },
+    "weight": {
+      "total": 2149180,
+      "requests": 96,
+      "mainDocument": 76967,
+      "byType": {
+        "total": {
+          "bytes": 2146592,
+          "requests": 95
+        },
+        "script": {
+          "bytes": 1003172,
+          "requests": 20
+        },
+        "document": {
+          "bytes": 389821,
+          "requests": 6
+        },
+        "font": {
+          "bytes": 353767,
+          "requests": 10
+        },
+        "image": {
+          "bytes": 294029,
+          "requests": 30
+        },
+        "stylesheet": {
+          "bytes": 104773,
+          "requests": 16
+        },
+        "other": {
+          "bytes": 1030,
+          "requests": 13
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1942210,
+          "requests": 71
+        }
+      },
+      "scripts": 20,
+      "stylesheets": 16,
+      "fonts": 10
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 338586,
+      "mainThreadMs": 1.9,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 297001,
+          "mainThreadMs": 1.8,
+          "byType": {
+            "stylesheet": 18807,
+            "font": 278194
+          },
+          "typedBytes": 297001
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 41585,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 712,
+            "font": 40873
+          },
+          "typedBytes": 41585
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 693.4,
+      "byGroup": {
+        "other": 371.2,
+        "styleLayout": 193.1,
+        "paintCompositeRender": 50,
+        "parseHTML": 41.2,
+        "scriptEvaluation": 21.3,
+        "garbageCollection": 14.6,
+        "scriptParseCompile": 1.8
+      },
+      "bootupMs": 21.5,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 1016,
+      "depth": 12,
+      "maxChildren": 50
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 17875,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 3055,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 281192.775,
+      "poorlyCachedCount": 29
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 22,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 44
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2933,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-14T17:54:31.099Z",
+      "runtimeMs": 11701.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {
+        "fontawesome": "6.7.2"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "git-pages",
+      "detailIcon": "Forgejo",
+      "source": "server"
+    },
+    "headers": {
+      "server": "git-pages (git-pages), pages-server",
+      "via": "1.1 Caddy"
+    },
+    "violations": 17,
+    "passes": 2075,
+    "incomplete": 6,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "nodes": 4,
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "iframe[title=\"BCCL Round 5 PRO vs MADO\"] >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=Eu_tyMXV-0I\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">B…"
+          },
+          {
+            "selector": ".videos.youtube.news-entry:nth-child(6) > .blog-entry-header > .right-section > .media-content.video-embed > iframe >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=LeBJ3qBO6qM\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">T…"
+          },
+          {
+            "selector": ".videos.youtube.news-entry:nth-child(10) > .blog-entry-header > .right-section > .media-content.video-embed > iframe >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=vYdV6UJc1Jg\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">T…"
+          },
+          {
+            "selector": ".videos.youtube.news-entry:nth-child(17) > .blog-entry-header > .right-section > .media-content.video-embed > iframe >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=Q-m6kQOznsk\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">T…"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "iframe[title=\"BCCL Round 5 PRO vs MADO\"] >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          },
+          {
+            "selector": ".videos.youtube.news-entry:nth-child(6) > .blog-entry-header > .right-section > .media-content.video-embed > iframe >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          },
+          {
+            "selector": ".videos.youtube.news-entry:nth-child(10) > .blog-entry-header > .right-section > .media-content.video-embed > iframe >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          },
+          {
+            "selector": ".videos.youtube.news-entry:nth-child(17) > .blog-entry-header > .right-section > .media-content.video-embed > iframe >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".selected",
+            "snippet": "<a href=\"/\" class=\"selected\" aria-current=\"page\">Latest</a>"
+          },
+          {
+            "selector": ".social-media.mastodon.news-entry:nth-child(1) > .blog-entry-header > .right-section > .update-content > p > a[target=\"_blank\"][rel=\"nofollow noopener\"][translate=\"no\"] > .invisible:nth-child(1)",
+            "snippet": "<span class=\"invisible\">https://</span>"
+          },
+          {
+            "selector": ".social-media.mastodon.news-entry:nth-child(1) > .blog-entry-header > .right-section > .update-content > p > a[target=\"_blank\"][rel=\"nofollow noopener\"][translate=\"no\"] > .ellipsis",
+            "snippet": "<span class=\"ellipsis\">forum.freeciv.org/f/viewtopic.</span>"
+          },
+          {
+            "selector": ".social-media.mastodon.news-entry:nth-child(1) > .blog-entry-header > .right-section > .update-content > p > a[target=\"_blank\"][rel=\"nofollow noopener\"][translate=\"no\"] > .invisible:nth-child(3)",
+            "snippet": "<span class=\"invisible\">php?t=95589</span>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".videos.youtube.news-entry:nth-child(6) > .blog-entry-header > .right-section > .media-content.video-embed > iframe >>> .ytmVideoInfoChannelAvatar",
+            "snippet": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspect…"
+          },
+          {
+            "selector": ".videos.youtube.news-entry:nth-child(10) > .blog-entry-header > .right-section > .media-content.video-embed > iframe >>> .ytmVideoInfoChannelAvatar",
+            "snippet": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspect…"
+          },
+          {
+            "selector": ".videos.youtube.news-entry:nth-child(17) > .blog-entry-header > .right-section > .media-content.video-embed > iframe >>> .ytmVideoInfoChannelAvatar",
+            "snippet": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspect…"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-links > li:nth-child(2) > a",
+            "snippet": "<a href=\"https://fosstodon.org/@fossgaming\"> <i class=\"fab fa-mastodon social-icon mastodon\"></i> </a>"
+          },
+          {
+            "selector": "a[href$=\"follow.rss\"]",
+            "snippet": "<a href=\"/follow.rss\"> <i class=\"fa-solid fa-rss social-icon rss\"></i> </a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "81904bd897bd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"43f6580aa42f3a2b119dafd2e1fef50531e20675\"",
+          "last-modified": "Mon, 14 Dec 2026 12:44:49 GMT"
+        }
+      },
+      {
+        "hash": "81904bd897bd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"43f6580aa42f3a2b119dafd2e1fef50531e20675\"",
+          "last-modified": "Mon, 14 Dec 2026 12:44:49 GMT"
+        }
+      },
+      {
+        "hash": "81904bd897bd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"43f6580aa42f3a2b119dafd2e1fef50531e20675\"",
+          "last-modified": "Mon, 14 Dec 2026 12:44:49 GMT"
+        }
+      },
+      {
+        "hash": "81904bd897bd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"43f6580aa42f3a2b119dafd2e1fef50531e20675\"",
+          "last-modified": "Mon, 14 Dec 2026 12:44:49 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
