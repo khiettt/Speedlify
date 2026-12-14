@@ -1,0 +1,366 @@
+{
+  "url": "https://gallery.contentful.com/",
+  "name": "gallery.contentful.com",
+  "group": "11ty-starters",
+  "groupName": "Build Awesome Starters",
+  "timestamp": 1797214048829,
+  "date": "2026-12-14T02:07:28.829Z",
+  "runId": "2026-12-14T02-00-07-888Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 18730,
+  "error": null,
+  "variance": {
+    "min": 99,
+    "max": 99,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://gallery.contentful.com/",
+    "finalUrl": "https://gallery.contentful.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 90,
+      "best-practices": 92,
+      "seo": 91,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1662,
+      "lcp": 1807,
+      "si": 1662,
+      "tbt": 14,
+      "tti": 2941,
+      "cls": 0.024,
+      "ttfb": 603,
+      "maxPotentialFid": 77,
+      "serverResponseTime": 3,
+      "networkRtt": 0,
+      "networkServerLatency": 39.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 4.1,
+      "resourceLoadDelay": 7.5,
+      "resourceLoadDuration": 6.3,
+      "elementRenderDelay": 19.2
+    },
+    "weight": {
+      "total": 441157,
+      "requests": 8,
+      "mainDocument": 1247,
+      "byType": {
+        "total": {
+          "bytes": 435677,
+          "requests": 7
+        },
+        "script": {
+          "bytes": 355932,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 58181,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 20317,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 1247,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 435677,
+          "requests": 7
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 2,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 434046,
+      "mainThreadMs": 22.6,
+      "top": [
+        {
+          "entity": "FontAwesome CDN",
+          "bytes": 355932,
+          "mainThreadMs": 21,
+          "byType": {
+            "script": 355932
+          },
+          "typedBytes": 355932
+        },
+        {
+          "entity": "ctfassets.net",
+          "bytes": 58181,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 58181
+          },
+          "typedBytes": 58181
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 19933,
+          "mainThreadMs": 1.6,
+          "byType": {
+            "stylesheet": 19933
+          },
+          "typedBytes": 19933
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 194.9,
+      "byGroup": {
+        "other": 67.9,
+        "scriptParseCompile": 62.7,
+        "scriptEvaluation": 34.5,
+        "styleLayout": 16.5,
+        "parseHTML": 10.1,
+        "paintCompositeRender": 3.3
+      },
+      "bootupMs": 88.4,
+      "longTasks": 1,
+      "longestTaskMs": 77
+    },
+    "dom": {
+      "elements": 43,
+      "depth": 11,
+      "maxChildren": 4
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 19121,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 909,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 352,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 3
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2999,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-14T02:07:41.596Z",
+      "runtimeMs": 5508.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "626a3c12a100b821634e9088c1f2a1fdc49383b5",
+      "x-github-request-id": "E53C:21DD6B:2104B6D:2975497:6B1F4F62",
+      "x-served-by": "cache-iad-khef600071-IAD"
+    },
+    "violations": 5,
+    "passes": 88,
+    "incomplete": 0,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".navbar-end > .navbar-item:nth-child(1)",
+            "snippet": "<a class=\"navbar-item\" href=\"https://github.com/contentful/11ty-contentful-gallery/\">"
+          },
+          {
+            "selector": "a[href=\"/\"]",
+            "snippet": "<a href=\"/\" class=\"navbar-item\">"
+          },
+          {
+            "selector": "p:nth-child(1) > a",
+            "snippet": "<a href=\"https://github.com/contentful/11ty-contentful-gallery/\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "p:nth-child(2) > a",
+            "snippet": "<a href=\"https://www.contentful.com/developers/\">Contentful developer portal</a>"
+          },
+          {
+            "selector": "p:nth-child(3) > a",
+            "snippet": "<a href=\"https://www.contentful.com/events/\">Attend our future events</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e5526878bdfa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"60a52f5f-c42\"",
+          "last-modified": "Wed, 19 May 2021 15:31:43 GMT",
+          "x-cache": "MISS",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "e5526878bdfa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6",
+          "etag": "W/\"60a52f5f-c42\"",
+          "last-modified": "Wed, 19 May 2021 15:31:43 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "e5526878bdfa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "12",
+          "etag": "W/\"60a52f5f-c42\"",
+          "last-modified": "Wed, 19 May 2021 15:31:43 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "e5526878bdfa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "14",
+          "etag": "W/\"60a52f5f-c42\"",
+          "last-modified": "Wed, 19 May 2021 15:31:43 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
