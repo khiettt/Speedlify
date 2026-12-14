@@ -1,0 +1,268 @@
+{
+  "url": "https://michaelharley.net/",
+  "name": "mharley.dev",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797214132478,
+  "date": "2026-12-14T02:08:52.478Z",
+  "runId": "2026-12-14T02-00-01-482Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 20641,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://michaelharley.net/",
+    "finalUrl": "https://michaelharley.net/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1004,
+      "lcp": 1004,
+      "si": 1004,
+      "tbt": 0,
+      "tti": 1004,
+      "cls": 0,
+      "ttfb": 627,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 16,
+      "networkRtt": 0,
+      "networkServerLatency": 27
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 18.5,
+      "elementRenderDelay": 97.1
+    },
+    "weight": {
+      "total": 728025,
+      "requests": 34,
+      "mainDocument": 15596,
+      "byType": {
+        "total": {
+          "bytes": 726996,
+          "requests": 28
+        },
+        "image": {
+          "bytes": 558940,
+          "requests": 15
+        },
+        "font": {
+          "bytes": 101200,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 27242,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 19990,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 15596,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 4028,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 1,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 670.8,
+      "byGroup": {
+        "other": 328.4,
+        "styleLayout": 201.2,
+        "paintCompositeRender": 74.3,
+        "scriptEvaluation": 35.4,
+        "parseHTML": 16.3,
+        "garbageCollection": 7.7,
+        "scriptParseCompile": 7.5
+      },
+      "bootupMs": 33.7,
+      "longTasks": 1,
+      "longestTaskMs": 73
+    },
+    "dom": {
+      "elements": 576,
+      "depth": 12,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 17265,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 1611.2,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 25,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 22
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3944.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-14T02:09:06.618Z",
+      "runtimeMs": 6226.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "webserver",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "webserver"
+    },
+    "violations": 1,
+    "passes": 840,
+    "incomplete": 1,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "cite",
+            "snippet": "<cite class=\"quote-cite\">Martha Wells, All Systems Red, 2017</cite>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "1042cbb254d5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"dnk22vlfu4x8-1xh9-gzip\"",
+          "last-modified": "Mon, 14 Dec 2026 01:14:20 GMT"
+        }
+      },
+      {
+        "hash": "1042cbb254d5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"dnk22vlfu4x8-1xh9-gzip\"",
+          "last-modified": "Mon, 14 Dec 2026 01:14:20 GMT"
+        }
+      },
+      {
+        "hash": "1042cbb254d5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"dnk22vlfu4x8-1xh9-gzip\"",
+          "last-modified": "Mon, 14 Dec 2026 01:14:20 GMT"
+        }
+      },
+      {
+        "hash": "1042cbb254d5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"dnk22vlfu4x8-1xh9-gzip\"",
+          "last-modified": "Mon, 14 Dec 2026 01:14:20 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
