@@ -1,0 +1,376 @@
+{
+  "url": "https://foursquare.com/",
+  "name": "foursquare.com",
+  "group": "11ty-emeritus",
+  "groupName": "11ty Emeritus",
+  "timestamp": 1797343734203,
+  "date": "2026-12-15T14:08:54.203Z",
+  "runId": "2026-12-15T14-08-50-114Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 39097,
+  "error": null,
+  "variance": {
+    "min": 67,
+    "max": 89,
+    "spread": 22,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://foursquare.com/",
+    "finalUrl": "https://foursquare.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 85,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1515,
+      "lcp": 3595,
+      "si": 2501,
+      "tbt": 234,
+      "tti": 9988,
+      "cls": 0.011,
+      "ttfb": 615,
+      "maxPotentialFid": 139,
+      "serverResponseTime": 15,
+      "networkRtt": 0.1,
+      "networkServerLatency": 196.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 16.4,
+      "resourceLoadDelay": 12.1,
+      "resourceLoadDuration": 94.1,
+      "elementRenderDelay": 82.6
+    },
+    "weight": {
+      "total": 10003747,
+      "requests": 97,
+      "mainDocument": 37894,
+      "byType": {
+        "total": {
+          "bytes": 10003747,
+          "requests": 93
+        },
+        "media": {
+          "bytes": 5489131,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 3588732,
+          "requests": 67
+        },
+        "script": {
+          "bytes": 666176,
+          "requests": 11
+        },
+        "font": {
+          "bytes": 109624,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 101003,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 37894,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 11187,
+          "requests": 6
+        },
+        "third-party": {
+          "bytes": 462177,
+          "requests": 15
+        }
+      },
+      "scripts": 11,
+      "stylesheets": 4,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 462198,
+      "mainThreadMs": 110.2,
+      "top": [
+        {
+          "entity": "Hubspot",
+          "bytes": 214250,
+          "mainThreadMs": 24.2,
+          "byType": {
+            "script": 203060,
+            "other": 9784,
+            "image": 1406
+          },
+          "typedBytes": 214250
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 201204,
+          "mainThreadMs": 66.8,
+          "byType": {
+            "script": 201204
+          },
+          "typedBytes": 201204
+        },
+        {
+          "entity": "leandata.com",
+          "bytes": 25523,
+          "mainThreadMs": 3,
+          "byType": {
+            "script": 24882,
+            "other": 641
+          },
+          "typedBytes": 25523
+        },
+        {
+          "entity": "Parse.ly",
+          "bytes": 19265,
+          "mainThreadMs": 15.5,
+          "byType": {
+            "script": 18767,
+            "other": 344,
+            "image": 154
+          },
+          "typedBytes": 19265
+        },
+        {
+          "entity": "WordPress Site Stats",
+          "bytes": 1935,
+          "mainThreadMs": 0.7,
+          "byType": {
+            "script": 1758,
+            "image": 177
+          },
+          "typedBytes": 1935
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2306.8,
+      "byGroup": {
+        "scriptEvaluation": 849.4,
+        "other": 761.1,
+        "styleLayout": 296.8,
+        "scriptParseCompile": 196,
+        "parseHTML": 110.7,
+        "paintCompositeRender": 69.7,
+        "garbageCollection": 23.1
+      },
+      "bootupMs": 1017.8,
+      "longTasks": 10,
+      "longestTaskMs": 139
+    },
+    "dom": {
+      "elements": 1548,
+      "depth": 29,
+      "maxChildren": 24
+    },
+    "waste": {
+      "unusedJsBytes": 293676,
+      "unusedCssBytes": 86385,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 600,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 194753.1666666667,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 34,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 5
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 27
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3336.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-15T14:09:10.761Z",
+      "runtimeMs": 10486.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "wordpress",
+      "name": "WordPress",
+      "icon": "Wordpress",
+      "version": "6.9.12",
+      "source": "meta",
+      "raw": "WordPress 6.9.12"
+    },
+    "probe": {
+      "metas": [
+        "WordPress 6.9.12"
+      ],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx",
+      "via": "1.1 varnish",
+      "x-powered-by": "WordPress VIP <https://wpvip.com>",
+      "x-served-by": "cache-dfw-kdfw8210129-DFW"
+    },
+    "violations": 4,
+    "passes": 949,
+    "incomplete": 5,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[rel=\"home\"]",
+            "snippet": "<a href=\"https://foursquare.com/\" rel=\"home\"> <img width=\"250\" height=\"32\" src=\"https://foursquare.com/wp-content/uploads/sites/2/2024/10/header_new_logo.svg\" class=\"attachment-full size-full\" alt=\"\"…"
+          },
+          {
+            "selector": "a[href$=\"H0xlLxm0\"]",
+            "snippet": "<a href=\"https://eu1.hubs.ly/H0xlLxm0\"></a>"
+          }
+        ]
+      },
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".site-title",
+            "snippet": "<h1 class=\"site-title\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#media-and-text-v8-fdd38ca6-2eef-4374-a706-7b8d403d1678 > .container > .media_and_text__body > .media_and_text__content > h3",
+            "snippet": "<h3><mark style=\"background-color:rgba(0, 0, 0, 0)\" class=\"has-inline-color has-white-color\">Foursquare has joined Infillion, the first fully composable advertising platform.</mark></h3>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "aef0e935290c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT, MISS"
+        }
+      },
+      {
+        "hash": "aef0e935290c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT, MISS"
+        }
+      },
+      {
+        "hash": "aef0e935290c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT, MISS"
+        }
+      },
+      {
+        "hash": "aef0e935290c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT, MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
