@@ -1,0 +1,370 @@
+{
+  "url": "https://jamescowebdesigns.com/",
+  "name": "jamescowebdesigns.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797405160994,
+  "date": "2026-12-16T07:12:40.994Z",
+  "runId": "2026-12-16T07-02-00-929Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 317515,
+  "error": null,
+  "variance": {
+    "min": 66,
+    "max": 73,
+    "spread": 7,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://jamescowebdesigns.com/",
+    "finalUrl": "https://jamescowebdesigns.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 66,
+      "accessibility": 83,
+      "best-practices": 69,
+      "seo": 85,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2008,
+      "lcp": 12831,
+      "si": 2008,
+      "tbt": 341,
+      "tti": 17144,
+      "cls": 0.004,
+      "ttfb": 738,
+      "maxPotentialFid": 376,
+      "serverResponseTime": 335,
+      "networkRtt": 68.2,
+      "networkServerLatency": 287.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 389.8,
+      "resourceLoadDelay": 7.3,
+      "resourceLoadDuration": 620.8,
+      "elementRenderDelay": 47.4
+    },
+    "weight": {
+      "total": 4189075,
+      "requests": 59,
+      "mainDocument": 22136,
+      "byType": {
+        "total": {
+          "bytes": 4189075,
+          "requests": 59
+        },
+        "image": {
+          "bytes": 2200614,
+          "requests": 14
+        },
+        "script": {
+          "bytes": 1877025,
+          "requests": 21
+        },
+        "font": {
+          "bytes": 65499,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 26577,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 15627,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 3733,
+          "requests": 8
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1748754,
+          "requests": 34
+        }
+      },
+      "scripts": 21,
+      "stylesheets": 5,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 1000153,
+      "mainThreadMs": 162.8,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 491335,
+          "mainThreadMs": 70,
+          "byType": {
+            "script": 491335
+          },
+          "typedBytes": 491335
+        },
+        {
+          "entity": "Stripe",
+          "bytes": 314431,
+          "mainThreadMs": 43.8,
+          "byType": {
+            "script": 314431
+          },
+          "typedBytes": 314431
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 69536,
+          "mainThreadMs": 0.6,
+          "byType": {
+            "stylesheet": 4037,
+            "font": 65499
+          },
+          "typedBytes": 69536
+        },
+        {
+          "entity": "Netlify",
+          "bytes": 55203,
+          "mainThreadMs": 14.9,
+          "byType": {
+            "script": 55203
+          },
+          "typedBytes": 55203
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 31406,
+          "mainThreadMs": 7.2,
+          "byType": {
+            "script": 31406
+          },
+          "typedBytes": 31406
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 9000.5,
+      "byGroup": {
+        "other": 3977.9,
+        "styleLayout": 2524.3,
+        "paintCompositeRender": 1173.7,
+        "scriptEvaluation": 960.5,
+        "scriptParseCompile": 191.5,
+        "garbageCollection": 135.5,
+        "parseHTML": 37
+      },
+      "bootupMs": 1056,
+      "longTasks": 7,
+      "longestTaskMs": 376
+    },
+    "dom": {
+      "elements": 797,
+      "depth": 12,
+      "maxChildren": 45
+    },
+    "waste": {
+      "unusedJsBytes": 516010,
+      "unusedCssBytes": 21305,
+      "legacyJsBytes": 10478,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 13107,
+      "renderBlockingMs": 778,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 340516.8704305556,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 22,
+      "failingNodes": 36,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 16
+        },
+        {
+          "id": "listitem",
+          "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+          "weight": 7,
+          "nodes": 15
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 33
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4247.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-16T07:12:42.184Z",
+      "runtimeMs": 59148.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a6abe6618e9a2986-ORD",
+      "server": "cloudflare",
+      "x-nf-request-id": "01M9YVCHDQQRNJN6333S5JPHNT"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": null,
+    "top": [],
+    "error": "Page/Frame is not ready"
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8821f312b0f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8821f312b0f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535991",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8821f312b0f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "10",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535991",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8821f312b0f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
