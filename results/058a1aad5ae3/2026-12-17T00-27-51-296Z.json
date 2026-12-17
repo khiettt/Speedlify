@@ -1,0 +1,345 @@
+{
+  "url": "https://remix.run/",
+  "name": "Remix",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797467271296,
+  "date": "2026-12-17T00:27:51.296Z",
+  "runId": "2026-12-17T00-18-32-706Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 266361,
+  "error": null,
+  "variance": {
+    "min": 61,
+    "max": 62,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://remix.run/",
+    "finalUrl": "https://remix.run/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 62,
+      "accessibility": 99,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 961,
+      "lcp": 961,
+      "si": 8503,
+      "tbt": 155478,
+      "tti": 173885,
+      "cls": 0.05,
+      "ttfb": 615,
+      "maxPotentialFid": 1444,
+      "serverResponseTime": 7,
+      "networkRtt": 1.4,
+      "networkServerLatency": 38.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 9,
+      "elementRenderDelay": 221.3
+    },
+    "weight": {
+      "total": 1778925,
+      "requests": 142,
+      "mainDocument": 28255,
+      "byType": {
+        "total": {
+          "bytes": 1778925,
+          "requests": 141
+        },
+        "other": {
+          "bytes": 1202373,
+          "requests": 5
+        },
+        "script": {
+          "bytes": 385409,
+          "requests": 118
+        },
+        "font": {
+          "bytes": 125546,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 32001,
+          "requests": 12
+        },
+        "document": {
+          "bytes": 28255,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 5341,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 13600,
+          "requests": 5
+        }
+      },
+      "scripts": 119,
+      "stylesheets": 3,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 13600,
+      "mainThreadMs": 10,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 7.8,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        },
+        {
+          "entity": "Fathom Analytics",
+          "bytes": 3217,
+          "mainThreadMs": 2.1,
+          "byType": {
+            "script": 2781,
+            "image": 436
+          },
+          "typedBytes": 3217
+        },
+        {
+          "entity": "cloudflareinsights.com",
+          "bytes": 36,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 36
+          },
+          "typedBytes": 36
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 169154,
+      "byGroup": {
+        "other": 162922.9,
+        "styleLayout": 2845.9,
+        "scriptEvaluation": 2202.4,
+        "paintCompositeRender": 958.9,
+        "garbageCollection": 162,
+        "parseHTML": 48.5,
+        "scriptParseCompile": 13.5
+      },
+      "bootupMs": 2080.6,
+      "longTasks": 20,
+      "longestTaskMs": 1444
+    },
+    "dom": {
+      "elements": 368,
+      "depth": 15,
+      "maxChildren": 20
+    },
+    "waste": {
+      "unusedJsBytes": 82535,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 29390.799999999996,
+      "poorlyCachedCount": 12
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 31,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 63
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3009.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-17T00:28:57.878Z",
+      "runtimeMs": 63039.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.9,
+    "elementRenderDelay": 487.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "fly",
+      "name": "Fly.io",
+      "icon": "Flydotio",
+      "source": "fly-request-id"
+    },
+    "headers": {
+      "fly-request-id": "01MA0PBXFT5JC58M4TE1S7X0DC-iad",
+      "server": "Fly/617e1449 (2026-12-14)",
+      "via": "1.1 fly.io, 1.1 varnish",
+      "x-served-by": "cache-iad-khef600035-IAD"
+    },
+    "violations": 3,
+    "passes": 632,
+    "incomplete": 74,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".rmxc-68k2ttmt3qpe",
+            "snippet": "<h3 class=\"rmxc-68k2ttmt3qpe\">Build a complete server with Web APIs</h3>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".rmxc-npybbeksvokt",
+            "snippet": "<button type=\"button\" aria-label=\"Choose a package runner\" class=\"rmxc-npybbeksvokt\" aria-haspopup=\"listbox\" aria-expanded=\"false\" aria-controls=\"c7-list\" aria-describedby=\"m62\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "pre",
+            "snippet": "<pre class=\"rmxc-9ntdr14rvohk\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "9f62ddabed41",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "9f62ddabed41",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "9f62ddabed41",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "9f62ddabed41",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "9f62ddabed41",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

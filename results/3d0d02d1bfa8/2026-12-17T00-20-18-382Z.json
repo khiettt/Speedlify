@@ -1,0 +1,415 @@
+{
+  "url": "https://alpinejs.dev/",
+  "name": "Alpine.js",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797466818382,
+  "date": "2026-12-17T00:20:18.382Z",
+  "runId": "2026-12-17T00-18-32-706Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 43444,
+  "error": null,
+  "variance": {
+    "min": 97,
+    "max": 99,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://alpinejs.dev/",
+    "finalUrl": "https://alpinejs.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 93,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1546,
+      "lcp": 1569,
+      "si": 1546,
+      "tbt": 0,
+      "tti": 1569,
+      "cls": 0.001,
+      "ttfb": 474,
+      "maxPotentialFid": 42,
+      "serverResponseTime": 54,
+      "networkRtt": 0.1,
+      "networkServerLatency": 45
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 55.2,
+      "resourceLoadDelay": 10,
+      "resourceLoadDuration": 22.6,
+      "elementRenderDelay": 31.3
+    },
+    "weight": {
+      "total": 215256,
+      "requests": 27,
+      "mainDocument": 8557,
+      "byType": {
+        "total": {
+          "bytes": 215256,
+          "requests": 27
+        },
+        "script": {
+          "bytes": 148030,
+          "requests": 15
+        },
+        "font": {
+          "bytes": 24339,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 17207,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 15509,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 8557,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1614,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 133906,
+          "requests": 18
+        }
+      },
+      "scripts": 15,
+      "stylesheets": 3,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 133906,
+      "mainThreadMs": 24,
+      "top": [
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 95429,
+          "mainThreadMs": 18.2,
+          "byType": {
+            "script": 92526,
+            "stylesheet": 2903
+          },
+          "typedBytes": 95429
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 24914,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 575,
+            "font": 24339
+          },
+          "typedBytes": 24914
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 4.5,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        },
+        {
+          "entity": "Fathom Analytics",
+          "bytes": 3216,
+          "mainThreadMs": 1.2,
+          "byType": {
+            "script": 2781,
+            "image": 435
+          },
+          "typedBytes": 3216
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 435.8,
+      "byGroup": {
+        "other": 180.4,
+        "scriptEvaluation": 112.2,
+        "styleLayout": 56.8,
+        "scriptParseCompile": 42.6,
+        "paintCompositeRender": 27,
+        "parseHTML": 16.8
+      },
+      "bootupMs": 23.3,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 399,
+      "depth": 10,
+      "maxChildren": 15
+    },
+    "waste": {
+      "unusedJsBytes": 57244,
+      "unusedCssBytes": 11803,
+      "legacyJsBytes": 26526,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1688,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 33267.73999999999,
+      "poorlyCachedCount": 19
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failingNodes": 16,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 15
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 22
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2995,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-17T00:20:34.424Z",
+      "runtimeMs": 7528
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 620.5,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 649.9,
+    "elementRenderDelay": 170.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "preact",
+        "alpine"
+      ],
+      "markVersions": {
+        "alpine": "3.17.6"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6b1c3e28f6d80a8-EWR",
+      "server": "cloudflare"
+    },
+    "violations": 54,
+    "passes": 329,
+    "incomplete": 10,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 36,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".pb-24",
+            "snippet": "<div class=\"m-auto flex flex-col items-center px-8 pt-32 pb-24 text-center text-gray-800 md:w-[650px]\">"
+          },
+          {
+            "selector": ".md\\:w-\\[775px\\]",
+            "snippet": "<div class=\"m-auto px-4 text-gray-800 md:w-[775px] md:px-0\">"
+          },
+          {
+            "selector": ".space-y-2.font-title",
+            "snippet": "<div class=\"font-title space-y-2\"> <h2 class=\"text-6xl font-extrabold\">Simple.</h2> <h2 class=\"text-6xl font-extrabold\">Lightweight.</h2> <h2 class=\"text-6xl font-extrabold\">Powerful as hell.</h2> </…"
+          },
+          {
+            "selector": ".space-y-6",
+            "snippet": "<div class=\"space-y-6 pt-16 text-xl\">"
+          },
+          {
+            "selector": "div[x-show=\"currentStep === 'directives'\"] > .md\\:flex-row.flex-col.flex:nth-child(1) > .md\\:w-\\[30\\%\\].pt-8.pb-4",
+            "snippet": "<div class=\"md:w-[30%] pt-8 pb-4 md:pb-8\"> <span class=\"text-2xl font-bold\">x-data</span> <p>Declare a new Alpine component and its data for a block of HTML</p> </div>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 15,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".md\\:flex-row.flex-col.flex:nth-child(1) > .md\\:w-\\[60\\%\\].border-b-4.md\\:border-b-0 > .overflow-x-hidden.py-8.hover\\:overflow-x-auto > .block.whitespace-pre:nth-child(1) > .text-\\[\\#48a9c1\\]",
+            "snippet": "<span class=\"text-[#48a9c1]\">x-data</span>"
+          },
+          {
+            "selector": "div[x-show=\"currentStep === 'directives'\"] > .md\\:flex-row.flex-col.flex:nth-child(2) > .md\\:rounded-t-none.md\\:border-t-0.md\\:w-\\[60\\%\\] > .overflow-x-hidden.py-8.hover\\:overflow-x-auto > .whitespace-pre:nth-child(1) > .text-\\[\\#48a9c1\\]",
+            "snippet": "<span class=\"text-[#48a9c1]\">x-bind</span>"
+          },
+          {
+            "selector": ".md\\:flex-row.flex-col.flex:nth-child(3) > .md\\:rounded-t-none.md\\:border-t-0.md\\:w-\\[60\\%\\] > .overflow-x-hidden.py-8.hover\\:overflow-x-auto > .whitespace-pre:nth-child(1) > .text-\\[\\#48a9c1\\]",
+            "snippet": "<span class=\"text-[#48a9c1]\">x-on</span>"
+          },
+          {
+            "selector": ".block.whitespace-pre:nth-child(4) > .text-\\[\\#48a9c1\\]",
+            "snippet": "<span class=\"text-[#48a9c1]\">x-text</span>"
+          },
+          {
+            "selector": "div[x-show=\"currentStep === 'directives'\"] > .md\\:flex-row.flex-col.flex:nth-child(5) > .md\\:rounded-t-none.md\\:border-t-0.md\\:w-\\[60\\%\\] > .overflow-x-hidden.py-8.hover\\:overflow-x-auto > .whitespace-pre:nth-child(1) > .text-\\[\\#48a9c1\\]",
+            "snippet": "<span class=\"text-[#48a9c1]\">x-html</span>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".overflow-x-auto",
+            "snippet": "<div class=\"flex flex-col space-y-2 overflow-x-auto px-8 py-6 md:overflow-hidden\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f58478a622db",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "f58478a622db",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "f58478a622db",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "f58478a622db",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "f58478a622db",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
