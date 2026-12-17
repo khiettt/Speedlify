@@ -1,0 +1,404 @@
+{
+  "url": "https://bharatkat.axcora.com/",
+  "name": "bharatkat.axcora.com",
+  "group": "11ty-starters",
+  "groupName": "Build Awesome Starters",
+  "timestamp": 1797466775564,
+  "date": "2026-12-17T00:19:35.564Z",
+  "runId": "2026-12-17T00-18-36-349Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 31349,
+  "error": null,
+  "variance": {
+    "min": 75,
+    "max": 75,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://bharatkat.axcora.com/",
+    "finalUrl": "https://bharatkat.axcora.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 75,
+      "accessibility": 90,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1734,
+      "lcp": 7412,
+      "si": 1734,
+      "tbt": 0,
+      "tti": 7412,
+      "cls": 0,
+      "ttfb": 512,
+      "maxPotentialFid": 43,
+      "serverResponseTime": 122,
+      "networkRtt": 0.5,
+      "networkServerLatency": 62
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 123.5,
+      "resourceLoadDelay": 9.8,
+      "resourceLoadDuration": 82.6,
+      "elementRenderDelay": 87.7
+    },
+    "weight": {
+      "total": 3419508,
+      "requests": 41,
+      "mainDocument": 6983,
+      "byType": {
+        "total": {
+          "bytes": 3419508,
+          "requests": 41
+        },
+        "image": {
+          "bytes": 3125521,
+          "requests": 27
+        },
+        "font": {
+          "bytes": 160839,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 68243,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 57922,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 6983,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 1
+        },
+        "third-party": {
+          "bytes": 221370,
+          "requests": 7
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 7,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 221370,
+      "mainThreadMs": 37.8,
+      "top": [
+        {
+          "entity": "Unpkg",
+          "bytes": 128295,
+          "mainThreadMs": 1.9,
+          "byType": {
+            "stylesheet": 12118,
+            "font": 116177
+          },
+          "typedBytes": 128295
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 47724,
+          "mainThreadMs": 35.7,
+          "byType": {
+            "script": 43258,
+            "stylesheet": 4466
+          },
+          "typedBytes": 47724
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 45351,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 689,
+            "font": 44662
+          },
+          "typedBytes": 45351
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 851,
+      "byGroup": {
+        "other": 378.5,
+        "styleLayout": 185,
+        "scriptEvaluation": 160.6,
+        "paintCompositeRender": 60.8,
+        "parseHTML": 45.5,
+        "scriptParseCompile": 20.5
+      },
+      "bootupMs": 166.6,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 441,
+      "depth": 10,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 24574,
+      "unusedCssBytes": 43466,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2292,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 4772.4,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 23,
+      "failingNodes": 14,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 9
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 16
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2520.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-17T00:19:55.641Z",
+      "runtimeMs": 8389.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "2.0.1",
+      "source": "meta",
+      "raw": "Eleventy v2.0.1"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v2.0.1"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6b1c27f4c5c42ee-EWR",
+      "server": "cloudflare"
+    },
+    "violations": 18,
+    "passes": 756,
+    "incomplete": 10,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 11,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".container.mt-3.mb-3",
+            "snippet": "<div class=\"container mt-3 mb-3\">"
+          },
+          {
+            "selector": ".section_header",
+            "snippet": "<h3 class=\"section_header text-center\"> <a href=\"https://bharatkat.axcora.com\">BHARATKAT Free JAMSTACK Themes For You !!</a> </h3>"
+          },
+          {
+            "selector": ".p-md-3.offset-md-1.p-1",
+            "snippet": "<div class=\"col-md-6 offset-md-1 p-1 p-md-3\">"
+          },
+          {
+            "selector": ".image-right:nth-child(5)",
+            "snippet": "<section class=\"media-and-text image-right\" id=\"sick-seats-section\">"
+          },
+          {
+            "selector": ".image-right:nth-child(6)",
+            "snippet": "<section class=\"media-and-text image-right\" id=\"sick-seats-section\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".content > .text-content > p:nth-child(3) > .btn:nth-child(1)",
+            "snippet": "<a href=\"https://creativitaz.gumroad.com/l/bharatkat\" class=\"btn\"><i class=\"bx bxs-rocket\"></i> Download Now</a>"
+          },
+          {
+            "selector": ".btn-pink",
+            "snippet": "<a href=\"/support/\" class=\"btn btn-pink\"><i class=\"bx bxl-github\"></i> Support Us</a>"
+          },
+          {
+            "selector": "a[href$=\"projects/\"]",
+            "snippet": "<a href=\"/projects/\" class=\"btn\">Explore Our Projects</a>"
+          },
+          {
+            "selector": ".btn[href$=\"contact/\"]",
+            "snippet": "<a href=\"/contact/\" class=\"btn\">Contact Creativtitas</a>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" style=\"--grid-size: 103px;\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".navbar",
+            "snippet": "<nav class=\"navbar navbar-expand-lg\">"
+          }
+        ]
+      },
+      {
+        "id": "marquee",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<marquee> elements are deprecated and must not be used",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/marquee?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "marquee",
+            "snippet": "<marquee>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "32cc3aa6c1b6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "32cc3aa6c1b6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "32cc3aa6c1b6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "32cc3aa6c1b6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
