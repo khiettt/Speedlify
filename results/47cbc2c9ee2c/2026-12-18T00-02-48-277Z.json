@@ -1,0 +1,404 @@
+{
+  "url": "https://practical.guide/",
+  "name": "practical.guide",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797552168277,
+  "date": "2026-12-18T00:02:48.277Z",
+  "runId": "2026-12-17T23-41-22-259Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 26338,
+  "error": null,
+  "variance": {
+    "min": 98,
+    "max": 99,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://practical.guide/",
+    "finalUrl": "https://practical.guide/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 73,
+      "best-practices": 96,
+      "seo": 82,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1687,
+      "lcp": 1687,
+      "si": 1687,
+      "tbt": 28,
+      "tti": 4962,
+      "cls": 0.018,
+      "ttfb": 770,
+      "maxPotentialFid": 103,
+      "serverResponseTime": 168,
+      "networkRtt": 0,
+      "networkServerLatency": 169.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 169.8,
+      "elementRenderDelay": 214.7
+    },
+    "weight": {
+      "total": 4137243,
+      "requests": 18,
+      "mainDocument": 9698,
+      "byType": {
+        "total": {
+          "bytes": 4136586,
+          "requests": 17
+        },
+        "image": {
+          "bytes": 3747149,
+          "requests": 10
+        },
+        "script": {
+          "bytes": 309601,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 65705,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 9698,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 4433,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 377152,
+          "requests": 10
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 377152,
+      "mainThreadMs": 52,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 309656,
+          "mainThreadMs": 51.8,
+          "byType": {
+            "script": 309601,
+            "image": 55
+          },
+          "typedBytes": 309656
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 67496,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1791,
+            "font": 65705
+          },
+          "typedBytes": 67496
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 530,
+      "byGroup": {
+        "scriptEvaluation": 223.2,
+        "other": 175.2,
+        "styleLayout": 64.8,
+        "scriptParseCompile": 34.5,
+        "paintCompositeRender": 17.3,
+        "garbageCollection": 8.3,
+        "parseHTML": 6.7
+      },
+      "bootupMs": 256.9,
+      "longTasks": 2,
+      "longestTaskMs": 103
+    },
+    "dom": {
+      "elements": 162,
+      "depth": 11,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 149509,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 768,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 55,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 13,
+      "failingNodes": 22,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 18
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 2
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 4
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3555.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-18T00:03:06.874Z",
+      "runtimeMs": 7303.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx/1.30.5"
+    },
+    "violations": 24,
+    "passes": 273,
+    "incomplete": 2,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 18,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".nav-link[href$=\"experiencedesign/\"]",
+            "snippet": "<a class=\"nav-link\" href=\"/experiencedesign/\">Book</a>"
+          },
+          {
+            "selector": ".nav-link[href$=\"resources/\"]",
+            "snippet": "<a class=\"nav-link\" href=\"/experiencedesign/resources/\">Resources</a>"
+          },
+          {
+            "selector": ".nav-link[href$=\"examples/\"]",
+            "snippet": "<a class=\"nav-link\" href=\"/experiencedesign/examples/\">Examples</a>"
+          },
+          {
+            "selector": ".cta > .nav-button",
+            "snippet": "<a class=\"nav-button\" href=\"https://www.amazon.com/dp/9083041409/?tag=artificial0f-20\">Buy</a>"
+          },
+          {
+            "selector": ".tight",
+            "snippet": "<span class=\"large serif tight\">The Practical Guide to</span>"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 2,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[src$=\"photo_freechapter.png\"]",
+            "snippet": "<img src=\"img/photo_freechapter.png\">"
+          },
+          {
+            "selector": "img[src$=\"photo_portrait.png\"]",
+            "snippet": "<img src=\"img/photo_portrait.png\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#content",
+            "snippet": "<div id=\"content\">"
+          },
+          {
+            "selector": "#footer",
+            "snippet": "<section id=\"footer\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".card[href$=\"experiencedesign/\"] > h3",
+            "snippet": "<h3 class=\"large bold primary\">Book</h3>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "0104ccf4023e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6acf6a5c-78c5\"",
+          "last-modified": "Wed, 14 Oct 2026 11:41:16 GMT"
+        }
+      },
+      {
+        "hash": "0104ccf4023e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6acf6a5c-78c5\"",
+          "last-modified": "Wed, 14 Oct 2026 11:41:16 GMT"
+        }
+      },
+      {
+        "hash": "0104ccf4023e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6acf6a5c-78c5\"",
+          "last-modified": "Wed, 14 Oct 2026 11:41:16 GMT"
+        }
+      },
+      {
+        "hash": "0104ccf4023e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6acf6a5c-78c5\"",
+          "last-modified": "Wed, 14 Oct 2026 11:41:16 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
