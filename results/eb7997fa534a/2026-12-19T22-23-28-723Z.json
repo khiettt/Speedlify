@@ -1,0 +1,301 @@
+{
+  "url": "https://nextjs.org/",
+  "name": "Next.js",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797719008723,
+  "date": "2026-12-19T22:23:28.723Z",
+  "runId": "2026-12-19T22-17-45-182Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 53361,
+  "error": null,
+  "variance": {
+    "min": 92,
+    "max": 96,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://nextjs.org/",
+    "finalUrl": "https://nextjs.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 96,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 75
+    },
+    "timings": {
+      "fcp": 1382,
+      "lcp": 1382,
+      "si": 1581,
+      "tbt": 238,
+      "tti": 4191,
+      "cls": 0,
+      "ttfb": 632,
+      "maxPotentialFid": 231,
+      "serverResponseTime": 21,
+      "networkRtt": 0,
+      "networkServerLatency": 31.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 23.4,
+      "elementRenderDelay": 150.4
+    },
+    "weight": {
+      "total": 930657,
+      "requests": 59,
+      "mainDocument": 37605,
+      "byType": {
+        "total": {
+          "bytes": 930657,
+          "requests": 59
+        },
+        "script": {
+          "bytes": 595022,
+          "requests": 37
+        },
+        "font": {
+          "bytes": 94661,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 88619,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 62398,
+          "requests": 7
+        },
+        "other": {
+          "bytes": 52352,
+          "requests": 8
+        },
+        "document": {
+          "bytes": 37605,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 37,
+      "stylesheets": 4,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 1800.7,
+      "byGroup": {
+        "scriptEvaluation": 978.8,
+        "other": 356.3,
+        "styleLayout": 256.2,
+        "scriptParseCompile": 112.9,
+        "parseHTML": 50.7,
+        "paintCompositeRender": 24.1,
+        "garbageCollection": 21.7
+      },
+      "bootupMs": 880.1,
+      "longTasks": 5,
+      "longestTaskMs": 231
+    },
+    "dom": {
+      "elements": 735,
+      "depth": 21,
+      "maxChildren": 66
+    },
+    "waste": {
+      "unusedJsBytes": 151275,
+      "unusedCssBytes": 12956,
+      "legacyJsBytes": 24944,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 450,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 28,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 60
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3288.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T22:23:38.296Z",
+      "runtimeMs": 8057.4
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.5,
+    "elementRenderDelay": 1370.5
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "cle1::pspgl-1797719059508-628b23fe9fae"
+    },
+    "violations": 1,
+    "passes": 819,
+    "incomplete": 29,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".border-2",
+            "snippet": "<a aria-label=\"Read the Next.js 16 ...\" class=\"group flex min-h-60 ...\" href=\"/blog/next-16\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c8391e2572c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2114",
+          "etag": "W/\"bc2663853507732ef791dd1135995421\"",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "c8391e2572c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2122",
+          "etag": "W/\"bc2663853507732ef791dd1135995421\"",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "c8391e2572c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2131",
+          "etag": "W/\"bc2663853507732ef791dd1135995421\"",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "c8391e2572c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2139",
+          "etag": "W/\"bc2663853507732ef791dd1135995421\"",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "c8391e2572c3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2164",
+          "etag": "\"bc2663853507732ef791dd1135995421\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
