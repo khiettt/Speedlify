@@ -1,0 +1,308 @@
+{
+  "url": "https://nordhealth.design/",
+  "name": "nordhealth.design",
+  "group": "11ty-emeritus",
+  "groupName": "11ty Emeritus",
+  "timestamp": 1797689968469,
+  "date": "2026-12-19T14:19:28.469Z",
+  "runId": "2026-12-19T14-19-21-827Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 42830,
+  "error": null,
+  "variance": {
+    "min": 72,
+    "max": 88,
+    "spread": 16,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://nordhealth.design/",
+    "finalUrl": "https://nordhealth.design/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 86,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1066,
+      "lcp": 1066,
+      "si": 3592,
+      "tbt": 522,
+      "tti": 3371,
+      "cls": 0,
+      "ttfb": 616,
+      "maxPotentialFid": 456,
+      "serverResponseTime": 471,
+      "networkRtt": 0,
+      "networkServerLatency": 16.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 473,
+      "elementRenderDelay": 1378.3
+    },
+    "weight": {
+      "total": 469588,
+      "requests": 71,
+      "mainDocument": 28262,
+      "byType": {
+        "total": {
+          "bytes": 453773,
+          "requests": 70
+        },
+        "script": {
+          "bytes": 304092,
+          "requests": 32
+        },
+        "font": {
+          "bytes": 67859,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 29591,
+          "requests": 30
+        },
+        "document": {
+          "bytes": 28262,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 23969,
+          "requests": 5
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 21810,
+          "requests": 23
+        }
+      },
+      "scripts": 32,
+      "stylesheets": 5,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 21810,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "nordcdn.net",
+          "bytes": 21810,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 21810
+          },
+          "typedBytes": 21810
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2245.5,
+      "byGroup": {
+        "scriptEvaluation": 1052,
+        "other": 560.6,
+        "styleLayout": 448.1,
+        "parseHTML": 99.7,
+        "paintCompositeRender": 75.1,
+        "scriptParseCompile": 10.1
+      },
+      "bootupMs": 1005.4,
+      "longTasks": 8,
+      "longestTaskMs": 456
+    },
+    "dom": {
+      "elements": 2679,
+      "depth": 18,
+      "maxChildren": 66
+    },
+    "waste": {
+      "unusedJsBytes": 76621,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 236154,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 28,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 46
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2527.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T14:19:45.660Z",
+      "runtimeMs": 11910.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nuxt",
+      "name": "Nuxt",
+      "icon": "Nuxt",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "nuxt",
+        "vue",
+        "lit"
+      ],
+      "markVersions": {
+        "vue": "3.5.44",
+        "lit": "3.3.3"
+      }
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "via": "1.1 1192096cca5216ce826d805f95b99ae6.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "iTWJOTRo-qvEnUKSy-Lhs1OTMf5Mwlwuy0IfPkydCGPIQvWbl_PdzA==",
+      "x-powered-by": "Nuxt"
+    },
+    "violations": 5,
+    "passes": 2056,
+    "incomplete": 21,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".n\\:\\[nord-navigation\\[data-rail-collapsed\\]_\\&\\]\\:hidden",
+            "snippet": "<nord-truncate class=\"n:[nord-navigation[data-rail-collapsed]_&amp;]:hidden\" data-v-5918140e=\"\" position=\"block-start\" delay=\"500\" side-offset=\"8\" align-offset=\"0\"> Nord Design System </nord-truncate>"
+          },
+          {
+            "selector": "nord-nav-item[slot=\"toggle\"]",
+            "snippet": "<nord-nav-item slot=\"toggle\" aria-label=\"Switch appearance\" aria-haspopup=\"true\" icon=\"interface-mode-light\" aria-expanded=\"false\">"
+          },
+          {
+            "selector": "nord-nav-item[icon=\"generic-github\"] .n-nav-content",
+            "snippet": "<div class=\"n-nav-content\"><span class=\"n-nav-label\"><slot></slot></span><!--?lit$153980701$--><slot name=\"end\"></slot></div>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "button[aria-label=\"Copy npm install command\"]",
+            "snippet": "<button data-v-205b6613=\"\" type=\"button\" data-code-card=\"\" class=\"n:block n:cursor-poi...\" aria-label=\"Copy npm install com...\" style=\"background: var(--n-...\">"
+          },
+          {
+            "selector": "button[aria-label=\"Copy CDN script tag\"]",
+            "snippet": "<button data-v-205b6613=\"\" type=\"button\" data-code-card=\"\" class=\"n:block n:cursor-poi...\" aria-label=\"Copy CDN script tag\" style=\"background: var(--n-...\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "72c3b7ad56b0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "72c3b7ad56b0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "72c3b7ad56b0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "72c3b7ad56b0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
