@@ -1,0 +1,421 @@
+{
+  "url": "https://webpack.js.org/",
+  "name": "webpack",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797643746494,
+  "date": "2026-12-19T01:29:06.494Z",
+  "runId": "2026-12-19T01-24-58-577Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 78753,
+  "error": null,
+  "variance": {
+    "min": 96,
+    "max": 97,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://webpack.js.org/",
+    "finalUrl": "https://webpack.js.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 96,
+      "accessibility": 89,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1747,
+      "lcp": 1747,
+      "si": 1747,
+      "tbt": 185,
+      "tti": 6122,
+      "cls": 0.004,
+      "ttfb": 606,
+      "maxPotentialFid": 174,
+      "serverResponseTime": 11,
+      "networkRtt": 13.5,
+      "networkServerLatency": 18.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 48.3,
+      "elementRenderDelay": 131.2
+    },
+    "weight": {
+      "total": 803472,
+      "requests": 23,
+      "mainDocument": 11152,
+      "byType": {
+        "total": {
+          "bytes": 803472,
+          "requests": 23
+        },
+        "script": {
+          "bytes": 605207,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 73112,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 69516,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 25928,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 18557,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 11152,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 260745,
+          "requests": 7
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 3,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 260745,
+      "mainThreadMs": 45.4,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 185529,
+          "mainThreadMs": 45.2,
+          "byType": {
+            "script": 185529
+          },
+          "typedBytes": 185529
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 74660,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1548,
+            "font": 73112
+          },
+          "typedBytes": 74660
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 556,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 556
+          },
+          "typedBytes": 556
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1185.8,
+      "byGroup": {
+        "scriptEvaluation": 545.5,
+        "other": 267.6,
+        "styleLayout": 178.3,
+        "scriptParseCompile": 98.7,
+        "paintCompositeRender": 49.7,
+        "garbageCollection": 28,
+        "parseHTML": 18
+      },
+      "bootupMs": 637.8,
+      "longTasks": 5,
+      "longestTaskMs": 174
+    },
+    "dom": {
+      "elements": 1516,
+      "depth": 15,
+      "maxChildren": 100
+    },
+    "waste": {
+      "unusedJsBytes": 188248,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 954,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 21,
+      "failingNodes": 9,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 30
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3573.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T01:29:07.688Z",
+      "runtimeMs": 13160.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "elementRenderDelay": 1029.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "pdx1::5thdd-1797643822883-63f78715a077"
+    },
+    "violations": 36,
+    "passes": 2720,
+    "incomplete": 0,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 25,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-\\[33\\.178px\\]",
+            "snippet": "<h1 class=\"flex flex-wrap items-center justify-center text-white text-[33.178px] md:text-[39.813px] text-center font-[200] mt-[80px] md:mt-[90px] row-start-1 row-end-2\">"
+          },
+          {
+            "selector": "h2:nth-child(1)",
+            "snippet": "<h2><span id=\"install-webpack\"></span>Install Webpack<a href=\"#install-webpack\" aria-hidden=\"true\" tabindex=\"-1\"><span class=\"header-link\"></span></a></h2>"
+          },
+          {
+            "selector": ".splash__wrap:nth-child(2) > .splash__install > .code-block-wrapper.mb-6.group > pre",
+            "snippet": "<pre><code class=\"hljs language-bash\"><span class=\"token function\">npm</span> <span class=\"token function\">install</span> --save-dev webpack webpack-cli</code></pre>"
+          },
+          {
+            "selector": "h2:nth-child(3)",
+            "snippet": "<h2><span id=\"write-your-code\"></span>Write Your Code<a href=\"#write-your-code\" aria-hidden=\"true\" tabindex=\"-1\"><span class=\"header-link\"></span></a></h2>"
+          },
+          {
+            "selector": ".splash__wrap:nth-child(4) > .splash__left > p",
+            "snippet": "<p><strong>src/index.html</strong></p>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "p:nth-child(4) > strong > a",
+            "snippet": "<a href=\"https://youtu.be/3Nv9muOkb6k?t=21293\">Watch one here</a>"
+          },
+          {
+            "selector": "p:nth-child(9) > a[href$=\"mode/\"][data-discover=\"true\"] > code",
+            "snippet": "<code>--mode development</code>"
+          },
+          {
+            "selector": "p:nth-child(11) > a[href$=\"mode/\"][data-discover=\"true\"] > code",
+            "snippet": "<code>--mode production</code>"
+          },
+          {
+            "selector": "a[href$=\"getting-started\"]",
+            "snippet": "<a href=\"/guides/getting-started\" data-discover=\"true\">Get Started</a>"
+          },
+          {
+            "selector": "a[href$=\"concepts\"]",
+            "snippet": "<a href=\"/concepts\" data-discover=\"true\">Concepts</a>"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".splash__wrap:nth-child(4) > .splash__left > .code-block-wrapper.mb-6.group > pre",
+            "snippet": "<pre>"
+          },
+          {
+            "selector": ".splash__wrap:nth-child(6) > .splash__left > .code-block-wrapper.mb-6.group > pre",
+            "snippet": "<pre>"
+          },
+          {
+            "selector": ".splash__wrap:nth-child(6) > .splash__right > .code-block-wrapper.mb-6.group > pre",
+            "snippet": "<pre>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" data-rh-managed=\"lang\" data-theme=\"light\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "58c23c2afc37",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "67090",
+          "etag": "W/\"599f545d89f07fda5a949145ead32053\"",
+          "last-modified": "Fri, 18 Dec 2026 06:50:57 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "58c23c2afc37",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "67103",
+          "etag": "W/\"599f545d89f07fda5a949145ead32053\"",
+          "last-modified": "Fri, 18 Dec 2026 06:50:57 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "58c23c2afc37",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "67116",
+          "etag": "W/\"599f545d89f07fda5a949145ead32053\"",
+          "last-modified": "Fri, 18 Dec 2026 06:50:57 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "58c23c2afc37",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "67130",
+          "etag": "W/\"599f545d89f07fda5a949145ead32053\"",
+          "last-modified": "Fri, 18 Dec 2026 06:50:57 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "58c23c2afc37",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "67161",
+          "etag": "W/\"599f545d89f07fda5a949145ead32053\"",
+          "last-modified": "Fri, 18 Dec 2026 06:50:57 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
