@@ -1,0 +1,326 @@
+{
+  "url": "https://www.speedlify.dev/",
+  "name": "Speedlify",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797690883121,
+  "date": "2026-12-19T14:34:43.121Z",
+  "runId": "2026-12-19T14-19-10-756Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 82452,
+  "error": null,
+  "variance": {
+    "min": 82,
+    "max": 87,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.speedlify.dev/",
+    "finalUrl": "https://www.speedlify.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 85,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1632,
+      "lcp": 1632,
+      "si": 1632,
+      "tbt": 546,
+      "tti": 2895,
+      "cls": 0,
+      "ttfb": 610,
+      "maxPotentialFid": 222,
+      "serverResponseTime": 7,
+      "networkRtt": 0.4,
+      "networkServerLatency": 120.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 9,
+      "elementRenderDelay": 84
+    },
+    "weight": {
+      "total": 359797,
+      "requests": 41,
+      "mainDocument": 165283,
+      "byType": {
+        "total": {
+          "bytes": 359797,
+          "requests": 40
+        },
+        "image": {
+          "bytes": 184495,
+          "requests": 35
+        },
+        "document": {
+          "bytes": 165283,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 9638,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 381,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 106652,
+          "requests": 36
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 0,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 106652,
+      "mainThreadMs": 2.1,
+      "top": [
+        {
+          "entity": "11ty.dev",
+          "bytes": 101818,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 101818
+          },
+          "typedBytes": 101818
+        },
+        {
+          "entity": "zgo.at",
+          "bytes": 4453,
+          "mainThreadMs": 2.1,
+          "byType": {
+            "script": 4453
+          },
+          "typedBytes": 4453
+        },
+        {
+          "entity": "goatcounter.com",
+          "bytes": 381,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 381
+          },
+          "typedBytes": 381
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2660.1,
+      "byGroup": {
+        "paintCompositeRender": 876.6,
+        "styleLayout": 792.2,
+        "other": 660.1,
+        "parseHTML": 242.9,
+        "scriptEvaluation": 73.4,
+        "garbageCollection": 11,
+        "scriptParseCompile": 3.9
+      },
+      "bootupMs": 66.6,
+      "longTasks": 11,
+      "longestTaskMs": 222
+    },
+    "dom": {
+      "elements": 23314,
+      "depth": 12,
+      "maxChildren": 279
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 162046.96666666662,
+      "poorlyCachedCount": 37
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 31,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 34
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2965,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T14:35:00.949Z",
+      "runtimeMs": 12256.2
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 690.7,
+    "elementRenderDelay": 0
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "build-awesome",
+      "name": "Build Awesome",
+      "icon": "BuildAwesome",
+      "version": "4.0.0",
+      "source": "meta",
+      "raw": "Eleventy (Build Awesome) v4.0.0"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy (Build Awesome) v4.0.0"
+      ],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "0126ea80ca98cfc226946b6c8c570fcc6ab411b4",
+      "x-github-request-id": "EA22:2F566B:4BC2A:7DAB4:6B269604",
+      "x-served-by": "cache-iad-kcgs7200172-IAD"
+    },
+    "violations": 0,
+    "passes": 57105,
+    "incomplete": 3385,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f848cf509fae",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"6b268679-22e6fc\"",
+          "last-modified": "Sat, 19 Dec 2026 13:28:25 GMT",
+          "x-cache": "MISS",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "f848cf509fae",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "etag": "W/\"6b268679-22e6fc\"",
+          "last-modified": "Sat, 19 Dec 2026 13:28:25 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "f848cf509fae",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "29",
+          "etag": "W/\"6b268679-22e6fc\"",
+          "last-modified": "Sat, 19 Dec 2026 13:28:25 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "f848cf509fae",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "4",
+          "etag": "W/\"6b268679-22e6fc\"",
+          "last-modified": "Sat, 19 Dec 2026 13:28:25 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "f848cf509fae",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "24",
+          "etag": "W/\"6b268679-22e6fc\"",
+          "last-modified": "Sat, 19 Dec 2026 13:28:25 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

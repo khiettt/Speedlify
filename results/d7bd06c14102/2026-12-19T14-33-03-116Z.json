@@ -1,0 +1,366 @@
+{
+  "url": "https://codeberg.page/",
+  "name": "Codeberg Pages",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797690783116,
+  "date": "2026-12-19T14:33:03.116Z",
+  "runId": "2026-12-19T14-19-10-756Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 48966,
+  "error": null,
+  "variance": {
+    "min": 68,
+    "max": 70,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://codeberg.page/",
+    "finalUrl": "https://codeberg.page/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 69,
+      "accessibility": 76,
+      "best-practices": 100,
+      "seo": 91,
+      "agentic-browsing": 89
+    },
+    "timings": {
+      "fcp": 4271,
+      "lcp": 4271,
+      "si": 4271,
+      "tbt": 0,
+      "tti": 4271,
+      "cls": 0.144,
+      "ttfb": 699,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 99,
+      "networkRtt": 0.1,
+      "networkServerLatency": 121.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 100.2,
+      "elementRenderDelay": 624.7
+    },
+    "weight": {
+      "total": 1074641,
+      "requests": 13,
+      "mainDocument": 6579,
+      "byType": {
+        "total": {
+          "bytes": 1069021,
+          "requests": 12
+        },
+        "stylesheet": {
+          "bytes": 505420,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 389862,
+          "requests": 4
+        },
+        "script": {
+          "bytes": 159860,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 6579,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 5973,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1327,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1062442,
+          "requests": 11
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 3,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 1068062,
+      "mainThreadMs": 9.4,
+      "top": [
+        {
+          "entity": "codeberg.org",
+          "bytes": 1068062,
+          "mainThreadMs": 9.4,
+          "byType": {
+            "script": 159860,
+            "stylesheet": 505420,
+            "image": 5973,
+            "font": 389862,
+            "other": 6947
+          },
+          "typedBytes": 1068062
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 277.7,
+      "byGroup": {
+        "other": 129.7,
+        "styleLayout": 70,
+        "parseHTML": 23.9,
+        "scriptEvaluation": 22.1,
+        "paintCompositeRender": 17.5,
+        "scriptParseCompile": 14.5
+      },
+      "bootupMs": 13.4,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 243,
+      "depth": 11,
+      "maxChildren": 24
+    },
+    "waste": {
+      "unusedJsBytes": 110284,
+      "unusedCssBytes": 393179,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 4890,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 1061115,
+      "poorlyCachedCount": 10
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 15,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 5
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3071.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T14:33:12.747Z",
+      "runtimeMs": 7268.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.6,
+    "elementRenderDelay": 3695.6
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "git-pages",
+      "detailIcon": "Forgejo",
+      "source": "server"
+    },
+    "headers": {
+      "server": "git-pages (git-pages)",
+      "via": "1.1 Caddy"
+    },
+    "violations": 6,
+    "passes": 292,
+    "incomplete": 0,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".content > p:nth-child(2) > a",
+            "snippet": "<a href=\"https://docs.codeberg.org/ci/actions/\">Forgejo Actions</a>"
+          },
+          {
+            "selector": "p:nth-child(3) > a",
+            "snippet": "<a href=\"https://docs.codeberg.org/codeberg-pages/forgejo-actions/\">our documentation</a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".codeberg-hero > div > div",
+            "snippet": "<div>"
+          },
+          {
+            "selector": ".content",
+            "snippet": "<div class=\"content\" style=\"max-width: 80em; margin: 0 auto;\">"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"codeberg.org\"]",
+            "snippet": "<a style=\"color: inherit; opacity: 0.6\" href=\"https://codeberg.org\">Codeberg</a>"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]:nth-child(2)",
+            "snippet": "<meta content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\" name=\"viewport\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f1799f4932f5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"sha256-ee6885b592f010879bb765952d828d87d3563c1ea87eaa0df1f4a1b0d1c6e674\"",
+          "last-modified": "Sun, 15 Nov 2026 14:36:11 GMT"
+        }
+      },
+      {
+        "hash": "f1799f4932f5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"sha256-ee6885b592f010879bb765952d828d87d3563c1ea87eaa0df1f4a1b0d1c6e674\"",
+          "last-modified": "Sun, 15 Nov 2026 14:36:11 GMT"
+        }
+      },
+      {
+        "hash": "f1799f4932f5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"sha256-ee6885b592f010879bb765952d828d87d3563c1ea87eaa0df1f4a1b0d1c6e674\"",
+          "last-modified": "Sun, 15 Nov 2026 14:36:11 GMT"
+        }
+      },
+      {
+        "hash": "f1799f4932f5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"sha256-ee6885b592f010879bb765952d828d87d3563c1ea87eaa0df1f4a1b0d1c6e674\"",
+          "last-modified": "Sun, 15 Nov 2026 14:36:11 GMT"
+        }
+      },
+      {
+        "hash": "f1799f4932f5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"sha256-ee6885b592f010879bb765952d828d87d3563c1ea87eaa0df1f4a1b0d1c6e674\"",
+          "last-modified": "Sun, 15 Nov 2026 14:36:11 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
