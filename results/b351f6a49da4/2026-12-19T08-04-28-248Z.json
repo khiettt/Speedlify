@@ -1,0 +1,302 @@
+{
+  "url": "https://maximilianberndt.com/",
+  "name": "maximilianberndt.com",
+  "group": "11ty-emeritus",
+  "groupName": "11ty Emeritus",
+  "timestamp": 1797667468248,
+  "date": "2026-12-19T08:04:28.248Z",
+  "runId": "2026-12-19T08-03-56-880Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 22732,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://maximilianberndt.com/",
+    "finalUrl": "https://maximilianberndt.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1541,
+      "lcp": 1541,
+      "si": 1541,
+      "tbt": 33,
+      "tti": 2054,
+      "cls": 0,
+      "ttfb": 471,
+      "maxPotentialFid": 83,
+      "serverResponseTime": 20,
+      "networkRtt": 0.1,
+      "networkServerLatency": 20.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 21.4,
+      "elementRenderDelay": 77
+    },
+    "weight": {
+      "total": 119052,
+      "requests": 23,
+      "mainDocument": 6529,
+      "byType": {
+        "total": {
+          "bytes": 119052,
+          "requests": 23
+        },
+        "script": {
+          "bytes": 79194,
+          "requests": 17
+        },
+        "font": {
+          "bytes": 26606,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 6529,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 6038,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 685,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 10565,
+          "requests": 3
+        }
+      },
+      "scripts": 17,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 10565,
+      "mainThreadMs": 9.3,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 9.3,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        },
+        {
+          "entity": "sanity.io",
+          "bytes": 218,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 218
+          },
+          "typedBytes": 218
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 468.6,
+      "byGroup": {
+        "scriptEvaluation": 208.5,
+        "other": 208.4,
+        "styleLayout": 23.8,
+        "parseHTML": 13.1,
+        "paintCompositeRender": 8.9,
+        "scriptParseCompile": 5.9
+      },
+      "bootupMs": 188.2,
+      "longTasks": 1,
+      "longestTaskMs": 83
+    },
+    "dom": {
+      "elements": 127,
+      "depth": 10,
+      "maxChildren": 10
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 4138.8,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failingNodes": 14,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 13
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 38
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2635.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T08:04:44.250Z",
+      "runtimeMs": 6442.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "sveltekit",
+      "name": "SvelteKit",
+      "icon": "Svelte",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "sveltekit",
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6c4e612b9c4a365-SEA",
+      "server": "cloudflare"
+    },
+    "violations": 1,
+    "passes": 268,
+    "incomplete": 10,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "button",
+            "snippet": "<button type=\"button\" class=\"group relative z-2 grid h-fit justify-items-end overflow-clip text-foreground\" aria-label=\"Copy email address hallo@maximilianberndt.com\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "5d792ea0a605",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "19843",
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "5d792ea0a605",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "19851",
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "5d792ea0a605",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "19858",
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "5d792ea0a605",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "19863",
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
