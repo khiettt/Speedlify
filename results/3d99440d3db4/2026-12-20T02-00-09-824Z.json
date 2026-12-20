@@ -1,0 +1,420 @@
+{
+  "url": "https://web.dev/",
+  "name": "web.dev",
+  "group": "11ty-emeritus",
+  "groupName": "11ty Emeritus",
+  "timestamp": 1797732009824,
+  "date": "2026-12-20T02:00:09.824Z",
+  "runId": "2026-12-20T01-59-21-283Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 40627,
+  "error": null,
+  "variance": {
+    "min": 68,
+    "max": 71,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://web.dev/",
+    "finalUrl": "https://web.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 70,
+      "accessibility": 90,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 42
+    },
+    "timings": {
+      "fcp": 2700,
+      "lcp": 2700,
+      "si": 2700,
+      "tbt": 732,
+      "tti": 13532,
+      "cls": 0.119,
+      "ttfb": 727,
+      "maxPotentialFid": 321,
+      "serverResponseTime": 244,
+      "networkRtt": 0.9,
+      "networkServerLatency": 173.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 247.7,
+      "elementRenderDelay": 81.6
+    },
+    "weight": {
+      "total": 2144843,
+      "requests": 93,
+      "mainDocument": 22364,
+      "byType": {
+        "total": {
+          "bytes": 2144843,
+          "requests": 89
+        },
+        "script": {
+          "bytes": 1552288,
+          "requests": 50
+        },
+        "font": {
+          "bytes": 256394,
+          "requests": 12
+        },
+        "stylesheet": {
+          "bytes": 196127,
+          "requests": 8
+        },
+        "image": {
+          "bytes": 85438,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 53063,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 1533,
+          "requests": 8
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2038877,
+          "requests": 79
+        }
+      },
+      "scripts": 50,
+      "stylesheets": 8,
+      "fonts": 12
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 1841622,
+      "mainThreadMs": 365.6,
+      "top": [
+        {
+          "entity": "Google CDN",
+          "bytes": 812754,
+          "mainThreadMs": 89,
+          "byType": {
+            "script": 654548,
+            "stylesheet": 157029,
+            "image": 1113,
+            "other": 64
+          },
+          "typedBytes": 812754
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 793349,
+          "mainThreadMs": 270.2,
+          "byType": {
+            "script": 793349
+          },
+          "typedBytes": 793349
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 219822,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "stylesheet": 3588,
+            "font": 216234
+          },
+          "typedBytes": 219822
+        },
+        {
+          "entity": "Unpkg",
+          "bytes": 15697,
+          "mainThreadMs": 5.9,
+          "byType": {
+            "script": 15697
+          },
+          "typedBytes": 15697
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2954.2,
+      "byGroup": {
+        "scriptEvaluation": 1515.3,
+        "other": 594.4,
+        "styleLayout": 403.7,
+        "scriptParseCompile": 240.8,
+        "paintCompositeRender": 97.5,
+        "garbageCollection": 54.3,
+        "parseHTML": 48.2
+      },
+      "bootupMs": 1464.6,
+      "longTasks": 9,
+      "longestTaskMs": 321
+    },
+    "dom": {
+      "elements": 844,
+      "depth": 19,
+      "maxChildren": 23
+    },
+    "waste": {
+      "unusedJsBytes": 604477,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2431,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 225.59999999999994,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 31,
+      "failingNodes": 14,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 9
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 6
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": null,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 57
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3053.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-20T02:00:36.074Z",
+      "runtimeMs": 12228.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "3.3.3"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "google",
+      "name": "Google Frontend",
+      "icon": "Google",
+      "source": "server"
+    },
+    "headers": {
+      "server": "Google Frontend",
+      "x-cloud-trace-context": "240ee3d29e3099ce5126802c8ade819d"
+    },
+    "violations": 19,
+    "passes": 1761,
+    "incomplete": 18,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 9,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "figure > a[href=\"https://web.dev/explore/ai\"]",
+            "snippet": "<a href=\"https://web.dev/explore/ai\">"
+          },
+          {
+            "selector": ".devsite-landing-row-3-up.devsite-landing-row-cards[header-position=\"top\"]:nth-child(2) > .devsite-landing-row-inner > .devsite-landing-row-group > .devsite-landing-row-item[background=\"grey\"][description-position=\"bottom\"]:nth-child(2) > .devsite-landing-row-item-media > figure > a",
+            "snippet": "<a href=\"https://web.dev/explore/how-to-optimize-inp?utm_source=web.dev&utm_medium=cards&utm_campaign=inp-cwv\">"
+          },
+          {
+            "selector": "figure > a[href$=\"identity\"]",
+            "snippet": "<a href=\"https://web.dev/identity\">"
+          },
+          {
+            "selector": ".devsite-landing-row-item-description[icon-position=\"top\"] > a[href$=\"html\"]",
+            "snippet": "<a href=\"https://web.dev/html\"> <div class=\"devsite-landing-row-item-icon-container\" background=\"grey\" foreground=\"light-blue\" size=\"medium\"> <div class=\"devsite-landing-row-item-icon material-icons\"…"
+          },
+          {
+            "selector": ".devsite-landing-row-item-description[icon-position=\"top\"] > a[href$=\"css\"]",
+            "snippet": "<a href=\"https://web.dev/css\"> <div class=\"devsite-landing-row-item-icon-container\" background=\"grey\" foreground=\"light-blue\" size=\"medium\"> <div class=\"devsite-landing-row-item-icon material-icons\" …"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".devsite-landing-row-item[background=\"grey\"][description-position=\"bottom\"]:nth-child(1) > .devsite-landing-row-item-description > .devsite-landing-row-item-body > .devsite-landing-row-item-buttons > .button[href$=\"html\"]",
+            "snippet": "<a href=\"https://web.dev/learn/html\" class=\"button \">Start course</a>"
+          },
+          {
+            "selector": ".devsite-landing-row-item[background=\"grey\"][description-position=\"bottom\"]:nth-child(2) > .devsite-landing-row-item-description > .devsite-landing-row-item-body > .devsite-landing-row-item-buttons > .button[href$=\"css\"]",
+            "snippet": "<a href=\"https://web.dev/learn/css\" class=\"button \">Start course</a>"
+          },
+          {
+            "selector": ".devsite-landing-row-item-centered.devsite-landing-row-3-up.devsite-landing-row-cards:nth-child(6) > .devsite-landing-row-inner > .devsite-landing-row-group > .devsite-landing-row-item[background=\"grey\"][description-position=\"bottom\"]:nth-child(3) > .devsite-landing-row-item-description > .devsite-landing-row-item-body > .devsite-landing-row-item-buttons > .button",
+            "snippet": "<a href=\"https://web.dev/learn/javascript\" class=\"button \">Start course</a>"
+          },
+          {
+            "selector": ".button[href$=\"blog\"]",
+            "snippet": "<a href=\"https://web.dev/blog\" class=\"button \">Read the blog</a>"
+          },
+          {
+            "selector": "iframe >>> a:nth-child(1)",
+            "snippet": "<a href=\"https://policies.google.com/terms\" rel=\"noopener\" target=\"_blank\">Terms and Conditions</a>"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" dir=\"ltr\">"
+          },
+          {
+            "selector": "iframe >>> html",
+            "snippet": "<html lang=\"en\" dir=\"ltr\">"
+          },
+          {
+            "selector": "iframe >>> iframe[title=\"reCAPTCHA\"] >>> html",
+            "snippet": "<html dir=\"ltr\" lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "frame-title",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Frames must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "iframe",
+            "snippet": "<iframe src=\"https://web.dev/frame/root_e7ed82a285fa17c863c90c60e0a1522bed456cddc7356ce2102fecdc9139137c.frame\" allow=\"clipboard-write https://web-dot-devsite-v2-prod-3p.appspot.com\" allowfullscreen=…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "22aa99649a68",
+        "nonce": "66e22632ce99",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 04 Nov 2026 13:35:19 GMT"
+        }
+      },
+      {
+        "hash": "bbe34b6a2201",
+        "nonce": "2fb22d67e93d",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 04 Nov 2026 13:35:19 GMT"
+        }
+      },
+      {
+        "hash": "3ffa6f0eea4a",
+        "nonce": "f4c3b77320e2",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 04 Nov 2026 13:35:19 GMT"
+        }
+      },
+      {
+        "hash": "71469cc90cf9",
+        "nonce": "7aa7fd7801c8",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 04 Nov 2026 13:35:19 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
