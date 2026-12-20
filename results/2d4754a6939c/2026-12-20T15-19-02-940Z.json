@@ -1,0 +1,313 @@
+{
+  "url": "https://www.cyberpunk.co.uk/",
+  "name": "www.cyberpunk.co.uk",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797779942940,
+  "date": "2026-12-20T15:19:02.940Z",
+  "runId": "2026-12-20T15-18-09-512Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 84093,
+  "error": null,
+  "variance": {
+    "min": 74,
+    "max": 88,
+    "spread": 14,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.cyberpunk.co.uk/",
+    "finalUrl": "https://www.cyberpunk.co.uk/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 84,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 76
+    },
+    "timings": {
+      "fcp": 972,
+      "lcp": 972,
+      "si": 3561,
+      "tbt": 188,
+      "tti": 7637,
+      "cls": 0.238,
+      "ttfb": 732,
+      "maxPotentialFid": 155,
+      "serverResponseTime": 156,
+      "networkRtt": 33.4,
+      "networkServerLatency": 407.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 284.9,
+      "elementRenderDelay": 27.1
+    },
+    "weight": {
+      "total": 1186187,
+      "requests": 74,
+      "mainDocument": 2398,
+      "byType": {
+        "total": {
+          "bytes": 1180149,
+          "requests": 65
+        },
+        "script": {
+          "bytes": 739959,
+          "requests": 16
+        },
+        "document": {
+          "bytes": 167168,
+          "requests": 12
+        },
+        "image": {
+          "bytes": 157318,
+          "requests": 11
+        },
+        "other": {
+          "bytes": 78014,
+          "requests": 24
+        },
+        "font": {
+          "bytes": 37690,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1021026,
+          "requests": 60
+        }
+      },
+      "scripts": 16,
+      "stylesheets": 0,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 643784,
+      "mainThreadMs": 189.2,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 323510,
+          "mainThreadMs": 77.1,
+          "byType": {
+            "script": 323510
+          },
+          "typedBytes": 323510
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 293862,
+          "mainThreadMs": 106.8,
+          "byType": {
+            "script": 293311,
+            "other": 551
+          },
+          "typedBytes": 293862
+        },
+        {
+          "entity": "adtrafficquality.google",
+          "bytes": 22589,
+          "mainThreadMs": 4.5,
+          "byType": {
+            "script": 8390,
+            "other": 14182,
+            "image": 17
+          },
+          "typedBytes": 22589
+        },
+        {
+          "entity": "Fathom Analytics",
+          "bytes": 3215,
+          "mainThreadMs": 0.8,
+          "byType": {
+            "script": 2780,
+            "image": 435
+          },
+          "typedBytes": 3215
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 608,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 608
+          },
+          "typedBytes": 608
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1658.3,
+      "byGroup": {
+        "scriptEvaluation": 1010.8,
+        "other": 374.4,
+        "garbageCollection": 120.3,
+        "scriptParseCompile": 77.1,
+        "styleLayout": 36.9,
+        "paintCompositeRender": 33,
+        "parseHTML": 5.7
+      },
+      "bootupMs": 1060.8,
+      "longTasks": 4,
+      "longestTaskMs": 155
+    },
+    "dom": {
+      "elements": 50,
+      "depth": 8,
+      "maxChildren": 8
+    },
+    "waste": {
+      "unusedJsBytes": 330797,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 100119.63212290501,
+      "poorlyCachedCount": 10
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 22
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3919,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-20T15:19:04.082Z",
+      "runtimeMs": 55471.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MAA0MAG1F07K79KE2VGKV7E8"
+    },
+    "violations": 0,
+    "passes": 122,
+    "incomplete": 5,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "2dea9c5646d5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"cfe064cb23475dc7402af2a33eef728d-ssl\""
+        }
+      },
+      {
+        "hash": "2dea9c5646d5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "3",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535997",
+          "etag": "W/\"cfe064cb23475dc7402af2a33eef728d-ssl\""
+        }
+      },
+      {
+        "hash": "2dea9c5646d5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535984",
+          "etag": "W/\"cfe064cb23475dc7402af2a33eef728d-ssl\""
+        }
+      },
+      {
+        "hash": "2dea9c5646d5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535973",
+          "etag": "W/\"cfe064cb23475dc7402af2a33eef728d-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
