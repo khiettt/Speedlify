@@ -1,0 +1,348 @@
+{
+  "url": "https://www.lookback.com/",
+  "name": "www.lookback.com",
+  "group": "11ty-emeritus",
+  "groupName": "11ty Emeritus",
+  "timestamp": 1797810051053,
+  "date": "2026-12-20T23:40:51.053Z",
+  "runId": "2026-12-20T23-40-44-404Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 90541,
+  "error": null,
+  "variance": {
+    "min": 62,
+    "max": 75,
+    "spread": 13,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.lookback.com/",
+    "finalUrl": "https://lookback.com/",
+    "redirect": {
+      "from": "https://www.lookback.com/",
+      "to": "https://lookback.com/",
+      "chain": [
+        {
+          "url": "https://www.lookback.com/",
+          "status": 301
+        },
+        {
+          "url": "https://lookback.com/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 75,
+      "accessibility": 94,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 99
+    },
+    "timings": {
+      "fcp": 2459,
+      "lcp": 5753,
+      "si": 2459,
+      "tbt": 0,
+      "tti": 5753,
+      "cls": 0.054,
+      "ttfb": 621,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 24,
+      "networkRtt": 0.1,
+      "networkServerLatency": 20.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 46.2,
+      "resourceLoadDelay": 50.7,
+      "resourceLoadDuration": 58.5,
+      "elementRenderDelay": 52.3
+    },
+    "weight": {
+      "total": 56803537,
+      "requests": 43,
+      "mainDocument": 16954,
+      "byType": {
+        "total": {
+          "bytes": 56803537,
+          "requests": 41
+        },
+        "media": {
+          "bytes": 55867383,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 635100,
+          "requests": 21
+        },
+        "script": {
+          "bytes": 129880,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 127741,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 24324,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 16954,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 2155,
+          "requests": 4
+        },
+        "third-party": {
+          "bytes": 49351,
+          "requests": 2
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 4,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 49351,
+      "mainThreadMs": 0.3,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 49351,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 1059,
+            "font": 48292
+          },
+          "typedBytes": 49351
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1762.1,
+      "byGroup": {
+        "other": 1211.8,
+        "styleLayout": 224.1,
+        "scriptEvaluation": 197.2,
+        "paintCompositeRender": 64.8,
+        "parseHTML": 37.4,
+        "scriptParseCompile": 17.6,
+        "garbageCollection": 9.2
+      },
+      "bootupMs": 212.6,
+      "longTasks": 1,
+      "longestTaskMs": 88
+    },
+    "dom": {
+      "elements": 413,
+      "depth": 14,
+      "maxChildren": 11
+    },
+    "waste": {
+      "unusedJsBytes": 57200,
+      "unusedCssBytes": 10679,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 769,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 238008,
+      "poorlyCachedCount": 21
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 25,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 7
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 769,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 31
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2562.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-20T23:41:42.280Z",
+      "runtimeMs": 22585.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6d2805aac1d3cb4-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 11,
+    "passes": 851,
+    "incomplete": 13,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 7,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#built-for-research",
+            "snippet": "<h3 id=\"built-for-research\">Built for <i>research</i></h3>"
+          },
+          {
+            "selector": ".section-image-text[data-reversed=\"false\"]:nth-child(5) > .shell > .section__inner > .section__content > h6",
+            "snippet": "<h6>moderated research</h6>"
+          },
+          {
+            "selector": "section[data-reversed=\"true\"] > .shell > .section__inner > .section__content > h6",
+            "snippet": "<h6>unmoderated research</h6>"
+          },
+          {
+            "selector": ".section-image-text[data-reversed=\"false\"]:nth-child(7) > .shell > .section__inner > .section__content > h6",
+            "snippet": "<h6>Lookback Discover &amp; MCP</h6>"
+          },
+          {
+            "selector": ".tiles__item:nth-child(1) > .tile > .tile__content > h6",
+            "snippet": "<h6>Flexible recruitment</h6>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".shell--large.shell > header",
+            "snippet": "<header class=\"section__head\"> <h2 id=\"join-the-ux-research-rundown\">Join the UX Research Rundown</h2> <p>Stay up-to-date on all things UXR with our lovingly curated monthly newsletter,<br>in partner…"
+          },
+          {
+            "selector": "label > span:nth-child(1)",
+            "snippet": "<span>Email Address</span>"
+          },
+          {
+            "selector": ".input",
+            "snippet": "<div class=\"input\"><input id=\"email-net5oj\" name=\"email\" required=\"\" type=\"email\" class=\"hs-input\" inputmode=\"email\" autocomplete=\"email\"></div>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "label > span:nth-child(1)",
+            "snippet": "<span>Email Address</span>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "599d08e74215",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "78f28edb3d44",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "6422ff61dbc4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
