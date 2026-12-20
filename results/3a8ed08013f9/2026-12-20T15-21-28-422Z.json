@@ -1,0 +1,347 @@
+{
+  "url": "https://www.londoncss.dev/",
+  "name": "www.londoncss.dev",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797780088422,
+  "date": "2026-12-20T15:21:28.422Z",
+  "runId": "2026-12-20T15-18-12-757Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 25476,
+  "error": null,
+  "variance": {
+    "min": 65,
+    "max": 73,
+    "spread": 8,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.londoncss.dev/",
+    "finalUrl": "https://www.londoncss.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 68,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 90,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 4198,
+      "lcp": 4198,
+      "si": 4198,
+      "tbt": 326,
+      "tti": 6645,
+      "cls": 0.001,
+      "ttfb": 689,
+      "maxPotentialFid": 204,
+      "serverResponseTime": 125,
+      "networkRtt": 0.1,
+      "networkServerLatency": 89.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 128.5,
+      "elementRenderDelay": 94.2
+    },
+    "weight": {
+      "total": 919630,
+      "requests": 23,
+      "mainDocument": 40094,
+      "byType": {
+        "total": {
+          "bytes": 919630,
+          "requests": 23
+        },
+        "script": {
+          "bytes": 548270,
+          "requests": 10
+        },
+        "stylesheet": {
+          "bytes": 236702,
+          "requests": 4
+        },
+        "font": {
+          "bytes": 93497,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 40094,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1067,
+          "requests": 5
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 879419,
+          "requests": 21
+        }
+      },
+      "scripts": 10,
+      "stylesheets": 4,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 879739,
+      "mainThreadMs": 128.2,
+      "top": [
+        {
+          "entity": "Google CDN",
+          "bytes": 662145,
+          "mainThreadMs": 103.6,
+          "byType": {
+            "script": 430896,
+            "stylesheet": 230299,
+            "other": 950
+          },
+          "typedBytes": 662145
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 117374,
+          "mainThreadMs": 23.4,
+          "byType": {
+            "script": 117374
+          },
+          "typedBytes": 117374
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 99900,
+          "mainThreadMs": 1.2,
+          "byType": {
+            "stylesheet": 6403,
+            "font": 93497
+          },
+          "typedBytes": 99900
+        },
+        {
+          "entity": "withgoogle.com",
+          "bytes": 320,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 320
+          },
+          "typedBytes": 320
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1330.5,
+      "byGroup": {
+        "scriptEvaluation": 603.4,
+        "other": 372.7,
+        "styleLayout": 130.6,
+        "scriptParseCompile": 125.4,
+        "parseHTML": 60.2,
+        "paintCompositeRender": 38.2
+      },
+      "bootupMs": 610.4,
+      "longTasks": 7,
+      "longestTaskMs": 204
+    },
+    "dom": {
+      "elements": 685,
+      "depth": 26,
+      "maxChildren": 49
+    },
+    "waste": {
+      "unusedJsBytes": 296615,
+      "unusedCssBytes": 228083,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 4530,
+      "renderBlockingCount": 6,
+      "poorlyCachedBytes": 34080.17916666667,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 25,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 7,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": null,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 2,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 33
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2543,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-20T15:21:45.530Z",
+      "runtimeMs": 7543.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "3.3.3"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "ESF",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "ESF"
+    },
+    "violations": 34,
+    "passes": 564,
+    "incomplete": 53,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 32,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#h\\.hrlmpx1ntmmo_l > .CjVfdc[jscontroller=\"Ae65rd\"] > .C9DxTc",
+            "snippet": "<span class=\"C9DxTc \" style=\"\">Unleash the Power of Pure CSS at London in 2025</span>"
+          },
+          {
+            "selector": "p:nth-child(3)",
+            "snippet": "<p dir=\"ltr\" class=\"zfr3Q CDt4Ke \" style=\"\"><span class=\"C9DxTc \" style=\"\">Are you bending the limits of CSS? From intricate animations to mind-bending layouts, join a community of web designers who …"
+          },
+          {
+            "selector": "p:nth-child(4)",
+            "snippet": "<p dir=\"ltr\" class=\"zfr3Q CDt4Ke \" style=\"\"><span class=\"C9DxTc \" style=\"\">This isn’t just another dev meetup — it's a celebration of CSS as a creative medium. Whether you're pushing pixels with prec…"
+          },
+          {
+            "selector": "#h\\.3wnrad5o8me9_l > .CjVfdc[jscontroller=\"Ae65rd\"] > .C9DxTc",
+            "snippet": "<span class=\"C9DxTc \" style=\"\">Why attend?</span>"
+          },
+          {
+            "selector": ".n8H08c",
+            "snippet": "<ul class=\"n8H08c UVNKR \" style=\"list-style-type: square; margin-left: 0; margin-right: 0; padding: 0;\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-banner",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one banner landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[jscontroller=\"RrXLpc\"]",
+            "snippet": "<div jscontroller=\"RrXLpc\" jsname=\"XeeWQc\" role=\"banner\" jsaction=\"keydown:uiKYid(OH0EC);rcuQ6b:WYd;zuqEgd:ufqpf;JIbuQc:XfTnxb(lfEfFf),AlTiYc(GeGHKb),AlTiYc(m1xNUe),zZlNMe(pZn8Oc);YqO5N:ELcyfe;\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[jscontroller=\"RrXLpc\"]",
+            "snippet": "<div jscontroller=\"RrXLpc\" jsname=\"XeeWQc\" role=\"banner\" jsaction=\"keydown:uiKYid(OH0EC);rcuQ6b:WYd;zuqEgd:ufqpf;JIbuQc:XfTnxb(lfEfFf),AlTiYc(GeGHKb),AlTiYc(m1xNUe),zZlNMe(pZn8Oc);YqO5N:ELcyfe;\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "1f38a976af3d",
+        "nonce": "cac25223cb74",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "185ca3c71b37",
+        "nonce": "eb4468d75e6a",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "4feb6ee448ce",
+        "nonce": "ff4644be49cd",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "abbc2c77f827",
+        "nonce": "9272daa9557e",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

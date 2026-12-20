@@ -1,0 +1,339 @@
+{
+  "url": "https://www.naprogu.pl/",
+  "name": "www.naprogu.pl",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797780475831,
+  "date": "2026-12-20T15:27:55.831Z",
+  "runId": "2026-12-20T15-18-12-757Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 29149,
+  "error": null,
+  "variance": {
+    "min": 74,
+    "max": 76,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.naprogu.pl/",
+    "finalUrl": "https://www.naprogu.pl/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 75,
+      "accessibility": 91,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 49
+    },
+    "timings": {
+      "fcp": 2233,
+      "lcp": 4656,
+      "si": 2233,
+      "tbt": 268,
+      "tti": 5685,
+      "cls": 0.066,
+      "ttfb": 606,
+      "maxPotentialFid": 244,
+      "serverResponseTime": 5,
+      "networkRtt": 0.1,
+      "networkServerLatency": 26.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 6.3,
+      "resourceLoadDelay": 19.6,
+      "resourceLoadDuration": 187.5,
+      "elementRenderDelay": 58.2
+    },
+    "weight": {
+      "total": 1183710,
+      "requests": 24,
+      "mainDocument": 71776,
+      "byType": {
+        "total": {
+          "bytes": 1183050,
+          "requests": 23
+        },
+        "image": {
+          "bytes": 668590,
+          "requests": 9
+        },
+        "script": {
+          "bytes": 418504,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 71776,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 12712,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 8972,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 2496,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 407862,
+          "requests": 7
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 2,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 407883,
+      "mainThreadMs": 147.3,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 353056,
+          "mainThreadMs": 122,
+          "byType": {
+            "script": 353038,
+            "image": 18
+          },
+          "typedBytes": 353056
+        },
+        {
+          "entity": "Netlify",
+          "bytes": 54749,
+          "mainThreadMs": 25.3,
+          "byType": {
+            "script": 54749
+          },
+          "typedBytes": 54749
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 57,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 57
+          },
+          "typedBytes": 57
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 21,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 21
+          },
+          "typedBytes": 21
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1518.5,
+      "byGroup": {
+        "scriptEvaluation": 549,
+        "other": 314.9,
+        "styleLayout": 303,
+        "parseHTML": 129.3,
+        "paintCompositeRender": 116,
+        "scriptParseCompile": 99.1,
+        "garbageCollection": 7.2
+      },
+      "bootupMs": 645.4,
+      "longTasks": 7,
+      "longestTaskMs": 244
+    },
+    "dom": {
+      "elements": 5022,
+      "depth": 14,
+      "maxChildren": 1513
+    },
+    "waste": {
+      "unusedJsBytes": 153022,
+      "unusedCssBytes": 21305,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 13107,
+      "renderBlockingMs": 1211,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 15
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2516,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-20T15:28:06.456Z",
+      "runtimeMs": 7990.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": null,
+      "source": "meta",
+      "raw": "Eleventy"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MAA12X84AG21B3TVWV3FWKJB"
+    },
+    "violations": 2,
+    "passes": 5151,
+    "incomplete": 1,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".bg-top",
+            "snippet": "<div class=\"bg-top bg-no-repeat bg-cover aspect-[1/1] md:aspect-[1/1.5]\" style=\"background-image: url(/obrazki/img_6965.jpg)\" aria-label=\"Zdjęcie: Portretowe zdjęcie, stojącej na tle zieleni kobiety,…"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-xs",
+            "snippet": "<p class=\"text-xs tracking-wider text-gray-400 mt-2 -mb-2\">Fot. Maciej Kronenberg</p>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "12596f19621f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "21012",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31514989",
+          "etag": "W/\"6870c5c3c73d2efc6e93cad1607c7cde-ssl\""
+        }
+      },
+      {
+        "hash": "12596f19621f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "21021",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31514980",
+          "etag": "W/\"6870c5c3c73d2efc6e93cad1607c7cde-ssl\""
+        }
+      },
+      {
+        "hash": "12596f19621f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "21029",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31514972",
+          "etag": "W/\"6870c5c3c73d2efc6e93cad1607c7cde-ssl\""
+        }
+      },
+      {
+        "hash": "12596f19621f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31514965",
+          "etag": "W/\"6870c5c3c73d2efc6e93cad1607c7cde-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
