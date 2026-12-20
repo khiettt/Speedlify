@@ -1,0 +1,445 @@
+{
+  "url": "https://www.award-winning-books.com/",
+  "name": "www.award-winning-books.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797732912482,
+  "date": "2026-12-20T02:15:12.482Z",
+  "runId": "2026-12-20T01-59-20-145Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 27193,
+  "error": null,
+  "variance": {
+    "min": 79,
+    "max": 85,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.award-winning-books.com/",
+    "finalUrl": "https://www.award-winning-books.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 85,
+      "accessibility": 86,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1708,
+      "lcp": 4186,
+      "si": 1708,
+      "tbt": 27,
+      "tti": 4252,
+      "cls": 0.011,
+      "ttfb": 640,
+      "maxPotentialFid": 78,
+      "serverResponseTime": 10,
+      "networkRtt": 0.2,
+      "networkServerLatency": 118.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 11.5,
+      "elementRenderDelay": 363
+    },
+    "weight": {
+      "total": 383880,
+      "requests": 69,
+      "mainDocument": 17597,
+      "byType": {
+        "total": {
+          "bytes": 382957,
+          "requests": 68
+        },
+        "script": {
+          "bytes": 276530,
+          "requests": 13
+        },
+        "image": {
+          "bytes": 38035,
+          "requests": 46
+        },
+        "font": {
+          "bytes": 35252,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 17597,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 14274,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 1269,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 306556,
+          "requests": 31
+        }
+      },
+      "scripts": 13,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 306276,
+      "mainThreadMs": 45.4,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 201486,
+          "mainThreadMs": 40.6,
+          "byType": {
+            "script": 201486
+          },
+          "typedBytes": 201486
+        },
+        {
+          "entity": "Unpkg",
+          "bytes": 57906,
+          "mainThreadMs": 3.4,
+          "byType": {
+            "script": 57906
+          },
+          "typedBytes": 57906
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 36362,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1110,
+            "font": 35252
+          },
+          "typedBytes": 36362
+        },
+        {
+          "entity": "ESM>CDN",
+          "bytes": 6523,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "script": 6523
+          },
+          "typedBytes": 6523
+        },
+        {
+          "entity": "livrospremiados.com",
+          "bytes": 2756,
+          "mainThreadMs": 1,
+          "byType": {
+            "script": 2297,
+            "other": 459
+          },
+          "typedBytes": 2756
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 939.2,
+      "byGroup": {
+        "other": 360.1,
+        "scriptEvaluation": 242.4,
+        "styleLayout": 168.4,
+        "paintCompositeRender": 91.6,
+        "scriptParseCompile": 41.3,
+        "parseHTML": 28.6,
+        "garbageCollection": 6.8
+      },
+      "bootupMs": 232.8,
+      "longTasks": 2,
+      "longestTaskMs": 78
+    },
+    "dom": {
+      "elements": 1138,
+      "depth": 12,
+      "maxChildren": 24
+    },
+    "waste": {
+      "unusedJsBytes": 132195,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 2685,
+      "renderBlockingMs": 768,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 1288.8333333333333,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 27,
+      "failingNodes": 116,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 92
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 16
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 20
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4005.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-20T02:15:31.163Z",
+      "runtimeMs": 7734.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "3.1.5",
+      "source": "meta",
+      "raw": "Eleventy v3.1.5"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v3.1.5"
+      ],
+      "marks": [
+        "preact"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "cle1::vxvqk-1797732937921-f62cff4894ff"
+    },
+    "violations": 191,
+    "passes": 1815,
+    "incomplete": 33,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 92,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "section:nth-child(2) > .carousel > .bookListItem:nth-child(1) > .bookInfoWrapper > .prizeTagWrapper > .prizeTagContentWrapper > .prizeTagMetadata",
+            "snippet": "<div class=\"prizeTagMetadata\"> 2026 · <a class=\"prizeTagLink\" href=\"/awards/national-book-awards/categories/fiction/\">Fiction </a> </div>"
+          },
+          {
+            "selector": "section:nth-child(2) > .carousel > .bookListItem:nth-child(1) > .bookInfoWrapper > .prizeTagWrapper > .prizeTagContentWrapper > .prizeTagMetadata > .prizeTagLink",
+            "snippet": "<a class=\"prizeTagLink\" href=\"/awards/national-book-awards/categories/fiction/\">Fiction </a>"
+          },
+          {
+            "selector": "section:nth-child(2) > .carousel > .bookListItem:nth-child(2) > .bookInfoWrapper > .prizeTagWrapper > .prizeTagContentWrapper > .prizeTagMetadata",
+            "snippet": "<div class=\"prizeTagMetadata\"> 2026 · <a class=\"prizeTagLink\" href=\"/awards/national-book-awards/categories/nonfiction/\">Nonfiction </a> </div>"
+          },
+          {
+            "selector": "section:nth-child(2) > .carousel > .bookListItem:nth-child(2) > .bookInfoWrapper > .prizeTagWrapper > .prizeTagContentWrapper > .prizeTagMetadata > .prizeTagLink",
+            "snippet": "<a class=\"prizeTagLink\" href=\"/awards/national-book-awards/categories/nonfiction/\">Nonfiction </a>"
+          },
+          {
+            "selector": "section:nth-child(3) > .carousel > .bookListItem:nth-child(1) > .bookInfoWrapper > .prizeTagWrapper:nth-child(1) > .prizeTagContentWrapper > .prizeTagMetadata",
+            "snippet": "<div class=\"prizeTagMetadata\"> 2009 · <a class=\"prizeTagLink\" href=\"/awards/newbery-medal/categories/winner/\">Winner </a> </div>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 91,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".pageTitle",
+            "snippet": "<div class=\"pageTitle\"> <h1 class=\"headline\"> Find your next great read </h1> <h2 class=\"subheadline\"> Curated award-winning titles to help you experience the best of literature. </h2> </div>"
+          },
+          {
+            "selector": "#mobileCategoryCarousel",
+            "snippet": "<div id=\"mobileCategoryCarousel\">"
+          },
+          {
+            "selector": "section:nth-child(2) > .sectionHeader > h2",
+            "snippet": "<h2>New arrivals</h2>"
+          },
+          {
+            "selector": "section:nth-child(2) > .carousel",
+            "snippet": "<ul class=\"carousel\">"
+          },
+          {
+            "selector": "section:nth-child(3) > .sectionHeader > h2",
+            "snippet": "<h2>Most awarded books</h2>"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#mobileCategoryCarousel > .carousel",
+            "snippet": "<ul class=\"carousel\">"
+          },
+          {
+            "selector": "section:nth-child(2) > .carousel",
+            "snippet": "<ul class=\"carousel\">"
+          },
+          {
+            "selector": "section:nth-child(3) > .carousel",
+            "snippet": "<ul class=\"carousel\">"
+          },
+          {
+            "selector": "section:nth-child(5) > .carousel",
+            "snippet": "<ul class=\"carousel\">"
+          },
+          {
+            "selector": "section:nth-child(6) > .carousel",
+            "snippet": "<ul class=\"carousel\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"categories//\"]",
+            "snippet": "<a href=\"/categories//\"></a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "da19dee0480f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "213560",
+          "etag": "W/\"6a6ed17f490e27aaa1e3034c2d4d9b23\"",
+          "last-modified": "Thu, 17 Dec 2026 14:55:53 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "da19dee0480f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "213569",
+          "etag": "W/\"6a6ed17f490e27aaa1e3034c2d4d9b23\"",
+          "last-modified": "Thu, 17 Dec 2026 14:55:53 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "da19dee0480f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "213578",
+          "etag": "W/\"6a6ed17f490e27aaa1e3034c2d4d9b23\"",
+          "last-modified": "Thu, 17 Dec 2026 14:55:53 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "da19dee0480f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6a6ed17f490e27aaa1e3034c2d4d9b23\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
