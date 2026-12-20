@@ -1,0 +1,399 @@
+{
+  "url": "https://www.squarespace.com/",
+  "name": "Squarespace",
+  "group": "builders",
+  "groupName": "Website Builders",
+  "timestamp": 1797757700932,
+  "date": "2026-12-20T09:08:20.932Z",
+  "runId": "2026-12-20T08-21-31-500Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 383000,
+  "error": null,
+  "variance": {
+    "min": 38,
+    "max": 38,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.squarespace.com/",
+    "finalUrl": "https://www.squarespace.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 38,
+      "accessibility": 97,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 2719,
+      "lcp": 11878,
+      "si": 5005,
+      "tbt": 3800,
+      "tti": 29711,
+      "cls": 0.001,
+      "ttfb": 639,
+      "maxPotentialFid": 817,
+      "serverResponseTime": 15,
+      "networkRtt": 32.1,
+      "networkServerLatency": 650
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 40.8,
+      "resourceLoadDelay": 9.3,
+      "resourceLoadDuration": 125.8,
+      "elementRenderDelay": 1023.6
+    },
+    "weight": {
+      "total": 4704483,
+      "requests": 181,
+      "mainDocument": 85003,
+      "byType": {
+        "total": {
+          "bytes": 4704483,
+          "requests": 178
+        },
+        "script": {
+          "bytes": 2861129,
+          "requests": 52
+        },
+        "image": {
+          "bytes": 1441618,
+          "requests": 38
+        },
+        "font": {
+          "bytes": 271006,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 85607,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 25619,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 19504,
+          "requests": 75
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 4704483,
+          "requests": 178
+        }
+      },
+      "scripts": 52,
+      "stylesheets": 5,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 25,
+      "bytes": 2328081,
+      "mainThreadMs": 263.7,
+      "top": [
+        {
+          "entity": "sqspcdn.com",
+          "bytes": 1698995,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1427484,
+            "font": 271006,
+            "other": 505
+          },
+          "typedBytes": 1698995
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 259246,
+          "mainThreadMs": 138.8,
+          "byType": {
+            "script": 259227,
+            "image": 19
+          },
+          "typedBytes": 259246
+        },
+        {
+          "entity": "TrustArc",
+          "bytes": 68259,
+          "mainThreadMs": 13.7,
+          "byType": {
+            "script": 56523,
+            "image": 10807,
+            "other": 929
+          },
+          "typedBytes": 68259
+        },
+        {
+          "entity": "Pinterest",
+          "bytes": 48917,
+          "mainThreadMs": 19.1,
+          "byType": {
+            "script": 47308,
+            "other": 1609
+          },
+          "typedBytes": 48917
+        },
+        {
+          "entity": "openai.com",
+          "bytes": 42396,
+          "mainThreadMs": 13.8,
+          "byType": {
+            "script": 37840,
+            "other": 4556
+          },
+          "typedBytes": 42396
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 15878.5,
+      "byGroup": {
+        "scriptEvaluation": 9323,
+        "other": 4073.8,
+        "styleLayout": 787.5,
+        "scriptParseCompile": 744.8,
+        "paintCompositeRender": 397.4,
+        "garbageCollection": 397.2,
+        "parseHTML": 154.8
+      },
+      "bootupMs": 9693.1,
+      "longTasks": 20,
+      "longestTaskMs": 817
+    },
+    "dom": {
+      "elements": 3391,
+      "depth": 18,
+      "maxChildren": 45
+    },
+    "waste": {
+      "unusedJsBytes": 922841,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 68676,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1395,
+      "renderBlockingCount": 9,
+      "poorlyCachedBytes": 432501.6264951893,
+      "poorlyCachedCount": 23
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 32,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 20
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 12
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 54
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2563,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-20T09:08:22.304Z",
+      "runtimeMs": 65552.7
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 596.4,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 2353.8,
+    "elementRenderDelay": 318.8
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "Squarespace",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Squarespace"
+    },
+    "violations": 4,
+    "passes": 1729,
+    "incomplete": 61,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#starting-point-rotate",
+            "snippet": "<a class=\"cta cta--inline templates__mobile-carousel-item-content\" id=\"starting-point-rotate\" title=\"Rotate\" aria-label=\"Start with this template\" tabindex=\"-1\" data-sl-attr-variant=\"aria-label:e2561…"
+          },
+          {
+            "selector": "#starting-point-altaloma",
+            "snippet": "<a class=\"cta cta--inline templates__mobile-carousel-item-content\" id=\"starting-point-altaloma\" title=\"Alta Loma\" aria-label=\"Start with this template\" tabindex=\"-1\" data-sl-attr-variant=\"aria-label:…"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-auxiliary__locale-settings > .footer__locale-setting:nth-child(1) > .footer__locale-setting-button[aria-label=\"Select language:\"]",
+            "snippet": "<button class=\"footer__locale-setting-button\" aria-label=\"Select language:\">"
+          },
+          {
+            "selector": "#icon-id00718680501570439",
+            "snippet": "<a id=\"icon-id00718680501570439\" tabindex=\"0\" role=\"link\" lang=\"en\" aria-haspopup=\"dialog\" aria-label=\"Cookie Preferences, opens a dedicated popup modal window\" class=\"truste_cursor_pointer truste_ac…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "978be4cd3580",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "34313",
+          "etag": "W/\"3941143dbfe63ec4d8b6d9c2c0591296\""
+        }
+      },
+      {
+        "hash": "2c53dca39904",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"3941143dbfe63ec4d8b6d9c2c0591296\""
+        }
+      },
+      {
+        "hash": "2c53dca39904",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"3941143dbfe63ec4d8b6d9c2c0591296\""
+        }
+      },
+      {
+        "hash": "2c53dca39904",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"3941143dbfe63ec4d8b6d9c2c0591296\""
+        }
+      },
+      {
+        "hash": "2c53dca39904",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"3941143dbfe63ec4d8b6d9c2c0591296\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

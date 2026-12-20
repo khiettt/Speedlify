@@ -1,0 +1,396 @@
+{
+  "url": "https://www.palantir.com/",
+  "name": "Palantir",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1797755619366,
+  "date": "2026-12-20T08:33:39.366Z",
+  "runId": "2026-12-20T08-21-31-500Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 137972,
+  "error": null,
+  "variance": {
+    "min": 51,
+    "max": 59,
+    "spread": 8,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.palantir.com/",
+    "finalUrl": "https://www.palantir.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 57,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1148,
+      "lcp": 29144,
+      "si": 7017,
+      "tbt": 458,
+      "tti": 32396,
+      "cls": 0,
+      "ttfb": 603,
+      "maxPotentialFid": 285,
+      "serverResponseTime": 2,
+      "networkRtt": 0.1,
+      "networkServerLatency": 22.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 3.2,
+      "resourceLoadDelay": 473.4,
+      "resourceLoadDuration": 6.3,
+      "elementRenderDelay": 140.2
+    },
+    "weight": {
+      "total": 33380805,
+      "requests": 87,
+      "mainDocument": 61947,
+      "byType": {
+        "total": {
+          "bytes": 33379706,
+          "requests": 86
+        },
+        "image": {
+          "bytes": 31189172,
+          "requests": 16
+        },
+        "script": {
+          "bytes": 1647498,
+          "requests": 36
+        },
+        "other": {
+          "bytes": 180833,
+          "requests": 21
+        },
+        "font": {
+          "bytes": 140564,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 132367,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 61947,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 27325,
+          "requests": 3
+        },
+        "third-party": {
+          "bytes": 12174958,
+          "requests": 15
+        }
+      },
+      "scripts": 36,
+      "stylesheets": 6,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 12174958,
+      "mainThreadMs": 76.4,
+      "top": [
+        {
+          "entity": "ctfassets.net",
+          "bytes": 11756559,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 11756559
+          },
+          "typedBytes": 11756559
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 239928,
+          "mainThreadMs": 46,
+          "byType": {
+            "script": 148709,
+            "other": 44902,
+            "image": 46317
+          },
+          "typedBytes": 239928
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 178471,
+          "mainThreadMs": 30.4,
+          "byType": {
+            "script": 178471
+          },
+          "typedBytes": 178471
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3795.8,
+      "byGroup": {
+        "scriptEvaluation": 1434.5,
+        "other": 1271,
+        "styleLayout": 408.3,
+        "scriptParseCompile": 392.3,
+        "parseHTML": 115.6,
+        "paintCompositeRender": 109.5,
+        "garbageCollection": 64.5
+      },
+      "bootupMs": 1641.8,
+      "longTasks": 17,
+      "longestTaskMs": 285
+    },
+    "dom": {
+      "elements": 1471,
+      "depth": 17,
+      "maxChildren": 28
+    },
+    "waste": {
+      "unusedJsBytes": 973272,
+      "unusedCssBytes": 122216,
+      "legacyJsBytes": 21353,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 16881504.799999993,
+      "poorlyCachedCount": 61
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 30,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 45
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2519,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-20T08:34:01.468Z",
+      "runtimeMs": 9959.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.8,
+    "resourceLoadDelay": 12447.3,
+    "resourceLoadDuration": 1991.9,
+    "elementRenderDelay": 20
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "amazons3",
+      "name": "Amazon S3",
+      "icon": "Amazon",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AmazonS3",
+      "via": "1.1 varnish",
+      "x-served-by": "cache-iad-kcgs7200022-IAD"
+    },
+    "violations": 5,
+    "passes": 2055,
+    "incomplete": 91,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[aria-label=\"Palantir GB Homepage\"]",
+            "snippet": "<a class=\"ptcom-design__locale__1v32dv\" aria-label=\"Palantir GB Homepage\" href=\"/uk\">UK</a>"
+          },
+          {
+            "selector": ".ot-cookie-policy-link",
+            "snippet": "<a class=\"ot-cookie-policy-link\" href=\"https://www.palantir.com/cookie-statement/\" aria-label=\"More information about your privacy, opens in a new tab\" rel=\"noopener noreferrer\" target=\"_blank\">Cooki…"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ptcom-design__announcementBarTextCell__1ulabpz",
+            "snippet": "<div class=\"ptcom-design__announcementBarTextCell__1ulabpz\"><div><p>Read CEO Alex Karp’s <a href=\"/q3-2026-letter\">Letter to Shareholders</a> </p></div></div>"
+          },
+          {
+            "selector": ".ptcom-design__skipnav__ho2b1p",
+            "snippet": "<a href=\"#main\" class=\"ptcom-design__skipnav__ho2b1p\">Skip to Content</a>"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ptcom-design__cards__1xz2rij",
+            "snippet": "<div class=\"ptcom-design__cards__1xz2rij\" style=\"--rotation-duration: 324s;\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "101d9703d8a3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [
+          "next-gsp"
+        ],
+        "headers": {
+          "age": "2016",
+          "etag": "\"0f800e0065e73fd904b1e10b69b652a7\"",
+          "last-modified": "Fri, 18 Dec 2026 03:43:06 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "101d9703d8a3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [
+          "next-gsp"
+        ],
+        "headers": {
+          "age": "2026",
+          "etag": "\"0f800e0065e73fd904b1e10b69b652a7\"",
+          "last-modified": "Fri, 18 Dec 2026 03:43:06 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "101d9703d8a3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [
+          "next-gsp"
+        ],
+        "headers": {
+          "age": "2037",
+          "etag": "\"0f800e0065e73fd904b1e10b69b652a7\"",
+          "last-modified": "Fri, 18 Dec 2026 03:43:06 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "101d9703d8a3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [
+          "next-gsp"
+        ],
+        "headers": {
+          "age": "2047",
+          "etag": "\"0f800e0065e73fd904b1e10b69b652a7\"",
+          "last-modified": "Fri, 18 Dec 2026 03:43:06 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "101d9703d8a3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [
+          "next-gsp"
+        ],
+        "headers": {
+          "age": "2096",
+          "etag": "\"0f800e0065e73fd904b1e10b69b652a7\"",
+          "last-modified": "Fri, 18 Dec 2026 03:43:06 GMT",
+          "x-cache": "HIT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
