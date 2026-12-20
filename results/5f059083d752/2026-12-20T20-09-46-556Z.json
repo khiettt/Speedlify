@@ -1,0 +1,455 @@
+{
+  "url": "https://www.duda.co/",
+  "name": "Duda",
+  "group": "builders",
+  "groupName": "Website Builders",
+  "timestamp": 1797797386556,
+  "date": "2026-12-20T20:09:46.556Z",
+  "runId": "2026-12-20T20-09-45-424Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 403245,
+  "error": null,
+  "variance": {
+    "min": 21,
+    "max": 26,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.duda.co/",
+    "finalUrl": "https://www.duda.co/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 25,
+      "accessibility": 95,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 87
+    },
+    "timings": {
+      "fcp": 4206,
+      "lcp": 8327,
+      "si": 10924,
+      "tbt": 1502,
+      "tti": 28960,
+      "cls": 0.16,
+      "ttfb": 611,
+      "maxPotentialFid": 288,
+      "serverResponseTime": 11,
+      "networkRtt": 77.7,
+      "networkServerLatency": 96.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 13,
+      "resourceLoadDelay": 254.2,
+      "resourceLoadDuration": 9.5,
+      "elementRenderDelay": 93.1
+    },
+    "weight": {
+      "total": 7171676,
+      "requests": 252,
+      "mainDocument": 94118,
+      "byType": {
+        "total": {
+          "bytes": 7171676,
+          "requests": 251
+        },
+        "script": {
+          "bytes": 3074060,
+          "requests": 77
+        },
+        "media": {
+          "bytes": 2668038,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 708432,
+          "requests": 85
+        },
+        "font": {
+          "bytes": 392151,
+          "requests": 12
+        },
+        "other": {
+          "bytes": 126516,
+          "requests": 58
+        },
+        "stylesheet": {
+          "bytes": 107058,
+          "requests": 14
+        },
+        "document": {
+          "bytes": 95421,
+          "requests": 2
+        },
+        "third-party": {
+          "bytes": 6898943,
+          "requests": 245
+        }
+      },
+      "scripts": 77,
+      "stylesheets": 14,
+      "fonts": 12
+    },
+    "thirdParty": {
+      "count": 33,
+      "bytes": 6524460,
+      "mainThreadMs": 1235.4,
+      "top": [
+        {
+          "entity": "cdn-website.com",
+          "bytes": 3947672,
+          "mainThreadMs": 64.8,
+          "byType": {
+            "script": 252595,
+            "stylesheet": 73548,
+            "image": 698903,
+            "media": 2668038,
+            "font": 242983,
+            "other": 11605
+          },
+          "typedBytes": 3947672
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 731179,
+          "mainThreadMs": 274.3,
+          "byType": {
+            "script": 731179
+          },
+          "typedBytes": 731179
+        },
+        {
+          "entity": "audioeye.com",
+          "bytes": 300350,
+          "mainThreadMs": 506.5,
+          "byType": {
+            "script": 286298,
+            "stylesheet": 12894,
+            "font": 1097,
+            "other": 61
+          },
+          "typedBytes": 300350
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 287198,
+          "mainThreadMs": 93.9,
+          "byType": {
+            "script": 287178,
+            "image": 20
+          },
+          "typedBytes": 287198
+        },
+        {
+          "entity": "multiscreensite.com",
+          "bytes": 250620,
+          "mainThreadMs": 9.6,
+          "byType": {
+            "script": 186637,
+            "font": 63255,
+            "other": 500,
+            "image": 228
+          },
+          "typedBytes": 250620
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 23910.1,
+      "byGroup": {
+        "other": 7481.3,
+        "scriptEvaluation": 5779.4,
+        "paintCompositeRender": 5123.1,
+        "styleLayout": 4572.6,
+        "scriptParseCompile": 509.4,
+        "garbageCollection": 318.8,
+        "parseHTML": 125.4
+      },
+      "bootupMs": 5831.7,
+      "longTasks": 20,
+      "longestTaskMs": 288
+    },
+    "dom": {
+      "elements": 1871,
+      "depth": 31,
+      "maxChildren": 96
+    },
+    "waste": {
+      "unusedJsBytes": 1097571,
+      "unusedCssBytes": 24111,
+      "legacyJsBytes": 35971,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 49213,
+      "unminifiedCssBytes": 6527,
+      "renderBlockingMs": 7594,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 857416.7608333334,
+      "poorlyCachedCount": 54
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 31,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 5
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 15
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 7
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 4
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 75
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2939.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-20T20:11:01.707Z",
+      "runtimeMs": 67776.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127,
+    "resourceLoadDelay": 5918.1,
+    "resourceLoadDuration": 1121,
+    "elementRenderDelay": 26.4
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "preact"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx",
+      "via": "1.1 04eae9f89d461f79682103da6d0e3f4e.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "8MP3FjkppJ78kEb9zCETFSpfpzza6w5Tn-anoI4fNKe9oplkCRsTew=="
+    },
+    "violations": 9,
+    "passes": 2196,
+    "incomplete": 13,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "button[aria-controls=\"cmp-panel-1\"]",
+            "snippet": "<button type=\"button\" class=\"cmp-toggle\" aria-expanded=\"true\" aria-controls=\"cmp-panel-1\" aria-label=\"Build tools\"> <span class=\"t-show\">Show tools</span> <span class=\"t-hide\">Hide tools</span> <i ro…"
+          },
+          {
+            "selector": "button[aria-controls=\"cmp-panel-2\"]",
+            "snippet": "<button type=\"button\" class=\"cmp-toggle\" aria-expanded=\"false\" aria-controls=\"cmp-panel-2\" aria-label=\"Convert tools\"> <span class=\"t-show\">Show tools</span> <span class=\"t-hide\">Hide tools</span> <i…"
+          },
+          {
+            "selector": "button[aria-controls=\"cmp-panel-3\"]",
+            "snippet": "<button type=\"button\" class=\"cmp-toggle\" aria-expanded=\"false\" aria-controls=\"cmp-panel-3\" aria-label=\"Get found tools\"> <span class=\"t-show\">Show tools</span> <span class=\"t-hide\">Hide tools</span> …"
+          },
+          {
+            "selector": ".salespeak-mci-bubble",
+            "snippet": "<div class=\"salespeak-mci-bubble salespeak-mci--show\" role=\"button\" tabindex=\"0\" aria-label=\"Open launcher\" dir=\"auto\">"
+          },
+          {
+            "selector": ".salespeak-mci-avatar-wrap",
+            "snippet": "<div class=\"salespeak-mci-avatar-wrap\" role=\"button\" tabindex=\"0\" aria-label=\"Open launcher\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".termly-styles-module-solid-b00f91",
+            "snippet": "<button data-tid=\"banner-accept\" class=\"termly-styles-module...\" style=\"background: var(--te...\">"
+          },
+          {
+            "selector": "#\\31 574017673",
+            "snippet": "<span class=\"text\" id=\"1574017673\">Start free trial</span>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".carousel-item:nth-child(2) > .carousel-content > h3",
+            "snippet": "<h3 class=\"carousel-title\">Engineered for performance</h3>"
+          }
+        ]
+      },
+      {
+        "id": "nested-interactive",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Interactive controls must not be nested",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".salespeak-mci-bubble",
+            "snippet": "<div class=\"salespeak-mci-bubble salespeak-mci--show\" role=\"button\" tabindex=\"0\" aria-label=\"Open launcher\" dir=\"auto\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "6f9970a8525d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"-369357269\"",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "6f9970a8525d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "73",
+          "etag": "\"-369357269\"",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "6f9970a8525d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "141",
+          "etag": "\"-369357269\"",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "6f9970a8525d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "211",
+          "etag": "\"-369357269\"",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "6f9970a8525d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"-369357269\"",
+          "x-cache": "Miss from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
