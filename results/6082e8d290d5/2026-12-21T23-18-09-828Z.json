@@ -1,0 +1,368 @@
+{
+  "url": "https://antlersocial.com/",
+  "name": "antlersocial.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797895089828,
+  "date": "2026-12-21T23:18:09.828Z",
+  "runId": "2026-12-21T23-06-06-079Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 145840,
+  "error": null,
+  "variance": {
+    "min": 66,
+    "max": 69,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://antlersocial.com/",
+    "finalUrl": "https://antlersocial.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 66,
+      "accessibility": 94,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 91
+    },
+    "timings": {
+      "fcp": 2633,
+      "lcp": 3697,
+      "si": 2633,
+      "tbt": 569,
+      "tti": 7273,
+      "cls": 0.133,
+      "ttfb": 747,
+      "maxPotentialFid": 355,
+      "serverResponseTime": 244,
+      "networkRtt": 18.6,
+      "networkServerLatency": 146.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 352.7,
+      "elementRenderDelay": 246.7
+    },
+    "weight": {
+      "total": 854089,
+      "requests": 48,
+      "mainDocument": 170381,
+      "byType": {
+        "total": {
+          "bytes": 849555,
+          "requests": 30
+        },
+        "script": {
+          "bytes": 570843,
+          "requests": 10
+        },
+        "document": {
+          "bytes": 170381,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 52511,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 47807,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 6134,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 1879,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 616280,
+          "requests": 17
+        }
+      },
+      "scripts": 10,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 616320,
+      "mainThreadMs": 244.6,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 487514,
+          "mainThreadMs": 197.7,
+          "byType": {
+            "script": 487514
+          },
+          "typedBytes": 487514
+        },
+        {
+          "entity": "Netlify",
+          "bytes": 54920,
+          "mainThreadMs": 25.4,
+          "byType": {
+            "script": 54920
+          },
+          "typedBytes": 54920
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 48986,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1179,
+            "font": 47807
+          },
+          "typedBytes": 48986
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 21814,
+          "mainThreadMs": 20.5,
+          "byType": {
+            "script": 21408,
+            "other": 406
+          },
+          "typedBytes": 21814
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 2961,
+          "mainThreadMs": 0.8,
+          "byType": {
+            "script": 2961
+          },
+          "typedBytes": 2961
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2192.4,
+      "byGroup": {
+        "scriptEvaluation": 1113.1,
+        "other": 433.4,
+        "styleLayout": 269.5,
+        "paintCompositeRender": 154.3,
+        "scriptParseCompile": 118.1,
+        "parseHTML": 92.6,
+        "garbageCollection": 11.5
+      },
+      "bootupMs": 1219.9,
+      "longTasks": 5,
+      "longestTaskMs": 355
+    },
+    "dom": {
+      "elements": 573,
+      "depth": 12,
+      "maxChildren": 24
+    },
+    "waste": {
+      "unusedJsBytes": 205028,
+      "unusedCssBytes": 21305,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 13107,
+      "renderBlockingMs": 819,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 16056,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 24,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 8
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 8,
+      "baselineLimitedFeatures": 23
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2529.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-21T23:18:11.072Z",
+      "runtimeMs": 8564.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MADECKW7XHV75WEVHG105WWJ"
+    },
+    "violations": 3,
+    "passes": 668,
+    "incomplete": 7,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".stat-slat:nth-child(1) > .stat-slat__content.\\[.\\] > .stat-slat__title",
+            "snippet": "<h4 class=\"stat-slat__title\">Impressions generated</h4>"
+          },
+          {
+            "selector": ".stat-slat:nth-child(2) > .stat-slat__content.\\[.\\] > .stat-slat__title",
+            "snippet": "<h4 class=\"stat-slat__title\">Engagements</h4>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h4:nth-child(3)",
+            "snippet": "<h4><a href=\"mailto:jess@antlersocial.com\">jess@antlersocial.com</a></h4>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c36ad582d87b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"4ac2e2784ceb1766e3233a54938dd927-ssl\""
+        }
+      },
+      {
+        "hash": "c36ad582d87b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "etag": "W/\"4ac2e2784ceb1766e3233a54938dd927-ssl\""
+        }
+      },
+      {
+        "hash": "c36ad582d87b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535984",
+          "etag": "W/\"4ac2e2784ceb1766e3233a54938dd927-ssl\""
+        }
+      },
+      {
+        "hash": "c36ad582d87b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535977",
+          "etag": "W/\"4ac2e2784ceb1766e3233a54938dd927-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
