@@ -1,0 +1,406 @@
+{
+  "url": "https://packagist.org/",
+  "name": "Packagist",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797869317367,
+  "date": "2026-12-21T16:08:37.367Z",
+  "runId": "2026-12-21T15-44-30-365Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 46389,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://packagist.org/",
+    "finalUrl": "https://packagist.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 85,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1083,
+      "lcp": 1083,
+      "si": 1306,
+      "tbt": 7,
+      "tti": 2716,
+      "cls": 0.002,
+      "ttfb": 633,
+      "maxPotentialFid": 63,
+      "serverResponseTime": 210,
+      "networkRtt": 0,
+      "networkServerLatency": 157.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 211.9,
+      "elementRenderDelay": 85.5
+    },
+    "weight": {
+      "total": 468495,
+      "requests": 16,
+      "mainDocument": 6249,
+      "byType": {
+        "total": {
+          "bytes": 468495,
+          "requests": 16
+        },
+        "script": {
+          "bytes": 144271,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 142137,
+          "requests": 6
+        },
+        "font": {
+          "bytes": 86113,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 64267,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 25458,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 6249,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 4621,
+          "requests": 1
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 1,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 4621,
+      "mainThreadMs": 0.1,
+      "top": [
+        {
+          "entity": "Algolia",
+          "bytes": 4621,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 4621
+          },
+          "typedBytes": 4621
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 413.4,
+      "byGroup": {
+        "scriptEvaluation": 135.4,
+        "other": 129.5,
+        "styleLayout": 71.3,
+        "parseHTML": 35.4,
+        "scriptParseCompile": 22.1,
+        "paintCompositeRender": 12.2,
+        "garbageCollection": 7.6
+      },
+      "bootupMs": 156.2,
+      "longTasks": 1,
+      "longestTaskMs": 63
+    },
+    "dom": {
+      "elements": 708,
+      "depth": 21,
+      "maxChildren": 20
+    },
+    "waste": {
+      "unusedJsBytes": 90187,
+      "unusedCssBytes": 60803,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 300,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 26,
+      "failingNodes": 22,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 12
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 8
+        },
+        {
+          "id": "html-has-lang",
+          "title": "`<html>` element does not have a `[lang]` attribute",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "tabindex",
+          "title": "Some elements have a `[tabindex]` value greater than 0",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": null,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 16
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3554.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-21T16:08:54.157Z",
+      "runtimeMs": 7499.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.6,
+    "elementRenderDelay": 916.4
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "preact"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "bunny",
+      "name": "Bunny CDN",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "BunnyCDN-LA1-900"
+    },
+    "violations": 25,
+    "passes": 347,
+    "incomplete": 1,
+    "violationRules": 7,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 12,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h1",
+            "snippet": "<h1 class=\"hero-brand-title\">Packagist</h1>"
+          },
+          {
+            "selector": ".hero-brand-subtitle",
+            "snippet": "<div class=\"hero-brand-subtitle\">The PHP Package Repository</div>"
+          },
+          {
+            "selector": ".hero-search-claim",
+            "snippet": "<p class=\"hero-search-claim\">Packagist aggregates public packages that anyone can install with <a href=\"https://getcomposer.org/\">Composer</a>. </p>"
+          },
+          {
+            "selector": "a[href$=\"getcomposer.org/\"]",
+            "snippet": "<a href=\"https://getcomposer.org/\">Composer</a>"
+          },
+          {
+            "selector": ".hero-search-stats > li:nth-child(1)",
+            "snippet": "<li><strong>489 569</strong> packages published</li>"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 8,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".col-xl-6:nth-child(1) > div > p:nth-child(4) > a",
+            "snippet": "<a href=\"https://getcomposer.org/doc/01-basic-usage.md#package-versions\">Composer documentation</a>"
+          },
+          {
+            "selector": "p:nth-child(8) > a:nth-child(1)",
+            "snippet": "<a href=\"https://getcomposer.org/composer.phar\">download composer.phar</a>"
+          },
+          {
+            "selector": "p:nth-child(8) > a:nth-child(2)",
+            "snippet": "<a href=\"https://getcomposer.org/doc/00-intro.md#installation-linux-unix-macos\">installation instructions</a>"
+          },
+          {
+            "selector": "p:nth-child(10) > a[href$=\"explore/\"]",
+            "snippet": "<a href=\"/explore/\">Browse</a>"
+          },
+          {
+            "selector": "p:nth-child(6) > a[href$=\"login/\"]",
+            "snippet": "<a href=\"/login/\">log in</a>"
+          }
+        ]
+      },
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<html> element must have a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "header > nav",
+            "snippet": "<nav class=\"container\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".wrapper-search",
+            "snippet": "<section class=\"wrapper wrapper-search wrapper-search-hero\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".col-xl-6:nth-child(2) > div > pre",
+            "snippet": "<pre><code>{ \"name\": \"your-vendor-name/package-name\", \"description\": \"A short description of what your package does\", \"require\": { \"php\": \"&gt;=8.2\", \"another-vendor/package\": \"1.*\" } }</code></pre>"
+          }
+        ]
+      },
+      {
+        "id": "tabindex",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements should not have tabindex greater than zero",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#search_query_query",
+            "snippet": "<input type=\"search\" id=\"search_query_query\" name=\"query\" required=\"required\" autocomplete=\"off\" placeholder=\"Search packages...\" tabindex=\"1\" class=\" form-control\" value=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "366885c0a30c",
+        "nonce": "deb735bc6173",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "2ade137ad04b",
+        "nonce": "66a091f5244c",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "bacda8817385",
+        "nonce": "3dc3489fff1a",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "9f5955fbfa23",
+        "nonce": "b13b436817a0",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "d6eba4cc7364",
+        "nonce": "c35ad3d45364",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,470 @@
+{
+  "url": "https://pptr.dev/",
+  "name": "Puppeteer",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797868073655,
+  "date": "2026-12-21T15:47:53.655Z",
+  "runId": "2026-12-21T15-44-30-365Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 43564,
+  "error": null,
+  "variance": {
+    "min": 80,
+    "max": 97,
+    "spread": 17,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://pptr.dev/",
+    "finalUrl": "https://pptr.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 97,
+      "accessibility": 84,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 49
+    },
+    "timings": {
+      "fcp": 908,
+      "lcp": 908,
+      "si": 1483,
+      "tbt": 176,
+      "tti": 4760,
+      "cls": 0.065,
+      "ttfb": 608,
+      "maxPotentialFid": 233,
+      "serverResponseTime": 8,
+      "networkRtt": 0.1,
+      "networkServerLatency": 16.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 9.8,
+      "elementRenderDelay": 49.2
+    },
+    "weight": {
+      "total": 612945,
+      "requests": 26,
+      "mainDocument": 6979,
+      "byType": {
+        "total": {
+          "bytes": 609343,
+          "requests": 23
+        },
+        "script": {
+          "bytes": 555314,
+          "requests": 11
+        },
+        "stylesheet": {
+          "bytes": 24704,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 22346,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 6979,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 7
+        },
+        "third-party": {
+          "bytes": 207625,
+          "requests": 4
+        }
+      },
+      "scripts": 11,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 207625,
+      "mainThreadMs": 28.7,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 185279,
+          "mainThreadMs": 28.7,
+          "byType": {
+            "script": 185279
+          },
+          "typedBytes": 185279
+        },
+        {
+          "entity": "GitHub",
+          "bytes": 21114,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 21114
+          },
+          "typedBytes": 21114
+        },
+        {
+          "entity": "shields.io",
+          "bytes": 1232,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1232
+          },
+          "typedBytes": 1232
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 989.6,
+      "byGroup": {
+        "scriptEvaluation": 601.9,
+        "other": 154.7,
+        "scriptParseCompile": 89.6,
+        "styleLayout": 82.1,
+        "garbageCollection": 25.3,
+        "paintCompositeRender": 22.6,
+        "parseHTML": 13.3
+      },
+      "bootupMs": 650.3,
+      "longTasks": 3,
+      "longestTaskMs": 233
+    },
+    "dom": {
+      "elements": 665,
+      "depth": 24,
+      "maxChildren": 32
+    },
+    "waste": {
+      "unusedJsBytes": 154296,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 374803.94999999995,
+      "poorlyCachedCount": 13
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 29,
+      "failingNodes": 45,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 40
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 23
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3540,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-21T15:48:01.957Z",
+      "runtimeMs": 6377.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.6,
+    "elementRenderDelay": 443.7
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "docusaurus",
+      "name": "Docusaurus",
+      "icon": "Docusaurus",
+      "version": "3.10.2",
+      "source": "meta",
+      "raw": "Docusaurus v3.10.2"
+    },
+    "probe": {
+      "metas": [
+        "Docusaurus v3.10.2"
+      ],
+      "marks": [
+        "docusaurus",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "0290d2b85f8a1d4bd8bfd9a907f51a3bf8536781",
+      "x-github-request-id": "8C18:2D5B2D:13C56:231CC:6B2940D8",
+      "x-served-by": "cache-bfi-krnt7300040-BFI"
+    },
+    "violations": 46,
+    "passes": 1031,
+    "incomplete": 4,
+    "violationRules": 6,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 40,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".theme-doc-markdown > .theme-tabs-container.tabs-container.tabList__CuJ > .margin-top--md > .tabItem_Ymn6[role=\"tabpanel\"]:nth-child(1) > .codeBlockContainer_Ckt0.theme-code-block.language-bash > .codeBlockContent_QJqH > pre > .codeBlockLines_e6Vv > .token-line:nth-child(1) > .function.token",
+            "snippet": "<span class=\"token function\" style=\"color: rgb(215, 58, 73);\">npm</span>"
+          },
+          {
+            "selector": ".tabItem_Ymn6[role=\"tabpanel\"]:nth-child(1) > .codeBlockContainer_Ckt0.theme-code-block.language-bash > .codeBlockContent_QJqH > pre > .codeBlockLines_e6Vv > .token-line:nth-child(1) > .comment.token",
+            "snippet": "<span class=\"token comment\" style=\"color: rgb(153, 153, 136); font-style: italic;\"># Downloads compatible Chrome during installation.</span>"
+          },
+          {
+            "selector": ".tabItem_Ymn6[role=\"tabpanel\"]:nth-child(1) > .codeBlockContainer_Ckt0.theme-code-block.language-bash > .codeBlockContent_QJqH > pre > .codeBlockLines_e6Vv > .token-line:nth-child(2) > .function.token",
+            "snippet": "<span class=\"token function\" style=\"color: rgb(215, 58, 73);\">npm</span>"
+          },
+          {
+            "selector": ".tabItem_Ymn6[role=\"tabpanel\"]:nth-child(1) > .codeBlockContainer_Ckt0.theme-code-block.language-bash > .codeBlockContent_QJqH > pre > .codeBlockLines_e6Vv > .token-line:nth-child(2) > .comment.token",
+            "snippet": "<span class=\"token comment\" style=\"color: rgb(153, 153, 136); font-style: italic;\"># Alternatively, install as a library, without downloading Chrome.</span>"
+          },
+          {
+            "selector": ".admonitionContent_BuS1 > .theme-tabs-container.tabs-container.tabList__CuJ > .margin-top--md > .tabItem_Ymn6[role=\"tabpanel\"]:nth-child(1) > .codeBlockContainer_Ckt0.theme-code-block.language-bash > .codeBlockContent_QJqH > pre > .codeBlockLines_e6Vv > .token-line > .function.token",
+            "snippet": "<span class=\"token function\" style=\"color: rgb(215, 58, 73);\">install</span>"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "blockquote > p > a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(1)",
+            "snippet": "<a href=\"https://chromedevtools.github.io/devtools-protocol/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"\">DevTools Protocol</a>"
+          },
+          {
+            "selector": "blockquote > p > a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(2)",
+            "snippet": "<a href=\"https://pptr.dev/webdriver-bidi\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"\">WebDriver BiDi</a>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".copyPageButton_s7x8",
+            "snippet": "<button class=\"copyPageButton_s7x8\" aria-expanded=\"false\" aria-haspopup=\"true\" data-copy-page-button-trigger=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[height=\"200\"]",
+            "snippet": "<img decoding=\"async\" loading=\"lazy\" src=\"https://user-images.githubusercontent.com/10379601/29446482-04f7036a-841f-11e7-9872-91d1fc2ea683.png\" height=\"200\" align=\"right\" class=\"img_ev3q\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#rcc-confirm-button",
+            "snippet": "<button class=\"button button--primary button--outline\" id=\"rcc-confirm-button\" aria-label=\"Accept cookies\">Okay, got it!</button>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".CookieConsent > div:nth-child(1)",
+            "snippet": "<div class=\"\" style=\"flex: 1 0 300px; margin: 15px; font-size: inherit;\">pptr.dev, Puppeteer's documentation site, uses cookies from Google to deliver and enhance the quality of its services and to a…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d8e9021397bc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"6b293fa0-8ed2\"",
+          "last-modified": "Mon, 21 Dec 2026 15:02:56 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "HIT"
+        }
+      },
+      {
+        "hash": "d8e9021397bc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7",
+          "etag": "W/\"6b293fa0-8ed2\"",
+          "last-modified": "Mon, 21 Dec 2026 15:02:56 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "HIT"
+        }
+      },
+      {
+        "hash": "d8e9021397bc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "14",
+          "etag": "W/\"6b293fa0-8ed2\"",
+          "last-modified": "Mon, 21 Dec 2026 15:02:56 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "HIT"
+        }
+      },
+      {
+        "hash": "d8e9021397bc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "20",
+          "etag": "W/\"6b293fa0-8ed2\"",
+          "last-modified": "Mon, 21 Dec 2026 15:02:56 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "HIT"
+        }
+      },
+      {
+        "hash": "d8e9021397bc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "38",
+          "etag": "W/\"6b293fa0-8ed2\"",
+          "last-modified": "Mon, 21 Dec 2026 15:02:56 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "HIT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
