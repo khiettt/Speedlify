@@ -1,0 +1,383 @@
+{
+  "url": "https://www.chrisodonoghue.co.uk/",
+  "name": "www.chrisodonoghue.co.uk",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797832406718,
+  "date": "2026-12-21T05:53:26.718Z",
+  "runId": "2026-12-21T05-52-50-074Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 24405,
+  "error": null,
+  "variance": {
+    "min": 56,
+    "max": 59,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.chrisodonoghue.co.uk/",
+    "finalUrl": "https://www.chrisodonoghue.co.uk/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 58,
+      "accessibility": 87,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 57
+    },
+    "timings": {
+      "fcp": 1536,
+      "lcp": 5346,
+      "si": 1651,
+      "tbt": 64,
+      "tti": 5353,
+      "cls": 0.531,
+      "ttfb": 621,
+      "maxPotentialFid": 89,
+      "serverResponseTime": 21,
+      "networkRtt": 0.1,
+      "networkServerLatency": 28.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 22.2,
+      "resourceLoadDelay": 110.7,
+      "resourceLoadDuration": 41.8,
+      "elementRenderDelay": 24.2
+    },
+    "weight": {
+      "total": 2452791,
+      "requests": 46,
+      "mainDocument": 4838,
+      "byType": {
+        "total": {
+          "bytes": 2416048,
+          "requests": 45
+        },
+        "image": {
+          "bytes": 2093774,
+          "requests": 31
+        },
+        "script": {
+          "bytes": 257564,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 49436,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 10351,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 4838,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 85,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 264521,
+          "requests": 10
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 3,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 264521,
+      "mainThreadMs": 58.4,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 179112,
+          "mainThreadMs": 42.5,
+          "byType": {
+            "script": 179112
+          },
+          "typedBytes": 179112
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 36903,
+          "mainThreadMs": 0,
+          "byType": {
+            "stylesheet": 755,
+            "font": 36148
+          },
+          "typedBytes": 36903
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 21623,
+          "mainThreadMs": 10.9,
+          "byType": {
+            "script": 21597,
+            "other": 26
+          },
+          "typedBytes": 21623
+        },
+        {
+          "entity": "Mixpanel",
+          "bytes": 21093,
+          "mainThreadMs": 5,
+          "byType": {
+            "script": 21034,
+            "other": 59
+          },
+          "typedBytes": 21093
+        },
+        {
+          "entity": "hzcdn.com",
+          "bytes": 5790,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 5790
+          },
+          "typedBytes": 5790
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 918.1,
+      "byGroup": {
+        "other": 396.9,
+        "scriptEvaluation": 315.7,
+        "styleLayout": 88.4,
+        "paintCompositeRender": 58.8,
+        "scriptParseCompile": 39.6,
+        "parseHTML": 10.5,
+        "garbageCollection": 8.3
+      },
+      "bootupMs": 290,
+      "longTasks": 3,
+      "longestTaskMs": 159
+    },
+    "dom": {
+      "elements": 156,
+      "depth": 7,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 77347,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 2258,
+      "renderBlockingMs": 1215,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 24647.449999999997,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 14,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 7
+        },
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 9
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 6
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3567,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-21T05:53:43.515Z",
+      "runtimeMs": 6904.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MABJKKVR41MZ1B6XV9V2JAG4"
+    },
+    "violations": 14,
+    "passes": 282,
+    "incomplete": 37,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 12,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".masthead",
+            "snippet": "<div class=\"masthead\">"
+          },
+          {
+            "selector": "img[width=\"960\"][height=\"511\"]:nth-child(1)",
+            "snippet": "<img src=\"/assets/img/content/2007-chelsea-shinglesea-stones-960x511.jpg\" width=\"960\" height=\"511\" alt=\"Chris O'Donoghues RHS Chelsea Flower Show medal winning garden Shinglesea\" style=\"z-index: 3; d…"
+          },
+          {
+            "selector": "img[alt=\"Tunbridge Wells garden design\"]",
+            "snippet": "<img src=\"/assets/img/content/tunbridge-wells-garden2-07.jpg\" loading=\"lazy\" width=\"960\" height=\"511\" alt=\"Tunbridge Wells garden design\" data-caption=\"#tunbridgewells2\" style=\"display: block;\">"
+          },
+          {
+            "selector": "img[alt=\"Bexhill town garden design\"]",
+            "snippet": "<img src=\"/assets/img/content/bexhill-town-07.jpg\" loading=\"lazy\" width=\"960\" height=\"511\" alt=\"Bexhill town garden design\" data-caption=\"#bexhilltown\" style=\"display: block;\">"
+          },
+          {
+            "selector": "img[data-caption=\"#shinglesea\"]",
+            "snippet": "<img src=\"/assets/img/content/2007-chelsea-shinglesea-960x511.jpg\" loading=\"lazy\" width=\"960\" height=\"511\" alt=\"Chris O'Donoghues RHS Chelsea Flower Show medal winning garden Shinglesea\" data-caption…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b8c0dc02d530",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"eb2be9c3e15132c44b19f2ede61c2783-ssl\""
+        }
+      },
+      {
+        "hash": "b8c0dc02d530",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "etag": "W/\"eb2be9c3e15132c44b19f2ede61c2783-ssl\""
+        }
+      },
+      {
+        "hash": "b8c0dc02d530",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "15",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535985",
+          "etag": "W/\"eb2be9c3e15132c44b19f2ede61c2783-ssl\""
+        }
+      },
+      {
+        "hash": "b8c0dc02d530",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535979",
+          "etag": "W/\"eb2be9c3e15132c44b19f2ede61c2783-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
