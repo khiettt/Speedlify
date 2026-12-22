@@ -1,0 +1,429 @@
+{
+  "url": "https://railway.com/",
+  "name": "Railway",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797911916845,
+  "date": "2026-12-22T03:58:36.845Z",
+  "runId": "2026-12-22T03-58-24-703Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 120730,
+  "error": null,
+  "variance": {
+    "min": 46,
+    "max": 51,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://railway.com/",
+    "finalUrl": "https://railway.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 51,
+      "accessibility": 97,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 98
+    },
+    "timings": {
+      "fcp": 2456,
+      "lcp": 4114,
+      "si": 5681,
+      "tbt": 1861,
+      "tti": 21062,
+      "cls": 0.001,
+      "ttfb": 656,
+      "maxPotentialFid": 707,
+      "serverResponseTime": 142,
+      "networkRtt": 3.3,
+      "networkServerLatency": 114.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 143.7,
+      "resourceLoadDelay": 66.4,
+      "resourceLoadDuration": 31.7,
+      "elementRenderDelay": 93.2
+    },
+    "weight": {
+      "total": 3766524,
+      "requests": 261,
+      "mainDocument": 234182,
+      "byType": {
+        "total": {
+          "bytes": 3761262,
+          "requests": 258
+        },
+        "script": {
+          "bytes": 2846120,
+          "requests": 186
+        },
+        "image": {
+          "bytes": 435176,
+          "requests": 45
+        },
+        "document": {
+          "bytes": 234182,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 133902,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 99751,
+          "requests": 11
+        },
+        "other": {
+          "bytes": 12131,
+          "requests": 12
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 385007,
+          "requests": 19
+        }
+      },
+      "scripts": 188,
+      "stylesheets": 11,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 385048,
+      "mainThreadMs": 222.3,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 165262,
+          "mainThreadMs": 59.6,
+          "byType": {
+            "script": 165262
+          },
+          "typedBytes": 165262
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 138448,
+          "mainThreadMs": 0.7,
+          "byType": {
+            "stylesheet": 4546,
+            "font": 133902
+          },
+          "typedBytes": 138448
+        },
+        {
+          "entity": "Osano CMP",
+          "bytes": 74915,
+          "mainThreadMs": 160.6,
+          "byType": {
+            "script": 72086,
+            "other": 2829
+          },
+          "typedBytes": 74915
+        },
+        {
+          "entity": "Fathom Analytics",
+          "bytes": 3210,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "script": 2777,
+            "image": 433
+          },
+          "typedBytes": 3210
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 3108,
+          "mainThreadMs": 0.9,
+          "byType": {
+            "script": 3108
+          },
+          "typedBytes": 3108
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 8371.8,
+      "byGroup": {
+        "scriptEvaluation": 4596.5,
+        "other": 2221.3,
+        "styleLayout": 871.6,
+        "garbageCollection": 330,
+        "paintCompositeRender": 160.1,
+        "scriptParseCompile": 120.5,
+        "parseHTML": 71.8
+      },
+      "bootupMs": 4428.3,
+      "longTasks": 20,
+      "longestTaskMs": 707
+    },
+    "dom": {
+      "elements": 7586,
+      "depth": 25,
+      "maxChildren": 360
+    },
+    "waste": {
+      "unusedJsBytes": 1314524,
+      "unusedCssBytes": 76360,
+      "legacyJsBytes": 20246,
+      "duplicatedJsBytes": 1399,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 450,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 534575.3416666667,
+      "poorlyCachedCount": 41
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 31,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 9
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 72
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2964,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-22T03:59:02.099Z",
+      "runtimeMs": 16062.7
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "resourceLoadDelay": 1193.7,
+    "resourceLoadDuration": 1500.9,
+    "elementRenderDelay": 28.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "vite",
+      "name": "Vite",
+      "icon": "Vite",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react",
+        "lit",
+        "vite"
+      ],
+      "markVersions": {
+        "lit": "2.8.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "railway",
+      "name": "Railway",
+      "icon": "Railway",
+      "source": "server"
+    },
+    "headers": {
+      "server": "railway-hikari"
+    },
+    "violations": 8,
+    "passes": 6978,
+    "incomplete": 74,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[data-hero-window=\"phone-agent\"] > div > div > div:nth-child(3) > div > div",
+            "snippet": "<div style=\"padding: 0px 0px 40px; text-align: center; font-size: 15px; line-height: 20px; font-weight: 400; color: var(--p-muted);\">Send a message to get started</div>"
+          },
+          {
+            "selector": "span:nth-child(1) > span:nth-child(3)",
+            "snippet": "<span style=\"font-weight: 400; color: var(--p-muted);\">High</span>"
+          },
+          {
+            "selector": ".whitespace-pre > .text-gray-400",
+            "snippet": "<span class=\"text-gray-400\">Write a RailQL query, or type anything to search your logs</span>"
+          },
+          {
+            "selector": ".opacity-40.sm\\:flex-row.sm\\:items-center > .items-center.flex:nth-child(1) > .dark\\:text-white.text-sl-fg.leading-6",
+            "snippet": "<div class=\"text-base leading-6 font-medium text-sl-fg dark:text-white\">Alternative to</div>"
+          },
+          {
+            "selector": ".w-\\[360px\\].h-\\[246px\\].pt-6:nth-child(1) > .gap-3.items-center.flex > .text-sm.leading-5 > .text-white\\/50",
+            "snippet": "<div class=\"text-white/50\">@thalesgelinger_</div>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".font-\\[inherit\\]",
+            "snippet": "<button type=\"button\" class=\"inline-flex cursor-p...\" aria-label=\"Copy the prompt\" style=\"color: var(--p-ink);...\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".md\\:flex-row",
+            "snippet": "<div class=\"flex space-y-2 flex-col items-center md:flex-row md:justify-center md:space-y-0 md:space-x-2 w-full\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".\\[overflow-wrap\\:anywhere\\]",
+            "snippet": "<p role=\"tabpanel\" class=\"m-0 min-w-0 flex-1 [...\" style=\"font-family: \"JetBra...\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "152bfe2b648f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "b04b867961ca",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "a1dea6dd30ff",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "76aea0de61fe",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "f402a8d6f923",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "x-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
