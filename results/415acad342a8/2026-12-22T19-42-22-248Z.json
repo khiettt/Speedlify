@@ -1,0 +1,395 @@
+{
+  "url": "https://riafin.com/",
+  "name": "riafin.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797968542248,
+  "date": "2026-12-22T19:42:22.248Z",
+  "runId": "2026-12-22T19-27-32-929Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 27230,
+  "error": null,
+  "variance": {
+    "min": 87,
+    "max": 94,
+    "spread": 7,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://riafin.com/",
+    "finalUrl": "https://mcrglobal.in/",
+    "redirect": {
+      "from": "https://riafin.com/",
+      "to": "https://mcrglobal.in/",
+      "chain": [
+        {
+          "url": "https://riafin.com/",
+          "status": 301
+        },
+        {
+          "url": "https://mcrglobal.in/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 93,
+      "accessibility": 96,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2570,
+      "lcp": 2570,
+      "si": 2570,
+      "tbt": 46,
+      "tti": 4965,
+      "cls": 0,
+      "ttfb": 539,
+      "maxPotentialFid": 111,
+      "serverResponseTime": 420,
+      "networkRtt": 17.1,
+      "networkServerLatency": 17.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 539.2,
+      "elementRenderDelay": 135.5
+    },
+    "weight": {
+      "total": 2596775,
+      "requests": 53,
+      "mainDocument": 19465,
+      "byType": {
+        "total": {
+          "bytes": 2596775,
+          "requests": 53
+        },
+        "image": {
+          "bytes": 2268899,
+          "requests": 40
+        },
+        "script": {
+          "bytes": 209469,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 48292,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 41168,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 19465,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 9482,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2522528,
+          "requests": 46
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 2,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 2596373,
+      "mainThreadMs": 74.7,
+      "top": [
+        {
+          "entity": "unsplash.com",
+          "bytes": 2267623,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 2267623
+          },
+          "typedBytes": 2267623
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 185579,
+          "mainThreadMs": 47.2,
+          "byType": {
+            "script": 185579
+          },
+          "typedBytes": 185579
+        },
+        {
+          "entity": "mcrglobal.in",
+          "bytes": 74247,
+          "mainThreadMs": 13.6,
+          "byType": {
+            "script": 5086,
+            "document": 19465,
+            "stylesheet": 8209,
+            "other": 40211,
+            "image": 1276
+          },
+          "typedBytes": 74247
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 49565,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 1273,
+            "font": 48292
+          },
+          "typedBytes": 49565
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 18804,
+          "mainThreadMs": 13.6,
+          "byType": {
+            "script": 18804
+          },
+          "typedBytes": 18804
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1041.9,
+      "byGroup": {
+        "other": 393,
+        "scriptEvaluation": 287.2,
+        "styleLayout": 257,
+        "paintCompositeRender": 37.4,
+        "scriptParseCompile": 31.1,
+        "parseHTML": 24,
+        "garbageCollection": 12.4
+      },
+      "bootupMs": 311.5,
+      "longTasks": 4,
+      "longestTaskMs": 111
+    },
+    "dom": {
+      "elements": 811,
+      "depth": 12,
+      "maxChildren": 40
+    },
+    "waste": {
+      "unusedJsBytes": 77750,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 788,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 2193.004824074074,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 24,
+      "failingNodes": 16,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 16
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 797.5,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 26
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2972.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-22T19:42:23.468Z",
+      "runtimeMs": 8487.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "alpine"
+      ],
+      "markVersions": {
+        "alpine": "3.17.6"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6e19c7268230882-SEA",
+      "server": "cloudflare"
+    },
+    "violations": 19,
+    "passes": 1562,
+    "incomplete": 20,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 16,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".hover\\:border-brand-200.hover\\:shadow-soft.border:nth-child(1) > .eyebrow",
+            "snippet": "<p class=\"eyebrow\">Sourcing Support</p>"
+          },
+          {
+            "selector": ".hover\\:border-brand-200.hover\\:shadow-soft[href$=\"merchant-exports/\"] > .eyebrow",
+            "snippet": "<p class=\"eyebrow\">Merchant Export Supply</p>"
+          },
+          {
+            "selector": ".hover\\:border-brand-200.hover\\:shadow-soft[href$=\"exports/\"]:nth-child(3) > .eyebrow",
+            "snippet": "<p class=\"eyebrow\">Cashew Export Supply</p>"
+          },
+          {
+            "selector": ".hover\\:border-brand-200.hover\\:shadow-soft.border:nth-child(4) > .eyebrow",
+            "snippet": "<p class=\"eyebrow\">India Market Entry</p>"
+          },
+          {
+            "selector": "#services > .site-container > .section-intro > .eyebrow",
+            "snippet": "<p class=\"eyebrow\">Featured Services</p>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".border-b.bg-brand-950.border-white\\/10",
+            "snippet": "<section class=\"bg-brand-950 text-white border-b border-white/10\">"
+          },
+          {
+            "selector": ".whatsapp-float",
+            "snippet": "<a href=\"https://wa.me/919417...\" class=\"whatsapp-float fixed...\" aria-label=\"Chat on WhatsApp\">"
+          }
+        ]
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Alternative text of images should not be repeated as text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".h-auto",
+            "snippet": "<img src=\"/assets/img/mcr-logo.svg\" alt=\"MCR Global\" class=\"h-auto w-[106px]\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8a0eec28a3e5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8a0eec28a3e5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8a0eec28a3e5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "18",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535983",
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
