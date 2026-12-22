@@ -1,0 +1,338 @@
+{
+  "url": "https://cedricv.com/",
+  "name": "cedricv.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1797968283050,
+  "date": "2026-12-22T19:38:03.050Z",
+  "runId": "2026-12-22T19-27-32-833Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 31318,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://cedricv.com/",
+    "finalUrl": "https://cedricv.com/fr/",
+    "redirect": {
+      "from": "https://cedricv.com/",
+      "to": "https://cedricv.com/fr",
+      "chain": [
+        {
+          "url": "https://cedricv.com/",
+          "status": 301
+        },
+        {
+          "url": "https://cedricv.com/fr/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "path",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 96,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1006,
+      "lcp": 1006,
+      "si": 1554,
+      "tbt": 0,
+      "tti": 1006,
+      "cls": 0,
+      "ttfb": 486,
+      "maxPotentialFid": 47,
+      "serverResponseTime": 64,
+      "networkRtt": 0.1,
+      "networkServerLatency": 35.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 131.9,
+      "elementRenderDelay": 194
+    },
+    "weight": {
+      "total": 1963460,
+      "requests": 37,
+      "mainDocument": 15920,
+      "byType": {
+        "total": {
+          "bytes": 1960354,
+          "requests": 29
+        },
+        "other": {
+          "bytes": 1322638,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 323284,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 125141,
+          "requests": 4
+        },
+        "font": {
+          "bytes": 102130,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 65250,
+          "requests": 9
+        },
+        "stylesheet": {
+          "bytes": 21911,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1671576,
+          "requests": 9
+        }
+      },
+      "scripts": 14,
+      "stylesheets": 5,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 39893,
+      "mainThreadMs": 15.3,
+      "top": [
+        {
+          "entity": "cloudflare.com",
+          "bytes": 29546,
+          "mainThreadMs": 9,
+          "byType": {
+            "script": 29546
+          },
+          "typedBytes": 29546
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 6.3,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 473.3,
+      "byGroup": {
+        "other": 202.5,
+        "scriptEvaluation": 111.6,
+        "styleLayout": 85.2,
+        "paintCompositeRender": 39,
+        "parseHTML": 20.8,
+        "scriptParseCompile": 14.2
+      },
+      "bootupMs": 19,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 692,
+      "depth": 13,
+      "maxChildren": 12
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 3048,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 6,
+      "poorlyCachedBytes": 14443.8,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 24,
+      "failingNodes": 12,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 12
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 785.7,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 50
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2929.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-22T19:38:12.086Z",
+      "runtimeMs": 12172.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": null,
+      "source": "meta",
+      "raw": "Eleventy"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6e1962f38bca65f-SEA",
+      "server": "cloudflare"
+    },
+    "violations": 13,
+    "passes": 936,
+    "incomplete": 61,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 12,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".header-slogan",
+            "snippet": "<span class=\"header-slogan\">Digital Manager · Fluance Pro</span>"
+          },
+          {
+            "selector": ".footer-nav-subsection:nth-child(2) > .footer-nav-subsection-title",
+            "snippet": "<span class=\"footer-nav-subsection-title\">A propos</span>"
+          },
+          {
+            "selector": ".footer-nav-subsection:nth-child(3) > .footer-nav-subsection-title",
+            "snippet": "<span class=\"footer-nav-subsection-title\">Indépendants</span>"
+          },
+          {
+            "selector": ".footer-nav-subsection:nth-child(4) > .footer-nav-subsection-title",
+            "snippet": "<span class=\"footer-nav-subsection-title\">TPE / PME</span>"
+          },
+          {
+            "selector": ".footer-language-current",
+            "snippet": "<span class=\"footer-language-current\">Français</span>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".cookie-banner-text-section",
+            "snippet": "<div class=\"cookie-banner-text-section\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "0ca6ff1d92f3",
+        "nonce": "1f4fde19c57b",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8838fc71590d",
+        "nonce": "beb2ea08d334",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "db5d2dae2d66",
+        "nonce": "f8e057719775",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
