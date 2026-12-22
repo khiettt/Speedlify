@@ -1,0 +1,454 @@
+{
+  "url": "https://www.sap.com/",
+  "name": "SAP",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1797941220192,
+  "date": "2026-12-22T12:07:00.192Z",
+  "runId": "2026-12-22T11-45-37-487Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 117935,
+  "error": null,
+  "variance": {
+    "min": 4,
+    "max": 10,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.sap.com/",
+    "finalUrl": "https://www.sap.com/index.html",
+    "redirect": {
+      "from": "https://www.sap.com/",
+      "to": "https://www.sap.com/index.html",
+      "chain": [
+        {
+          "url": "https://www.sap.com/",
+          "status": 301
+        },
+        {
+          "url": "https://www.sap.com/index.html",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "path",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 4,
+      "accessibility": 91,
+      "best-practices": 50,
+      "seo": 92,
+      "agentic-browsing": 2
+    },
+    "timings": {
+      "fcp": 4130,
+      "lcp": 32969,
+      "si": 11801,
+      "tbt": 3334,
+      "tti": 34388,
+      "cls": 0.958,
+      "ttfb": 661,
+      "maxPotentialFid": 405,
+      "serverResponseTime": 95,
+      "networkRtt": 153.6,
+      "networkServerLatency": 289.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 208.5,
+      "resourceLoadDelay": 2125.6,
+      "resourceLoadDuration": 69.8,
+      "elementRenderDelay": 54.8
+    },
+    "weight": {
+      "total": 6204626,
+      "requests": 324,
+      "mainDocument": 14243,
+      "byType": {
+        "total": {
+          "bytes": 6203653,
+          "requests": 322
+        },
+        "script": {
+          "bytes": 4098916,
+          "requests": 120
+        },
+        "media": {
+          "bytes": 986362,
+          "requests": 5
+        },
+        "image": {
+          "bytes": 640033,
+          "requests": 71
+        },
+        "other": {
+          "bytes": 226974,
+          "requests": 100
+        },
+        "stylesheet": {
+          "bytes": 139088,
+          "requests": 21
+        },
+        "font": {
+          "bytes": 91850,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 20430,
+          "requests": 4
+        },
+        "third-party": {
+          "bytes": 2213792,
+          "requests": 155
+        }
+      },
+      "scripts": 121,
+      "stylesheets": 21,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 29,
+      "bytes": 2229081,
+      "mainThreadMs": 671,
+      "top": [
+        {
+          "entity": "net.sap",
+          "bytes": 813592,
+          "mainThreadMs": 19.3,
+          "byType": {
+            "script": 813085,
+            "other": 507
+          },
+          "typedBytes": 813592
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 558245,
+          "mainThreadMs": 172.7,
+          "byType": {
+            "script": 558245
+          },
+          "typedBytes": 558245
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 310775,
+          "mainThreadMs": 153.1,
+          "byType": {
+            "script": 310252,
+            "image": 523
+          },
+          "typedBytes": 310775
+        },
+        {
+          "entity": "mPulse",
+          "bytes": 62834,
+          "mainThreadMs": 39.1,
+          "byType": {
+            "script": 61266,
+            "other": 1568
+          },
+          "typedBytes": 62834
+        },
+        {
+          "entity": "TrustArc",
+          "bytes": 59993,
+          "mainThreadMs": 17,
+          "byType": {
+            "script": 59529,
+            "other": 464
+          },
+          "typedBytes": 59993
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 10774,
+      "byGroup": {
+        "scriptEvaluation": 7660.9,
+        "other": 1347.5,
+        "scriptParseCompile": 916.2,
+        "styleLayout": 424.1,
+        "parseHTML": 180.4,
+        "garbageCollection": 157.5,
+        "paintCompositeRender": 87.4
+      },
+      "bootupMs": 7536.9,
+      "longTasks": 20,
+      "longestTaskMs": 405
+    },
+    "dom": {
+      "elements": 2114,
+      "depth": 21,
+      "maxChildren": 101
+    },
+    "waste": {
+      "unusedJsBytes": 1797639,
+      "unusedCssBytes": 92338,
+      "legacyJsBytes": 54361,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 2199,
+      "renderBlockingMs": 2717,
+      "renderBlockingCount": 30,
+      "poorlyCachedBytes": 809626.7166135485,
+      "poorlyCachedCount": 54
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 33,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 3
+        },
+        {
+          "id": "aria-allowed-attr",
+          "title": "`[aria-*]` attributes do not match their roles",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 6,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 52
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 4
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 4
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 810.9,
+      "consoleErrors": 4,
+      "baselineLimitedFeatures": 62
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2890,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-22T12:07:17.479Z",
+      "runtimeMs": 21512
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1698.3,
+    "resourceLoadDelay": 26732.2,
+    "resourceLoadDuration": 2466.7,
+    "elementRenderDelay": 30.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react",
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "2.8.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "akamai",
+      "name": "Akamai",
+      "icon": "Akamai",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AkamaiGHost"
+    },
+    "violations": 7,
+    "passes": 1265,
+    "incomplete": 9,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".cs_slider__title",
+            "snippet": "<h3 class=\"cs_slider__title\">AI that's trusted by companies large and small around the globe</h3>"
+          },
+          {
+            "selector": ".cs_platform__item:nth-child(1) > .cs_platform__item-content2 > h5",
+            "snippet": "<h5 class=\"cs_platform__item-title\">Build apps, agents, and skills</h5>"
+          },
+          {
+            "selector": "#\\31 797941333890-dro0l",
+            "snippet": "<h6 id=\"1797941333890-dro0l\" class=\"NavigationColumn__title--A_JLk\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "article[data-index=\"0\"]",
+            "snippet": "<article class=\"slide is-active\" data-index=\"0\" aria-selected=\"true\" aria-hidden=\"false\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-banner-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Banner landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-banner-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#masthead-shell .udex-masthead-shell",
+            "snippet": "<header class=\"udex-masthead-shell\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-banner",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one banner landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#consent_blackbar",
+            "snippet": "<div id=\"consent_blackbar\" role=\"banner\"></div>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#consent_blackbar",
+            "snippet": "<div id=\"consent_blackbar\" role=\"banner\"></div>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "cb58597337a0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "cb58597337a0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "cb58597337a0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "cb58597337a0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
