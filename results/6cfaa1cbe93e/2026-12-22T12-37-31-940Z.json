@@ -1,0 +1,406 @@
+{
+  "url": "https://www.heroku.com/",
+  "name": "Heroku",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1797943051940,
+  "date": "2026-12-22T12:37:31.940Z",
+  "runId": "2026-12-22T11-45-34-084Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 76625,
+  "error": null,
+  "variance": {
+    "min": 81,
+    "max": 84,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.heroku.com/",
+    "finalUrl": "https://www.heroku.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 81,
+      "accessibility": 93,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2024,
+      "lcp": 2024,
+      "si": 3012,
+      "tbt": 654,
+      "tti": 17620,
+      "cls": 0.021,
+      "ttfb": 612,
+      "maxPotentialFid": 225,
+      "serverResponseTime": 9,
+      "networkRtt": 0.4,
+      "networkServerLatency": 213.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 11.1,
+      "elementRenderDelay": 283.9
+    },
+    "weight": {
+      "total": 2809912,
+      "requests": 108,
+      "mainDocument": 48629,
+      "byType": {
+        "total": {
+          "bytes": 2809912,
+          "requests": 106
+        },
+        "script": {
+          "bytes": 1866759,
+          "requests": 47
+        },
+        "other": {
+          "bytes": 464170,
+          "requests": 14
+        },
+        "font": {
+          "bytes": 211951,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 128380,
+          "requests": 12
+        },
+        "document": {
+          "bytes": 77244,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 61408,
+          "requests": 25
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1225790,
+          "requests": 32
+        }
+      },
+      "scripts": 47,
+      "stylesheets": 12,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 10,
+      "bytes": 1124693,
+      "mainThreadMs": 275.6,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 544520,
+          "mainThreadMs": 170,
+          "byType": {
+            "script": 544520
+          },
+          "typedBytes": 544520
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 367825,
+          "mainThreadMs": 78.3,
+          "byType": {
+            "other": 367825
+          },
+          "typedBytes": 367825
+        },
+        {
+          "entity": "herokucdn.com",
+          "bytes": 146187,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 146187
+          },
+          "typedBytes": 146187
+        },
+        {
+          "entity": "Parse.ly",
+          "bytes": 22903,
+          "mainThreadMs": 14.4,
+          "byType": {
+            "script": 22409,
+            "other": 340,
+            "image": 154
+          },
+          "typedBytes": 22903
+        },
+        {
+          "entity": "LinkedIn Ads",
+          "bytes": 22305,
+          "mainThreadMs": 8.2,
+          "byType": {
+            "script": 21933,
+            "image": 285,
+            "other": 87
+          },
+          "typedBytes": 22305
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4356.2,
+      "byGroup": {
+        "scriptEvaluation": 2341.9,
+        "other": 928.3,
+        "styleLayout": 459.2,
+        "scriptParseCompile": 248.6,
+        "parseHTML": 175.7,
+        "paintCompositeRender": 145.4,
+        "garbageCollection": 57.1
+      },
+      "bootupMs": 2296.3,
+      "longTasks": 19,
+      "longestTaskMs": 225
+    },
+    "dom": {
+      "elements": 2335,
+      "depth": 31,
+      "maxChildren": 351
+    },
+    "waste": {
+      "unusedJsBytes": 858832,
+      "unusedCssBytes": 98458,
+      "legacyJsBytes": 36386,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 3088,
+      "renderBlockingMs": 1671,
+      "renderBlockingCount": 11,
+      "poorlyCachedBytes": 70711.4,
+      "poorlyCachedCount": 9
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 29,
+      "failingNodes": 14,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 10
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 4
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 9
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 46
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2981,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-22T12:37:56.761Z",
+      "runtimeMs": 10421
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.9,
+    "elementRenderDelay": 982.6
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx"
+    },
+    "violations": 6,
+    "passes": 1574,
+    "incomplete": 6,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".elementor-element-508241cc > p > a:nth-child(1)",
+            "snippet": "<a href=\"https://elements.heroku.com/buildpacks\">third-party buildpack</a>"
+          },
+          {
+            "selector": ".elementor-17847.e-loop-item-21052[data-elementor-id=\"17847\"] > .elementor-element-67c900b.e-parent[data-id=\"67c900b\"] > .e-con-inner > .elementor-element-a2d16b8.elementor-widget-theme-post-excerpt[data-id=\"a2d16b8\"] > p:nth-child(1) > a",
+            "snippet": "<a href=\"https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards\">ML-KEM standard (FIPS 203)</a>"
+          },
+          {
+            "selector": ".elementor-element-a2d16b8.elementor-widget-theme-post-excerpt[data-id=\"a2d16b8\"] > a > strong",
+            "snippet": "<strong>Hosted Graphite</strong>"
+          },
+          {
+            "selector": ".e-loop-item-21024 > .elementor-element-67c900b.e-parent[data-id=\"67c900b\"] > .e-con-inner > .elementor-element-a2d16b8.elementor-widget-theme-post-excerpt[data-id=\"a2d16b8\"] > p:nth-child(1) > a",
+            "snippet": "<a href=\"https://devcenter.heroku.com/articles/github-integration-review-apps\">Review Apps</a>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".menu-footer-1-container",
+            "snippet": "<nav class=\"menu-footer-1-container\" aria-label=\"Menu\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#overlay-description",
+            "snippet": "<div id=\"overlay-description\" class=\"sr-only\"> Search overlay panel for performing site-wide searches </div>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b5c34a6d39b1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "b5c34a6d39b1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "b5c34a6d39b1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "b5c34a6d39b1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "b5c34a6d39b1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
