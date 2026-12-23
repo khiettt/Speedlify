@@ -1,0 +1,368 @@
+{
+  "url": "https://eleventy-kickstart-blog.vercel.app/",
+  "name": "eleventy-kickstart-blog.vercel.app",
+  "group": "11ty-starters",
+  "groupName": "Build Awesome Starters",
+  "timestamp": 1798061155290,
+  "date": "2026-12-23T21:25:55.290Z",
+  "runId": "2026-12-23T21-23-18-394Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 21290,
+  "error": null,
+  "variance": {
+    "min": 55,
+    "max": 74,
+    "spread": 19,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://eleventy-kickstart-blog.vercel.app/",
+    "finalUrl": "https://eleventy-kickstart-blog.vercel.app/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 74,
+      "accessibility": 89,
+      "best-practices": 100,
+      "seo": 91,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 813,
+      "lcp": 14725,
+      "si": 850,
+      "tbt": 139,
+      "tti": 14725,
+      "cls": 0,
+      "ttfb": 625,
+      "maxPotentialFid": 100,
+      "serverResponseTime": 21,
+      "networkRtt": 0.1,
+      "networkServerLatency": 25.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 22.3,
+      "resourceLoadDelay": 50.9,
+      "resourceLoadDuration": 29.6,
+      "elementRenderDelay": 266.1
+    },
+    "weight": {
+      "total": 2629070,
+      "requests": 11,
+      "mainDocument": 2778,
+      "byType": {
+        "total": {
+          "bytes": 2629070,
+          "requests": 11
+        },
+        "image": {
+          "bytes": 1994563,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 618579,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 10041,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 3109,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 2778,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 178192,
+          "requests": 3
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 178192,
+      "mainThreadMs": 57.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 174692,
+          "mainThreadMs": 53.6,
+          "byType": {
+            "script": 174692
+          },
+          "typedBytes": 174692
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 3452,
+          "mainThreadMs": 4.3,
+          "byType": {
+            "script": 3452
+          },
+          "typedBytes": 3452
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 48,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 48
+          },
+          "typedBytes": 48
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 700.3,
+      "byGroup": {
+        "scriptEvaluation": 300.1,
+        "other": 263,
+        "styleLayout": 68.7,
+        "scriptParseCompile": 39.1,
+        "paintCompositeRender": 11.9,
+        "garbageCollection": 8.8,
+        "parseHTML": 8.8
+      },
+      "bootupMs": 309.3,
+      "longTasks": 4,
+      "longestTaskMs": 100
+    },
+    "dom": {
+      "elements": 89,
+      "depth": 11,
+      "maxChildren": 21
+    },
+    "waste": {
+      "unusedJsBytes": 75702,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 345.19999999999993,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 16,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "select-name",
+          "title": "Select elements do not have associated label elements.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 15
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2968,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-23T21:26:03.184Z",
+      "runtimeMs": 6153.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "sfo1::xql4z-1798061174690-c866b9ab23ac"
+    },
+    "violations": 7,
+    "passes": 127,
+    "incomplete": 2,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 5,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#menu-drawer",
+            "snippet": "<input id=\"menu-drawer\" type=\"checkbox\" class=\"drawer-toggle\">"
+          },
+          {
+            "selector": "select",
+            "snippet": "<select class=\"select\" onchange=\"changed()\" data-choose-theme=\"\">"
+          },
+          {
+            "selector": "h1",
+            "snippet": "<h1 class=\"mb-5 text-5xl\">Hello there</h1>"
+          },
+          {
+            "selector": "a[title=\"Posts\"] > .ml-2",
+            "snippet": "<span class=\"ml-2\">Posts</span>"
+          },
+          {
+            "selector": "a[title=\"Tags\"] > .ml-2",
+            "snippet": "<span class=\"ml-2\">Tags</span>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h3",
+            "snippet": "<h3 class=\"font-semibold text-lg leading-tight truncate\">Markdown</h3>"
+          }
+        ]
+      },
+      {
+        "id": "select-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Select element must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "select",
+            "snippet": "<select class=\"select\" onchange=\"changed()\" data-choose-theme=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "9210adf29278",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "189423",
+          "etag": "W/\"9210adf29278a5e32dc16b35494e21ae1700ab6323d4cef8b359d201037253b0\"",
+          "last-modified": "Mon, 21 Dec 2026 16:48:53 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "9210adf29278",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "189429",
+          "etag": "W/\"9210adf29278a5e32dc16b35494e21ae1700ab6323d4cef8b359d201037253b0\"",
+          "last-modified": "Mon, 21 Dec 2026 16:48:53 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "9210adf29278",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "189436",
+          "etag": "W/\"9210adf29278a5e32dc16b35494e21ae1700ab6323d4cef8b359d201037253b0\"",
+          "last-modified": "Mon, 21 Dec 2026 16:48:53 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "9210adf29278",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"9210adf29278a5e32dc16b35494e21ae1700ab6323d4cef8b359d201037253b0\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
