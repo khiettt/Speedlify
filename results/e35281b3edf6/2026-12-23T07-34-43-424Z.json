@@ -1,0 +1,329 @@
+{
+  "url": "https://aphera.co/",
+  "name": "aphera.co",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798011283424,
+  "date": "2026-12-23T07:34:43.424Z",
+  "runId": "2026-12-23T07-21-52-704Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 30710,
+  "error": null,
+  "variance": {
+    "min": 74,
+    "max": 88,
+    "spread": 14,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://aphera.co/",
+    "finalUrl": "https://aphera.co/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 85,
+      "accessibility": 93,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1705,
+      "lcp": 4238,
+      "si": 1705,
+      "tbt": 0,
+      "tti": 4238,
+      "cls": 0,
+      "ttfb": 638,
+      "maxPotentialFid": 31,
+      "serverResponseTime": 60,
+      "networkRtt": 6,
+      "networkServerLatency": 154.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 61.9,
+      "resourceLoadDelay": 9.2,
+      "resourceLoadDuration": 46.3,
+      "elementRenderDelay": 60.8
+    },
+    "weight": {
+      "total": 11081695,
+      "requests": 42,
+      "mainDocument": 9810,
+      "byType": {
+        "total": {
+          "bytes": 11081695,
+          "requests": 42
+        },
+        "image": {
+          "bytes": 8211347,
+          "requests": 26
+        },
+        "media": {
+          "bytes": 2631986,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 150095,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 44420,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 30409,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 9810,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 3628,
+          "requests": 4
+        },
+        "third-party": {
+          "bytes": 37513,
+          "requests": 6
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 37513,
+      "mainThreadMs": 13.3,
+      "top": [
+        {
+          "entity": "paddle.com",
+          "bytes": 18103,
+          "mainThreadMs": 2.2,
+          "byType": {
+            "script": 17140,
+            "stylesheet": 963
+          },
+          "typedBytes": 18103
+        },
+        {
+          "entity": "profitwell.com",
+          "bytes": 13956,
+          "mainThreadMs": 6,
+          "byType": {
+            "script": 13956
+          },
+          "typedBytes": 13956
+        },
+        {
+          "entity": "umami.is",
+          "bytes": 5454,
+          "mainThreadMs": 5.1,
+          "byType": {
+            "script": 4789,
+            "other": 665
+          },
+          "typedBytes": 5454
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 905.2,
+      "byGroup": {
+        "other": 556.4,
+        "styleLayout": 138.7,
+        "scriptEvaluation": 100.3,
+        "paintCompositeRender": 69.9,
+        "parseHTML": 25.3,
+        "scriptParseCompile": 14.6
+      },
+      "bootupMs": 31.1,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 373,
+      "depth": 11,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 21386,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 3036,
+      "unminifiedCssBytes": 6833,
+      "renderBlockingMs": 1217,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 21800.12,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 28,
+      "failingNodes": 21,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 16
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 5
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 26
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2535,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-23T07:35:03.775Z",
+      "runtimeMs": 9459
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "bunny",
+      "name": "Bunny CDN",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "BunnyCDN-IL1-1232"
+    },
+    "violations": 6,
+    "passes": 786,
+    "incomplete": 76,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "time[datetime=\"2026-12-06T17:00:00.000Z\"]",
+            "snippet": "<time datetime=\"2026-12-06T17:00:00.000Z\">December 6, 2026</time>"
+          },
+          {
+            "selector": "time[datetime=\"2026-11-20T17:00:00.000Z\"]",
+            "snippet": "<time datetime=\"2026-11-20T17:00:00.000Z\">November 20, 2026</time>"
+          },
+          {
+            "selector": "time[datetime=\"2026-11-04T17:00:00.000Z\"]",
+            "snippet": "<time datetime=\"2026-11-04T17:00:00.000Z\">November 4, 2026</time>"
+          },
+          {
+            "selector": "time[datetime=\"2026-10-20T16:00:00.000Z\"]",
+            "snippet": "<time datetime=\"2026-10-20T16:00:00.000Z\">October 20, 2026</time>"
+          },
+          {
+            "selector": "time[datetime=\"2026-10-07T16:00:00.000Z\"]",
+            "snippet": "<time datetime=\"2026-10-07T16:00:00.000Z\">October 7, 2026</time>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".reveal-panel > .container",
+            "snippet": "<div class=\"container\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8b1365aa4f29",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 15 Dec 2026 23:13:17 GMT"
+        }
+      },
+      {
+        "hash": "8b1365aa4f29",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 15 Dec 2026 23:13:17 GMT"
+        }
+      },
+      {
+        "hash": "8b1365aa4f29",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 15 Dec 2026 23:13:17 GMT"
+        }
+      },
+      {
+        "hash": "8b1365aa4f29",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Tue, 15 Dec 2026 23:13:17 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
