@@ -1,0 +1,354 @@
+{
+  "url": "https://fershad.com/",
+  "name": "fershad.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798134796356,
+  "date": "2026-12-24T17:53:16.356Z",
+  "runId": "2026-12-24T17-49-31-443Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23739,
+  "error": null,
+  "variance": {
+    "min": 92,
+    "max": 97,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://fershad.com/",
+    "finalUrl": "https://fershad.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 92,
+      "accessibility": 91,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 18
+    },
+    "timings": {
+      "fcp": 957,
+      "lcp": 1573,
+      "si": 957,
+      "tbt": 0,
+      "tti": 1573,
+      "cls": 0.17,
+      "ttfb": 507,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 112,
+      "networkRtt": 0.1,
+      "networkServerLatency": 78.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 112.9,
+      "resourceLoadDelay": 8.2,
+      "resourceLoadDuration": 26.2,
+      "elementRenderDelay": 68.9
+    },
+    "weight": {
+      "total": 2387136,
+      "requests": 15,
+      "mainDocument": 6754,
+      "byType": {
+        "total": {
+          "bytes": 2387136,
+          "requests": 15
+        },
+        "image": {
+          "bytes": 2322000,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 22917,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 16389,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 10792,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 8284,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 6754,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 22620,
+          "requests": 4
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 4,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 22620,
+      "mainThreadMs": 3.1,
+      "top": [
+        {
+          "entity": "ESM>CDN",
+          "bytes": 19406,
+          "mainThreadMs": 2.3,
+          "byType": {
+            "script": 19406
+          },
+          "typedBytes": 19406
+        },
+        {
+          "entity": "Fathom Analytics",
+          "bytes": 3214,
+          "mainThreadMs": 0.8,
+          "byType": {
+            "script": 2779,
+            "image": 435
+          },
+          "typedBytes": 3214
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 500.1,
+      "byGroup": {
+        "other": 251.8,
+        "styleLayout": 123.3,
+        "paintCompositeRender": 53.7,
+        "scriptEvaluation": 47.2,
+        "parseHTML": 10.2,
+        "garbageCollection": 9.6,
+        "scriptParseCompile": 4.3
+      },
+      "bootupMs": 26.5,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 198,
+      "depth": 13,
+      "maxChildren": 12
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 2330944,
+      "poorlyCachedCount": 8
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 25,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 34
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2989,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T17:53:32.473Z",
+      "runtimeMs": 7271.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "3.3.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6f1776bee7594e6-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 12,
+    "passes": 410,
+    "incomplete": 5,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 6,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "label[for=\"glitch-toggle\"]",
+            "snippet": "<label for=\"glitch-toggle\" class=\"form-control\"> <input type=\"checkbox\" name=\"glitch-toggle\" id=\"glitch-toggle\" value=\"glitchSwitch\" checked=\"\"> <span>Glitch</span> </label>"
+          },
+          {
+            "selector": "label[for=\"font-toggle\"]",
+            "snippet": "<label for=\"font-toggle\" class=\"form-control\"> <input type=\"checkbox\" name=\"font-toggle\" id=\"font-toggle\" value=\"fontSwitch\" checked=\"\"> <span>Pixelate</span> </label>"
+          },
+          {
+            "selector": "label[for=\"theme-toggle\"]",
+            "snippet": "<label for=\"theme-toggle\" class=\"form-control\"> <input type=\"checkbox\" name=\"theme-toggle\" id=\"theme-toggle\" value=\"themeSwitch\"> <span>Dark theme</span> </label>"
+          },
+          {
+            "selector": "label[for=\"rainbow-toggle\"]",
+            "snippet": "<label for=\"rainbow-toggle\" class=\"form-control\"> <input type=\"checkbox\" name=\"rainbow-toggle\" id=\"rainbow-toggle\" value=\"rainbowSwitch\" checked=\"\"> <span>Rainbow links</span> </label>"
+          },
+          {
+            "selector": "#eu-banner",
+            "snippet": "<div id=\"eu-banner\" class=\"gaw-banner center-align\"> <small>There's an <a id=\"eu-url\" href=\"https://fershad.me/\">EU hosted version</a> of this website if that's your kinda thing.</small> <small><a id…"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "li:nth-child(1) > p > a[href$=\"services\"]",
+            "snippet": "<a href=\"/services\" style=\"color: light-dark(var(--indigo-10), var(--indigo-2))\">Training</a>"
+          },
+          {
+            "selector": "li:nth-child(2) > p > a[href$=\"services\"]",
+            "snippet": "<a href=\"/services\" style=\"color: light-dark(var(--brown-10), var(--brown-2))\">Advisory</a>"
+          },
+          {
+            "selector": "li:nth-child(3) > p > a[href$=\"services\"]",
+            "snippet": "<a href=\"/services\" style=\"color: light-dark(var(--teal-10), var(--teal-2))\">Support</a>"
+          },
+          {
+            "selector": "a[data-glitch=\"More Projects >\"]",
+            "snippet": "<a href=\"/projects\" data-glitch=\"More Projects &gt;\" style=\"color: light-dark(var(--jungle-10), var(--jungle-2))\"> More projects &gt; </a>"
+          },
+          {
+            "selector": "a[href$=\"about\"]",
+            "snippet": "<a href=\"/about\" style=\"color: light-dark(var(--jungle-10), var(--jungle-2))\">About</a>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "gaw-info-bar #expander",
+            "snippet": "<button id=\"expander\"> <span class=\"caret\"></span> </button>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "14ce543f1d06",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "14ce543f1d06",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "14ce543f1d06",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "14ce543f1d06",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {},
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
