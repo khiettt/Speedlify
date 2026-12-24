@@ -1,0 +1,256 @@
+{
+  "url": "https://limulus.net/",
+  "name": "limulus.net",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798080293567,
+  "date": "2026-12-24T02:44:53.567Z",
+  "runId": "2026-12-24T02-44-18-850Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 21484,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://limulus.net/",
+    "finalUrl": "https://limulus.net/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 792,
+      "lcp": 792,
+      "si": 792,
+      "tbt": 9,
+      "tti": 2310,
+      "cls": 0,
+      "ttfb": 613,
+      "maxPotentialFid": 67,
+      "serverResponseTime": 15,
+      "networkRtt": 0,
+      "networkServerLatency": 12.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 16.7,
+      "elementRenderDelay": 99.9
+    },
+    "weight": {
+      "total": 555533,
+      "requests": 8,
+      "mainDocument": 5306,
+      "byType": {
+        "total": {
+          "bytes": 555533,
+          "requests": 8
+        },
+        "font": {
+          "bytes": 484192,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 42094,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 18968,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 5306,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 4973,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 332.5,
+      "byGroup": {
+        "other": 155,
+        "styleLayout": 78.3,
+        "scriptEvaluation": 77.1,
+        "paintCompositeRender": 12.6,
+        "parseHTML": 7.2,
+        "scriptParseCompile": 2.3
+      },
+      "bootupMs": 70,
+      "longTasks": 2,
+      "longestTaskMs": 67
+    },
+    "dom": {
+      "elements": 138,
+      "depth": 10,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 22606,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 2201,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 21,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 15
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2954.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T02:45:08.417Z",
+      "runtimeMs": 5847.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "lemmon",
+      "name": "Lemmon",
+      "icon": null,
+      "version": "1.0.0",
+      "source": "meta",
+      "raw": "Lemmon 1.0.0"
+    },
+    "probe": {
+      "metas": [
+        "Lemmon 1.0.0"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "amazons3",
+      "name": "Amazon S3",
+      "icon": "Amazon",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AmazonS3",
+      "via": "1.1 bafc250db6f7cbd43d1e23b2a31d8002.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "TU-SO7N_p6fQxTBh-cdttmS-MOb_N1qDhAiMmxDoS0wqLrS4X5uOng=="
+    },
+    "violations": 0,
+    "passes": 265,
+    "incomplete": 0,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "ff715719dbd1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "4",
+          "etag": "W/\"68dc5da690c8207fd7615ab2496c6857\"",
+          "last-modified": "Wed, 23 Dec 2026 19:28:06 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "ff715719dbd1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "10",
+          "etag": "W/\"68dc5da690c8207fd7615ab2496c6857\"",
+          "last-modified": "Wed, 23 Dec 2026 19:28:06 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "ff715719dbd1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "13",
+          "etag": "W/\"68dc5da690c8207fd7615ab2496c6857\"",
+          "last-modified": "Wed, 23 Dec 2026 19:28:06 GMT",
+          "x-cache": "Hit from cloudfront"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
