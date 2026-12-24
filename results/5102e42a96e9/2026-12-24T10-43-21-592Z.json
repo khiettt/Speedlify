@@ -1,0 +1,479 @@
+{
+  "url": "https://www.broadcom.com/",
+  "name": "Broadcom",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1798109001592,
+  "date": "2026-12-24T10:43:21.592Z",
+  "runId": "2026-12-24T10-39-09-075Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 77420,
+  "error": null,
+  "variance": {
+    "min": 50,
+    "max": 52,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.broadcom.com/",
+    "finalUrl": "https://www.broadcom.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 51,
+      "accessibility": 90,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1220,
+      "lcp": 10693,
+      "si": 3982,
+      "tbt": 1057,
+      "tti": 13096,
+      "cls": 0,
+      "ttfb": 620,
+      "maxPotentialFid": 301,
+      "serverResponseTime": 18,
+      "networkRtt": 2.7,
+      "networkServerLatency": 93.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 19.1,
+      "elementRenderDelay": 722.6
+    },
+    "weight": {
+      "total": 2368493,
+      "requests": 87,
+      "mainDocument": 6541,
+      "byType": {
+        "total": {
+          "bytes": 2368493,
+          "requests": 87
+        },
+        "script": {
+          "bytes": 959463,
+          "requests": 19
+        },
+        "font": {
+          "bytes": 516870,
+          "requests": 9
+        },
+        "image": {
+          "bytes": 464282,
+          "requests": 21
+        },
+        "stylesheet": {
+          "bytes": 327205,
+          "requests": 14
+        },
+        "other": {
+          "bytes": 94132,
+          "requests": 23
+        },
+        "document": {
+          "bytes": 6541,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 820635,
+          "requests": 27
+        }
+      },
+      "scripts": 19,
+      "stylesheets": 14,
+      "fonts": 9
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 820635,
+      "mainThreadMs": 289.6,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 379540,
+          "mainThreadMs": 196.4,
+          "byType": {
+            "script": 379540
+          },
+          "typedBytes": 379540
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 258822,
+          "mainThreadMs": 52.9,
+          "byType": {
+            "script": 141916,
+            "other": 56730,
+            "image": 60176
+          },
+          "typedBytes": 258822
+        },
+        {
+          "entity": "Amplitude Mobile Analytics",
+          "bytes": 138883,
+          "mainThreadMs": 32.8,
+          "byType": {
+            "script": 138082,
+            "other": 801
+          },
+          "typedBytes": 138883
+        },
+        {
+          "entity": "Qualtrics",
+          "bytes": 40600,
+          "mainThreadMs": 7,
+          "byType": {
+            "script": 39245,
+            "other": 1355
+          },
+          "typedBytes": 40600
+        },
+        {
+          "entity": "Oracle",
+          "bytes": 2790,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "script": 2790
+          },
+          "typedBytes": 2790
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3838.7,
+      "byGroup": {
+        "scriptEvaluation": 1992.2,
+        "other": 929.6,
+        "styleLayout": 352.6,
+        "scriptParseCompile": 298.5,
+        "parseHTML": 168.8,
+        "paintCompositeRender": 54.1,
+        "garbageCollection": 42.9
+      },
+      "bootupMs": 2165.5,
+      "longTasks": 14,
+      "longestTaskMs": 301
+    },
+    "dom": {
+      "elements": 557,
+      "depth": 28,
+      "maxChildren": 17
+    },
+    "waste": {
+      "unusedJsBytes": 438312,
+      "unusedCssBytes": 164067,
+      "legacyJsBytes": 32661,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 3775,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 600,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 87920.40000000001,
+      "poorlyCachedCount": 7
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 27,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 5
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 3
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 16,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 5
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 22
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2469,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T10:43:34.997Z",
+      "runtimeMs": 11478.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.9,
+    "elementRenderDelay": 8659.8
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6ef02fddf03a153-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 13,
+    "passes": 601,
+    "incomplete": 38,
+    "violationRules": 7,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 5,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".solution-item:nth-child(1) > .lnk > .solution-icon > div:nth-child(1) > .solution-icon-default.image-source[loading=\"lazy\"]",
+            "snippet": "<img loading=\"lazy\" class=\"image-source solution-icon-default fadein\" width=\"122\" height=\"96\" src=\"/media/blt4ac44e0e6c6d8341/bltb3ff87fb56ade90a/69458eaaf9bda56c765542ed/Broadcom-brand-refresh-web-H…"
+          },
+          {
+            "selector": ".solution-item:nth-child(2) > .lnk > .solution-icon > div:nth-child(1) > .solution-icon-default.image-source[loading=\"lazy\"]",
+            "snippet": "<img loading=\"lazy\" class=\"image-source solution-icon-default fadein\" width=\"122\" height=\"96\" src=\"/media/blt4ac44e0e6c6d8341/blt164b814f875ab28a/69458fbfcedfd57db041ecd8/Broadcom-brand-refresh-web-H…"
+          },
+          {
+            "selector": ".solution-item:nth-child(3) > .lnk > .solution-icon > div:nth-child(1) > .solution-icon-default.image-source[loading=\"lazy\"]",
+            "snippet": "<img loading=\"lazy\" class=\"image-source solution-icon-default fadein\" width=\"122\" height=\"96\" src=\"/media/blt4ac44e0e6c6d8341/bltea77c48d019d01c0/694590eb0fbf16e7d4e0e127/Broadcom-brand-refresh-web-H…"
+          },
+          {
+            "selector": "a[href$=\"private-cloud\"] > .solution-icon > div:nth-child(1) > .solution-icon-default.image-source[loading=\"lazy\"]",
+            "snippet": "<img loading=\"lazy\" class=\"image-source solution-icon-default fadein\" width=\"122\" height=\"96\" src=\"/media/blt4ac44e0e6c6d8341/bltfd3b7255f2f35c69/694591230f4138ce5bc923de/Broadcom-brand-refresh-web-H…"
+          },
+          {
+            "selector": ".solution-item:nth-child(5) > .lnk > .solution-icon > div:nth-child(1) > .solution-icon-default.image-source[loading=\"lazy\"]",
+            "snippet": "<img loading=\"lazy\" class=\"image-source solution-icon-default fadein\" width=\"122\" height=\"96\" src=\"/media/blt4ac44e0e6c6d8341/blt689255f987374a27/69459195908bb11887c74fc7/Broadcom-brand-refresh-web-H…"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".solutions-title > h3",
+            "snippet": "<h3>Core technologies to accelerate innovation</h3>"
+          },
+          {
+            "selector": ".loaded > ul > li:nth-child(1) > h5",
+            "snippet": "<h5><a href=\"/company/news/product-releases/64921\" class=\"lnk lnk\">Broadcom’s TrueSource Brings Continuous Security to the Open Source Data Engines Enterprises Run in Production</a></h5>"
+          },
+          {
+            "selector": ".feed-body > ul > li:nth-child(1) > h5",
+            "snippet": "<h5><a class=\"lnk\" href=\"/company/news/articles/customers/fedex-leverages-broadcom-software-portfolio-infrastructure-agreement\">FedEx Leverages Broadcom Software Portfolio in Infrastructure Agreement…"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ot-cookie-policy-link",
+            "snippet": "<a class=\"ot-cookie-policy-link\" href=\"https://www.broadcom.com/company/legal/cookie-policy\" aria-label=\"More information about your privacy, opens in a new tab\" rel=\"noopener noreferrer\" target=\"_bl…"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ot-cookie-policy-link",
+            "snippet": "<a class=\"ot-cookie-policy-link\" href=\"https://www.broadcom.com/company/legal/cookie-policy\" aria-label=\"More information about your privacy, opens in a new tab\" rel=\"noopener noreferrer\" target=\"_bl…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-banner-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Banner landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-banner-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[role=\"banner\"]",
+            "snippet": "<div role=\"banner\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-contentinfo-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Contentinfo landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-contentinfo-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#footer",
+            "snippet": "<footer id=\"footer\" class=\"print-none footer-show\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#header",
+            "snippet": "<div id=\"header\" role=\"navigation\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "842a6883cfcf",
+        "nonce": "462fab6dfcbf",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "129430",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 22 Dec 2026 21:50:46 GMT"
+        }
+      },
+      {
+        "hash": "962c7027b069",
+        "nonce": "72fb60ebd4a9",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "129442",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 22 Dec 2026 21:50:46 GMT"
+        }
+      },
+      {
+        "hash": "9ccaaa4f833d",
+        "nonce": "4b39ad627043",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "129453",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 22 Dec 2026 21:50:46 GMT"
+        }
+      },
+      {
+        "hash": "de3c2641e2a3",
+        "nonce": "0b7764cb5b1e",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "129465",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 22 Dec 2026 21:50:46 GMT"
+        }
+      },
+      {
+        "hash": "2074351b9b95",
+        "nonce": "5e780b38de47",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "129503",
+          "cf-cache-status": "HIT",
+          "last-modified": "Tue, 22 Dec 2026 21:50:46 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
