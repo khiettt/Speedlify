@@ -1,0 +1,379 @@
+{
+  "url": "https://journal.thenewpolis.com/",
+  "name": "journal.thenewpolis.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798081049066,
+  "date": "2026-12-24T02:57:29.066Z",
+  "runId": "2026-12-24T02-44-10-069Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 25316,
+  "error": null,
+  "variance": {
+    "min": 89,
+    "max": 94,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://journal.thenewpolis.com/",
+    "finalUrl": "https://journal.thenewpolis.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 91,
+      "accessibility": 91,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1066,
+      "lcp": 3475,
+      "si": 1373,
+      "tbt": 0,
+      "tti": 3475,
+      "cls": 0.003,
+      "ttfb": 466,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 289,
+      "networkRtt": 0.4,
+      "networkServerLatency": 15.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 290.8,
+      "resourceLoadDelay": 59.3,
+      "resourceLoadDuration": 19.7,
+      "elementRenderDelay": 42.3
+    },
+    "weight": {
+      "total": 409859,
+      "requests": 22,
+      "mainDocument": 6321,
+      "byType": {
+        "total": {
+          "bytes": 409859,
+          "requests": 21
+        },
+        "image": {
+          "bytes": 218085,
+          "requests": 6
+        },
+        "font": {
+          "bytes": 74264,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 72250,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 37878,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 6321,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1061,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 84611,
+          "requests": 4
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 3,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 84611,
+      "mainThreadMs": 7.7,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 74264,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 74264
+          },
+          "typedBytes": 74264
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 7.7,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 437.4,
+      "byGroup": {
+        "other": 241.1,
+        "scriptEvaluation": 91.1,
+        "styleLayout": 63.2,
+        "parseHTML": 24.5,
+        "scriptParseCompile": 10,
+        "paintCompositeRender": 7.6
+      },
+      "bootupMs": 13.2,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 119,
+      "depth": 10,
+      "maxChildren": 11
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 25742,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 300,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 59644.77499999999,
+      "poorlyCachedCount": 12
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 29
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2718,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T02:57:47.082Z",
+      "runtimeMs": 7050.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "build-awesome",
+      "name": "Build Awesome",
+      "icon": "BuildAwesome",
+      "version": "4.0.0",
+      "source": "meta",
+      "raw": "Eleventy (Build Awesome) v4.0.0"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy (Build Awesome) v4.0.0"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6ec5742cfc4d6eb-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 9,
+    "passes": 194,
+    "incomplete": 2,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 4,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".u-uid",
+            "snippet": "<a class=\"p-name u-url u-uid\" href=\"https://journal.thenewpolis.com/\">The New Polis Journal</a>"
+          },
+          {
+            "selector": ".p-note",
+            "snippet": "<span class=\"p-note\">The Whitestone Foundations dba Whitestone Publications is a Colorado-registered 501(c)3 non-profit corporation.</span>"
+          },
+          {
+            "selector": ".u-url[href$=\"thenewpolis.com\"]",
+            "snippet": "<a class=\"u-url\" href=\"https://thenewpolis.com\">The New Polis</a>"
+          },
+          {
+            "selector": ".p-publisher",
+            "snippet": "<span class=\"p-publisher h-card\"> <a class=\"p-name u-url\" href=\"https://thewhitestonefoundation.org/\">The Whitestone Foundation</a> </span>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".border-secondary > span",
+            "snippet": "<span style=\"font-size: 0.8rem;\">"
+          },
+          {
+            "selector": "small",
+            "snippet": "<small>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-main-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Main landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".my-5",
+            "snippet": "<main class=\"container my-5\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "main[data-pagefind-body=\"\"]",
+            "snippet": "<main data-pagefind-body=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "main[data-pagefind-body=\"\"]",
+            "snippet": "<main data-pagefind-body=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "52c470573353",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Tue, 22 Dec 2026 19:30:26 GMT"
+        }
+      },
+      {
+        "hash": "52c470573353",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Tue, 22 Dec 2026 19:30:26 GMT"
+        }
+      },
+      {
+        "hash": "52c470573353",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Tue, 22 Dec 2026 19:30:26 GMT"
+        }
+      },
+      {
+        "hash": "52c470573353",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Tue, 22 Dec 2026 19:30:26 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
