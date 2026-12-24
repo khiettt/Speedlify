@@ -1,0 +1,388 @@
+{
+  "url": "https://angular.dev/",
+  "name": "Angular",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798109742467,
+  "date": "2026-12-24T10:55:42.467Z",
+  "runId": "2026-12-24T10-39-20-949Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 61463,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)"
+  ],
+  "variance": {
+    "min": 69,
+    "max": 71,
+    "spread": 2,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://angular.dev/",
+    "finalUrl": "https://angular.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 69,
+      "accessibility": 97,
+      "best-practices": 100,
+      "seo": 83,
+      "agentic-browsing": 47
+    },
+    "timings": {
+      "fcp": 1680,
+      "lcp": 1680,
+      "si": 2909,
+      "tbt": 1650,
+      "tti": 8301,
+      "cls": 0.108,
+      "ttfb": 603,
+      "maxPotentialFid": 1420,
+      "serverResponseTime": 2,
+      "networkRtt": 0.1,
+      "networkServerLatency": 26.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 3.9,
+      "elementRenderDelay": 195.3
+    },
+    "weight": {
+      "total": 1397718,
+      "requests": 30,
+      "mainDocument": 15499,
+      "byType": {
+        "total": {
+          "bytes": 1393648,
+          "requests": 28
+        },
+        "script": {
+          "bytes": 741422,
+          "requests": 12
+        },
+        "font": {
+          "bytes": 530245,
+          "requests": 6
+        },
+        "image": {
+          "bytes": 92363,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 15499,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 12965,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 1154,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 717195,
+          "requests": 10
+        }
+      },
+      "scripts": 12,
+      "stylesheets": 3,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 717195,
+      "mainThreadMs": 73.4,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 531863,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 1618,
+            "font": 530245
+          },
+          "typedBytes": 531863
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 185275,
+          "mainThreadMs": 73,
+          "byType": {
+            "script": 185275
+          },
+          "typedBytes": 185275
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 57,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 57
+          },
+          "typedBytes": 57
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 5346.3,
+      "byGroup": {
+        "scriptEvaluation": 2349,
+        "styleLayout": 1465.1,
+        "other": 948.9,
+        "paintCompositeRender": 377.1,
+        "garbageCollection": 93.4,
+        "scriptParseCompile": 69.8,
+        "parseHTML": 43
+      },
+      "bootupMs": 2399,
+      "longTasks": 10,
+      "longestTaskMs": 1420
+    },
+    "dom": {
+      "elements": 435,
+      "depth": 21,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 209912,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 777,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 2008.8000000000002,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 29,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 4
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 96
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 38
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2423.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T10:56:01.614Z",
+      "runtimeMs": 8758.4
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.5,
+    "elementRenderDelay": 257.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "angular",
+      "name": "Angular",
+      "icon": "Angular",
+      "version": "22.3.4",
+      "source": "dom",
+      "raw": "22.3.4+sha-9626413"
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "angular"
+      ],
+      "markVersions": {
+        "angular": "22.3.4+sha-9626413"
+      }
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "x-served-by": "cache-sjc10029-SJC"
+    },
+    "violations": 10,
+    "passes": 918,
+    "incomplete": 33,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".description > code:nth-child(1)",
+            "snippet": "<code _ngcontent-ng-c1717890839=\"\">computed</code>"
+          },
+          {
+            "selector": "code:nth-child(2)",
+            "snippet": "<code _ngcontent-ng-c1717890839=\"\">filteredItems</code>"
+          },
+          {
+            "selector": "code:nth-child(3)",
+            "snippet": "<code _ngcontent-ng-c1717890839=\"\">searchTerm</code>"
+          },
+          {
+            "selector": ".line:nth-child(8) > span:nth-child(8)",
+            "snippet": "<span style=\"color:#E36209\">item</span>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "adev-progress-bar",
+            "snippet": "<adev-progress-bar _ngcontent-ng-c447433156=\"\">"
+          },
+          {
+            "selector": ".docs-cookies-popup-header > p",
+            "snippet": "<p _ngcontent-ng-c552615940=\"\">This site uses cookies from Google to deliver its services and to analyze traffic.</p>"
+          },
+          {
+            "selector": ".docs-primary-btn[text=\"Learn more\"][_ngcontent-ng-c552615940=\"\"]",
+            "snippet": "<a _ngcontent-ng-c552615940=\"\" href=\"https://policies.google.com/technologies/cookies\" target=\"_blank\" rel=\"noopener\" aria-label=\"Learn more about how Google uses cookies\" text=\"Learn more\" class=\"do…"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".demo-list",
+            "snippet": "<div _ngcontent-ng-c1717890839=\"\" class=\"demo-list\">"
+          },
+          {
+            "selector": ".code-block[_ngcontent-ng-c1717890839=\"\"]:nth-child(1) > adev-code-block > pre > code[_ngcontent-ng-c457789045=\"\"] > .shiki.github-light > code",
+            "snippet": "<code>"
+          },
+          {
+            "selector": "adev-code-block[language=\"angular-html\"] > pre > code[_ngcontent-ng-c457789045=\"\"] > .shiki.github-light > code",
+            "snippet": "<code>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "eb203a76cd24",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"8856d37b85447a480aa611b917d7b3a673b4151933e89fa79ab60bc09333e267-br\"",
+          "last-modified": "Thu, 24 Dec 2026 01:23:19 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "eb203a76cd24",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"8856d37b85447a480aa611b917d7b3a673b4151933e89fa79ab60bc09333e267-br\"",
+          "last-modified": "Thu, 24 Dec 2026 01:23:19 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "eb203a76cd24",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"8856d37b85447a480aa611b917d7b3a673b4151933e89fa79ab60bc09333e267-br\"",
+          "last-modified": "Thu, 24 Dec 2026 01:23:19 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "eb203a76cd24",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"8856d37b85447a480aa611b917d7b3a673b4151933e89fa79ab60bc09333e267-br\"",
+          "last-modified": "Thu, 24 Dec 2026 01:23:19 GMT",
+          "x-cache": "HIT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

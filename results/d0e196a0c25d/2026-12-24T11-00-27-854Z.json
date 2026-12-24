@@ -1,0 +1,499 @@
+{
+  "url": "https://www.google.com/",
+  "name": "Google",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1798110027854,
+  "date": "2026-12-24T11:00:27.854Z",
+  "runId": "2026-12-24T10-39-20-949Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 55814,
+  "error": null,
+  "variance": {
+    "min": 78,
+    "max": 80,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.google.com/",
+    "finalUrl": "https://www.google.com/?zx=1798110038559",
+    "redirect": {
+      "from": "https://www.google.com/",
+      "to": "https://www.google.com/?zx=1798110038559",
+      "chain": [
+        {
+          "url": "https://www.google.com/",
+          "status": 200
+        },
+        {
+          "url": "https://www.google.com/?zx=1798110038559",
+          "status": null
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "query",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 80,
+      "accessibility": 88,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1143,
+      "lcp": 1972,
+      "si": 3200,
+      "tbt": 767,
+      "tti": 7286,
+      "cls": 0.009,
+      "ttfb": 470,
+      "maxPotentialFid": 305,
+      "serverResponseTime": 109,
+      "networkRtt": 0.9,
+      "networkServerLatency": 23.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 111.2,
+      "resourceLoadDelay": 30.6,
+      "resourceLoadDuration": 5.6,
+      "elementRenderDelay": 44.7
+    },
+    "weight": {
+      "total": 1100872,
+      "requests": 49,
+      "mainDocument": 65927,
+      "byType": {
+        "total": {
+          "bytes": 1100872,
+          "requests": 49
+        },
+        "script": {
+          "bytes": 871234,
+          "requests": 8
+        },
+        "other": {
+          "bytes": 74377,
+          "requests": 30
+        },
+        "document": {
+          "bytes": 65927,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 57834,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 24525,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 6975,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 127649,
+          "requests": 9
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 2,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 127649,
+      "mainThreadMs": 25.4,
+      "top": [
+        {
+          "entity": "Google CDN",
+          "bytes": 103070,
+          "mainThreadMs": 25.2,
+          "byType": {
+            "script": 94066,
+            "stylesheet": 6940,
+            "image": 2064
+          },
+          "typedBytes": 103070
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 24525,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 24525
+          },
+          "typedBytes": 24525
+        },
+        {
+          "entity": "google.com",
+          "bytes": 54,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "other": 54
+          },
+          "typedBytes": 54
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2336.8,
+      "byGroup": {
+        "scriptEvaluation": 1449.4,
+        "other": 457,
+        "scriptParseCompile": 199.9,
+        "styleLayout": 135.6,
+        "parseHTML": 54.2,
+        "paintCompositeRender": 40.7
+      },
+      "bootupMs": 1564.2,
+      "longTasks": 7,
+      "longestTaskMs": 305
+    },
+    "dom": {
+      "elements": 515,
+      "depth": 18,
+      "maxChildren": 39
+    },
+    "waste": {
+      "unusedJsBytes": 497460,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 30,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 44
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2381,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T11:00:37.916Z",
+      "runtimeMs": 8446.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 776.6,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1109,
+    "elementRenderDelay": 9.7
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "gws",
+      "name": "Google",
+      "icon": "Google",
+      "source": "server"
+    },
+    "headers": {
+      "server": "gws"
+    },
+    "violations": 30,
+    "passes": 450,
+    "incomplete": 1,
+    "violationRules": 7,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 8,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".gLFyf",
+            "snippet": "<textarea jsname=\"yZiJbe\" class=\"gLFyf\" aria-describedby=\"sb_input_box_aria_de...\" aria-expanded=\"false\" aria-haspopup=\"listbox\" autocorrect=\"on\" maxlength=\"30000\" role=\"combobox\" title=\"\" placeholde…"
+          },
+          {
+            "selector": "li:nth-child(1)",
+            "snippet": "<li role=\"link\" tabindex=\"0\">"
+          },
+          {
+            "selector": "li:nth-child(2)",
+            "snippet": "<li role=\"link\" tabindex=\"0\" style=\"opacity: 0.001;\">"
+          },
+          {
+            "selector": "li:nth-child(3)",
+            "snippet": "<li role=\"link\" tabindex=\"0\" style=\"opacity: 0.001;\">"
+          },
+          {
+            "selector": ".o5j3Ue > li:nth-child(4)",
+            "snippet": "<li role=\"link\" tabindex=\"0\" style=\"opacity: 0.001;\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-command-name",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "ARIA commands must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "li:nth-child(1)",
+            "snippet": "<li role=\"link\" tabindex=\"0\">"
+          },
+          {
+            "selector": "li:nth-child(2)",
+            "snippet": "<li role=\"link\" tabindex=\"0\" style=\"opacity: 0.001;\">"
+          },
+          {
+            "selector": "li:nth-child(3)",
+            "snippet": "<li role=\"link\" tabindex=\"0\" style=\"opacity: 0.001;\">"
+          },
+          {
+            "selector": ".o5j3Ue > li:nth-child(4)",
+            "snippet": "<li role=\"link\" tabindex=\"0\" style=\"opacity: 0.001;\">"
+          },
+          {
+            "selector": "li:nth-child(5)",
+            "snippet": "<li role=\"link\" tabindex=\"0\" style=\"opacity: 0.001;\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "li:nth-child(1) > .jh86Nb[href=\"#\"]",
+            "snippet": "<a class=\"jh86Nb\" href=\"#\" data-ved=\"2ahUKEwi7-qGF8uuYAxW2E0QIHdQqL3oQ470GegQIARAw\">"
+          },
+          {
+            "selector": "li:nth-child(2) > .jh86Nb[href=\"#\"]",
+            "snippet": "<a class=\"jh86Nb\" href=\"#\" data-ved=\"2ahUKEwi7-qGF8uuYAxW2E0QIHdQqL3oQ470GegQIARAw\">"
+          },
+          {
+            "selector": "li:nth-child(3) > .jh86Nb[href=\"#\"]",
+            "snippet": "<a class=\"jh86Nb\" href=\"#\" data-ved=\"2ahUKEwi7-qGF8uuYAxW2E0QIHdQqL3oQ470GegQIARAw\">"
+          },
+          {
+            "selector": ".o5j3Ue > li:nth-child(4) > .jh86Nb[href=\"#\"]",
+            "snippet": "<a class=\"jh86Nb\" href=\"#\" data-ved=\"2ahUKEwi7-qGF8uuYAxW2E0QIHdQqL3oQ470GegQIARAw\">"
+          },
+          {
+            "selector": "li:nth-child(5) > .jh86Nb[href=\"#\"]",
+            "snippet": "<a class=\"jh86Nb\" href=\"#\" data-ved=\"2ahUKEwi7-qGF8uuYAxW2E0QIHdQqL3oQ470GegQIARAw\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 5,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[data-hveid=\"CAEQDA\"]",
+            "snippet": "<a style=\"background-image:non...\" href=\"/search?q=Christmas+...\" data-hveid=\"CAEQDA\">"
+          },
+          {
+            "selector": "div[jsname=\"TikT2b\"]",
+            "snippet": "<div jsname=\"TikT2b\" jsslot=\"\">"
+          },
+          {
+            "selector": ".VsEpQb",
+            "snippet": "<div jsname=\"gYxgdc\" class=\"VsEpQb\" aria-level=\"1\" role=\"heading\">Trending searches</div>"
+          },
+          {
+            "selector": ".As6eLe > div:nth-child(2)",
+            "snippet": "<div>"
+          },
+          {
+            "selector": ".As6eLe > div:nth-child(3)",
+            "snippet": "<div>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".Br0MEf",
+            "snippet": "<span class=\"Br0MEf\">Santa's on his way! </span>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".o5j3Ue",
+            "snippet": "<ul jsname=\"rn6yge\" class=\"o5j3Ue\" data-num_pips_row=\"7\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "a118d122ad87",
+        "nonce": "c65a147fe03a",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "284336ddcb9f",
+        "nonce": "d751e748dd22",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "46cb0263449e",
+        "nonce": "488a43bf5c15",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "b300971302b5",
+        "nonce": "9c0d7ead6d98",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "99f8cfb241a2",
+        "nonce": "ec895dab8f61",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
