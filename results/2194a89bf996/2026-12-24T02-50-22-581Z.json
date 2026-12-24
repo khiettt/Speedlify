@@ -1,0 +1,307 @@
+{
+  "url": "https://cw2architects.com/",
+  "name": "cw2architects.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798080622581,
+  "date": "2026-12-24T02:50:22.581Z",
+  "runId": "2026-12-24T02-44-11-254Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23298,
+  "error": null,
+  "variance": {
+    "min": 90,
+    "max": 92,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://cw2architects.com/",
+    "finalUrl": "https://cw2architects.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 92,
+      "accessibility": 97,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1614,
+      "lcp": 3250,
+      "si": 1614,
+      "tbt": 72,
+      "tti": 4735,
+      "cls": 0,
+      "ttfb": 694,
+      "maxPotentialFid": 153,
+      "serverResponseTime": 94,
+      "networkRtt": 0.2,
+      "networkServerLatency": 94
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 95.5,
+      "resourceLoadDelay": 10.7,
+      "resourceLoadDuration": 7.7,
+      "elementRenderDelay": 129.9
+    },
+    "weight": {
+      "total": 804190,
+      "requests": 22,
+      "mainDocument": 5561,
+      "byType": {
+        "total": {
+          "bytes": 804190,
+          "requests": 22
+        },
+        "image": {
+          "bytes": 444136,
+          "requests": 13
+        },
+        "script": {
+          "bytes": 307971,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 35540,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 9600,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 5561,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1382,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 773679,
+          "requests": 13
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 2,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 773679,
+      "mainThreadMs": 70.4,
+      "top": [
+        {
+          "entity": "imagekit.io",
+          "bytes": 430129,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 430129
+          },
+          "typedBytes": 430129
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 307189,
+          "mainThreadMs": 70.2,
+          "byType": {
+            "script": 307189
+          },
+          "typedBytes": 307189
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 36361,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 821,
+            "font": 35540
+          },
+          "typedBytes": 36361
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 594.8,
+      "byGroup": {
+        "scriptEvaluation": 293.6,
+        "other": 163.4,
+        "styleLayout": 58.7,
+        "scriptParseCompile": 52.4,
+        "paintCompositeRender": 14.3,
+        "parseHTML": 12.3
+      },
+      "bootupMs": 341.3,
+      "longTasks": 2,
+      "longestTaskMs": 153
+    },
+    "dom": {
+      "elements": 131,
+      "depth": 10,
+      "maxChildren": 9
+    },
+    "waste": {
+      "unusedJsBytes": 152583,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 770,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 8
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2523.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T02:50:31.333Z",
+      "runtimeMs": 6894.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx/1.31.11"
+    },
+    "violations": 1,
+    "passes": 211,
+    "incomplete": 9,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".o-image-grid__item--portrait.o-image-grid__item:nth-child(1) > article > h3",
+            "snippet": "<h3 class=\"c-teaser__title\"> <a href=\"/stamp-house/\">Stamp House</a> </h3>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d7f77952c20b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"62cc5cbc-6776\"",
+          "last-modified": "Mon, 11 Jul 2022 17:24:12 GMT"
+        }
+      },
+      {
+        "hash": "d7f77952c20b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"62cc5cbc-6776\"",
+          "last-modified": "Mon, 11 Jul 2022 17:24:12 GMT"
+        }
+      },
+      {
+        "hash": "d7f77952c20b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"62cc5cbc-6776\"",
+          "last-modified": "Mon, 11 Jul 2022 17:24:12 GMT"
+        }
+      },
+      {
+        "hash": "d7f77952c20b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"62cc5cbc-6776\"",
+          "last-modified": "Mon, 11 Jul 2022 17:24:12 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

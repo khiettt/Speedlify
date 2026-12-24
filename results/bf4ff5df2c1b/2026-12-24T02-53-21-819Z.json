@@ -1,0 +1,277 @@
+{
+  "url": "https://davidrhoden.com/",
+  "name": "davidrhoden.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798080801819,
+  "date": "2026-12-24T02:53:21.819Z",
+  "runId": "2026-12-24T02-44-11-254Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 35432,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://davidrhoden.com/",
+    "finalUrl": "https://davidrhoden.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 68,
+      "accessibility": 96,
+      "best-practices": 81,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2144,
+      "lcp": 12194,
+      "si": 3249,
+      "tbt": 238,
+      "tti": 12281,
+      "cls": 0.017,
+      "ttfb": 696,
+      "maxPotentialFid": 164,
+      "serverResponseTime": 124,
+      "networkRtt": 17.2,
+      "networkServerLatency": 246
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 173.3,
+      "resourceLoadDelay": 24.5,
+      "resourceLoadDuration": 426.6,
+      "elementRenderDelay": 253.1
+    },
+    "weight": {
+      "total": 1941956,
+      "requests": 32,
+      "mainDocument": 34127,
+      "byType": {
+        "total": {
+          "bytes": 1933420,
+          "requests": 31
+        },
+        "image": {
+          "bytes": 1512721,
+          "requests": 7
+        },
+        "script": {
+          "bytes": 249809,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 109761,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 34127,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 22455,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 4547,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 338368,
+          "requests": 17
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 6,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 338368,
+      "mainThreadMs": 87.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 193156,
+          "mainThreadMs": 76.1,
+          "byType": {
+            "script": 193156
+          },
+          "typedBytes": 193156
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 111843,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 2082,
+            "font": 109761
+          },
+          "typedBytes": 111843
+        },
+        {
+          "entity": "YouTube",
+          "bytes": 14207,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 14207
+          },
+          "typedBytes": 14207
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 8.3,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        },
+        {
+          "entity": "umami.is",
+          "bytes": 6517,
+          "mainThreadMs": 2.7,
+          "byType": {
+            "script": 5533,
+            "other": 984
+          },
+          "typedBytes": 6517
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1170.7,
+      "byGroup": {
+        "scriptEvaluation": 663.4,
+        "other": 256.1,
+        "styleLayout": 111.9,
+        "scriptParseCompile": 70.9,
+        "parseHTML": 29.9,
+        "paintCompositeRender": 20.8,
+        "garbageCollection": 17.7
+      },
+      "bootupMs": 688.3,
+      "longTasks": 3,
+      "longestTaskMs": 164
+    },
+    "dom": {
+      "elements": 469,
+      "depth": 13,
+      "maxChildren": 15
+    },
+    "waste": {
+      "unusedJsBytes": 80944,
+      "unusedCssBytes": 13354,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 3651,
+      "renderBlockingMs": 2336,
+      "renderBlockingCount": 7,
+      "poorlyCachedBytes": 14844.85,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 25,
+      "failingNodes": 15,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 15
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 36
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2556.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T02:53:23.064Z",
+      "runtimeMs": 8240.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6ec51742a9c6129-ORD",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "975935179db2",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "20963",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31515037",
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
