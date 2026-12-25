@@ -1,0 +1,349 @@
+{
+  "url": "https://open-wc.org/",
+  "name": "open-wc.org",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798168480408,
+  "date": "2026-12-25T03:14:40.408Z",
+  "runId": "2026-12-25T03-12-48-889Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 27354,
+  "error": null,
+  "variance": {
+    "min": 95,
+    "max": 100,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://open-wc.org/",
+    "finalUrl": "https://open-wc.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1527,
+      "lcp": 1527,
+      "si": 1527,
+      "tbt": 41,
+      "tti": 10360,
+      "cls": 0,
+      "ttfb": 606,
+      "maxPotentialFid": 120,
+      "serverResponseTime": 5,
+      "networkRtt": 65.2,
+      "networkServerLatency": 32.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 6.8,
+      "elementRenderDelay": 93.7
+    },
+    "weight": {
+      "total": 13219442,
+      "requests": 102,
+      "mainDocument": 8267,
+      "byType": {
+        "total": {
+          "bytes": 13219442,
+          "requests": 102
+        },
+        "image": {
+          "bytes": 12695237,
+          "requests": 80
+        },
+        "script": {
+          "bytes": 372106,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 78536,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 52681,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 12615,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 8267,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 13064467,
+          "requests": 82
+        }
+      },
+      "scripts": 9,
+      "stylesheets": 7,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 13064467,
+      "mainThreadMs": 58.2,
+      "top": [
+        {
+          "entity": "Amazon Web Services",
+          "bytes": 12645545,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 12645545
+          },
+          "typedBytes": 12645545
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 305753,
+          "mainThreadMs": 58,
+          "byType": {
+            "script": 305753
+          },
+          "typedBytes": 305753
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 81029,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 2493,
+            "font": 78536
+          },
+          "typedBytes": 81029
+        },
+        {
+          "entity": "Gravatar",
+          "bytes": 21728,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 21728
+          },
+          "typedBytes": 21728
+        },
+        {
+          "entity": "cloudfront.net",
+          "bytes": 10412,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 10412
+          },
+          "typedBytes": 10412
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1213.3,
+      "byGroup": {
+        "other": 568.2,
+        "scriptEvaluation": 332.8,
+        "styleLayout": 126.7,
+        "scriptParseCompile": 75.9,
+        "paintCompositeRender": 74.2,
+        "parseHTML": 21.6,
+        "garbageCollection": 13.8
+      },
+      "bootupMs": 380.5,
+      "longTasks": 3,
+      "longestTaskMs": 120
+    },
+    "dom": {
+      "elements": 318,
+      "depth": 10,
+      "maxChildren": 82
+    },
+    "waste": {
+      "unusedJsBytes": 175382,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 921,
+      "renderBlockingCount": 7,
+      "poorlyCachedBytes": 12676779.666666666,
+      "poorlyCachedCount": 76
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 28,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 73,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 17
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3109.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-25T03:14:50.875Z",
+      "runtimeMs": 8180.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": null,
+      "name": "rocket",
+      "icon": null,
+      "version": "0.1",
+      "source": "meta",
+      "raw": "rocket 0.1"
+    },
+    "probe": {
+      "metas": [
+        "rocket 0.1"
+      ],
+      "marks": [
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "2.8.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MANK3VYR4EEDCJJX9QBNN7BW"
+    },
+    "violations": 3,
+    "passes": 721,
+    "incomplete": 1,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 2,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".call-to-action[role=\"listitem\"][href$=\"guides/\"]",
+            "snippet": "<a class=\"call-to-action\" href=\"/guides/\" role=\"listitem\">Follow Guides</a>"
+          },
+          {
+            "selector": ".call-to-action[role=\"listitem\"][href$=\"docs/\"]",
+            "snippet": "<a class=\"call-to-action\" href=\"/docs/\" role=\"listitem\">Browse Docs</a>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".content-area > nav:nth-child(1)",
+            "snippet": "<nav>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "76db663bb7cd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"0550b4b3afda99e8e9c59efe2209e575-ssl\""
+        }
+      },
+      {
+        "hash": "76db663bb7cd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "etag": "W/\"0550b4b3afda99e8e9c59efe2209e575-ssl\""
+        }
+      },
+      {
+        "hash": "76db663bb7cd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "18",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535983",
+          "etag": "W/\"0550b4b3afda99e8e9c59efe2209e575-ssl\""
+        }
+      },
+      {
+        "hash": "76db663bb7cd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "23",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535976",
+          "etag": "W/\"0550b4b3afda99e8e9c59efe2209e575-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
