@@ -1,0 +1,559 @@
+{
+  "url": "https://www.qualcomm.com/",
+  "name": "Qualcomm",
+  "group": "big-tech",
+  "groupName": "Big Tech",
+  "timestamp": 1798154407850,
+  "date": "2026-12-24T23:20:07.850Z",
+  "runId": "2026-12-24T23-03-29-402Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 139202,
+  "error": null,
+  "variance": {
+    "min": 8,
+    "max": 9,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.qualcomm.com/",
+    "finalUrl": "https://www.qualcomm.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 8,
+      "accessibility": 74,
+      "best-practices": 54,
+      "seo": 85,
+      "agentic-browsing": 33
+    },
+    "timings": {
+      "fcp": 2435,
+      "lcp": 26810,
+      "si": 11939,
+      "tbt": 2846,
+      "tti": 27012,
+      "cls": 1.91,
+      "ttfb": 635,
+      "maxPotentialFid": 715,
+      "serverResponseTime": 160,
+      "networkRtt": 15.2,
+      "networkServerLatency": 132.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 207,
+      "resourceLoadDelay": 1370.5,
+      "resourceLoadDuration": 188.6,
+      "elementRenderDelay": 802.7
+    },
+    "weight": {
+      "total": 5378041,
+      "requests": 167,
+      "mainDocument": 4581,
+      "byType": {
+        "total": {
+          "bytes": 5376643,
+          "requests": 166
+        },
+        "script": {
+          "bytes": 2790026,
+          "requests": 36
+        },
+        "font": {
+          "bytes": 1135127,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 1038497,
+          "requests": 62
+        },
+        "other": {
+          "bytes": 216563,
+          "requests": 55
+        },
+        "stylesheet": {
+          "bytes": 191849,
+          "requests": 8
+        },
+        "document": {
+          "bytes": 4581,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1518107,
+          "requests": 95
+        }
+      },
+      "scripts": 36,
+      "stylesheets": 8,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 10,
+      "bytes": 1512339,
+      "mainThreadMs": 138.9,
+      "top": [
+        {
+          "entity": "Adobe Scene7",
+          "bytes": 921272,
+          "mainThreadMs": 1.9,
+          "byType": {
+            "script": 4536,
+            "image": 916736
+          },
+          "typedBytes": 921272
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 260438,
+          "mainThreadMs": 47.5,
+          "byType": {
+            "script": 161366,
+            "other": 59919,
+            "image": 39153
+          },
+          "typedBytes": 260438
+        },
+        {
+          "entity": "Adobe Tag Manager",
+          "bytes": 189818,
+          "mainThreadMs": 51.4,
+          "byType": {
+            "script": 183386,
+            "other": 2112,
+            "image": 4320
+          },
+          "typedBytes": 189818
+        },
+        {
+          "entity": "Qualtrics",
+          "bytes": 85174,
+          "mainThreadMs": 13.3,
+          "byType": {
+            "script": 78716,
+            "other": 5921,
+            "image": 537
+          },
+          "typedBytes": 85174
+        },
+        {
+          "entity": "bc0a.com",
+          "bytes": 27536,
+          "mainThreadMs": 13.3,
+          "byType": {
+            "script": 26446,
+            "other": 1090
+          },
+          "typedBytes": 27536
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 12995.1,
+      "byGroup": {
+        "scriptEvaluation": 7389.4,
+        "styleLayout": 2329.7,
+        "other": 1774.9,
+        "parseHTML": 649.4,
+        "paintCompositeRender": 499.5,
+        "garbageCollection": 208.3,
+        "scriptParseCompile": 143.9
+      },
+      "bootupMs": 7384.7,
+      "longTasks": 20,
+      "longestTaskMs": 715
+    },
+    "dom": {
+      "elements": 1561,
+      "depth": 64,
+      "maxChildren": 33
+    },
+    "waste": {
+      "unusedJsBytes": 1696516,
+      "unusedCssBytes": 188085,
+      "legacyJsBytes": 78737,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 3502,
+      "renderBlockingCount": 9,
+      "poorlyCachedBytes": 1729402.4583333335,
+      "poorlyCachedCount": 71
+    },
+    "accessibility": {
+      "failingCount": 7,
+      "applicableCount": 31,
+      "failingNodes": 19,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "aria-required-children",
+          "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 13
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 4
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 7
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 4,
+      "baselineLimitedFeatures": 75
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2881,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-24T23:20:09.056Z",
+      "runtimeMs": 22615.2
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.8,
+    "resourceLoadDelay": 19441.3,
+    "resourceLoadDuration": 3106.2,
+    "elementRenderDelay": 1219.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6f359048990d6c8-IAD",
+      "server": "cloudflare",
+      "x-served-by": "cache-iad-kiad7000126-IAD"
+    },
+    "violations": 17,
+    "passes": 1844,
+    "incomplete": 48,
+    "violationRules": 9,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".cidQep[href$=\"www.qualcomm.com\"]",
+            "snippet": "<a href=\"https://www.qualcomm.com\" class=\"Flex-sc-v84zqq-0 cidQep\">"
+          },
+          {
+            "selector": ".VerticalBlogCard-module__image___uZOGe",
+            "snippet": "<a class=\"StyledLink-sc-64m86s...\" tabindex=\"-1\" href=\"/news/onq/2026/09/sn...\" style=\"--cardTeaserImage: u...\">"
+          },
+          {
+            "selector": "#globalfooter-1a863de3eb > a[href$=\"www.qualcomm.com\"]",
+            "snippet": "<a href=\"https://www.qualcomm.com\">"
+          },
+          {
+            "selector": ".p-xxs.w-\\[40px\\].variant-blue-gray:nth-child(1)",
+            "snippet": "<a class=\"content-driven-cta g...\" href=\"https://www.linkedin...\" target=\"_self\" style=\"--cta-base-color: va...\">"
+          },
+          {
+            "selector": "a[href$=\"qualcomm\"]:nth-child(2)",
+            "snippet": "<a class=\"content-driven-cta g...\" href=\"https://x.com/qualco...\" target=\"_self\" style=\"--cta-base-color: va...\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".Span-sc-1ubrxrj-0.kFhpJk[data-index=\"1\"]",
+            "snippet": "<span data-index=\"1\" class=\"Span-sc-1ubrxrj-0 kFhpJk rte-heading-xs\">Dragonwing</span>"
+          },
+          {
+            "selector": ".Span-sc-1ubrxrj-0.kFhpJk[data-index=\"2\"]",
+            "snippet": "<span data-index=\"2\" class=\"Span-sc-1ubrxrj-0 kFhpJk rte-heading-xs\">Qualcomm Dragonfly</span>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#usntA40Toggle",
+            "snippet": "<div id=\"usntA40Toggle\" data-nosnippet=\"\" style=\"display:none;\" class=\"usntA40mobile usntA40bottom-left usntA40-small\">"
+          },
+          {
+            "selector": "#onetrust-banner-sdk",
+            "snippet": "<div id=\"onetrust-banner-sdk\" class=\"otFloatingRounded ot-bottom-left ot-wo-title vertical-align-content\" tabindex=\"0\" aria-label=\"Privacy\" style=\"bottom: 1rem;\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "li[role=\"button\"]",
+            "snippet": "<li role=\"button\"><div class=\"inline-block body-xs ot-sdk-show-settings text-theme-neutral-800 hover:text-theme-neutral-600 cursor-pointer\">Cookie Settings</div></li>"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".FEJRy",
+            "snippet": "<div aria-label=\"Qualcomm\" location=\"[object Object]\" url=\"/\" class=\"Box-sc-1oaspsu-0 FEJRy\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-required-children",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Certain ARIA roles must contain particular children",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".shadow-m",
+            "snippet": "<div class=\"AnimatedBox-sc-onis0d-0 dsmUzz absolute shadow-m bg-theme-neutral-000 border border-theme-neutral-200 w-[165px] mt-xxs min-h-[36px] max-h-[216px] overflow-hidden right-0 px-xxs\" role=\"men…"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".gap-x-s.items-center.flex > button:nth-child(3)",
+            "snippet": "<button><div class=\"fill-theme-neutral-800 stroke-theme-neutral-800 w-6\"><svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 12H20M4 6H20M4 18H20\" stroke=\"#151515\" str…"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".GlobalFooter-module__legalLinksList___it2vS",
+            "snippet": "<ul class=\"flex flex-row leading-4 GlobalFooter-module__legalLinksList___it2vS\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".YCxXF",
+            "snippet": "<div class=\"Box-sc-1oaspsu-0 YCxXF root-item-with-arrow-container\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "4db5a116ced4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "BYPASS",
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "4db5a116ced4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "20",
+          "cf-cache-status": "HIT",
+          "last-modified": "Thu, 24 Dec 2026 23:20:11 GMT",
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "4db5a116ced4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "42",
+          "cf-cache-status": "HIT",
+          "last-modified": "Thu, 24 Dec 2026 23:20:11 GMT",
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "4db5a116ced4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "64",
+          "cf-cache-status": "HIT",
+          "last-modified": "Thu, 24 Dec 2026 23:20:11 GMT",
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "4db5a116ced4",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "131",
+          "cf-cache-status": "HIT",
+          "last-modified": "Thu, 24 Dec 2026 23:20:11 GMT",
+          "x-cache": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
