@@ -1,0 +1,415 @@
+{
+  "url": "https://devin.ai/",
+  "name": "Devin",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1798255093689,
+  "date": "2026-12-26T03:18:13.689Z",
+  "runId": "2026-12-26T03-07-11-686Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 115813,
+  "error": null,
+  "variance": {
+    "min": 72,
+    "max": 72,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://devin.ai/",
+    "finalUrl": "https://devin.ai/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 72,
+      "accessibility": 91,
+      "best-practices": 69,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1966,
+      "lcp": 1966,
+      "si": 2896,
+      "tbt": 1365,
+      "tti": 16607,
+      "cls": 0,
+      "ttfb": 616,
+      "maxPotentialFid": 488,
+      "serverResponseTime": 6,
+      "networkRtt": 3.6,
+      "networkServerLatency": 207.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 7.8,
+      "elementRenderDelay": 257.5
+    },
+    "weight": {
+      "total": 3045524,
+      "requests": 182,
+      "mainDocument": 184152,
+      "byType": {
+        "total": {
+          "bytes": 3045524,
+          "requests": 182
+        },
+        "script": {
+          "bytes": 1657919,
+          "requests": 48
+        },
+        "image": {
+          "bytes": 561015,
+          "requests": 87
+        },
+        "font": {
+          "bytes": 501530,
+          "requests": 13
+        },
+        "document": {
+          "bytes": 184169,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 71448,
+          "requests": 29
+        },
+        "stylesheet": {
+          "bytes": 69443,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1153775,
+          "requests": 44
+        }
+      },
+      "scripts": 48,
+      "stylesheets": 3,
+      "fonts": 13
+    },
+    "thirdParty": {
+      "count": 12,
+      "bytes": 1153820,
+      "mainThreadMs": 467.4,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 750826,
+          "mainThreadMs": 287.3,
+          "byType": {
+            "script": 750826
+          },
+          "typedBytes": 750826
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 232320,
+          "mainThreadMs": 93.8,
+          "byType": {
+            "script": 232320
+          },
+          "typedBytes": 232320
+        },
+        {
+          "entity": "reddit",
+          "bytes": 57333,
+          "mainThreadMs": 47.1,
+          "byType": {
+            "script": 57013,
+            "other": 320
+          },
+          "typedBytes": 57333
+        },
+        {
+          "entity": "Bing Ads",
+          "bytes": 35115,
+          "mainThreadMs": 13.6,
+          "byType": {
+            "script": 34729,
+            "other": 206,
+            "image": 180
+          },
+          "typedBytes": 35115
+        },
+        {
+          "entity": "unifyintent.com",
+          "bytes": 31260,
+          "mainThreadMs": 4.7,
+          "byType": {
+            "script": 31031,
+            "other": 229
+          },
+          "typedBytes": 31260
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 8355.9,
+      "byGroup": {
+        "scriptEvaluation": 3564.8,
+        "other": 2520.1,
+        "styleLayout": 1028.1,
+        "paintCompositeRender": 560.6,
+        "scriptParseCompile": 467.5,
+        "parseHTML": 124.7,
+        "garbageCollection": 90
+      },
+      "bootupMs": 3777.1,
+      "longTasks": 20,
+      "longestTaskMs": 488
+    },
+    "dom": {
+      "elements": 2913,
+      "depth": 25,
+      "maxChildren": 46
+    },
+    "waste": {
+      "unusedJsBytes": 620267,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 47678,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 300,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 306910.4916666667,
+      "poorlyCachedCount": 8
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 26,
+      "failingNodes": 190,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 189
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 20
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 66
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2954.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-26T03:18:51.757Z",
+      "runtimeMs": 18248.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.6,
+    "elementRenderDelay": 2328.4
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "iad1::iad1::bw992-1798255204870-616ea7c6b1ed"
+    },
+    "violations": 190,
+    "passes": 1323,
+    "incomplete": 165,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 189,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".max-w-\\[44ch\\]",
+            "snippet": "<p class=\"text-16 font-heading text-text-secondary max-w-[44ch]\">Devin runs in the cloud or on your machine, tests in its own browser, and won't stop until the PR is ready to merge</p>"
+          },
+          {
+            "selector": ".overflow-x-clip.lg\\:hidden.relative > .origin-top-left.top-0.left-0 > .h-\\[788px\\].w-\\[1274px\\].bg-bg-wash\\/95 > .min-h-0.flex-1.flex > .pr-1\\.5.py-1\\.5.flex-1 > .shadow-\\[0_1px_2px_0\\].shadow-product-shadow-sm.bg-bg-elevated > .w-\\[300px\\].border-r.border-border-secondary > .min-h-0.gap-px.flex-1 > .pb-2.px-2.gap-0\\.5 > .px-2\\.5.gap-2\\.5.py-2:nth-child(1) > .gap-0\\.5.flex-1.min-w-0 > .text-product-12.truncate.text-text-secondary",
+            "snippet": "<span class=\"truncate text-product-12 text-text-secondary\">Everything you asked for, the Dropdown layout included, was pushed before you queued the Bot rail PR, so the merge has all of it</span>"
+          },
+          {
+            "selector": ".overflow-x-clip.lg\\:hidden.relative > .origin-top-left.top-0.left-0 > .h-\\[788px\\].w-\\[1274px\\].bg-bg-wash\\/95 > .min-h-0.flex-1.flex > .pr-1\\.5.py-1\\.5.flex-1 > .shadow-\\[0_1px_2px_0\\].shadow-product-shadow-sm.bg-bg-elevated > .w-\\[300px\\].border-r.border-border-secondary > .min-h-0.gap-px.flex-1 > .pb-2.px-2.gap-0\\.5 > .px-2\\.5.gap-2\\.5.py-2:nth-child(2) > .gap-0\\.5.flex-1.min-w-0 > .text-product-12.truncate.text-text-secondary",
+            "snippet": "<span class=\"truncate text-product-12 text-text-secondary\">Added to the PR. Admins can require SSO once setup is verified. I also added tests for enforcement and recovery access.</span>"
+          },
+          {
+            "selector": ".overflow-x-clip.lg\\:hidden.relative > .origin-top-left.top-0.left-0 > .h-\\[788px\\].w-\\[1274px\\].bg-bg-wash\\/95 > .min-h-0.flex-1.flex > .pr-1\\.5.py-1\\.5.flex-1 > .shadow-\\[0_1px_2px_0\\].shadow-product-shadow-sm.bg-bg-elevated > .w-\\[300px\\].border-r.border-border-secondary > .min-h-0.gap-px.flex-1 > .pb-2.px-2.gap-0\\.5 > .px-2\\.5.gap-2\\.5.py-2:nth-child(3) > .gap-0\\.5.flex-1.min-w-0 > .text-product-12.truncate.text-text-secondary",
+            "snippet": "<span class=\"truncate text-product-12 text-text-secondary\">The Dropdown bug is fixed: Add Support now works more than once without a reload.</span>"
+          },
+          {
+            "selector": ".overflow-x-clip.lg\\:hidden.relative > .origin-top-left.top-0.left-0 > .h-\\[788px\\].w-\\[1274px\\].bg-bg-wash\\/95 > .min-h-0.flex-1.flex > .pr-1\\.5.py-1\\.5.flex-1 > .shadow-\\[0_1px_2px_0\\].shadow-product-shadow-sm.bg-bg-elevated > .w-\\[300px\\].border-r.border-border-secondary > .min-h-0.gap-px.flex-1 > .flex-col.flex:nth-child(2) > .gap-px.px-2.flex-col > .pr-1.pl-2.h-7 > .font-medium.text-text-secondary",
+            "snippet": "<span class=\"font-medium text-text-secondary\">Pull requests</span>"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "9c80e6021873",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1126",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "16742dc5ca17",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1145",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "12a003eb8f64",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1163",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "57a6caad6323",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1182",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "102eb10166f7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1236",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
