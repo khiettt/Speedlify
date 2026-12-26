@@ -1,0 +1,353 @@
+{
+  "url": "https://www.anthropic.com/",
+  "name": "Anthropic",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1798303644497,
+  "date": "2026-12-26T16:47:24.497Z",
+  "runId": "2026-12-26T16-30-53-045Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 63678,
+  "error": null,
+  "variance": {
+    "min": 66,
+    "max": 66,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.anthropic.com/",
+    "finalUrl": "https://www.anthropic.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 66,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1854,
+      "lcp": 10554,
+      "si": 6540,
+      "tbt": 126,
+      "tti": 13481,
+      "cls": 0.002,
+      "ttfb": 654,
+      "maxPotentialFid": 113,
+      "serverResponseTime": 23,
+      "networkRtt": 3,
+      "networkServerLatency": 95.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 24.1,
+      "resourceLoadDelay": 10.2,
+      "resourceLoadDuration": 28.5,
+      "elementRenderDelay": 141.6
+    },
+    "weight": {
+      "total": 4460435,
+      "requests": 88,
+      "mainDocument": 29944,
+      "byType": {
+        "total": {
+          "bytes": 4455890,
+          "requests": 87
+        },
+        "media": {
+          "bytes": 1999418,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 1022714,
+          "requests": 47
+        },
+        "font": {
+          "bytes": 738277,
+          "requests": 6
+        },
+        "image": {
+          "bytes": 458604,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 192739,
+          "requests": 17
+        },
+        "document": {
+          "bytes": 36747,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 7391,
+          "requests": 6
+        },
+        "third-party": {
+          "bytes": 2700698,
+          "requests": 22
+        }
+      },
+      "scripts": 47,
+      "stylesheets": 17,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 2766216,
+      "mainThreadMs": 43.5,
+      "top": [
+        {
+          "entity": "claude.com",
+          "bytes": 2523542,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 458179,
+            "media": 2064936,
+            "other": 427
+          },
+          "typedBytes": 2523542
+        },
+        {
+          "entity": "TikTok",
+          "bytes": 163298,
+          "mainThreadMs": 32.8,
+          "byType": {
+            "script": 161384,
+            "other": 1914
+          },
+          "typedBytes": 163298
+        },
+        {
+          "entity": "Hubspot",
+          "bytes": 45402,
+          "mainThreadMs": 8.1,
+          "byType": {
+            "script": 44977,
+            "image": 425
+          },
+          "typedBytes": 45402
+        },
+        {
+          "entity": "claude.ai",
+          "bytes": 33974,
+          "mainThreadMs": 2.6,
+          "byType": {
+            "script": 33974
+          },
+          "typedBytes": 33974
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2672.9,
+      "byGroup": {
+        "scriptEvaluation": 1105.4,
+        "styleLayout": 796.4,
+        "other": 494.4,
+        "scriptParseCompile": 140.2,
+        "parseHTML": 75.9,
+        "paintCompositeRender": 37.4,
+        "garbageCollection": 23.2
+      },
+      "bootupMs": 953,
+      "longTasks": 6,
+      "longestTaskMs": 113
+    },
+    "dom": {
+      "elements": 569,
+      "depth": 16,
+      "maxChildren": 46
+    },
+    "waste": {
+      "unusedJsBytes": 279019,
+      "unusedCssBytes": 98367,
+      "legacyJsBytes": 14273,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 900,
+      "renderBlockingCount": 17,
+      "poorlyCachedBytes": 43132.41666666667,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 28,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 66
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3567.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-26T16:47:43.598Z",
+      "runtimeMs": 8578.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 595.4,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 13502.4,
+    "elementRenderDelay": 99.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a70192b03a90935d-SEA",
+      "server": "cloudflare",
+      "via": "1.1 google"
+    },
+    "violations": 0,
+    "passes": 753,
+    "incomplete": 1,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "02374cbc4f8b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "12",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "02374cbc4f8b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "21",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "02374cbc4f8b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "30",
+          "cf-cache-status": "UPDATING",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "cfdec5101494",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "STALE",
+          "x-nextjs-prerender": "1"
+        }
+      },
+      {
+        "hash": "59d71575befe",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "11",
+          "cf-cache-status": "HIT",
+          "x-nextjs-cache": "HIT",
+          "x-nextjs-prerender": "1"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
