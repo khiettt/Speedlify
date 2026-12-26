@@ -1,0 +1,249 @@
+{
+  "url": "https://tonfotos.com/",
+  "name": "tonfotos.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798280224464,
+  "date": "2026-12-26T10:17:04.464Z",
+  "runId": "2026-12-26T10-16-23-035Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 1061959,
+  "error": null,
+  "partialErrors": [
+    "lighthouse timed out after 120000ms",
+    "The \"start lh:runner:gather\" performance mark has not been set"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://tonfotos.com/",
+    "finalUrl": "https://tonfotos.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 94,
+      "accessibility": 94,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 916,
+      "lcp": 2418,
+      "si": 2466,
+      "tbt": 227,
+      "tti": 2418,
+      "cls": 0,
+      "ttfb": 787,
+      "maxPotentialFid": 134,
+      "serverResponseTime": 188,
+      "networkRtt": 216.3,
+      "networkServerLatency": 20.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 786.7,
+      "elementRenderDelay": 1223.6
+    },
+    "weight": {
+      "total": 119684,
+      "requests": 56,
+      "mainDocument": 16337,
+      "byType": {
+        "total": {
+          "bytes": 119684,
+          "requests": 56
+        },
+        "script": {
+          "bytes": 90224,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 19171,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 5289,
+          "requests": 8
+        },
+        "image": {
+          "bytes": 5000,
+          "requests": 42
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 3
+        },
+        "third-party": {
+          "bytes": 98956,
+          "requests": 13
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 0,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 92392,
+      "mainThreadMs": 42.7,
+      "top": [
+        {
+          "entity": "Yandex Metrica",
+          "bytes": 92392,
+          "mainThreadMs": 42.7,
+          "byType": {
+            "script": 90224,
+            "other": 1559,
+            "image": 609
+          },
+          "typedBytes": 92392
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 8738.7,
+      "byGroup": {
+        "other": 3674.8,
+        "paintCompositeRender": 2448.4,
+        "styleLayout": 2270.4,
+        "scriptEvaluation": 259.4,
+        "parseHTML": 40.9,
+        "garbageCollection": 30.8,
+        "scriptParseCompile": 14
+      },
+      "bootupMs": 265.9,
+      "longTasks": 3,
+      "longestTaskMs": 134
+    },
+    "dom": {
+      "elements": 374,
+      "depth": 10,
+      "maxChildren": 19
+    },
+    "waste": {
+      "unusedJsBytes": 55731,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 72760.4,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 26,
+      "failingNodes": 29,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 28
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 15
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 15
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3450.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-26T10:17:05.650Z",
+      "runtimeMs": 67083.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": null,
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": null,
+    "top": [],
+    "error": "Page/Frame is not ready"
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "fce7dc77f009",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"f2b4-66363fd79591f-gzip\"",
+          "last-modified": "Thu, 24 Dec 2026 16:49:25 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

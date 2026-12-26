@@ -1,0 +1,359 @@
+{
+  "url": "https://webawesome.com/",
+  "name": "webawesome.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798281895084,
+  "date": "2026-12-26T10:44:55.084Z",
+  "runId": "2026-12-26T10-16-23-035Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 36011,
+  "error": null,
+  "variance": {
+    "min": 67,
+    "max": 70,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://webawesome.com/",
+    "finalUrl": "https://webawesome.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 70,
+      "accessibility": 99,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1291,
+      "lcp": 6526,
+      "si": 3412,
+      "tbt": 297,
+      "tti": 6533,
+      "cls": 0,
+      "ttfb": 691,
+      "maxPotentialFid": 156,
+      "serverResponseTime": 75,
+      "networkRtt": 0.2,
+      "networkServerLatency": 90.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 76.3,
+      "resourceLoadDelay": 7.3,
+      "resourceLoadDuration": 596.7,
+      "elementRenderDelay": 780.6
+    },
+    "weight": {
+      "total": 942784,
+      "requests": 354,
+      "mainDocument": 31599,
+      "byType": {
+        "total": {
+          "bytes": 935681,
+          "requests": 343
+        },
+        "script": {
+          "bytes": 477278,
+          "requests": 184
+        },
+        "other": {
+          "bytes": 258904,
+          "requests": 114
+        },
+        "font": {
+          "bytes": 79691,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 71982,
+          "requests": 40
+        },
+        "document": {
+          "bytes": 31599,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 16227,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 267519,
+          "requests": 113
+        }
+      },
+      "scripts": 184,
+      "stylesheets": 40,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 267519,
+      "mainThreadMs": 29.3,
+      "top": [
+        {
+          "entity": "posthog.com",
+          "bytes": 174463,
+          "mainThreadMs": 28.6,
+          "byType": {
+            "script": 173563,
+            "other": 900
+          },
+          "typedBytes": 174463
+        },
+        {
+          "entity": "FontAwesome CDN",
+          "bytes": 64521,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 64521
+          },
+          "typedBytes": 64521
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 28535,
+          "mainThreadMs": 0.7,
+          "byType": {
+            "script": 28535
+          },
+          "typedBytes": 28535
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3532.9,
+      "byGroup": {
+        "other": 1122.4,
+        "scriptEvaluation": 1005.3,
+        "styleLayout": 995.6,
+        "paintCompositeRender": 207.1,
+        "parseHTML": 120.4,
+        "garbageCollection": 42.5,
+        "scriptParseCompile": 39.6
+      },
+      "bootupMs": 932.5,
+      "longTasks": 10,
+      "longestTaskMs": 156
+    },
+    "dom": {
+      "elements": 5017,
+      "depth": 22,
+      "maxChildren": 133
+    },
+    "waste": {
+      "unusedJsBytes": 120210,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 4743,
+      "unminifiedJsBytes": 12276,
+      "unminifiedCssBytes": 19838,
+      "renderBlockingMs": 300,
+      "renderBlockingCount": 38,
+      "poorlyCachedBytes": 212051.56393749997,
+      "poorlyCachedCount": 31
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 30,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 20,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 66
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3474,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-26T10:45:07.779Z",
+      "runtimeMs": 10389.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "lit",
+        "webawesome"
+      ],
+      "markVersions": {
+        "lit": "3.3.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6ff7efe992b148b-PDX",
+      "server": "cloudflare"
+    },
+    "violations": 9,
+    "passes": 1747,
+    "incomplete": 101,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-tab-name",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "ARIA tab nodes must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-tab-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#home-components-demo-tab-feedback",
+            "snippet": "<wa-tab id=\"home-components-demo...\" panel=\"demo-feedback\" data-track-event=\"home:component_demo_...\" data-track-context=\"components\" data-track-destinati...=\"feedback\" aria-labelledby=\"wa-tooltip-rf…"
+          },
+          {
+            "selector": "#home-components-demo-tab-charts",
+            "snippet": "<wa-tab id=\"home-components-demo...\" panel=\"demo-charts\" data-track-event=\"home:component_demo_...\" data-track-context=\"components\" data-track-destinati...=\"charts\" aria-labelledby=\"wa-tooltip-3DpxPw…"
+          },
+          {
+            "selector": "#home-components-demo-tab-actions",
+            "snippet": "<wa-tab id=\"home-components-demo...\" panel=\"demo-actions\" data-track-event=\"home:component_demo_...\" data-track-context=\"components\" data-track-destinati...=\"actions\" aria-labelledby=\"wa-tooltip-4K8b…"
+          },
+          {
+            "selector": "#home-components-demo-tab-forms",
+            "snippet": "<wa-tab id=\"home-components-demo...\" panel=\"demo-forms\" data-track-event=\"home:component_demo_...\" data-track-context=\"components\" data-track-destinati...=\"forms\" aria-labelledby=\"wa-tooltip-9mldDeqb…"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "wa-page a[href$=\"#main-content\"]",
+            "snippet": "<a href=\"#main-content\" part=\"skip-to-content\" class=\"wa-visually-hidden\"> <slot name=\"skip-to-content\">Skip to content</slot> </a>"
+          },
+          {
+            "selector": ".subheader-logo-simple",
+            "snippet": "<div class=\"subheader-logo-simple\">"
+          },
+          {
+            "selector": "#login-button-icon",
+            "snippet": "<wa-button appearance=\"plain\" size=\"s\" href=\"/login\" data-track-event=\"navigation:header_link_click\" data-track-destination=\"login\" id=\"login-button-icon\" aria-labelledby=\"wa-tooltip-r-RXrT8K8CvEzYpI…"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".components-demo-preview.preview:nth-child(1) > .wa-stack > h4",
+            "snippet": "<h4 class=\"wa-heading-s\"><a href=\"https://www.youtube.com/watch?v=lDK9QqIzhwk\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"wa-link-plain\">Whoaaa, we're half way there…</a></h4>"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#code-block-6e7b7d86-6be0-4950-9cd0-901b777cfd8a-inner",
+            "snippet": "<code class=\"language-markup\" id=\"code-block-6e7b7d86-6be0-4950-9cd0-901b777cfd8a-inner\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "3f4d16e48ac1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "BYPASS"
+        }
+      },
+      {
+        "hash": "451a891e3ba3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "3f4d16e48ac1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "f9d12046877b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
