@@ -1,0 +1,258 @@
+{
+  "url": "https://nabpr.org/",
+  "name": "nabpr.org",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798280769435,
+  "date": "2026-12-26T10:26:09.435Z",
+  "runId": "2026-12-26T10-16-03-918Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 145650,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 79,
+    "max": 85,
+    "spread": 6,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://nabpr.org/",
+    "finalUrl": "https://nabpr.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 79,
+      "accessibility": 100,
+      "best-practices": 81,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1086,
+      "lcp": 5136,
+      "si": 3686,
+      "tbt": 55,
+      "tti": 6086,
+      "cls": 0.002,
+      "ttfb": 894,
+      "maxPotentialFid": 81,
+      "serverResponseTime": 800,
+      "networkRtt": 21.9,
+      "networkServerLatency": 186.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 894,
+      "elementRenderDelay": 675.2
+    },
+    "weight": {
+      "total": 985986,
+      "requests": 18,
+      "mainDocument": 11061,
+      "byType": {
+        "total": {
+          "bytes": 980993,
+          "requests": 17
+        },
+        "image": {
+          "bytes": 529407,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 213876,
+          "requests": 4
+        },
+        "font": {
+          "bytes": 200055,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 19176,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 11061,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 7418,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 194985,
+          "requests": 3
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 194985,
+      "mainThreadMs": 43.3,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 183958,
+          "mainThreadMs": 37,
+          "byType": {
+            "script": 183958
+          },
+          "typedBytes": 183958
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 6.3,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 553,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 553
+          },
+          "typedBytes": 553
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 727,
+      "byGroup": {
+        "scriptEvaluation": 346.1,
+        "other": 185.9,
+        "styleLayout": 115.2,
+        "scriptParseCompile": 27.4,
+        "paintCompositeRender": 24.8,
+        "garbageCollection": 15.9,
+        "parseHTML": 11.6
+      },
+      "bootupMs": 348.6,
+      "longTasks": 3,
+      "longestTaskMs": 81
+    },
+    "dom": {
+      "elements": 402,
+      "depth": 10,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 79031,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 151942.39999999997,
+      "poorlyCachedCount": 7
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 25,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 42
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4165.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-26T10:26:10.614Z",
+      "runtimeMs": 8831.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6ff6630a8b6a1d2-MSP",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "90cc56fc0d4e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Mon, 21 Dec 2026 19:04:44 GMT"
+        }
+      },
+      {
+        "hash": "713921052b43",
+        "nonce": "c81fb9790501",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
