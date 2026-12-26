@@ -1,0 +1,371 @@
+{
+  "url": "https://pelican.ots.la.gov/",
+  "name": "pelican.ots.la.gov",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798280434077,
+  "date": "2026-12-26T10:20:34.077Z",
+  "runId": "2026-12-26T10-16-10-829Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23023,
+  "error": null,
+  "variance": {
+    "min": 66,
+    "max": 74,
+    "spread": 8,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://pelican.ots.la.gov/",
+    "finalUrl": "https://pelican.ots.la.gov/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 66,
+      "accessibility": 97,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 56
+    },
+    "timings": {
+      "fcp": 1966,
+      "lcp": 7966,
+      "si": 1966,
+      "tbt": 0,
+      "tti": 7966,
+      "cls": 0.18,
+      "ttfb": 616,
+      "maxPotentialFid": 21,
+      "serverResponseTime": 18,
+      "networkRtt": 0.2,
+      "networkServerLatency": 44.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 19.7,
+      "resourceLoadDelay": 49.3,
+      "resourceLoadDuration": 27.8,
+      "elementRenderDelay": 184.7
+    },
+    "weight": {
+      "total": 1098926,
+      "requests": 28,
+      "mainDocument": 15439,
+      "byType": {
+        "total": {
+          "bytes": 1098926,
+          "requests": 27
+        },
+        "image": {
+          "bytes": 777214,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 112314,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 107603,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 57609,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 28747,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 15439,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 148583,
+          "requests": 10
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 7,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 148583,
+      "mainThreadMs": 19.8,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 92922,
+          "mainThreadMs": 2.1,
+          "byType": {
+            "stylesheet": 11984,
+            "font": 80938
+          },
+          "typedBytes": 92922
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 27304,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 639,
+            "font": 26665
+          },
+          "typedBytes": 27304
+        },
+        {
+          "entity": "New Relic",
+          "bytes": 18010,
+          "mainThreadMs": 10.8,
+          "byType": {
+            "script": 17139,
+            "other": 871
+          },
+          "typedBytes": 18010
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 6.8,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 548.1,
+      "byGroup": {
+        "other": 219.8,
+        "scriptEvaluation": 155.3,
+        "styleLayout": 95.6,
+        "parseHTML": 39.6,
+        "paintCompositeRender": 20.1,
+        "scriptParseCompile": 17.8
+      },
+      "bootupMs": 85.5,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 167,
+      "depth": 10,
+      "maxChildren": 10
+    },
+    "waste": {
+      "unusedJsBytes": 20752,
+      "unusedCssBytes": 64027,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2741,
+      "renderBlockingCount": 7,
+      "poorlyCachedBytes": 621643.84,
+      "poorlyCachedCount": 14
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 29,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "tabindex",
+          "title": "Some elements have a `[tabindex]` value greater than 0",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 20
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2503.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-26T10:20:43.357Z",
+      "runtimeMs": 6450.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": null,
+      "source": "meta",
+      "raw": "Eleventy"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy"
+      ],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {
+        "fontawesome": "5.15.1"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6ff5b018ef2a1d6-MSP",
+      "server": "cloudflare",
+      "via": "1.1 9a117037499cb2795b37599d638688e2.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "5w9R8yEot2t3JyHlLbC8OqKRYLmo6fq-59Ul96UTVv2z7PbhS__cqg=="
+    },
+    "violations": 2,
+    "passes": 436,
+    "incomplete": 3,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".navbar-toggler",
+            "snippet": "<button class=\"navbar-toggler\" type=\"button\" data-toggle=\"collapse\" data-target=\"#navigationItemsList\" data-bs-toggle=\"collapse\" data-bs-target=\"#navigationItemsList\" aria-controls=\"navigationItemsLi…"
+          }
+        ]
+      },
+      {
+        "id": "tabindex",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements should not have tabindex greater than zero",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#SkipToMain",
+            "snippet": "<a id=\"SkipToMain\" class=\"skip-to-main\" href=\"#main\" tabindex=\"1\">Skip to Main Content</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "acee01f9187a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "43013",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 10 Dec 2026 14:10:06 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "acee01f9187a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "43021",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 10 Dec 2026 14:10:06 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "acee01f9187a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "43028",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 10 Dec 2026 14:10:06 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "acee01f9187a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "43031",
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 10 Dec 2026 14:10:06 GMT",
+          "x-cache": "Hit from cloudfront"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
