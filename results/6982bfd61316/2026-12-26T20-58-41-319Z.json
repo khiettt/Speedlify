@@ -1,0 +1,310 @@
+{
+  "url": "https://www.nuget.org/",
+  "name": "NuGet",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798318721319,
+  "date": "2026-12-26T20:58:41.319Z",
+  "runId": "2026-12-26T20-58-02-948Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 40864,
+  "error": null,
+  "variance": {
+    "min": 99,
+    "max": 99,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.nuget.org/",
+    "finalUrl": "https://www.nuget.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1590,
+      "lcp": 1590,
+      "si": 1590,
+      "tbt": 0,
+      "tti": 1590,
+      "cls": 0,
+      "ttfb": 645,
+      "maxPotentialFid": 41,
+      "serverResponseTime": 50,
+      "networkRtt": 5.1,
+      "networkServerLatency": 227.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 51.5,
+      "elementRenderDelay": 101.1
+    },
+    "weight": {
+      "total": 488422,
+      "requests": 20,
+      "mainDocument": 6108,
+      "byType": {
+        "total": {
+          "bytes": 471787,
+          "requests": 19
+        },
+        "font": {
+          "bytes": 197606,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 178458,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 72382,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 14325,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 6108,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 2908,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 273369,
+          "requests": 5
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 2,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 273369,
+      "mainThreadMs": 9.3,
+      "top": [
+        {
+          "entity": "office.net",
+          "bytes": 197606,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 197606
+          },
+          "typedBytes": 197606
+        },
+        {
+          "entity": "Bing Ads",
+          "bytes": 53533,
+          "mainThreadMs": 1.1,
+          "byType": {
+            "script": 53533
+          },
+          "typedBytes": 53533
+        },
+        {
+          "entity": "azure.com",
+          "bytes": 22076,
+          "mainThreadMs": 8.1,
+          "byType": {
+            "script": 22076
+          },
+          "typedBytes": 22076
+        },
+        {
+          "entity": "Visual Studio",
+          "bytes": 154,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 154
+          },
+          "typedBytes": 154
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 401.8,
+      "byGroup": {
+        "other": 165,
+        "scriptEvaluation": 127.4,
+        "styleLayout": 46.1,
+        "parseHTML": 22.2,
+        "scriptParseCompile": 20,
+        "paintCompositeRender": 15.3,
+        "garbageCollection": 5.8
+      },
+      "bootupMs": 114.3,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 131,
+      "depth": 12,
+      "maxChildren": 8
+    },
+    "waste": {
+      "unusedJsBytes": 94497,
+      "unusedCssBytes": 64942,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1290,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 259899.00833333333,
+      "poorlyCachedCount": 11
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 24,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 12,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 14
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4256,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-26T20:58:49.234Z",
+      "runtimeMs": 6416
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.4,
+    "elementRenderDelay": 909.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 1,
+    "passes": 198,
+    "incomplete": 21,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[aria-label=\"Frequently Asked Questions\"]",
+            "snippet": "<a aria-label=\"Frequently Asked Questions\" href=\"https://aka.ms/nuget-faq\"> <abbr title=\"Frequently Asked Questions\">FAQ</abbr> </a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "b06d6b10c680",
+        "nonce": "e4831b066c8a",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "b06d6b10c680",
+        "nonce": "c0053cc9610a",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "b06d6b10c680",
+        "nonce": "2e2fb3950ad3",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "b06d6b10c680",
+        "nonce": "4a314670bbdd",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "b06d6b10c680",
+        "nonce": "6f4be370d21f",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
