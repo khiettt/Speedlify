@@ -1,0 +1,306 @@
+{
+  "url": "https://showmy.chat/",
+  "name": "showmy.chat",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798356221885,
+  "date": "2026-12-27T07:23:41.885Z",
+  "runId": "2026-12-27T07-23-04-675Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23520,
+  "error": null,
+  "variance": {
+    "min": 80,
+    "max": 81,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://showmy.chat/",
+    "finalUrl": "https://showmy.chat/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 80,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 90,
+      "agentic-browsing": 64
+    },
+    "timings": {
+      "fcp": 1688,
+      "lcp": 1688,
+      "si": 1688,
+      "tbt": 95,
+      "tti": 2742,
+      "cls": 0.377,
+      "ttfb": 660,
+      "maxPotentialFid": 145,
+      "serverResponseTime": 235,
+      "networkRtt": 27.5,
+      "networkServerLatency": 73
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 470.8,
+      "elementRenderDelay": 227
+    },
+    "weight": {
+      "total": 192200,
+      "requests": 11,
+      "mainDocument": 3817,
+      "byType": {
+        "total": {
+          "bytes": 192200,
+          "requests": 10
+        },
+        "script": {
+          "bytes": 175699,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 11571,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 4619,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 311,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 177949,
+          "requests": 3
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 2,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 177638,
+      "mainThreadMs": 37.2,
+      "top": [
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 166904,
+          "mainThreadMs": 35.7,
+          "byType": {
+            "script": 166904
+          },
+          "typedBytes": 166904
+        },
+        {
+          "entity": "Unpkg",
+          "bytes": 10734,
+          "mainThreadMs": 1.5,
+          "byType": {
+            "stylesheet": 10734
+          },
+          "typedBytes": 10734
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1125,
+      "byGroup": {
+        "other": 746.8,
+        "styleLayout": 142.6,
+        "scriptEvaluation": 120.2,
+        "scriptParseCompile": 61.3,
+        "parseHTML": 28.9,
+        "paintCompositeRender": 13.6,
+        "garbageCollection": 11.6
+      },
+      "bootupMs": 171.2,
+      "longTasks": 3,
+      "longestTaskMs": 423
+    },
+    "dom": {
+      "elements": 96,
+      "depth": 9,
+      "maxChildren": 17
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 767,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 24,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 7,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 17
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2692.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-27T07:23:43.162Z",
+      "runtimeMs": 7784.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "1.0.2",
+      "source": "meta",
+      "raw": "Eleventy v1.0.2"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v1.0.2"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MAV6559S5ANMAHT96PRVXM3D"
+    },
+    "violations": 1,
+    "passes": 289,
+    "incomplete": 13,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "frame-title",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Frames must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#preview",
+            "snippet": "<iframe id=\"preview\" src=\"/c/showmychat?DEMO=true\" frameborder=\"0\" allowtransparency=\"true\"> </iframe>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e56a18b4f347",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"28a7337b994556deef84bb3ec473be22-ssl\""
+        }
+      },
+      {
+        "hash": "e56a18b4f347",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "etag": "W/\"28a7337b994556deef84bb3ec473be22-ssl\""
+        }
+      },
+      {
+        "hash": "e56a18b4f347",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "15",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535985",
+          "etag": "W/\"28a7337b994556deef84bb3ec473be22-ssl\""
+        }
+      },
+      {
+        "hash": "e56a18b4f347",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535980",
+          "etag": "W/\"28a7337b994556deef84bb3ec473be22-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

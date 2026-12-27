@@ -1,0 +1,375 @@
+{
+  "url": "https://thenewpolis.com/",
+  "name": "thenewpolis.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798356932814,
+  "date": "2026-12-27T07:35:32.814Z",
+  "runId": "2026-12-27T07-23-04-675Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 27876,
+  "error": null,
+  "variance": {
+    "min": 75,
+    "max": 77,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://thenewpolis.com/",
+    "finalUrl": "https://thenewpolis.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 76,
+      "accessibility": 91,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1581,
+      "lcp": 6606,
+      "si": 2854,
+      "tbt": 0,
+      "tti": 6659,
+      "cls": 0.008,
+      "ttfb": 1131,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 619,
+      "networkRtt": 15.6,
+      "networkServerLatency": 531.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 695.2,
+      "resourceLoadDelay": 582.5,
+      "resourceLoadDuration": 530.9,
+      "elementRenderDelay": 17.6
+    },
+    "weight": {
+      "total": 1890932,
+      "requests": 39,
+      "mainDocument": 7617,
+      "byType": {
+        "total": {
+          "bytes": 1890932,
+          "requests": 38
+        },
+        "image": {
+          "bytes": 1720981,
+          "requests": 19
+        },
+        "font": {
+          "bytes": 74264,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 49294,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 37045,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 7617,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1731,
+          "requests": 8
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 88987,
+          "requests": 10
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 3,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 88987,
+      "mainThreadMs": 8.9,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 74264,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 74264
+          },
+          "typedBytes": 74264
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 8.9,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        },
+        {
+          "entity": "ui-avatars.com",
+          "bytes": 4249,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 4249
+          },
+          "typedBytes": 4249
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 751.6,
+      "byGroup": {
+        "other": 475.8,
+        "styleLayout": 116.5,
+        "scriptEvaluation": 86.2,
+        "paintCompositeRender": 35.7,
+        "parseHTML": 26.7,
+        "garbageCollection": 8.2,
+        "scriptParseCompile": 2.5
+      },
+      "bootupMs": 33.6,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 251,
+      "depth": 13,
+      "maxChildren": 10
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 25766,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 300,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 317813.5749999999,
+      "poorlyCachedCount": 19
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 21,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 33
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2725,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-27T07:35:34.154Z",
+      "runtimeMs": 9604.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "build-awesome",
+      "name": "Build Awesome",
+      "icon": "BuildAwesome",
+      "version": "4.0.0",
+      "source": "meta",
+      "raw": "Eleventy (Build Awesome) v4.0.0"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy (Build Awesome) v4.0.0"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a706a6c1ef9ea3a7-SEA",
+      "server": "cloudflare"
+    },
+    "violations": 6,
+    "passes": 456,
+    "incomplete": 10,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".border-secondary > span",
+            "snippet": "<span style=\"font-size: 0.8rem;\">"
+          },
+          {
+            "selector": "small",
+            "snippet": "<small>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".navbar",
+            "snippet": "<nav class=\"navbar navbar-expand-lg sticky-top shadow-sm\">"
+          },
+          {
+            "selector": "main[data-pagefind-body=\"\"]",
+            "snippet": "<main data-pagefind-body=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-main-is-top-level",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Main landmark should not be contained in another landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".my-5",
+            "snippet": "<main class=\"container my-5\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "main[data-pagefind-body=\"\"]",
+            "snippet": "<main data-pagefind-body=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "45ba84d0bdcf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Tue, 22 Dec 2026 18:02:34 GMT"
+        }
+      },
+      {
+        "hash": "45ba84d0bdcf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Tue, 22 Dec 2026 18:02:34 GMT"
+        }
+      },
+      {
+        "hash": "45ba84d0bdcf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Tue, 22 Dec 2026 18:02:34 GMT"
+        }
+      },
+      {
+        "hash": "45ba84d0bdcf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Tue, 22 Dec 2026 18:02:34 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
