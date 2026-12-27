@@ -1,0 +1,303 @@
+{
+  "url": "https://tydac.ch/",
+  "name": "tydac.ch",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798385399501,
+  "date": "2026-12-27T15:29:59.501Z",
+  "runId": "2026-12-27T15-27-16-483Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 27257,
+  "error": null,
+  "variance": {
+    "min": 74,
+    "max": 85,
+    "spread": 11,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tydac.ch/",
+    "finalUrl": "https://tydac.ch/en/",
+    "redirect": {
+      "from": "https://tydac.ch/",
+      "to": "https://tydac.ch/en",
+      "chain": [
+        {
+          "url": "https://tydac.ch/",
+          "status": 200
+        },
+        {
+          "url": "https://tydac.ch/en/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 84,
+      "accessibility": 87,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1531,
+      "lcp": 4396,
+      "si": 1875,
+      "tbt": 0,
+      "tti": 4396,
+      "cls": 0,
+      "ttfb": 613,
+      "maxPotentialFid": 33,
+      "serverResponseTime": 113,
+      "networkRtt": 0.1,
+      "networkServerLatency": 18.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 117.7,
+      "resourceLoadDelay": 10.8,
+      "resourceLoadDuration": 22.4,
+      "elementRenderDelay": 58.3
+    },
+    "weight": {
+      "total": 1098545,
+      "requests": 50,
+      "mainDocument": 4656,
+      "byType": {
+        "total": {
+          "bytes": 1098545,
+          "requests": 50
+        },
+        "image": {
+          "bytes": 984658,
+          "requests": 41
+        },
+        "font": {
+          "bytes": 88100,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 11600,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 5898,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 5387,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 2902,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 89965,
+          "requests": 3
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 3,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 89965,
+      "mainThreadMs": 0.3,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 89965,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 1865,
+            "font": 88100
+          },
+          "typedBytes": 89965
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 524.6,
+      "byGroup": {
+        "other": 334.3,
+        "styleLayout": 96.3,
+        "paintCompositeRender": 41.3,
+        "scriptEvaluation": 27.9,
+        "parseHTML": 19.6,
+        "scriptParseCompile": 5.2
+      },
+      "bootupMs": 25.8,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 224,
+      "depth": 12,
+      "maxChildren": 28
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 2141,
+      "renderBlockingMs": 768,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 680197.8799999997,
+      "poorlyCachedCount": 44
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 11,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 762.5,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 8
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2373,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-27T15:30:18.718Z",
+      "runtimeMs": 7590.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7095da34836ddf5-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 1,
+    "passes": 481,
+    "incomplete": 0,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"map-threed/\"] > h4",
+            "snippet": "<h4 class=\"text-md font-medium px-3 mb-0 \"> MAP+ threeD: 3D WebGIS </h4>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "da1185b02029",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Mon, 21 Dec 2026 07:11:55 GMT"
+        }
+      },
+      {
+        "hash": "da1185b02029",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Mon, 21 Dec 2026 07:11:55 GMT"
+        }
+      },
+      {
+        "hash": "da1185b02029",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Mon, 21 Dec 2026 07:11:55 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
