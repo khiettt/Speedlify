@@ -1,0 +1,347 @@
+{
+  "url": "https://vianatrilhos.com/",
+  "name": "vianatrilhos.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798356458509,
+  "date": "2026-12-27T07:27:38.509Z",
+  "runId": "2026-12-27T07-22-59-987Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23790,
+  "error": null,
+  "variance": {
+    "min": 96,
+    "max": 99,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://vianatrilhos.com/",
+    "finalUrl": "https://vianatrilhos.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 96,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1013,
+      "lcp": 2839,
+      "si": 1013,
+      "tbt": 30,
+      "tti": 3353,
+      "cls": 0,
+      "ttfb": 699,
+      "maxPotentialFid": 110,
+      "serverResponseTime": 32,
+      "networkRtt": 10.2,
+      "networkServerLatency": 265.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 72.8,
+      "elementRenderDelay": 202.1
+    },
+    "weight": {
+      "total": 2108978,
+      "requests": 16,
+      "mainDocument": 8638,
+      "byType": {
+        "total": {
+          "bytes": 2107882,
+          "requests": 15
+        },
+        "image": {
+          "bytes": 1933579,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 87576,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 60440,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 16664,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 8638,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 985,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2085526,
+          "requests": 13
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 2085526,
+      "mainThreadMs": 32.4,
+      "top": [
+        {
+          "entity": "r2.dev",
+          "bytes": 1933579,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 1933579
+          },
+          "typedBytes": 1933579
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 90522,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "stylesheet": 2946,
+            "font": 87576
+          },
+          "typedBytes": 90522
+        },
+        {
+          "entity": "Netlify",
+          "bytes": 54921,
+          "mainThreadMs": 30.3,
+          "byType": {
+            "script": 54921
+          },
+          "typedBytes": 54921
+        },
+        {
+          "entity": "umami.is",
+          "bytes": 6504,
+          "mainThreadMs": 1.6,
+          "byType": {
+            "script": 5519,
+            "other": 985
+          },
+          "typedBytes": 6504
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 537.2,
+      "byGroup": {
+        "other": 216.2,
+        "scriptEvaluation": 134.2,
+        "styleLayout": 122.7,
+        "paintCompositeRender": 26.6,
+        "scriptParseCompile": 20.4,
+        "parseHTML": 17
+      },
+      "bootupMs": 146.5,
+      "longTasks": 1,
+      "longestTaskMs": 110
+    },
+    "dom": {
+      "elements": 204,
+      "depth": 9,
+      "maxChildren": 6
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 21305,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 18299,
+      "renderBlockingMs": 153,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 1941659,
+      "poorlyCachedCount": 6
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 28,
+      "failingNodes": 9,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 9
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 16
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2555,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-27T07:27:39.780Z",
+      "runtimeMs": 7420.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "3.1.2",
+      "source": "meta",
+      "raw": "Eleventy v3.1.2"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v3.1.2"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MAV6CCG3RQMJDFRT54AE8J5E"
+    },
+    "violations": 10,
+    "passes": 432,
+    "incomplete": 0,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 9,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".home-section:nth-child(4) > .activity-cards > .activity-card.animate-in:nth-child(1)",
+            "snippet": "<a href=\"/atividades/2026/2026-12-19-caminhada-dos-avos-netos-e-outros-familiares/\" class=\"activity-card animate-in\" aria-label=\"Ver Caminhada dos Avós, Netos e outros familiares\">"
+          },
+          {
+            "selector": ".home-section:nth-child(4) > .activity-cards > .activity-card.animate-in:nth-child(2)",
+            "snippet": "<a href=\"/atividades/2026/2026-12-12-caminhada-de-natal-caminhando-pelo-litoral-entre-carreco-e-afife/\" class=\"activity-card animate-in\" aria-label=\"Ver Caminhada de Natal - caminhando pelo litoral e…"
+          },
+          {
+            "selector": "a[aria-label=\"Ver Convívio de São Martinho\"]",
+            "snippet": "<a href=\"/atividades/2026/2026-11-07-convivio-de-sao-martinho/\" class=\"activity-card animate-in\" aria-label=\"Ver Convívio de São Martinho\">"
+          },
+          {
+            "selector": ".home-section--flush-top > .activity-cards > .activity-card.animate-in:nth-child(1)",
+            "snippet": "<a href=\"/atividades/2026/2026-10-24-rio-lima-da-nascente-ate-a-foz/\" class=\"activity-card animate-in\" aria-label=\"Ver Rio Lima - da nascente até à foz\">"
+          },
+          {
+            "selector": ".home-section--flush-top > .activity-cards > .activity-card.animate-in:nth-child(2)",
+            "snippet": "<a href=\"/atividades/2026/2026-10-10-por-brandas-do-soajo-caminhos-do-pao-e-da-fe/\" class=\"activity-card animate-in\" aria-label=\"Ver Por Brandas do Soajo (Caminhos do pão e da fé)\">"
+          }
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"pt\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "2a46210b8823",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"eb21e5e2516271bb9c0bdbf4d0be7f7f-ssl\""
+        }
+      },
+      {
+        "hash": "2a46210b8823",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "etag": "W/\"eb21e5e2516271bb9c0bdbf4d0be7f7f-ssl\""
+        }
+      },
+      {
+        "hash": "2a46210b8823",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "15",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535985",
+          "etag": "W/\"eb21e5e2516271bb9c0bdbf4d0be7f7f-ssl\""
+        }
+      },
+      {
+        "hash": "2a46210b8823",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535979",
+          "etag": "W/\"eb21e5e2516271bb9c0bdbf4d0be7f7f-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

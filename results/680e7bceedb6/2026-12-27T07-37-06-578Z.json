@@ -1,0 +1,384 @@
+{
+  "url": "https://www.alfieaward.com/",
+  "name": "www.alfieaward.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798357026578,
+  "date": "2026-12-27T07:37:06.578Z",
+  "runId": "2026-12-27T07-22-59-987Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 156503,
+  "error": null,
+  "variance": {
+    "min": 64,
+    "max": 72,
+    "spread": 8,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.alfieaward.com/",
+    "finalUrl": "https://alfieaward.com/",
+    "redirect": {
+      "from": "https://www.alfieaward.com/",
+      "to": "https://alfieaward.com/",
+      "chain": [
+        {
+          "url": "https://www.alfieaward.com/",
+          "status": 301
+        },
+        {
+          "url": "https://alfieaward.com/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "host",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 72,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2394,
+      "lcp": 9127,
+      "si": 2934,
+      "tbt": 0,
+      "tti": 9127,
+      "cls": 0,
+      "ttfb": 459,
+      "maxPotentialFid": 40,
+      "serverResponseTime": 125,
+      "networkRtt": 223.1,
+      "networkServerLatency": 127.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 246.4,
+      "elementRenderDelay": 2546.3
+    },
+    "weight": {
+      "total": 36671485,
+      "requests": 65,
+      "mainDocument": 10459,
+      "byType": {
+        "total": {
+          "bytes": 36671485,
+          "requests": 54
+        },
+        "other": {
+          "bytes": 36004638,
+          "requests": 38
+        },
+        "script": {
+          "bytes": 388697,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 174419,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 65827,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 19804,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 18100,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 36014956,
+          "requests": 44
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 4,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 58771,
+      "mainThreadMs": 8.3,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 48424,
+          "mainThreadMs": 0.6,
+          "byType": {
+            "stylesheet": 2249,
+            "font": 46175
+          },
+          "typedBytes": 48424
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 7.7,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 890.7,
+      "byGroup": {
+        "other": 441.3,
+        "styleLayout": 229.3,
+        "scriptEvaluation": 87.9,
+        "paintCompositeRender": 82,
+        "parseHTML": 39.6,
+        "scriptParseCompile": 10.5
+      },
+      "bootupMs": 72.8,
+      "longTasks": 2,
+      "longestTaskMs": 76
+    },
+    "dom": {
+      "elements": 390,
+      "depth": 16,
+      "maxChildren": 65
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 6600,
+      "unminifiedCssBytes": 2077,
+      "renderBlockingMs": 918,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 30704.283515046285,
+      "poorlyCachedCount": 6
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 29,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 868.1,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 57
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2542,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-27T07:37:32.485Z",
+      "runtimeMs": 10501.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": {
+      "id": "build-awesome",
+      "name": "Build Awesome",
+      "icon": "BuildAwesome",
+      "version": "4.0.0",
+      "source": "meta",
+      "raw": "Eleventy (Build Awesome) v4.0.0"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy (Build Awesome) v4.0.0"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a706a91a78b396d5-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 32,
+    "passes": 825,
+    "incomplete": 18,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 27,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".visuall",
+            "snippet": "<a href=\"#start\" class=\"visuall\">Skip to main content</a>"
+          },
+          {
+            "selector": "#container140",
+            "snippet": "<div id=\"container140\" data-scroll-id=\"introduction\" data-scroll-behavior=\"default\" data-scroll-offset=\"0\" data-scroll-speed=\"3\" class=\"style4 container columns full screen purple\">"
+          },
+          {
+            "selector": "#container14 > .wrapper > .inner[data-onvisible-trigger=\"1\"] > .full",
+            "snippet": "<div class=\"full\">"
+          },
+          {
+            "selector": "#the-2026-recipients",
+            "snippet": "<h1 class=\"style65\" id=\"the-2026-recipients\">The 2026 Recipients</h1>"
+          },
+          {
+            "selector": "#container14 > .wrapper > .inner[data-onvisible-trigger=\"1\"] > div:nth-child(2) > .style3",
+            "snippet": "<p class=\"style3\" style=\"opacity: 0; transform: translateX(0.375rem);\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" style=\"--viewport-height: 100svh; --background-height: 100lvh;\">"
+          },
+          {
+            "selector": "iframe >>> html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "iframe >>> bunny-time-display",
+            "snippet": "<bunny-time-display initialduration=\"83\" aria-label=\"playback time\" aria-valuetext=\"1:23\" role=\"button\" tabindex=\"0\" mediacurrenttime=\"83.833333\" mediaduration=\"83.833333\" mediaseekable=\"0:83.833\"></…"
+          }
+        ]
+      },
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#container02 > .wrapper > .inner[data-onvisible-trigger=\"1\"] > h3",
+            "snippet": "<h3 class=\"style1\" style=\"opacity: 0; transform: translateX(0.375rem);\"></h3>"
+          }
+        ]
+      },
+      {
+        "id": "frame-title",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Frames must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "iframe",
+            "snippet": "<iframe src=\"https://player.media...\" loading=\"lazy\" style=\"border:0;position:ab...\" allow=\"accelerometer;gyrosc...\" allowfullscreen=\"true\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d6b4f60d698b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Mon, 21 Dec 2026 20:00:45 GMT"
+        }
+      },
+      {
+        "hash": "d6b4f60d698b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Mon, 21 Dec 2026 20:00:45 GMT"
+        }
+      },
+      {
+        "hash": "d6b4f60d698b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Mon, 21 Dec 2026 20:00:45 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
