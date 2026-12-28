@@ -1,0 +1,294 @@
+{
+  "url": "https://webhint.io/",
+  "name": "webhint",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798494255143,
+  "date": "2026-12-28T21:44:15.143Z",
+  "runId": "2026-12-28T20-53-52-526Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 38453,
+  "error": null,
+  "variance": {
+    "min": 94,
+    "max": 99,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://webhint.io/",
+    "finalUrl": "https://webhint.io/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1618,
+      "lcp": 2069,
+      "si": 1618,
+      "tbt": 0,
+      "tti": 2069,
+      "cls": 0,
+      "ttfb": 696,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 10,
+      "networkRtt": 5.2,
+      "networkServerLatency": 96.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 66.6,
+      "resourceLoadDelay": 9.2,
+      "resourceLoadDuration": 105.1,
+      "elementRenderDelay": 50.2
+    },
+    "weight": {
+      "total": 172529,
+      "requests": 21,
+      "mainDocument": 6537,
+      "byType": {
+        "total": {
+          "bytes": 172529,
+          "requests": 21
+        },
+        "font": {
+          "bytes": 72586,
+          "requests": 4
+        },
+        "script": {
+          "bytes": 42947,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 35715,
+          "requests": 9
+        },
+        "stylesheet": {
+          "bytes": 13428,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 6537,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1316,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 46264,
+          "requests": 2
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 3,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 46264,
+      "mainThreadMs": 7.5,
+      "top": [
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 46264,
+          "mainThreadMs": 7.5,
+          "byType": {
+            "script": 41101,
+            "stylesheet": 5163
+          },
+          "typedBytes": 46264
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 296.2,
+      "byGroup": {
+        "other": 149.6,
+        "scriptEvaluation": 56.3,
+        "styleLayout": 44,
+        "paintCompositeRender": 16.8,
+        "scriptParseCompile": 16.4,
+        "parseHTML": 12.9
+      },
+      "bootupMs": 36.1,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 191,
+      "depth": 10,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 22768,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 6516,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 922,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 113170.73333333335,
+      "poorlyCachedCount": 18
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 26,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 8
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2989,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T21:44:16.371Z",
+      "runtimeMs": 6509
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 596.5,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1404.4,
+    "elementRenderDelay": 23.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "c82c041eafeb5eaa8cdf8e67b26921652ad71f3f",
+      "x-github-request-id": "76A4:265F3F:2B0A3F:451C16:6B32D6B6",
+      "x-served-by": "cache-bfi-krnt7300091-BFI"
+    },
+    "violations": 0,
+    "passes": 403,
+    "incomplete": 0,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "1877bfe1cbd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "331",
+          "etag": "W/\"66d0f0ca-4bc5\"",
+          "last-modified": "Thu, 29 Aug 2024 22:06:02 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "HIT"
+        }
+      },
+      {
+        "hash": "1877bfe1cbd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "337",
+          "etag": "W/\"66d0f0ca-4bc5\"",
+          "last-modified": "Thu, 29 Aug 2024 22:06:02 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "HIT"
+        }
+      },
+      {
+        "hash": "1877bfe1cbd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "343",
+          "etag": "W/\"66d0f0ca-4bc5\"",
+          "last-modified": "Thu, 29 Aug 2024 22:06:02 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "HIT"
+        }
+      },
+      {
+        "hash": "1877bfe1cbd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "349",
+          "etag": "W/\"66d0f0ca-4bc5\"",
+          "last-modified": "Thu, 29 Aug 2024 22:06:02 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "HIT"
+        }
+      },
+      {
+        "hash": "1877bfe1cbd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "364",
+          "etag": "W/\"66d0f0ca-4bc5\"",
+          "last-modified": "Thu, 29 Aug 2024 22:06:02 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "HIT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

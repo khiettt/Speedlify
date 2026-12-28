@@ -1,0 +1,433 @@
+{
+  "url": "https://www.typeform.com/",
+  "name": "Typeform",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1798492274752,
+  "date": "2026-12-28T21:11:14.752Z",
+  "runId": "2026-12-28T20-53-52-526Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 362148,
+  "error": null,
+  "variance": {
+    "min": 42,
+    "max": 48,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.typeform.com/",
+    "finalUrl": "https://www.typeform.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 43,
+      "accessibility": 97,
+      "best-practices": 69,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 4082,
+      "lcp": 4082,
+      "si": 8062,
+      "tbt": 2045,
+      "tti": 29523,
+      "cls": 0.047,
+      "ttfb": 663,
+      "maxPotentialFid": 307,
+      "serverResponseTime": 86,
+      "networkRtt": 61.7,
+      "networkServerLatency": 228.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 106.7,
+      "elementRenderDelay": 196.1
+    },
+    "weight": {
+      "total": 6808855,
+      "requests": 263,
+      "mainDocument": 320164,
+      "byType": {
+        "total": {
+          "bytes": 6808855,
+          "requests": 263
+        },
+        "script": {
+          "bytes": 2896852,
+          "requests": 64
+        },
+        "other": {
+          "bytes": 2852039,
+          "requests": 140
+        },
+        "document": {
+          "bytes": 320800,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 239030,
+          "requests": 48
+        },
+        "font": {
+          "bytes": 213750,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 169364,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 117020,
+          "requests": 2
+        },
+        "third-party": {
+          "bytes": 5693196,
+          "requests": 251
+        }
+      },
+      "scripts": 64,
+      "stylesheets": 2,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 28,
+      "bytes": 5692555,
+      "mainThreadMs": 2064.5,
+      "top": [
+        {
+          "entity": "Wistia",
+          "bytes": 3162893,
+          "mainThreadMs": 442.3,
+          "byType": {
+            "script": 411131,
+            "other": 2750212,
+            "image": 1550
+          },
+          "typedBytes": 3162893
+        },
+        {
+          "entity": "website-files.com",
+          "bytes": 980401,
+          "mainThreadMs": 190.7,
+          "byType": {
+            "script": 300471,
+            "stylesheet": 116106,
+            "media": 169364,
+            "font": 165458,
+            "image": 228141,
+            "other": 861
+          },
+          "typedBytes": 980401
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 230166,
+          "mainThreadMs": 73,
+          "byType": {
+            "script": 230166
+          },
+          "typedBytes": 230166
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 226170,
+          "mainThreadMs": 38.9,
+          "byType": {
+            "script": 152474,
+            "other": 64897,
+            "image": 8799
+          },
+          "typedBytes": 226170
+        },
+        {
+          "entity": "qualified.com",
+          "bytes": 169016,
+          "mainThreadMs": 30.2,
+          "byType": {
+            "script": 168005,
+            "other": 1011
+          },
+          "typedBytes": 169016
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 28524.2,
+      "byGroup": {
+        "scriptEvaluation": 14217,
+        "other": 10411.4,
+        "styleLayout": 1414.3,
+        "paintCompositeRender": 1340.7,
+        "scriptParseCompile": 551.6,
+        "garbageCollection": 469.3,
+        "parseHTML": 119.9
+      },
+      "bootupMs": 14194.2,
+      "longTasks": 20,
+      "longestTaskMs": 307
+    },
+    "dom": {
+      "elements": 2167,
+      "depth": 33,
+      "maxChildren": 40
+    },
+    "waste": {
+      "unusedJsBytes": 1092115,
+      "unusedCssBytes": 139279,
+      "legacyJsBytes": 58993,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 38514,
+      "unminifiedCssBytes": 2379,
+      "renderBlockingMs": 5772,
+      "renderBlockingCount": 12,
+      "poorlyCachedBytes": 1109156.6108333329,
+      "poorlyCachedCount": 48
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 33,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 5,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 15
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 22
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 53
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2970,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T21:12:51.170Z",
+      "runtimeMs": 73287.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.2,
+    "elementRenderDelay": 2696.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": {
+      "id": "webflow",
+      "name": "Webflow",
+      "icon": "Webflow",
+      "version": null,
+      "source": "meta",
+      "raw": "Webflow"
+    },
+    "probe": {
+      "metas": [
+        "Webflow"
+      ],
+      "marks": [
+        "webflow",
+        "preact"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7139448de2e9343-SEA",
+      "server": "cloudflare",
+      "via": "1.1 5ec2b95241693f962e2ff4afc726b38e.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "0fOrRlw54U6bo5pNUdDJ9cGnHq7Jcu-1hQWcdOoCcdJDI_Y19p6YHw=="
+    },
+    "violations": 5,
+    "passes": 2848,
+    "incomplete": 22,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div:nth-child(5) > .text-media_wrap[data-wf--2--style-layout=\"right\"][data-media-move=\"section\"] > .text-media_layout-outer > .u-container-10.u-container:nth-child(1) > .text-media_layout.u-layout[data-media-move=\"container\"] > .text-media_content > .section-heading_wrap[data-wf--101--style-heading-alignment=\"left\"] > .section-heading_content > .u-gap-8.u-hflex-left-center > .eyebrow_wrap > .u-text-eyebrow",
+            "snippet": "<p class=\"u-text-eyebrow\">INTELLIGENT forms</p>"
+          },
+          {
+            "selector": ".w-variant-f2e47773-c8d1-2130-3e67-791f3bcfdd1a.text-media_layout.u-layout > .text-media_content > .section-heading_wrap[data-wf--101--style-heading-alignment=\"left\"] > .section-heading_content > .u-gap-8.u-hflex-left-center > .h2-tag_wrap[data-wf--atom-tag--variant=\"base---large\"] > .h2-tag",
+            "snippet": "<p class=\"h2-tag\">NEW</p>"
+          },
+          {
+            "selector": ".text-media_wrap[data-wf--2--style-layout=\"right\"][data-media-move=\"section\"] > .text-media_layout-outer > .u-container-10.u-container:nth-child(1) > .text-media_layout.u-layout[data-media-move=\"container\"] > .text-media_content > .section-heading_wrap[data-wf--101--style-heading-alignment=\"left\"] > .section-heading_content > .u-gap-8.u-hflex-left-center > .h2-tag_wrap[data-wf--atom-tag--variant=\"base---large\"] > .h2-tag",
+            "snippet": "<p class=\"h2-tag\">NEW</p>"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ot-cookie-policy-link",
+            "snippet": "<a class=\"ot-cookie-policy-link\" href=\"https://admin.typeform.com/to/dwk6gt/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\", opens in a new tab\">cookie policy</a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".announcement-banner_content-wrapper",
+            "snippet": "<div class=\"announcement-banner_content-wrapper\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "09cd54aeaafa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "121137",
+          "cf-cache-status": "HIT",
+          "last-modified": "Sun, 27 Dec 2026 11:32:54 GMT",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "09cd54aeaafa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "121159",
+          "cf-cache-status": "HIT",
+          "last-modified": "Sun, 27 Dec 2026 11:32:21 GMT",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "09cd54aeaafa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "121233",
+          "cf-cache-status": "HIT",
+          "last-modified": "Sun, 27 Dec 2026 11:32:21 GMT",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "09cd54aeaafa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "121306",
+          "cf-cache-status": "HIT",
+          "last-modified": "Sun, 27 Dec 2026 11:32:21 GMT",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "09cd54aeaafa",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "121376",
+          "cf-cache-status": "HIT",
+          "last-modified": "Sun, 27 Dec 2026 11:32:21 GMT",
+          "x-cache": "Miss from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

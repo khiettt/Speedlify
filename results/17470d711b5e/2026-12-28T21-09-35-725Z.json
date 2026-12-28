@@ -1,0 +1,402 @@
+{
+  "url": "https://www.taylorswift.com/",
+  "name": "Taylor Swift",
+  "group": "wordpress-showcase",
+  "groupName": "WordPress Showcase",
+  "timestamp": 1798492175725,
+  "date": "2026-12-28T21:09:35.725Z",
+  "runId": "2026-12-28T20-53-52-526Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 96025,
+  "error": null,
+  "variance": {
+    "min": 33,
+    "max": 34,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.taylorswift.com/",
+    "finalUrl": "https://www.taylorswift.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 34,
+      "accessibility": 95,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 4763,
+      "lcp": 11853,
+      "si": 10652,
+      "tbt": 1125,
+      "tti": 39413,
+      "cls": 0.031,
+      "ttfb": 641,
+      "maxPotentialFid": 256,
+      "serverResponseTime": 93,
+      "networkRtt": 63.1,
+      "networkServerLatency": 91
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 258.9,
+      "resourceLoadDelay": 48.9,
+      "resourceLoadDuration": 247.2,
+      "elementRenderDelay": 109.8
+    },
+    "weight": {
+      "total": 10346825,
+      "requests": 196,
+      "mainDocument": 69269,
+      "byType": {
+        "total": {
+          "bytes": 10346826,
+          "requests": 194
+        },
+        "image": {
+          "bytes": 6640388,
+          "requests": 65
+        },
+        "script": {
+          "bytes": 3064071,
+          "requests": 74
+        },
+        "font": {
+          "bytes": 279728,
+          "requests": 9
+        },
+        "stylesheet": {
+          "bytes": 208561,
+          "requests": 14
+        },
+        "document": {
+          "bytes": 99622,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 54456,
+          "requests": 26
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 7824350,
+          "requests": 125
+        }
+      },
+      "scripts": 75,
+      "stylesheets": 14,
+      "fonts": 9
+    },
+    "thirdParty": {
+      "count": 17,
+      "bytes": 7677172,
+      "mainThreadMs": 732,
+      "top": [
+        {
+          "entity": "umusic.com",
+          "bytes": 4527111,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 4471172,
+            "font": 55939
+          },
+          "typedBytes": 4527111
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 1336668,
+          "mainThreadMs": 433.2,
+          "byType": {
+            "script": 1336391,
+            "image": 277
+          },
+          "typedBytes": 1336668
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 883235,
+          "mainThreadMs": 72.6,
+          "byType": {
+            "other": 883235
+          },
+          "typedBytes": 883235
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 218780,
+          "mainThreadMs": 56.2,
+          "byType": {
+            "script": 139418,
+            "other": 43822,
+            "image": 35540
+          },
+          "typedBytes": 218780
+        },
+        {
+          "entity": "YouTube",
+          "bytes": 189060,
+          "mainThreadMs": 2.8,
+          "byType": {
+            "script": 9985,
+            "image": 179075
+          },
+          "typedBytes": 189060
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 6729.7,
+      "byGroup": {
+        "scriptEvaluation": 4067.9,
+        "other": 1020.7,
+        "styleLayout": 669.2,
+        "scriptParseCompile": 517.5,
+        "paintCompositeRender": 169,
+        "parseHTML": 168,
+        "garbageCollection": 117.3
+      },
+      "bootupMs": 4283.8,
+      "longTasks": 20,
+      "longestTaskMs": 256
+    },
+    "dom": {
+      "elements": 1806,
+      "depth": 22,
+      "maxChildren": 250
+    },
+    "waste": {
+      "unusedJsBytes": 1218278,
+      "unusedCssBytes": 142623,
+      "legacyJsBytes": 37745,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 15212,
+      "unminifiedCssBytes": 3510,
+      "renderBlockingMs": 12058,
+      "renderBlockingCount": 40,
+      "poorlyCachedBytes": 6885933.858333332,
+      "poorlyCachedCount": 113
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 35,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 9
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 42
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2886,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T21:09:36.929Z",
+      "runtimeMs": 12293.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "elementRenderDelay": 17997.7
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "wordpress",
+      "name": "WordPress",
+      "icon": "Wordpress",
+      "version": "6.9.12",
+      "source": "meta",
+      "raw": "WordPress 6.9.12"
+    },
+    "probe": {
+      "metas": [
+        "WordPress 6.9.12"
+      ],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "Envoy",
+      "detailIcon": "Envoyproxy",
+      "source": "server"
+    },
+    "headers": {
+      "server": "istio-envoy"
+    },
+    "violations": 9,
+    "passes": 1533,
+    "incomplete": 44,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 8,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".sr-only",
+            "snippet": "<span class=\"sr-only\">If you need assistance using our website, placing an order, or if you are using a screen reader and are having problems with this website, please contact us for assistance. Phon…"
+          },
+          {
+            "selector": ".copyright",
+            "snippet": "<div class=\"copyright \"><span><a href=\"https://www.taylorswift.com/\"> © <span class=\"copyright-date\">2026 </span>Taylor Nation, LLC</a></span></div>"
+          },
+          {
+            "selector": "a[href$=\"terms/\"]",
+            "snippet": "<a class=\"\" href=\"/terms/\" target=\"_blank\">Terms</a>"
+          },
+          {
+            "selector": "a[href$=\"privacy/\"]",
+            "snippet": "<a class=\"\" href=\"/privacy/\" target=\"_blank\">Privacy</a>"
+          },
+          {
+            "selector": "a[href$=\"accessibility/\"]",
+            "snippet": "<a class=\"\" href=\"/accessibility/\" target=\"_blank\">Accessibility</a>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h6[aria-level=\"6\"]",
+            "snippet": "<h6 aria-level=\"6\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "a3d93797b8dc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "412700",
+          "x-cache": "HIT (85981)"
+        }
+      },
+      {
+        "hash": "729ff1e0b4eb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "381927",
+          "x-cache": "HIT (80652)"
+        }
+      },
+      {
+        "hash": "729ff1e0b4eb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "381939",
+          "x-cache": "HIT (80657)"
+        }
+      },
+      {
+        "hash": "c0812ff6746d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1126145",
+          "x-cache": "HIT (269256)"
+        }
+      },
+      {
+        "hash": "729ff1e0b4eb",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "412790",
+          "x-cache": "HIT (86003)"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
