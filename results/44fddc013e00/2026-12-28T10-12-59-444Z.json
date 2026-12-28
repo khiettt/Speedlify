@@ -1,0 +1,365 @@
+{
+  "url": "https://www.rosiedalia.com/",
+  "name": "www.rosiedalia.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798452779444,
+  "date": "2026-12-28T10:12:59.444Z",
+  "runId": "2026-12-28T09-57-06-686Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 86206,
+  "error": null,
+  "variance": {
+    "min": 48,
+    "max": 54,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.rosiedalia.com/",
+    "finalUrl": "https://www.rosiedalia.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 50,
+      "accessibility": 94,
+      "best-practices": 73,
+      "seo": 85,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1354,
+      "lcp": 4511,
+      "si": 7818,
+      "tbt": 1580,
+      "tti": 26443,
+      "cls": 0,
+      "ttfb": 461,
+      "maxPotentialFid": 386,
+      "serverResponseTime": 4,
+      "networkRtt": 2.7,
+      "networkServerLatency": 76.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 6.2,
+      "resourceLoadDelay": 170.1,
+      "resourceLoadDuration": 28.5,
+      "elementRenderDelay": 187.4
+    },
+    "weight": {
+      "total": 5587176,
+      "requests": 505,
+      "mainDocument": 75213,
+      "byType": {
+        "total": {
+          "bytes": 5586635,
+          "requests": 504
+        },
+        "script": {
+          "bytes": 2562707,
+          "requests": 156
+        },
+        "other": {
+          "bytes": 1446861,
+          "requests": 292
+        },
+        "image": {
+          "bytes": 1253776,
+          "requests": 34
+        },
+        "font": {
+          "bytes": 178226,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 105642,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 39423,
+          "requests": 12
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2630406,
+          "requests": 197
+        }
+      },
+      "scripts": 156,
+      "stylesheets": 12,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 14,
+      "bytes": 2179917,
+      "mainThreadMs": 610.6,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 983124,
+          "mainThreadMs": 303,
+          "byType": {
+            "script": 983124
+          },
+          "typedBytes": 983124
+        },
+        {
+          "entity": "Shopify",
+          "bytes": 373157,
+          "mainThreadMs": 111.3,
+          "byType": {
+            "script": 192618,
+            "stylesheet": 4350,
+            "font": 128192,
+            "other": 44998,
+            "image": 2999
+          },
+          "typedBytes": 373157
+        },
+        {
+          "entity": "Klaviyo",
+          "bytes": 314224,
+          "mainThreadMs": 64.9,
+          "byType": {
+            "script": 297625,
+            "stylesheet": 9941,
+            "other": 6658
+          },
+          "typedBytes": 314224
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 290122,
+          "mainThreadMs": 118,
+          "byType": {
+            "script": 290122
+          },
+          "typedBytes": 290122
+        },
+        {
+          "entity": "klaviyomail.com",
+          "bytes": 128114,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 128114
+          },
+          "typedBytes": 128114
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 13991.9,
+      "byGroup": {
+        "scriptEvaluation": 5147.2,
+        "other": 4058.4,
+        "styleLayout": 3143.5,
+        "paintCompositeRender": 891.2,
+        "scriptParseCompile": 474.8,
+        "parseHTML": 188.5,
+        "garbageCollection": 88.4
+      },
+      "bootupMs": 4874.2,
+      "longTasks": 20,
+      "longestTaskMs": 386
+    },
+    "dom": {
+      "elements": 3569,
+      "depth": 20,
+      "maxChildren": 237
+    },
+    "waste": {
+      "unusedJsBytes": 791635,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 38118,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2935,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 262845.14763888885,
+      "poorlyCachedCount": 9
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 35,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 5
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 5
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 85
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2542.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T10:13:25.124Z",
+      "runtimeMs": 29085
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a70fcc19ed4bc06c-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 1,
+    "passes": 2657,
+    "incomplete": 15,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer__aside > .localization-selectors > .relative > .localization-toggle.text-xxs[aria-label=\"Change country or currency\"]",
+            "snippet": "<button type=\"button\" class=\"localization-toggle heading text-xxs link-faded\" aria-controls=\"popover-localization--sections--23703026368890__footer-country\" aria-label=\"Change country or currency\" ar…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "4d21b78ebcbc",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "422f060f264d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "etag": "\"sfr:computation:v2:53a5df365d300947fd7d22bc54259e3941ec483fca15f7457fa4ecb6855b7fd6:d9f68fb8da09e178453bea16f63b32bb\""
+        }
+      },
+      {
+        "hash": "7c7cde205090",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "etag": "\"sfr:computation:v2:53a5df365d300947fd7d22bc54259e3941ec483fca15f7457fa4ecb6855b7fd6:d9f68fb8da09e178453bea16f63b32bb\""
+        }
+      },
+      {
+        "hash": "c52ae8e39f8c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "etag": "\"sfr:computation:v2:53a5df365d300947fd7d22bc54259e3941ec483fca15f7457fa4ecb6855b7fd6:d9f68fb8da09e178453bea16f63b32bb\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
