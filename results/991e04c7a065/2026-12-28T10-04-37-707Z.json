@@ -1,0 +1,325 @@
+{
+  "url": "https://runway.com/",
+  "name": "Runway",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1798452277707,
+  "date": "2026-12-28T10:04:37.707Z",
+  "runId": "2026-12-28T09-57-03-546Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 158939,
+  "error": null,
+  "variance": {
+    "min": 42,
+    "max": 43,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://runway.com/",
+    "finalUrl": "https://runway.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 42,
+      "accessibility": 100,
+      "best-practices": null,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2165,
+      "lcp": 6615,
+      "si": 4501,
+      "tbt": 4515,
+      "tti": 19449,
+      "cls": 0,
+      "ttfb": 614,
+      "maxPotentialFid": 471,
+      "serverResponseTime": 3,
+      "networkRtt": 0.9,
+      "networkServerLatency": 117.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 4.4,
+      "resourceLoadDelay": 68.4,
+      "resourceLoadDuration": 6.9,
+      "elementRenderDelay": 130.5
+    },
+    "weight": {
+      "total": 75110057,
+      "requests": 135,
+      "mainDocument": 257297,
+      "byType": {
+        "total": {
+          "bytes": 75110057,
+          "requests": 134
+        },
+        "other": {
+          "bytes": 72360660,
+          "requests": 61
+        },
+        "script": {
+          "bytes": 1955527,
+          "requests": 53
+        },
+        "image": {
+          "bytes": 333478,
+          "requests": 15
+        },
+        "document": {
+          "bytes": 258116,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 202276,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 72995379,
+          "requests": 70
+        }
+      },
+      "scripts": 53,
+      "stylesheets": 0,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 131256888,
+      "mainThreadMs": 229.1,
+      "top": [
+        {
+          "entity": "mux.com",
+          "bytes": 130419192,
+          "mainThreadMs": 7.6,
+          "byType": {
+            "other": 130385218,
+            "image": 33974
+          },
+          "typedBytes": 130419192
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 381079,
+          "mainThreadMs": 161.3,
+          "byType": {
+            "script": 381079
+          },
+          "typedBytes": 381079
+        },
+        {
+          "entity": "cloudfront.net",
+          "bytes": 280111,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 280111
+          },
+          "typedBytes": 280111
+        },
+        {
+          "entity": "Cookiebot",
+          "bytes": 175631,
+          "mainThreadMs": 60.1,
+          "byType": {
+            "script": 175001,
+            "other": 630
+          },
+          "typedBytes": 175631
+        },
+        {
+          "entity": "Mux",
+          "bytes": 788,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 788
+          },
+          "typedBytes": 788
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 16302.8,
+      "byGroup": {
+        "scriptEvaluation": 7912.8,
+        "other": 6173.1,
+        "parseHTML": 675.2,
+        "paintCompositeRender": 485.1,
+        "styleLayout": 457.9,
+        "scriptParseCompile": 447.4,
+        "garbageCollection": 151.4
+      },
+      "bootupMs": 8243.2,
+      "longTasks": 20,
+      "longestTaskMs": 471
+    },
+    "dom": {
+      "elements": 6973,
+      "depth": 22,
+      "maxChildren": 510
+    },
+    "waste": {
+      "unusedJsBytes": 732387,
+      "unusedCssBytes": 65636,
+      "legacyJsBytes": 29171,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 42425.390133333334,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 31,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 65
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2537,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T10:05:07.175Z",
+      "runtimeMs": 26584.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 618.1,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1572.6,
+    "elementRenderDelay": 21.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "iad1::sfo1::v25pk-1798452428419-a6c56051b30a"
+    },
+    "violations": 3,
+    "passes": 2732,
+    "incomplete": 4,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".rounded-\\[12px\\]",
+            "snippet": "<div class=\"flex h-[48px] w-[48px] items-center justify-center overflow-hidden rounded-[12px]\">"
+          },
+          {
+            "selector": ".gap-2.items-center.flex:nth-child(1) > div:nth-child(3)",
+            "snippet": "<div><p class=\"rw-detail-nav text-offBlack\">Runway app for Android</p><p class=\"rw-paragraph-s text-darkGray\">Create anything, anytime.</p></div>"
+          },
+          {
+            "selector": ".max-w-7xl > .gap-2.items-center.flex:nth-child(2)",
+            "snippet": "<div class=\"flex items-center gap-2\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "fa77ad03ec11",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2808",
+          "etag": "W/\"z9x1ngyj1vraho\"",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "fa77ad03ec11",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2875",
+          "etag": "\"z9x1ngyj1vraho\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

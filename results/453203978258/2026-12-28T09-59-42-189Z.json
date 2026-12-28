@@ -1,0 +1,394 @@
+{
+  "url": "https://designmuseum.dk/",
+  "name": "Designmuseum Danmark",
+  "group": "wordpress-showcase",
+  "groupName": "WordPress Showcase",
+  "timestamp": 1798451982189,
+  "date": "2026-12-28T09:59:42.189Z",
+  "runId": "2026-12-28T09-57-03-546Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 72700,
+  "error": null,
+  "variance": {
+    "min": 79,
+    "max": 81,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://designmuseum.dk/",
+    "finalUrl": "https://designmuseum.dk/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 80,
+      "accessibility": 93,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 3765,
+      "lcp": 3765,
+      "si": 3765,
+      "tbt": 0,
+      "tti": 3787,
+      "cls": 0,
+      "ttfb": 690,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 88,
+      "networkRtt": 2.3,
+      "networkServerLatency": 151.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 432,
+      "elementRenderDelay": 521.1
+    },
+    "weight": {
+      "total": 4907517,
+      "requests": 24,
+      "mainDocument": 12230,
+      "byType": {
+        "total": {
+          "bytes": 4801621,
+          "requests": 18
+        },
+        "media": {
+          "bytes": 3725251,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 579525,
+          "requests": 10
+        },
+        "stylesheet": {
+          "bytes": 395200,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 59223,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 26205,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 13049,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 3168,
+          "requests": 2
+        },
+        "third-party": {
+          "bytes": 136908,
+          "requests": 7
+        }
+      },
+      "scripts": 10,
+      "stylesheets": 1,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 136089,
+      "mainThreadMs": 53.9,
+      "top": [
+        {
+          "entity": "Cookiebot",
+          "bytes": 135258,
+          "mainThreadMs": 53.7,
+          "byType": {
+            "script": 134627,
+            "other": 631
+          },
+          "typedBytes": 135258
+        },
+        {
+          "entity": "Amazon Web Services",
+          "bytes": 831,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "script": 831
+          },
+          "typedBytes": 831
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3090.5,
+      "byGroup": {
+        "styleLayout": 978.9,
+        "scriptEvaluation": 844.3,
+        "other": 691.8,
+        "paintCompositeRender": 281.1,
+        "scriptParseCompile": 209.1,
+        "parseHTML": 66.4,
+        "garbageCollection": 18.8
+      },
+      "bootupMs": 1012.5,
+      "longTasks": 3,
+      "longestTaskMs": 268
+    },
+    "dom": {
+      "elements": 795,
+      "depth": 22,
+      "maxChildren": 25
+    },
+    "waste": {
+      "unusedJsBytes": 167078,
+      "unusedCssBytes": 401149,
+      "legacyJsBytes": 6453,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 4200,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 124153.36447222221,
+      "poorlyCachedCount": 12
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 29,
+      "failingNodes": 11,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 4
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 25
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2485.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T09:59:43.452Z",
+      "runtimeMs": 10630.9
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.8,
+    "elementRenderDelay": 5854.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "LiteSpeed",
+      "detailIcon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "LiteSpeed",
+      "x-powered-by": "PHP/8.4.29"
+    },
+    "violations": 14,
+    "passes": 766,
+    "incomplete": 44,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#CybotCookiebotDialogBodyContentTitle",
+            "snippet": "<div id=\"CybotCookiebotDialogBodyContentTitle\" class=\"CybotCookiebotDialogBodyContentHeading\" lang=\"en\" role=\"heading\" aria-level=\"2\">This website uses cookies</div>"
+          },
+          {
+            "selector": "#CybotCookiebotDialogBodyContentText",
+            "snippet": "<div id=\"CybotCookiebotDialogBodyContentText\" lang=\"en\">"
+          },
+          {
+            "selector": ".CybotCookiebotDialogBodyLevelButtonWrapper:nth-child(2) > label > .CybotCookiebotDialogBodyLevelButtonDescription",
+            "snippet": "<strong class=\"CybotCookiebotDialogBodyLevelButtonDescription\">Preferences</strong>"
+          },
+          {
+            "selector": ".CybotCookiebotDialogBodyLevelButtonWrapper:nth-child(3) > label > .CybotCookiebotDialogBodyLevelButtonDescription",
+            "snippet": "<strong class=\"CybotCookiebotDialogBodyLevelButtonDescription\">Statistics</strong>"
+          },
+          {
+            "selector": ".CybotCookiebotDialogBodyLevelButtonWrapper:nth-child(4) > label > .CybotCookiebotDialogBodyLevelButtonDescription",
+            "snippet": "<strong class=\"CybotCookiebotDialogBodyLevelButtonDescription\">Marketing</strong>"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#menu-item-6 > .sub-menu",
+            "snippet": "<ul class=\"sub-menu\">"
+          },
+          {
+            "selector": "#menu-item-7 > .sub-menu",
+            "snippet": "<ul class=\"sub-menu\">"
+          },
+          {
+            "selector": "#menu-item-179 > .sub-menu",
+            "snippet": "<ul class=\"sub-menu\">"
+          },
+          {
+            "selector": "#menu-item-64687 > .sub-menu",
+            "snippet": "<ul class=\"sub-menu\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".skip-to-content-link",
+            "snippet": "<a class=\"skip-to-content-link\" href=\"#main\">Skip to content</a>"
+          },
+          {
+            "selector": "#frontpage_video",
+            "snippet": "<div id=\"frontpage_video\" class=\"frontpage_video\">"
+          },
+          {
+            "selector": ".app__fifth-element",
+            "snippet": "<div class=\"app__fifth-element\"> <div id=\"fifth-element\"><canvas id=\"defaultCanvas0\" class=\"p5Canvas\" style=\"width: 412px; height: 823px;\" width=\"412\" height=\"823\"></canvas></div> </div>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "05da2f9ca2cb",
+        "nonce": null,
+        "stamp": {
+          "plugin": "LiteSpeed Cache",
+          "at": "2026-12-28 10:03:46"
+        },
+        "marks": [],
+        "headers": {
+          "etag": "\"50441-1798448626;br\"",
+          "x-litespeed-cache": "hit"
+        }
+      },
+      {
+        "hash": "05da2f9ca2cb",
+        "nonce": null,
+        "stamp": {
+          "plugin": "LiteSpeed Cache",
+          "at": "2026-12-28 10:03:46"
+        },
+        "marks": [],
+        "headers": {
+          "etag": "\"50441-1798448626;br\"",
+          "x-litespeed-cache": "hit"
+        }
+      },
+      {
+        "hash": "05da2f9ca2cb",
+        "nonce": null,
+        "stamp": {
+          "plugin": "LiteSpeed Cache",
+          "at": "2026-12-28 10:03:46"
+        },
+        "marks": [],
+        "headers": {
+          "etag": "\"50441-1798448626;br\"",
+          "x-litespeed-cache": "hit"
+        }
+      },
+      {
+        "hash": "05da2f9ca2cb",
+        "nonce": null,
+        "stamp": {
+          "plugin": "LiteSpeed Cache",
+          "at": "2026-12-28 10:03:46"
+        },
+        "marks": [],
+        "headers": {
+          "etag": "\"50441-1798448626;br\"",
+          "x-litespeed-cache": "hit"
+        }
+      },
+      {
+        "hash": "05da2f9ca2cb",
+        "nonce": null,
+        "stamp": {
+          "plugin": "LiteSpeed Cache",
+          "at": "2026-12-28 10:03:46"
+        },
+        "marks": [],
+        "headers": {
+          "etag": "\"50441-1798448626;br\"",
+          "x-litespeed-cache": "hit"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

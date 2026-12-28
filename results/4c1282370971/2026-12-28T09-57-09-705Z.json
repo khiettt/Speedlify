@@ -1,0 +1,284 @@
+{
+  "url": "https://claude.ai/",
+  "name": "Claude",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1798451829705,
+  "date": "2026-12-28T09:57:09.705Z",
+  "runId": "2026-12-28T09-57-03-546Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 98431,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://claude.ai/",
+    "finalUrl": "https://claude.ai/login",
+    "redirect": {
+      "from": "https://claude.ai/",
+      "to": "https://claude.ai/login",
+      "chain": [
+        {
+          "url": "https://claude.ai/",
+          "status": 302
+        },
+        {
+          "url": "https://claude.ai/login",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        302
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 69,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1834,
+      "lcp": 1834,
+      "si": 3222,
+      "tbt": 2142,
+      "tti": 11374,
+      "cls": 0,
+      "ttfb": 459,
+      "maxPotentialFid": 563,
+      "serverResponseTime": 5,
+      "networkRtt": 15.2,
+      "networkServerLatency": 45.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 78.7,
+      "elementRenderDelay": 463.5
+    },
+    "weight": {
+      "total": 5187153,
+      "requests": 189,
+      "mainDocument": 103125,
+      "byType": {
+        "total": {
+          "bytes": 5183688,
+          "requests": 182
+        },
+        "other": {
+          "bytes": 2881386,
+          "requests": 125
+        },
+        "script": {
+          "bytes": 1441405,
+          "requests": 42
+        },
+        "document": {
+          "bytes": 447323,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 397081,
+          "requests": 8
+        },
+        "stylesheet": {
+          "bytes": 16433,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 60,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 4975824,
+          "requests": 168
+        }
+      },
+      "scripts": 43,
+      "stylesheets": 1,
+      "fonts": 8
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 3881377,
+      "mainThreadMs": 233.5,
+      "top": [
+        {
+          "entity": "anthropic.com",
+          "bytes": 3532076,
+          "mainThreadMs": 141.4,
+          "byType": {
+            "script": 336462,
+            "stylesheet": 16433,
+            "other": 2965583,
+            "font": 213538,
+            "image": 60
+          },
+          "typedBytes": 3532076
+        },
+        {
+          "entity": "hcaptcha.com",
+          "bytes": 241291,
+          "mainThreadMs": 74.9,
+          "byType": {
+            "script": 237964,
+            "other": 3327
+          },
+          "typedBytes": 241291
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 108010,
+          "mainThreadMs": 17.2,
+          "byType": {
+            "script": 108010
+          },
+          "typedBytes": 108010
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 7666.2,
+      "byGroup": {
+        "scriptEvaluation": 4272.8,
+        "other": 1736.6,
+        "styleLayout": 1074.4,
+        "parseHTML": 244.5,
+        "paintCompositeRender": 133,
+        "scriptParseCompile": 108.2,
+        "garbageCollection": 96.7
+      },
+      "bootupMs": 3588.2,
+      "longTasks": 20,
+      "longestTaskMs": 563
+    },
+    "dom": {
+      "elements": 1028,
+      "depth": 25,
+      "maxChildren": 21
+    },
+    "waste": {
+      "unusedJsBytes": 163884,
+      "unusedCssBytes": 19698,
+      "legacyJsBytes": 15447,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 244336.03333333335,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 30,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 6
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 780.5,
+      "consoleErrors": 6,
+      "baselineLimitedFeatures": 106
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2176.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T09:57:12.687Z",
+      "runtimeMs": 19360.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a70fb54949614cad-IAD",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "330882379899",
+        "nonce": "ab83391eebd3",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

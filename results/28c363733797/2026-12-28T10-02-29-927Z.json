@@ -1,0 +1,470 @@
+{
+  "url": "https://motion.dev/",
+  "name": "Motion",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1798452149927,
+  "date": "2026-12-28T10:02:29.927Z",
+  "runId": "2026-12-28T09-57-03-546Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 60680,
+  "error": null,
+  "variance": {
+    "min": 93,
+    "max": 96,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://motion.dev/",
+    "finalUrl": "https://motion.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 95,
+      "accessibility": 93,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 2171,
+      "lcp": 2171,
+      "si": 2171,
+      "tbt": 129,
+      "tti": 5992,
+      "cls": 0,
+      "ttfb": 671,
+      "maxPotentialFid": 191,
+      "serverResponseTime": 11,
+      "networkRtt": 1.6,
+      "networkServerLatency": 71.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 12.7,
+      "elementRenderDelay": 327.5
+    },
+    "weight": {
+      "total": 857409,
+      "requests": 168,
+      "mainDocument": 35996,
+      "byType": {
+        "total": {
+          "bytes": 857409,
+          "requests": 167
+        },
+        "script": {
+          "bytes": 530768,
+          "requests": 124
+        },
+        "stylesheet": {
+          "bytes": 128586,
+          "requests": 25
+        },
+        "image": {
+          "bytes": 105659,
+          "requests": 10
+        },
+        "font": {
+          "bytes": 54450,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 35996,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1950,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 97605,
+          "requests": 7
+        }
+      },
+      "scripts": 124,
+      "stylesheets": 25,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 97605,
+      "mainThreadMs": 11.5,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 55186,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 736,
+            "font": 54450
+          },
+          "typedBytes": 55186
+        },
+        {
+          "entity": "paddle.com",
+          "bytes": 18170,
+          "mainThreadMs": 2.3,
+          "byType": {
+            "script": 17156,
+            "stylesheet": 1014
+          },
+          "typedBytes": 18170
+        },
+        {
+          "entity": "profitwell.com",
+          "bytes": 13902,
+          "mainThreadMs": 2.1,
+          "byType": {
+            "script": 13902
+          },
+          "typedBytes": 13902
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 7,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2927.7,
+      "byGroup": {
+        "scriptEvaluation": 988.6,
+        "styleLayout": 875.1,
+        "other": 758.1,
+        "parseHTML": 171.8,
+        "paintCompositeRender": 71.7,
+        "garbageCollection": 34.4,
+        "scriptParseCompile": 27.9
+      },
+      "bootupMs": 951.5,
+      "longTasks": 9,
+      "longestTaskMs": 194
+    },
+    "dom": {
+      "elements": 1542,
+      "depth": 19,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 77496,
+      "unusedCssBytes": 36317,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1966,
+      "renderBlockingCount": 24,
+      "poorlyCachedBytes": 25947.759999999995,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 38,
+      "failingNodes": 48,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 28
+        },
+        {
+          "id": "aria-toggle-field-name",
+          "title": "ARIA toggle fields do not have accessible names",
+          "weight": 7,
+          "nodes": 13
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 6
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 51
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2553.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T10:02:41.484Z",
+      "runtimeMs": 9554.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.4,
+    "elementRenderDelay": 3961.9
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "reactrouter",
+      "name": "React Router",
+      "icon": "Reactrouter",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "reactrouter",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a70fbc1d3e9ee5b2-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 51,
+    "passes": 3192,
+    "incomplete": 91,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 28,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"about\"]",
+            "snippet": "<a href=\"/about\" data-discover=\"true\">About</a>"
+          },
+          {
+            "selector": "li:nth-child(2) > a[href$=\"changelog\"][data-discover=\"true\"]",
+            "snippet": "<a href=\"/changelog\" data-discover=\"true\">Changelog</a>"
+          },
+          {
+            "selector": "li:nth-child(3) > a[href$=\"docs\"][data-discover=\"true\"]",
+            "snippet": "<a href=\"/docs\" data-discover=\"true\">Docs</a>"
+          },
+          {
+            "selector": "li:nth-child(4) > a[href$=\"examples\"][data-discover=\"true\"]",
+            "snippet": "<a href=\"/examples\" data-discover=\"true\">Examples</a>"
+          },
+          {
+            "selector": "li:nth-child(5) > a[href$=\"magazine\"][data-discover=\"true\"]",
+            "snippet": "<a href=\"/magazine\" data-discover=\"true\">Magazine</a>"
+          }
+        ]
+      },
+      {
+        "id": "aria-toggle-field-name",
+        "impact": "serious",
+        "nodes": 13,
+        "help": "ARIA toggle fields must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-toggle-field-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "li[aria-posinset=\"1\"][aria-setsize=\"13\"][data-gallery-item=\"\"]",
+            "snippet": "<li data-gallery-item=\"\" fx=\"\" role=\"option\" aria-posinset=\"1\" aria-setsize=\"13\" tabindex=\"-1\" aria-selected=\"false\" data-fit=\"cover\" style=\"--gallery-aspect: 0....\">"
+          },
+          {
+            "selector": "li[aria-posinset=\"2\"][aria-setsize=\"13\"][data-gallery-item=\"\"]",
+            "snippet": "<li data-gallery-item=\"\" fx=\"\" role=\"option\" aria-posinset=\"2\" aria-setsize=\"13\" tabindex=\"-1\" aria-selected=\"false\" data-fit=\"cover\" style=\"--gallery-aspect: 0....\">"
+          },
+          {
+            "selector": "li[aria-posinset=\"3\"][aria-setsize=\"13\"][data-gallery-item=\"\"]",
+            "snippet": "<li data-gallery-item=\"\" fx=\"\" role=\"option\" aria-posinset=\"3\" aria-setsize=\"13\" tabindex=\"-1\" aria-selected=\"false\" data-fit=\"cover\" style=\"--gallery-aspect: 0....\">"
+          },
+          {
+            "selector": "li[aria-posinset=\"4\"][aria-setsize=\"13\"][data-gallery-item=\"\"]",
+            "snippet": "<li data-gallery-item=\"\" fx=\"\" role=\"option\" aria-posinset=\"4\" aria-setsize=\"13\" tabindex=\"-1\" aria-selected=\"false\" data-fit=\"cover\" style=\"--gallery-aspect: 0....\">"
+          },
+          {
+            "selector": "li[aria-posinset=\"5\"][aria-setsize=\"13\"][data-gallery-item=\"\"]",
+            "snippet": "<li data-gallery-item=\"\" fx=\"\" role=\"option\" aria-posinset=\"5\" aria-setsize=\"13\" tabindex=\"-1\" aria-selected=\"false\" data-fit=\"cover\" style=\"--gallery-aspect: 0....\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".sp-partner[href$=\"6ogjBZd\"][aria-label=\"Framer (opens in new window)\"]",
+            "snippet": "<a class=\"sp-partner\" href=\"https://framer.link/6ogjBZd\" target=\"_blank\" rel=\"noopener nofollow sponsored\" aria-label=\"Framer (opens in new window)\">"
+          },
+          {
+            "selector": "a[href$=\"figma.com\"]",
+            "snippet": "<a class=\"sp-partner\" href=\"https://figma.com\" target=\"_blank\" rel=\"noopener nofollow sponsored\" aria-label=\"Figma (opens in new window)\">"
+          },
+          {
+            "selector": "a[href$=\"js-fx-flare\"]",
+            "snippet": "<a href=\"/examples/js-fx-flare\" aria-label=\"FX: Flare, 8 Dec 2026, JavaScript\" class=\"fresh-item-thumbnail-link\">"
+          },
+          {
+            "selector": ".ex-card-item:nth-child(2) > .fresh-item-thumbnail.ex-card--fresh[data-has-video=\"true\"] > .fresh-item-thumbnail-link",
+            "snippet": "<a href=\"/examples/js-svg-path-offset-loop\" aria-label=\"Infinitely looping path, 4 Dec 2026, JavaScript\" class=\"fresh-item-thumbnail-link\">"
+          },
+          {
+            "selector": "a[href$=\"js-split-text-mask\"]",
+            "snippet": "<a href=\"/examples/js-split-text-mask\" aria-label=\"Split text mask reveal, 25 Nov 2026, JavaScript\" class=\"fresh-item-thumbnail-link\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "article[aria-labelledby=\"lnl-demo-layout\"] > .lnl-demo-snippet.slb-card-copy > .lnl-demo-code > div:nth-child(1) > pre",
+            "snippet": "<pre>"
+          },
+          {
+            "selector": "article[aria-labelledby=\"lnl-demo-scroll\"] > .lnl-demo-snippet.slb-card-copy > .lnl-demo-code > div:nth-child(1) > pre",
+            "snippet": "<pre>"
+          },
+          {
+            "selector": "article[aria-labelledby=\"lnl-demo-springs\"] > .lnl-demo-snippet.slb-card-copy > .lnl-demo-code > div:nth-child(1) > pre",
+            "snippet": "<pre>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer-nav-section:nth-child(1) > h6",
+            "snippet": "<h6 class=\"footer-nav-heading\">Site</h6>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "040eb088fa5e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "452",
+          "cf-cache-status": "HIT",
+          "last-modified": "Mon, 28 Dec 2026 09:54:59 GMT"
+        }
+      },
+      {
+        "hash": "040eb088fa5e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "462",
+          "cf-cache-status": "HIT",
+          "last-modified": "Mon, 28 Dec 2026 09:54:59 GMT"
+        }
+      },
+      {
+        "hash": "040eb088fa5e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "472",
+          "cf-cache-status": "HIT",
+          "last-modified": "Mon, 28 Dec 2026 09:54:59 GMT"
+        }
+      },
+      {
+        "hash": "040eb088fa5e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "481",
+          "cf-cache-status": "HIT",
+          "last-modified": "Mon, 28 Dec 2026 09:54:59 GMT"
+        }
+      },
+      {
+        "hash": "040eb088fa5e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "503",
+          "cf-cache-status": "HIT",
+          "last-modified": "Mon, 28 Dec 2026 09:54:59 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

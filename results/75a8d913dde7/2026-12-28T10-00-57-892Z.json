@@ -1,0 +1,397 @@
+{
+  "url": "https://jobs.redbull.com/",
+  "name": "Red Bull Jobs",
+  "group": "nextjs-showcase",
+  "groupName": "Next.js Showcase",
+  "timestamp": 1798452057892,
+  "date": "2026-12-28T10:00:57.892Z",
+  "runId": "2026-12-28T09-57-03-546Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 89035,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 502)"
+  ],
+  "variance": {
+    "min": 19,
+    "max": 21,
+    "spread": 2,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://jobs.redbull.com/",
+    "finalUrl": "https://jobs.redbull.com/en-us",
+    "redirect": {
+      "from": "https://jobs.redbull.com/",
+      "to": "https://jobs.redbull.com/en-us",
+      "chain": [
+        {
+          "url": "https://jobs.redbull.com/",
+          "status": 302
+        },
+        {
+          "url": "https://jobs.redbull.com/en-us",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        302
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 19,
+      "accessibility": 96,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 15
+    },
+    "timings": {
+      "fcp": 2613,
+      "lcp": 11873,
+      "si": 6791,
+      "tbt": 2025,
+      "tti": 17048,
+      "cls": 0.362,
+      "ttfb": 621,
+      "maxPotentialFid": 541,
+      "serverResponseTime": 12,
+      "networkRtt": 0.9,
+      "networkServerLatency": 96.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 130.6,
+      "resourceLoadDelay": 94.5,
+      "resourceLoadDuration": 366,
+      "elementRenderDelay": 389
+    },
+    "weight": {
+      "total": 18516267,
+      "requests": 104,
+      "mainDocument": 24330,
+      "byType": {
+        "total": {
+          "bytes": 18516267,
+          "requests": 103
+        },
+        "media": {
+          "bytes": 15505511,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 1677652,
+          "requests": 43
+        },
+        "image": {
+          "bytes": 794096,
+          "requests": 18
+        },
+        "font": {
+          "bytes": 391866,
+          "requests": 8
+        },
+        "other": {
+          "bytes": 92432,
+          "requests": 20
+        },
+        "stylesheet": {
+          "bytes": 29406,
+          "requests": 8
+        },
+        "document": {
+          "bytes": 25304,
+          "requests": 3
+        },
+        "third-party": {
+          "bytes": 282071,
+          "requests": 11
+        }
+      },
+      "scripts": 43,
+      "stylesheets": 8,
+      "fonts": 8
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 282071,
+      "mainThreadMs": 134.3,
+      "top": [
+        {
+          "entity": "Optanon",
+          "bytes": 187267,
+          "mainThreadMs": 133.8,
+          "byType": {
+            "script": 160783,
+            "other": 26484
+          },
+          "typedBytes": 187267
+        },
+        {
+          "entity": "Cloudinary",
+          "bytes": 94428,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 94428
+          },
+          "typedBytes": 94428
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 217,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "script": 217
+          },
+          "typedBytes": 217
+        },
+        {
+          "entity": "polyfill-fastly.io",
+          "bytes": 159,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "script": 159
+          },
+          "typedBytes": 159
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 5404.1,
+      "byGroup": {
+        "scriptEvaluation": 3171.7,
+        "other": 1074.5,
+        "scriptParseCompile": 501.7,
+        "styleLayout": 376.4,
+        "paintCompositeRender": 137.2,
+        "parseHTML": 80.8,
+        "garbageCollection": 61.8
+      },
+      "bootupMs": 3566.9,
+      "longTasks": 20,
+      "longestTaskMs": 541
+    },
+    "dom": {
+      "elements": 1663,
+      "depth": 18,
+      "maxChildren": 32
+    },
+    "waste": {
+      "unusedJsBytes": 814502,
+      "unusedCssBytes": 41751,
+      "legacyJsBytes": 20344,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 5749,
+      "renderBlockingCount": 9,
+      "poorlyCachedBytes": 326208.0666666667,
+      "poorlyCachedCount": 6
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 30,
+      "failingNodes": 9,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 8
+        },
+        {
+          "id": "aria-dialog-name",
+          "title": "Elements with `role=\"dialog\"` or `role=\"alertdialog\"` do not have accessible names.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 45,
+      "redirectMs": 771.5,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 50
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2564,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T10:01:17.204Z",
+      "runtimeMs": 11723.2
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1700.1,
+    "resourceLoadDelay": 686.2,
+    "resourceLoadDuration": 6527.3,
+    "elementRenderDelay": 8298
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 26,
+    "passes": 1208,
+    "incomplete": 44,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 17,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "rbcom-navigation .global-header__media-bull",
+            "snippet": "<a class=\"global-header__content global-header__media-bull\" href=\"https://www.redbull.com\"><div class=\"global-header__media-bull-icon\"><img class=\"global-header__media-bull-image\" src=\"https://www.re…"
+          },
+          {
+            "selector": "rbcom-navigation .tenant-header__logo-image--dark",
+            "snippet": "<img class=\"tenant-header__logo-image tenant-header__logo-image--dark\" src=\"https://www.redbull.com/v3/resources/images/client/header/redbullcom-logo_double-with-text.svg\" alt=\"Red Bull Logo\">"
+          },
+          {
+            "selector": ".StageSearchNew_stage-search-background__T7rar",
+            "snippet": "<div class=\"StageSearchNew_stage-search-background__T7rar StageSearchNew_has-inline-results__1r6oR\">"
+          },
+          {
+            "selector": ".StageSearchNew_stage-search-content__0vgPp",
+            "snippet": "<div class=\"StageSearchNew_stage-search-content__0vgPp StageSearchNew_has-inline-results__1r6oR\">"
+          },
+          {
+            "selector": "input[placeholder=\"Search in locations\"]",
+            "snippet": "<input tabindex=\"0\" type=\"search\" class=\"SearchInputControl_search-control-input__input-field__W7sVJ\" placeholder=\"Search in locations\" value=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 8,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".WorbGrid_worb-grid__card-wrapper--first__yLUlp > cosmos-default-card[tag=\"Esports\"] .cosmos-default-card__link",
+            "snippet": "<a aria-labelledby=\"headline meta-text tag logo badge\" href=\"https://www.redbull.com/us-en/red-bull-home-ground-best-moments\" class=\"cosmos-default-card__link\">"
+          },
+          {
+            "selector": "cosmos-default-card[tag=\"Music\"] .cosmos-default-card__link",
+            "snippet": "<a aria-labelledby=\"headline meta-text tag logo badge\" href=\"https://www.redbull.com/us-en/lil-yachty-red-bull-setlist-chicago\" class=\"cosmos-default-card__link\">"
+          },
+          {
+            "selector": "cosmos-default-card[tag=\"Snowboarding\"] .cosmos-default-card__link",
+            "snippet": "<a aria-labelledby=\"headline meta-text tag logo badge\" href=\"https://www.redbull.com/us-en/zeb-powell-zebulon-mixtape-snowboarding-video\" class=\"cosmos-default-card__link\">"
+          },
+          {
+            "selector": "cosmos-default-card[tag=\"Speedriding\"] .cosmos-default-card__link",
+            "snippet": "<a aria-labelledby=\"headline meta-text tag logo badge\" href=\"https://www.redbull.com/us-en/speedrider-valentin-delluc-mammoth-mountain\" class=\"cosmos-default-card__link\">"
+          },
+          {
+            "selector": ".WorbGrid_worb-grid__card-wrapper__8HtwA:nth-child(6) > cosmos-default-card[tag=\"Esports\"] .cosmos-default-card__link",
+            "snippet": "<a aria-labelledby=\"headline meta-text tag logo badge\" href=\"https://www.redbull.com/us-en/red-bull-wings-cup-usa-national-final-2026-results-highlights\" class=\"cosmos-default-card__link\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-dialog-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-dialog-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".FraudModal_fraud-modal__kQy_5",
+            "snippet": "<div class=\"FraudModal_fraud-modal__kQy_5 FraudModal_fraud-modal--visible__5WXtj\" role=\"dialog\" aria-modal=\"true\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "1037dbceba2a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "1037dbceba2a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "1037dbceba2a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
