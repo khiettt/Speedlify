@@ -1,0 +1,357 @@
+{
+  "url": "https://disneyexperiences.com/",
+  "name": "Disney Experiences",
+  "group": "wordpress-showcase",
+  "groupName": "WordPress Showcase",
+  "timestamp": 1798451826370,
+  "date": "2026-12-28T09:57:06.370Z",
+  "runId": "2026-12-28T09-57-01-774Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 99042,
+  "error": null,
+  "variance": {
+    "min": 55,
+    "max": 64,
+    "spread": 9,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://disneyexperiences.com/",
+    "finalUrl": "https://disneyexperiences.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 64,
+      "accessibility": 95,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 4274,
+      "lcp": 13103,
+      "si": 4274,
+      "tbt": 53,
+      "tti": 14426,
+      "cls": 0.012,
+      "ttfb": 622,
+      "maxPotentialFid": 98,
+      "serverResponseTime": 262,
+      "networkRtt": 0.9,
+      "networkServerLatency": 43.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 263.6,
+      "resourceLoadDelay": 104.5,
+      "resourceLoadDuration": 0,
+      "elementRenderDelay": 229.7
+    },
+    "weight": {
+      "total": 43843899,
+      "requests": 80,
+      "mainDocument": 351873,
+      "byType": {
+        "total": {
+          "bytes": 43843900,
+          "requests": 77
+        },
+        "media": {
+          "bytes": 22061824,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 20705770,
+          "requests": 19
+        },
+        "document": {
+          "bytes": 351873,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 326322,
+          "requests": 13
+        },
+        "font": {
+          "bytes": 177231,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 169483,
+          "requests": 28
+        },
+        "other": {
+          "bytes": 51397,
+          "requests": 9
+        },
+        "third-party": {
+          "bytes": 312152,
+          "requests": 18
+        }
+      },
+      "scripts": 14,
+      "stylesheets": 28,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 311290,
+      "mainThreadMs": 44.2,
+      "top": [
+        {
+          "entity": "Optanon",
+          "bytes": 201678,
+          "mainThreadMs": 36.5,
+          "byType": {
+            "script": 130822,
+            "other": 48918,
+            "image": 21938
+          },
+          "typedBytes": 201678
+        },
+        {
+          "entity": "disney.com",
+          "bytes": 71983,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 71983
+          },
+          "typedBytes": 71983
+        },
+        {
+          "entity": "Adobe Tag Manager",
+          "bytes": 37404,
+          "mainThreadMs": 7.7,
+          "byType": {
+            "script": 37404
+          },
+          "typedBytes": 37404
+        },
+        {
+          "entity": "go.com",
+          "bytes": 225,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 225
+          },
+          "typedBytes": 225
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1985.1,
+      "byGroup": {
+        "other": 900.2,
+        "scriptEvaluation": 504.7,
+        "styleLayout": 277.7,
+        "parseHTML": 133.7,
+        "paintCompositeRender": 89.6,
+        "scriptParseCompile": 64.7,
+        "garbageCollection": 14.5
+      },
+      "bootupMs": 394.7,
+      "longTasks": 4,
+      "longestTaskMs": 98
+    },
+    "dom": {
+      "elements": 2847,
+      "depth": 16,
+      "maxChildren": 759
+    },
+    "waste": {
+      "unusedJsBytes": 166576,
+      "unusedCssBytes": 126005,
+      "legacyJsBytes": 8780,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2416,
+      "renderBlockingCount": 33,
+      "poorlyCachedBytes": 2180008.199999998,
+      "poorlyCachedCount": 58
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 26,
+      "failingNodes": 13,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 8
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 5
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 26
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4051,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T09:57:27.980Z",
+      "runtimeMs": 7987.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "elementRenderDelay": 2818.4
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "Apache",
+      "detailIcon": "Apache",
+      "source": "server"
+    },
+    "headers": {
+      "server": "Apache",
+      "via": "1.1 daca68d2eb56d8591040b0405aa055ce.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "Qc40oATCP3QTIaF8D3Gm34u3P_WxR_Pb4kWig7ETU__ZRDwCCHIRog=="
+    },
+    "violations": 5,
+    "passes": 990,
+    "incomplete": 29,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 5,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[aria-label=\"1 / 11\"] > .no-underline[target=\"_self\"] > .has-purple-gradient-bg.text-start.px-3 > h4",
+            "snippet": "<h4 class=\"t05\">Disney Experiences Breaks Records Across Parks, Resorts and Cruises in 2026</h4>"
+          },
+          {
+            "selector": "div[aria-label=\"1 / 9\"] > .no-underline > .content-wrapper > .standard.card-container.has-no-bg > .content-container > h6",
+            "snippet": "<h6 class=\"t06 mb-s\">Disneyland Resort</h6>"
+          },
+          {
+            "selector": ".col-lg-4.mb-l:nth-child(1) > .no-underline[target=\"_self\"] > .content-wrapper > .card.standard.card-container > .content-container > h6",
+            "snippet": "<h6 class=\"t06\"> Disney Cruise Line </h6>"
+          },
+          {
+            "selector": ".col-lg-4.mb-l:nth-child(2) > .no-underline[target=\"_self\"] > .content-wrapper > .card.standard.card-container > .content-container > h6",
+            "snippet": "<h6 class=\"t06\"> Disney Vacation Club </h6>"
+          },
+          {
+            "selector": ".col-lg-4.mb-l:nth-child(3) > .no-underline[target=\"_self\"] > .content-wrapper > .card.standard.card-container > .content-container > h6",
+            "snippet": "<h6 class=\"t06\"> Walt Disney World Resort </h6>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e61983586912",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "e61983586912",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "e61983586912",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "e61983586912",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "e61983586912",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
