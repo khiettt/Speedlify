@@ -1,0 +1,359 @@
+{
+  "url": "https://pypi.org/",
+  "name": "PyPI",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798491503401,
+  "date": "2026-12-28T20:58:23.401Z",
+  "runId": "2026-12-28T20-53-40-924Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 40099,
+  "error": null,
+  "variance": {
+    "min": 99,
+    "max": 99,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://pypi.org/",
+    "finalUrl": "https://pypi.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 97,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 98
+    },
+    "timings": {
+      "fcp": 1055,
+      "lcp": 1055,
+      "si": 1055,
+      "tbt": 0,
+      "tti": 1055,
+      "cls": 0.07,
+      "ttfb": 603,
+      "maxPotentialFid": 39,
+      "serverResponseTime": 10,
+      "networkRtt": 6.3,
+      "networkServerLatency": 21
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 32,
+      "elementRenderDelay": 63.6
+    },
+    "weight": {
+      "total": 322544,
+      "requests": 21,
+      "mainDocument": 7752,
+      "byType": {
+        "total": {
+          "bytes": 322544,
+          "requests": 21
+        },
+        "font": {
+          "bytes": 212341,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 60510,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 36412,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 7752,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 3847,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 1682,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 82013,
+          "requests": 6
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 3,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 82013,
+      "mainThreadMs": 9.1,
+      "top": [
+        {
+          "entity": "python.org",
+          "bytes": 71800,
+          "mainThreadMs": 7,
+          "byType": {
+            "script": 23160,
+            "font": 48640
+          },
+          "typedBytes": 71800
+        },
+        {
+          "entity": "ethicalads.io",
+          "bytes": 8975,
+          "mainThreadMs": 2.1,
+          "byType": {
+            "script": 8975
+          },
+          "typedBytes": 8975
+        },
+        {
+          "entity": "Statuspage",
+          "bytes": 1238,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 1238
+          },
+          "typedBytes": 1238
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 486.6,
+      "byGroup": {
+        "other": 149.6,
+        "styleLayout": 145.8,
+        "scriptEvaluation": 115.2,
+        "paintCompositeRender": 33.7,
+        "parseHTML": 18.2,
+        "scriptParseCompile": 17.6,
+        "garbageCollection": 6.5
+      },
+      "bootupMs": 87.7,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 308,
+      "depth": 12,
+      "maxChildren": 23
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 32654,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2290,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 300,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 73202.91666666666,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 30,
+      "failingNodes": 14,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 14
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 20
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2896,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T20:58:24.640Z",
+      "runtimeMs": 6294.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "elementRenderDelay": 364.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "x-served-by": "cache-iad-kiad7000153-IAD"
+    },
+    "violations": 41,
+    "passes": 470,
+    "incomplete": 1,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 27,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"anthropic.com/\"] > .sponsors__name",
+            "snippet": "<span class=\"sponsors__name\">Anthropic, PBC</span>"
+          },
+          {
+            "selector": "a[href$=\"anthropic.com/\"] > .sponsors__description",
+            "snippet": "<span class=\"sponsors__description\">Visionary sponsor</span>"
+          },
+          {
+            "selector": ".sponsors__sponsor[target=\"_blank\"][rel=\"noopener\"]:nth-child(2) > .sponsors__name",
+            "snippet": "<span class=\"sponsors__name\">Bloomberg</span>"
+          },
+          {
+            "selector": ".sponsors__sponsor[target=\"_blank\"][rel=\"noopener\"]:nth-child(2) > .sponsors__description",
+            "snippet": "<span class=\"sponsors__description\">Visionary sponsor</span>"
+          },
+          {
+            "selector": ".sponsors__sponsor[target=\"_blank\"][rel=\"noopener\"]:nth-child(3) > .sponsors__name",
+            "snippet": "<span class=\"sponsors__name\">Hudson River Trading</span>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 14,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".footer__tagline",
+            "snippet": "<p class=\"footer__tagline\">Developed and maintained by the <a href=\"https://www.python.org/psf/\" title=\"External link\" target=\"_blank\" rel=\"noopener\">Python Software Foundation</a> and Python communi…"
+          },
+          {
+            "selector": "a[href$=\"anthropic.com/\"] > .sponsors__description",
+            "snippet": "<span class=\"sponsors__description\">Visionary sponsor</span>"
+          },
+          {
+            "selector": ".sponsors__sponsor[target=\"_blank\"][rel=\"noopener\"]:nth-child(2) > .sponsors__description",
+            "snippet": "<span class=\"sponsors__description\">Visionary sponsor</span>"
+          },
+          {
+            "selector": ".sponsors__sponsor[target=\"_blank\"][rel=\"noopener\"]:nth-child(3) > .sponsors__description",
+            "snippet": "<span class=\"sponsors__description\">Visionary sponsor</span>"
+          },
+          {
+            "selector": ".sponsors__sponsor[target=\"_blank\"][rel=\"noopener\"]:nth-child(4) > .sponsors__description",
+            "snippet": "<span class=\"sponsors__description\">Visionary sponsor</span>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "feab4925ee27",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"Qcs5FAFXcprwEg4kJ0OX/g\"",
+          "x-cache": "MISS, HIT"
+        }
+      },
+      {
+        "hash": "feab4925ee27",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"Qcs5FAFXcprwEg4kJ0OX/g\"",
+          "x-cache": "MISS, HIT"
+        }
+      },
+      {
+        "hash": "feab4925ee27",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"Qcs5FAFXcprwEg4kJ0OX/g\"",
+          "x-cache": "MISS, HIT"
+        }
+      },
+      {
+        "hash": "feab4925ee27",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"Qcs5FAFXcprwEg4kJ0OX/g\"",
+          "x-cache": "MISS, HIT"
+        }
+      },
+      {
+        "hash": "feab4925ee27",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"Qcs5FAFXcprwEg4kJ0OX/g\"",
+          "x-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
