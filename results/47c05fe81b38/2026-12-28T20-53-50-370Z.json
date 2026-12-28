@@ -1,0 +1,320 @@
+{
+  "url": "https://magazine.atavist.com/",
+  "name": "The Atavist Magazine",
+  "group": "wordpress-showcase",
+  "groupName": "WordPress Showcase",
+  "timestamp": 1798491230370,
+  "date": "2026-12-28T20:53:50.370Z",
+  "runId": "2026-12-28T20-53-42-192Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 73874,
+  "error": null,
+  "variance": {
+    "min": 69,
+    "max": 75,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://magazine.atavist.com/",
+    "finalUrl": "https://magazine.atavist.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 75,
+      "accessibility": 93,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 2174,
+      "lcp": 6007,
+      "si": 2227,
+      "tbt": 100,
+      "tti": 9792,
+      "cls": 0.002,
+      "ttfb": 607,
+      "maxPotentialFid": 108,
+      "serverResponseTime": 3,
+      "networkRtt": 0.5,
+      "networkServerLatency": 58.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 4.4,
+      "resourceLoadDelay": 15.8,
+      "resourceLoadDuration": 34.8,
+      "elementRenderDelay": 140.9
+    },
+    "weight": {
+      "total": 1506241,
+      "requests": 64,
+      "mainDocument": 49692,
+      "byType": {
+        "total": {
+          "bytes": 1506241,
+          "requests": 64
+        },
+        "script": {
+          "bytes": 684862,
+          "requests": 32
+        },
+        "font": {
+          "bytes": 463898,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 213380,
+          "requests": 8
+        },
+        "stylesheet": {
+          "bytes": 90022,
+          "requests": 16
+        },
+        "document": {
+          "bytes": 49692,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 4387,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 298544,
+          "requests": 21
+        }
+      },
+      "scripts": 32,
+      "stylesheets": 16,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 298544,
+      "mainThreadMs": 112.2,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 167178,
+          "mainThreadMs": 49.1,
+          "byType": {
+            "script": 167178
+          },
+          "typedBytes": 167178
+        },
+        {
+          "entity": "WordPress",
+          "bytes": 101813,
+          "mainThreadMs": 47.2,
+          "byType": {
+            "script": 83783,
+            "stylesheet": 18030
+          },
+          "typedBytes": 101813
+        },
+        {
+          "entity": "Parse.ly",
+          "bytes": 20171,
+          "mainThreadMs": 11.3,
+          "byType": {
+            "script": 19997,
+            "image": 174
+          },
+          "typedBytes": 20171
+        },
+        {
+          "entity": "WordPress Site Stats",
+          "bytes": 8027,
+          "mainThreadMs": 4.4,
+          "byType": {
+            "script": 7862,
+            "image": 165
+          },
+          "typedBytes": 8027
+        },
+        {
+          "entity": "Mailchimp",
+          "bytes": 1355,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "script": 1355
+          },
+          "typedBytes": 1355
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1637.7,
+      "byGroup": {
+        "scriptEvaluation": 555.9,
+        "other": 392.3,
+        "styleLayout": 364.6,
+        "scriptParseCompile": 200.7,
+        "parseHTML": 112.5,
+        "paintCompositeRender": 11.7
+      },
+      "bootupMs": 523.7,
+      "longTasks": 8,
+      "longestTaskMs": 108
+    },
+    "dom": {
+      "elements": 390,
+      "depth": 18,
+      "maxChildren": 60
+    },
+    "waste": {
+      "unusedJsBytes": 434100,
+      "unusedCssBytes": 81166,
+      "legacyJsBytes": 10412,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1653,
+      "renderBlockingCount": 17,
+      "poorlyCachedBytes": 1300.423611111111,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 29,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 3
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 57
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2531,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-28T20:54:03.880Z",
+      "runtimeMs": 7171.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 762.6,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1859.6,
+    "elementRenderDelay": 31.2
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Checking your browser...",
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "61b078046b7e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 28 Dec 2026 20:45:32 GMT",
+          "x-nananana": "Batcache-Set"
+        }
+      },
+      {
+        "hash": "412d98f5b7e7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 28 Dec 2026 20:51:25 GMT",
+          "x-nananana": "Batcache-Hit"
+        }
+      },
+      {
+        "hash": "412d98f5b7e7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 28 Dec 2026 20:51:25 GMT",
+          "x-nananana": "Batcache-Hit"
+        }
+      },
+      {
+        "hash": "412d98f5b7e7",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Mon, 28 Dec 2026 20:51:25 GMT",
+          "x-nananana": "Batcache-Hit"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
