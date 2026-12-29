@@ -1,0 +1,247 @@
+{
+  "url": "https://aila.social/",
+  "name": "aila.social",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798516907571,
+  "date": "2026-12-29T04:01:47.571Z",
+  "runId": "2026-12-29T03-46-08-872Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 1,
+  "durationMs": 34032,
+  "error": null,
+  "partialErrors": [
+    "NO_NAVSTART: Something went wrong with recording the trace over your page load. Please run Lighthouse again. (NO_NAVSTART)",
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://aila.social/",
+    "finalUrl": "https://aila.social/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 96,
+      "best-practices": 81,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 921,
+      "lcp": 921,
+      "si": 2200,
+      "tbt": 96,
+      "tti": 3497,
+      "cls": 0,
+      "ttfb": 763,
+      "maxPotentialFid": 124,
+      "serverResponseTime": 720,
+      "networkRtt": 8.3,
+      "networkServerLatency": 50.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 763.4,
+      "elementRenderDelay": 80.3
+    },
+    "weight": {
+      "total": 516484,
+      "requests": 28,
+      "mainDocument": 10252,
+      "byType": {
+        "total": {
+          "bytes": 516484,
+          "requests": 28
+        },
+        "font": {
+          "bytes": 277582,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 120324,
+          "requests": 10
+        },
+        "other": {
+          "bytes": 59925,
+          "requests": 11
+        },
+        "stylesheet": {
+          "bytes": 35850,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 12551,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 10252,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 321786,
+          "requests": 8
+        }
+      },
+      "scripts": 10,
+      "stylesheets": 3,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 321786,
+      "mainThreadMs": 10.4,
+      "top": [
+        {
+          "entity": "FontAwesome CDN",
+          "bytes": 311312,
+          "mainThreadMs": 5.5,
+          "byType": {
+            "script": 6151,
+            "font": 277582,
+            "other": 27579
+          },
+          "typedBytes": 311312
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 4.9,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 909.2,
+      "byGroup": {
+        "scriptEvaluation": 572.4,
+        "other": 185.8,
+        "styleLayout": 86.4,
+        "parseHTML": 21.3,
+        "scriptParseCompile": 16.8,
+        "paintCompositeRender": 15.4,
+        "garbageCollection": 11.2
+      },
+      "bootupMs": 462.7,
+      "longTasks": 2,
+      "longestTaskMs": 124
+    },
+    "dom": {
+      "elements": 168,
+      "depth": 11,
+      "maxChildren": 30
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 40960,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 86506.87432291666,
+      "poorlyCachedCount": 10
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 22,
+      "failingNodes": 9,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 9
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 37
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3021,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-29T04:01:48.751Z",
+      "runtimeMs": 8550.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a715e88e08c3dc5f-IAD",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d7cad1b58882",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Mon, 21 Dec 2026 20:00:24 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,311 @@
+{
+  "url": "https://pnetto.com/",
+  "name": "pnetto.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798516765937,
+  "date": "2026-12-29T03:59:25.937Z",
+  "runId": "2026-12-29T03-46-08-872Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 22986,
+  "error": null,
+  "variance": {
+    "min": 93,
+    "max": 96,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://pnetto.com/",
+    "finalUrl": "https://pnetto.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 95,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2316,
+      "lcp": 2316,
+      "si": 2316,
+      "tbt": 0,
+      "tti": 2316,
+      "cls": 0,
+      "ttfb": 614,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 6,
+      "networkRtt": 11.2,
+      "networkServerLatency": 289.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 50,
+      "elementRenderDelay": 422
+    },
+    "weight": {
+      "total": 396882,
+      "requests": 28,
+      "mainDocument": 8261,
+      "byType": {
+        "total": {
+          "bytes": 396882,
+          "requests": 28
+        },
+        "image": {
+          "bytes": 239836,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 55486,
+          "requests": 14
+        },
+        "script": {
+          "bytes": 45631,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 33482,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 14186,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 8261,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 281192,
+          "requests": 11
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 4,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 281192,
+      "mainThreadMs": 2.4,
+      "top": [
+        {
+          "entity": "pnetto.space",
+          "bytes": 239836,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 239836
+          },
+          "typedBytes": 239836
+        },
+        {
+          "entity": "Adobe TypeKit",
+          "bytes": 34820,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 1338,
+            "font": 33482
+          },
+          "typedBytes": 34820
+        },
+        {
+          "entity": "umami.is",
+          "bytes": 6536,
+          "mainThreadMs": 2.1,
+          "byType": {
+            "script": 5536,
+            "other": 1000
+          },
+          "typedBytes": 6536
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 344.4,
+      "byGroup": {
+        "other": 154.3,
+        "styleLayout": 97,
+        "scriptEvaluation": 40.9,
+        "paintCompositeRender": 32.8,
+        "parseHTML": 10.8,
+        "garbageCollection": 5.9,
+        "scriptParseCompile": 2.7
+      },
+      "bootupMs": 20.9,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 468,
+      "depth": 11,
+      "maxChildren": 21
+    },
+    "waste": {
+      "unusedJsBytes": 37685,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1739,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 163105.68,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 24,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 26
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2907.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-29T03:59:27.124Z",
+      "runtimeMs": 7182.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "iad1::tzm2m-1798516787193-d75b69643d42"
+    },
+    "violations": 1,
+    "passes": 1094,
+    "incomplete": 0,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".logo",
+            "snippet": "<a href=\"/\" class=\"logo\" aria-label=\"Home\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7a5a743cd62b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "229361",
+          "etag": "W/\"bb95b24be04a2c8f148c955f3f2818f2\"",
+          "last-modified": "Sat, 26 Dec 2026 12:16:46 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "7a5a743cd62b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "229368",
+          "etag": "W/\"bb95b24be04a2c8f148c955f3f2818f2\"",
+          "last-modified": "Sat, 26 Dec 2026 12:16:46 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "7a5a743cd62b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "229375",
+          "etag": "W/\"bb95b24be04a2c8f148c955f3f2818f2\"",
+          "last-modified": "Sat, 26 Dec 2026 12:16:46 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "7a5a743cd62b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"bb95b24be04a2c8f148c955f3f2818f2\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
