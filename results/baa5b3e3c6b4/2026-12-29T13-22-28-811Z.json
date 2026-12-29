@@ -1,0 +1,346 @@
+{
+  "url": "https://www.wix.com/",
+  "name": "Wix",
+  "group": "builders",
+  "groupName": "Website Builders",
+  "timestamp": 1798550548811,
+  "date": "2026-12-29T13:22:28.811Z",
+  "runId": "2026-12-29T12-45-53-521Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 131122,
+  "error": null,
+  "variance": {
+    "min": 63,
+    "max": 65,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.wix.com/",
+    "finalUrl": "https://www.wix.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 65,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 98
+    },
+    "timings": {
+      "fcp": 2412,
+      "lcp": 2412,
+      "si": 2764,
+      "tbt": 2819,
+      "tti": 26113,
+      "cls": 0.024,
+      "ttfb": 676,
+      "maxPotentialFid": 505,
+      "serverResponseTime": 12,
+      "networkRtt": 32.4,
+      "networkServerLatency": 76.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 55.4,
+      "elementRenderDelay": 339.9
+    },
+    "weight": {
+      "total": 4366094,
+      "requests": 370,
+      "mainDocument": 294620,
+      "byType": {
+        "total": {
+          "bytes": 4362871,
+          "requests": 363
+        },
+        "script": {
+          "bytes": 2940416,
+          "requests": 130
+        },
+        "other": {
+          "bytes": 818014,
+          "requests": 159
+        },
+        "document": {
+          "bytes": 296280,
+          "requests": 6
+        },
+        "image": {
+          "bytes": 177908,
+          "requests": 61
+        },
+        "font": {
+          "bytes": 121534,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 8719,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 4362871,
+          "requests": 363
+        }
+      },
+      "scripts": 133,
+      "stylesheets": 3,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 15,
+      "bytes": 2177057,
+      "mainThreadMs": 903,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 1383298,
+          "mainThreadMs": 626,
+          "byType": {
+            "script": 1383298
+          },
+          "typedBytes": 1383298
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 315075,
+          "mainThreadMs": 180.9,
+          "byType": {
+            "script": 315075
+          },
+          "typedBytes": 315075
+        },
+        {
+          "entity": "wix-host.com",
+          "bytes": 192133,
+          "mainThreadMs": 27,
+          "byType": {
+            "script": 192133
+          },
+          "typedBytes": 192133
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 109828,
+          "mainThreadMs": 9.1,
+          "byType": {
+            "script": 108001,
+            "other": 928,
+            "stylesheet": 643,
+            "image": 256
+          },
+          "typedBytes": 109828
+        },
+        {
+          "entity": "Sentry",
+          "bytes": 42587,
+          "mainThreadMs": 9.2,
+          "byType": {
+            "script": 42587
+          },
+          "typedBytes": 42587
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 13099.4,
+      "byGroup": {
+        "scriptEvaluation": 6272.3,
+        "other": 4036.1,
+        "styleLayout": 1300,
+        "scriptParseCompile": 599.1,
+        "paintCompositeRender": 422.1,
+        "parseHTML": 246.5,
+        "garbageCollection": 223.2
+      },
+      "bootupMs": 6093.1,
+      "longTasks": 20,
+      "longestTaskMs": 505
+    },
+    "dom": {
+      "elements": 4602,
+      "depth": 33,
+      "maxChildren": 74
+    },
+    "waste": {
+      "unusedJsBytes": 1018051,
+      "unusedCssBytes": 17932,
+      "legacyJsBytes": 37434,
+      "duplicatedJsBytes": 30711,
+      "unminifiedJsBytes": 62583,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 322730.37000000005,
+      "poorlyCachedCount": 17
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 34,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 27
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 66
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3995,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-29T13:22:30.027Z",
+      "runtimeMs": 21283.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1128.5,
+    "elementRenderDelay": 514.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "wix",
+      "name": "Wix",
+      "icon": "Wix",
+      "version": null,
+      "source": "meta",
+      "raw": "Wix.com Website Builder"
+    },
+    "probe": {
+      "metas": [
+        "Wix.com Website Builder"
+      ],
+      "marks": [
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7192030ed919b4f-MSP",
+      "server": "cloudflare",
+      "x-served-by": "MSP"
+    },
+    "violations": 0,
+    "passes": 4454,
+    "incomplete": 106,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "1d66c081a870",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "4689",
+          "cf-cache-status": "HIT",
+          "etag": "W/\"83de0c0dfe8a71f7d945477d93ddd941\""
+        }
+      },
+      {
+        "hash": "1d66c081a870",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "4711",
+          "cf-cache-status": "HIT",
+          "etag": "W/\"83de0c0dfe8a71f7d945477d93ddd941\""
+        }
+      },
+      {
+        "hash": "1d66c081a870",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "4731",
+          "cf-cache-status": "HIT",
+          "etag": "W/\"83de0c0dfe8a71f7d945477d93ddd941\""
+        }
+      },
+      {
+        "hash": "1d66c081a870",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "4752",
+          "cf-cache-status": "HIT",
+          "etag": "W/\"83de0c0dfe8a71f7d945477d93ddd941\""
+        }
+      },
+      {
+        "hash": "1d66c081a870",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "4813",
+          "cf-cache-status": "HIT",
+          "etag": "W/\"83de0c0dfe8a71f7d945477d93ddd941\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

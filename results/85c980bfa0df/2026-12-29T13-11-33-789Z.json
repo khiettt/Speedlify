@@ -1,0 +1,353 @@
+{
+  "url": "https://wordpress.com/",
+  "name": "WordPress.com",
+  "group": "builders",
+  "groupName": "Website Builders",
+  "timestamp": 1798549893789,
+  "date": "2026-12-29T13:11:33.789Z",
+  "runId": "2026-12-29T12-45-53-521Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 62041,
+  "error": null,
+  "variance": {
+    "min": 84,
+    "max": 86,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://wordpress.com/",
+    "finalUrl": "https://wordpress.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 86,
+      "accessibility": 84,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 73
+    },
+    "timings": {
+      "fcp": 1663,
+      "lcp": 3163,
+      "si": 2108,
+      "tbt": 300,
+      "tti": 12339,
+      "cls": 0.024,
+      "ttfb": 612,
+      "maxPotentialFid": 210,
+      "serverResponseTime": 46,
+      "networkRtt": 5.2,
+      "networkServerLatency": 40.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 48.1,
+      "resourceLoadDelay": 104.8,
+      "resourceLoadDuration": 15.9,
+      "elementRenderDelay": 196.9
+    },
+    "weight": {
+      "total": 1919746,
+      "requests": 78,
+      "mainDocument": 121059,
+      "byType": {
+        "total": {
+          "bytes": 1919746,
+          "requests": 76
+        },
+        "script": {
+          "bytes": 819364,
+          "requests": 20
+        },
+        "image": {
+          "bytes": 766853,
+          "requests": 41
+        },
+        "font": {
+          "bytes": 151667,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 121076,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 53824,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 6962,
+          "requests": 6
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1892264,
+          "requests": 70
+        }
+      },
+      "scripts": 20,
+      "stylesheets": 3,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 9,
+      "bytes": 747917,
+      "mainThreadMs": 220.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 356270,
+          "mainThreadMs": 127.7,
+          "byType": {
+            "script": 356270
+          },
+          "typedBytes": 356270
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 216756,
+          "mainThreadMs": 65.7,
+          "byType": {
+            "script": 216756
+          },
+          "typedBytes": 216756
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 108087,
+          "mainThreadMs": 7.4,
+          "byType": {
+            "script": 107470,
+            "other": 168,
+            "stylesheet": 385,
+            "image": 64
+          },
+          "typedBytes": 108087
+        },
+        {
+          "entity": "Parse.ly",
+          "bytes": 22564,
+          "mainThreadMs": 9,
+          "byType": {
+            "script": 22410,
+            "image": 154
+          },
+          "typedBytes": 22564
+        },
+        {
+          "entity": "Bing Ads",
+          "bytes": 17449,
+          "mainThreadMs": 4.7,
+          "byType": {
+            "script": 17327,
+            "image": 122
+          },
+          "typedBytes": 17449
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2967.9,
+      "byGroup": {
+        "scriptEvaluation": 1081.7,
+        "styleLayout": 1049.6,
+        "other": 499.3,
+        "scriptParseCompile": 149.6,
+        "parseHTML": 103.3,
+        "paintCompositeRender": 63,
+        "garbageCollection": 21.2
+      },
+      "bootupMs": 1073,
+      "longTasks": 9,
+      "longestTaskMs": 210
+    },
+    "dom": {
+      "elements": 2861,
+      "depth": 15,
+      "maxChildren": 46
+    },
+    "waste": {
+      "unusedJsBytes": 320225,
+      "unusedCssBytes": 99197,
+      "legacyJsBytes": 23977,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 300,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 145001.19430456948,
+      "poorlyCachedCount": 19
+    },
+    "accessibility": {
+      "failingCount": 7,
+      "applicableCount": 34,
+      "failingNodes": 31,
+      "failing": [
+        {
+          "id": "label",
+          "title": "Form elements do not have associated labels",
+          "weight": 10,
+          "nodes": 13
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "svg-img-alt",
+          "title": "SVG elements with an `img` role do not have an accessible text alternative",
+          "weight": 1,
+          "nodes": 4
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "presentation-role-conflict",
+          "title": "Elements with `role=\"none\"` or `role=\"presentation\"` have conflicts",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 6
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 61
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3929.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-29T13:11:53.019Z",
+      "runtimeMs": 8845.2
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 603.5,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1412.3,
+    "elementRenderDelay": 232.5
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Checking your browser...",
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "11e259726e89",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "11e259726e89",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "11e259726e89",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "11e259726e89",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
