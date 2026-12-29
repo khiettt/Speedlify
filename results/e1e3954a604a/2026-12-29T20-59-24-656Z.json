@@ -1,0 +1,497 @@
+{
+  "url": "https://birkscinema.co.uk/",
+  "name": "birkscinema.co.uk",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798577964656,
+  "date": "2026-12-29T20:59:24.656Z",
+  "runId": "2026-12-29T20-51-59-016Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 57880,
+  "error": null,
+  "variance": {
+    "min": 7,
+    "max": 13,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://birkscinema.co.uk/",
+    "finalUrl": "https://birkscinema.co.uk/home/",
+    "redirect": {
+      "from": "https://birkscinema.co.uk/",
+      "to": "https://birkscinema.co.uk/home",
+      "chain": [
+        {
+          "url": "https://birkscinema.co.uk/",
+          "status": 200
+        },
+        {
+          "url": "https://birkscinema.co.uk/home/",
+          "status": null
+        }
+      ],
+      "statuses": [
+        200
+      ],
+      "change": "path",
+      "permanent": false,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 13,
+      "accessibility": 88,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 6
+    },
+    "timings": {
+      "fcp": 2438,
+      "lcp": 40754,
+      "si": 18742,
+      "tbt": 4620,
+      "tti": 42698,
+      "cls": 0.421,
+      "ttfb": 630,
+      "maxPotentialFid": 5749,
+      "serverResponseTime": 30,
+      "networkRtt": 125.4,
+      "networkServerLatency": 199.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 31.7,
+      "resourceLoadDelay": 4578.7,
+      "resourceLoadDuration": 22.6,
+      "elementRenderDelay": 216.3
+    },
+    "weight": {
+      "total": 8089230,
+      "requests": 121,
+      "mainDocument": 2443,
+      "byType": {
+        "total": {
+          "bytes": 8087598,
+          "requests": 120
+        },
+        "script": {
+          "bytes": 3859620,
+          "requests": 44
+        },
+        "image": {
+          "bytes": 3088173,
+          "requests": 26
+        },
+        "font": {
+          "bytes": 758345,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 232890,
+          "requests": 22
+        },
+        "stylesheet": {
+          "bytes": 146127,
+          "requests": 22
+        },
+        "document": {
+          "bytes": 2443,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3438499,
+          "requests": 43
+        }
+      },
+      "scripts": 44,
+      "stylesheets": 22,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 3438499,
+      "mainThreadMs": 93.3,
+      "top": [
+        {
+          "entity": "imgix",
+          "bytes": 3092858,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 3087182,
+            "other": 5676
+          },
+          "typedBytes": 3092858
+        },
+        {
+          "entity": "Accessibe Accessibility Overlay",
+          "bytes": 261088,
+          "mainThreadMs": 52.7,
+          "byType": {
+            "script": 260188,
+            "other": 900
+          },
+          "typedBytes": 261088
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 27217,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 600,
+            "font": 26617
+          },
+          "typedBytes": 27217
+        },
+        {
+          "entity": "Cookie-Script.com",
+          "bytes": 26400,
+          "mainThreadMs": 27.8,
+          "byType": {
+            "script": 26400
+          },
+          "typedBytes": 26400
+        },
+        {
+          "entity": "Rollbar",
+          "bytes": 25326,
+          "mainThreadMs": 11.6,
+          "byType": {
+            "script": 25326
+          },
+          "typedBytes": 25326
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 14802.1,
+      "byGroup": {
+        "scriptEvaluation": 11177.5,
+        "other": 1279.9,
+        "garbageCollection": 755.4,
+        "scriptParseCompile": 668.2,
+        "styleLayout": 620.2,
+        "paintCompositeRender": 246.8,
+        "parseHTML": 54
+      },
+      "bootupMs": 11529.2,
+      "longTasks": 20,
+      "longestTaskMs": 5749
+    },
+    "dom": {
+      "elements": 1316,
+      "depth": 24,
+      "maxChildren": 73
+    },
+    "waste": {
+      "unusedJsBytes": 2869655,
+      "unusedCssBytes": 196014,
+      "legacyJsBytes": 62695,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 4402,
+      "renderBlockingCount": 8,
+      "poorlyCachedBytes": 1522158.2999999996,
+      "poorlyCachedCount": 50
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 36,
+      "failingNodes": 13,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 6
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "aria-allowed-attr",
+          "title": "`[aria-*]` attributes do not match their roles",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 51
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3565.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-29T20:59:44.601Z",
+      "runtimeMs": 16698.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [
+        "vue",
+        "fontawesome"
+      ],
+      "markVersions": {
+        "vue": "3.5.13"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB1SN4JXAP37MM6E1302TSF9"
+    },
+    "violations": 15,
+    "passes": 2166,
+    "incomplete": 45,
+    "violationRules": 7,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".active",
+            "snippet": "<button data-v-2496e784=\"\" class=\"q-btn q-btn-item non...\" tabindex=\"0\" type=\"button\" aria-label=\"Today, Tuesday, 29 D...\" aria-pressed=\"true\" style=\"width: 55px; border-...\">"
+          },
+          {
+            "selector": ".q-btn--no-uppercase.date-btn.q-btn--flat:nth-child(2)",
+            "snippet": "<button data-v-2496e784=\"\" class=\"q-btn q-btn-item non...\" tabindex=\"0\" type=\"button\" aria-label=\"Tomorrow, Wednesday,...\" aria-pressed=\"false\" style=\"width: 55px; border-...\">"
+          },
+          {
+            "selector": "button[aria-label=\"Thursday, 31 December\"]",
+            "snippet": "<button data-v-2496e784=\"\" class=\"q-btn q-btn-item non...\" tabindex=\"0\" type=\"button\" aria-label=\"Thursday, 31 Decembe...\" aria-pressed=\"false\" style=\"width: 55px; border-...\">"
+          },
+          {
+            "selector": "button[aria-label=\"Saturday, 2 January\"]",
+            "snippet": "<button data-v-2496e784=\"\" class=\"q-btn q-btn-item non...\" tabindex=\"0\" type=\"button\" aria-label=\"Saturday, 2 January\" aria-pressed=\"false\" style=\"width: 55px; border-...\">"
+          },
+          {
+            "selector": ".calendar",
+            "snippet": "<button data-v-2496e784=\"\" class=\"q-btn q-btn-item non...\" tabindex=\"0\" type=\"button\" aria-label=\"More Dates\" aria-haspopup=\"dialog\" aria-expanded=\"false\" style=\"width: 55px; border-...\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h3",
+            "snippet": "<h3 data-v-15bbbe8e=\"\" class=\"text-uppercase text-h6 text-left q-my-xs\" style=\"color: rgb(119, 119, 119); padding-left: 4px; padding-right: 4px;\"><span data-v-15bbbe8e=\"\" class=\"text-primary\">Today</…"
+          },
+          {
+            "selector": "div[aria-label=\"Privacy Policy\"] > .q-tab__content.self-stretch.non-selectable > .q-tab__label",
+            "snippet": "<div class=\"q-tab__label\">Privacy Policy</div>"
+          },
+          {
+            "selector": "div[aria-label=\"Streaming Sports\"] > .q-tab__content.self-stretch.non-selectable > .q-tab__label",
+            "snippet": "<div class=\"q-tab__label\">Streaming Sports</div>"
+          },
+          {
+            "selector": "#cookiescript_readmore",
+            "snippet": "<a id=\"cookiescript_readmore\" data-cs-i18n-text=\"{\"en\":\"Privacy Policy\"}\" data-cs-i18n-url=\"{\"en\":\"https:\\/\\/tickets.birkscinema.co.uk\\/privacy-policy\"}\" target=\"_blank\" aria-label=\"Privacy Policy, o…"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".q-chip",
+            "snippet": "<div data-v-2f4392d7=\"\" class=\"q-chip row inline no...\" tabindex=\"0\" aria-label=\"Reserved Seating. Th...\" aria-describedby=\"showing-badge-toolti...\" aria-pressed=\"false\" style=\"font-size: 10px; bac..…"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".self-center.text-primary.q-px-sm > h4",
+            "snippet": "<h4 data-v-50e0ea0a=\"\" class=\"col-auto q-my-none row items-center text-current-color text-center text-h4 q-pl-md q-pr-md\" style=\"max-width: 80%;\">Coming Soon </h4>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-contentinfo",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should not have more than one contentinfo landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-contentinfo?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "footer[data-test-id=\"global-widget-footer\"]",
+            "snippet": "<footer data-v-582d28ff=\"\" data-test-id=\"global-widget-footer\" class=\"\" style=\"background-color: rgb(255, 255, 255);\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "footer[data-test-id=\"global-widget-footer\"]",
+            "snippet": "<footer data-v-582d28ff=\"\" data-test-id=\"global-widget-footer\" class=\"\" style=\"background-color: rgb(255, 255, 255);\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1,width=device-width,viewport-fit=cover\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "93d99c09a0cd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"51de2c1e4a0c720e602070a1ef14dc02-ssl\""
+        }
+      },
+      {
+        "hash": "93d99c09a0cd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "18",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535982",
+          "etag": "W/\"51de2c1e4a0c720e602070a1ef14dc02-ssl\""
+        }
+      },
+      {
+        "hash": "93d99c09a0cd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "35",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535965",
+          "etag": "W/\"51de2c1e4a0c720e602070a1ef14dc02-ssl\""
+        }
+      },
+      {
+        "hash": "93d99c09a0cd",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535950",
+          "etag": "W/\"51de2c1e4a0c720e602070a1ef14dc02-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
