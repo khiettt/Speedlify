@@ -1,0 +1,380 @@
+{
+  "url": "https://www.ribomation.se/",
+  "name": "www.ribomation.se",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798516195563,
+  "date": "2026-12-29T03:49:55.563Z",
+  "runId": "2026-12-29T03-46-13-589Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 29029,
+  "error": null,
+  "variance": {
+    "min": 82,
+    "max": 97,
+    "spread": 15,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.ribomation.se/",
+    "finalUrl": "https://www.ribomation.se/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 82,
+      "accessibility": 89,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1993,
+      "lcp": 4587,
+      "si": 1993,
+      "tbt": 7,
+      "tti": 4612,
+      "cls": 0.039,
+      "ttfb": 624,
+      "maxPotentialFid": 63,
+      "serverResponseTime": 3,
+      "networkRtt": 1.9,
+      "networkServerLatency": 23.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 4.8,
+      "elementRenderDelay": 179.2
+    },
+    "weight": {
+      "total": 1826600,
+      "requests": 53,
+      "mainDocument": 8594,
+      "byType": {
+        "total": {
+          "bytes": 1825946,
+          "requests": 52
+        },
+        "image": {
+          "bytes": 1341654,
+          "requests": 30
+        },
+        "font": {
+          "bytes": 226773,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 115723,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 84381,
+          "requests": 7
+        },
+        "script": {
+          "bytes": 48821,
+          "requests": 8
+        },
+        "document": {
+          "bytes": 8594,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 72989,
+          "requests": 6
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 7,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 72989,
+      "mainThreadMs": 6.4,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 49371,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 1079,
+            "font": 48292
+          },
+          "typedBytes": 49371
+        },
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 12029,
+          "mainThreadMs": 0.9,
+          "byType": {
+            "script": 12029
+          },
+          "typedBytes": 12029
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 5886,
+          "mainThreadMs": 0.8,
+          "byType": {
+            "script": 5886
+          },
+          "typedBytes": 5886
+        },
+        {
+          "entity": "Unpkg",
+          "bytes": 3222,
+          "mainThreadMs": 2.9,
+          "byType": {
+            "script": 3222
+          },
+          "typedBytes": 3222
+        },
+        {
+          "entity": "Plausible",
+          "bytes": 2481,
+          "mainThreadMs": 1.4,
+          "byType": {
+            "script": 2481
+          },
+          "typedBytes": 2481
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1122.8,
+      "byGroup": {
+        "other": 449.7,
+        "styleLayout": 273.5,
+        "scriptEvaluation": 206.7,
+        "parseHTML": 75.5,
+        "paintCompositeRender": 63.8,
+        "garbageCollection": 34.8,
+        "scriptParseCompile": 19
+      },
+      "bootupMs": 173.9,
+      "longTasks": 4,
+      "longestTaskMs": 142
+    },
+    "dom": {
+      "elements": 676,
+      "depth": 22,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 74995,
+      "legacyJsBytes": 10142,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1219,
+      "renderBlockingCount": 7,
+      "poorlyCachedBytes": 1302912,
+      "poorlyCachedCount": 43
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 21,
+      "failingNodes": 16,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 8
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 5
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 3
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 13
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2504.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-29T03:50:15.571Z",
+      "runtimeMs": 8341.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "3.1.6",
+      "source": "meta",
+      "raw": "Eleventy v3.1.6"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v3.1.6"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "x-served-by": "cache-iad-khef600036-IAD"
+    },
+    "violations": 13,
+    "passes": 638,
+    "incomplete": 1,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 8,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".col-xxl-5.col-xl-6.col-lg-6:nth-child(1) > .btn-lg.btn.btn-success",
+            "snippet": "<a href=\"/programmerings-kurser/\" class=\"btn btn-success btn-lg\"> Se alla våra kurser </a>"
+          },
+          {
+            "selector": "a[href$=\"catch2/\"] > .card-footer.justify-content-between.d-flex > .bg-warning.badge.rounded-pill",
+            "snippet": "<span class=\"badge rounded-pill bg-warning rm-level\">Intermediate</span>"
+          },
+          {
+            "selector": "a[href$=\"cmake/\"] > .card-footer.justify-content-between.d-flex > .bg-warning.badge.rounded-pill",
+            "snippet": "<span class=\"badge rounded-pill bg-warning rm-level\">Intermediate</span>"
+          },
+          {
+            "selector": ".text-center > .btn-lg.btn.btn-success",
+            "snippet": "<a href=\"/programmerings-kurser/\" class=\"btn btn-success btn-lg\"> Se alla våra kurser </a>"
+          },
+          {
+            "selector": ".btn.btn-success[href$=\"blog/\"]",
+            "snippet": "<a href=\"/blog/\" class=\"btn btn-success\">Alla artiklar</a>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 5,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".col:nth-child(1) > .card-hover.border.h-100 > a > .card-body > .card-title.lead",
+            "snippet": "<h5 class=\"card-title lead\">C++ för minnes-begränsade system</h5>"
+          },
+          {
+            "selector": "#tns1-item0 > .bg-light.p-3.rounded-3 > .align-items-center.d-flex > .ms-3 > h4",
+            "snippet": "<h4 class=\"mb-0\"> <em>Nöjd deltagare på kursen</em> <strong>C++ Supplementary</strong> </h4>"
+          },
+          {
+            "selector": ".col-md-6.col-lg-4.col-12:nth-child(1) > .card-lift.shadow-lg.card > .card-body > .g-0.mt-4.row > .lh-1.col > .mb-1",
+            "snippet": "<h5 class=\"mb-1\">Jens Riboe</h5>"
+          },
+          {
+            "selector": ".col-md-6.col-lg-4.col-12:nth-child(2) > .card-lift.shadow-lg.card > .card-body > .g-0.mt-4.row > .lh-1.col > .mb-1",
+            "snippet": "<h5 class=\"mb-1\">Jens Riboe</h5>"
+          },
+          {
+            "selector": ".col-md-6.col-lg-4.col-12:nth-child(3) > .card-lift.shadow-lg.card > .card-body > .g-0.mt-4.row > .lh-1.col > .mb-1",
+            "snippet": "<h5 class=\"mb-1\">Jens Riboe</h5>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "3d29a66acad5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"a5ae8077ab90ca90186701d2de8f719f87190ddf440fb0342243789e746087ed-br\"",
+          "last-modified": "Mon, 28 Dec 2026 23:47:08 GMT",
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "3d29a66acad5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"a5ae8077ab90ca90186701d2de8f719f87190ddf440fb0342243789e746087ed-br\"",
+          "last-modified": "Mon, 28 Dec 2026 23:47:08 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "3d29a66acad5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"a5ae8077ab90ca90186701d2de8f719f87190ddf440fb0342243789e746087ed-br\"",
+          "last-modified": "Mon, 28 Dec 2026 23:47:08 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "3d29a66acad5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"a5ae8077ab90ca90186701d2de8f719f87190ddf440fb0342243789e746087ed-br\"",
+          "last-modified": "Mon, 28 Dec 2026 23:47:08 GMT",
+          "x-cache": "HIT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
