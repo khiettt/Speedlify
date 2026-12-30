@@ -1,0 +1,319 @@
+{
+  "url": "https://divriots.com/",
+  "name": "divriots.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798623385824,
+  "date": "2026-12-30T09:36:25.824Z",
+  "runId": "2026-12-30T09-30-51-293Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 22700,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://divriots.com/",
+    "finalUrl": "https://divriots.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 980,
+      "lcp": 980,
+      "si": 980,
+      "tbt": 0,
+      "tti": 980,
+      "cls": 0,
+      "ttfb": 616,
+      "maxPotentialFid": 21,
+      "serverResponseTime": 16,
+      "networkRtt": 0.1,
+      "networkServerLatency": 116.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 17.8,
+      "elementRenderDelay": 89.5
+    },
+    "weight": {
+      "total": 387277,
+      "requests": 42,
+      "mainDocument": 18806,
+      "byType": {
+        "total": {
+          "bytes": 387277,
+          "requests": 42
+        },
+        "image": {
+          "bytes": 221492,
+          "requests": 29
+        },
+        "font": {
+          "bytes": 130393,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 18806,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 11407,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 3747,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 1432,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 58464,
+          "requests": 6
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 3,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 58464,
+      "mainThreadMs": 3.6,
+      "top": [
+        {
+          "entity": "Google Fonts",
+          "bytes": 55254,
+          "mainThreadMs": 0,
+          "byType": {
+            "font": 55254
+          },
+          "typedBytes": 55254
+        },
+        {
+          "entity": "Fathom Analytics",
+          "bytes": 3210,
+          "mainThreadMs": 3.6,
+          "byType": {
+            "script": 2777,
+            "image": 433
+          },
+          "typedBytes": 3210
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1775.5,
+      "byGroup": {
+        "other": 821.3,
+        "styleLayout": 510.9,
+        "paintCompositeRender": 366.3,
+        "scriptEvaluation": 48.9,
+        "parseHTML": 18.2,
+        "garbageCollection": 5.9,
+        "scriptParseCompile": 4.1
+      },
+      "bootupMs": 30.2,
+      "longTasks": 1,
+      "longestTaskMs": 60
+    },
+    "dom": {
+      "elements": 690,
+      "depth": 18,
+      "maxChildren": 15
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 125877.92449074076,
+      "poorlyCachedCount": 33
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 26,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 6
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 22
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3981.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-30T09:36:41.362Z",
+      "runtimeMs": 6656.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7200fd82f66ad7d-SEA",
+      "server": "cloudflare",
+      "x-served-by": "cache-bfi-krnt7300114-BFI"
+    },
+    "violations": 6,
+    "passes": 711,
+    "incomplete": 36,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".card-when",
+            "snippet": "<span class=\"card-when\" data-astro-cid-x6oodddy=\"\">Today · 07:12</span>"
+          },
+          {
+            "selector": ".badge--top",
+            "snippet": "<span class=\"badge badge--top\" data-astro-cid-x6oodddy=\"\">Stats · auto layout</span>"
+          },
+          {
+            "selector": ".stat[data-astro-cid-x6oodddy=\"\"]:nth-child(1) > .stat-label[data-astro-cid-x6oodddy=\"\"]",
+            "snippet": "<span class=\"stat-label\" data-astro-cid-x6oodddy=\"\">Distance</span>"
+          },
+          {
+            "selector": ".stat[data-astro-cid-x6oodddy=\"\"]:nth-child(3) > .stat-label[data-astro-cid-x6oodddy=\"\"]",
+            "snippet": "<span class=\"stat-label\" data-astro-cid-x6oodddy=\"\">Time</span>"
+          },
+          {
+            "selector": ".stat[data-astro-cid-x6oodddy=\"\"]:nth-child(5) > .stat-label[data-astro-cid-x6oodddy=\"\"]",
+            "snippet": "<span class=\"stat-label\" data-astro-cid-x6oodddy=\"\">Pace</span>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e24c8966c607",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 24 Dec 2026 08:14:05 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "e24c8966c607",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 24 Dec 2026 08:14:05 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "e24c8966c607",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 24 Dec 2026 08:14:05 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "e24c8966c607",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "last-modified": "Thu, 24 Dec 2026 08:14:05 GMT",
+          "x-cache": "HIT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

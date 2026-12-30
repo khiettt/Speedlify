@@ -1,0 +1,329 @@
+{
+  "url": "https://docs.flutter.dev/",
+  "name": "docs.flutter.dev",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798623411524,
+  "date": "2026-12-30T09:36:51.524Z",
+  "runId": "2026-12-30T09-30-51-293Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 22037,
+  "error": null,
+  "variance": {
+    "min": 97,
+    "max": 98,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://docs.flutter.dev/",
+    "finalUrl": "https://docs.flutter.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 97,
+      "accessibility": 97,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1710,
+      "lcp": 1710,
+      "si": 1710,
+      "tbt": 157,
+      "tti": 6141,
+      "cls": 0,
+      "ttfb": 609,
+      "maxPotentialFid": 233,
+      "serverResponseTime": 12,
+      "networkRtt": 12,
+      "networkServerLatency": 23.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 204.8,
+      "elementRenderDelay": 107.9
+    },
+    "weight": {
+      "total": 848882,
+      "requests": 65,
+      "mainDocument": 23595,
+      "byType": {
+        "total": {
+          "bytes": 848882,
+          "requests": 64
+        },
+        "script": {
+          "bytes": 485138,
+          "requests": 36
+        },
+        "font": {
+          "bytes": 135883,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 127228,
+          "requests": 9
+        },
+        "other": {
+          "bytes": 56755,
+          "requests": 14
+        },
+        "document": {
+          "bytes": 23595,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 20283,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 629866,
+          "requests": 18
+        }
+      },
+      "scripts": 36,
+      "stylesheets": 3,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 629885,
+      "mainThreadMs": 98.8,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 332523,
+          "mainThreadMs": 93.4,
+          "byType": {
+            "script": 332523
+          },
+          "typedBytes": 332523
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 138669,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 2786,
+            "font": 135883
+          },
+          "typedBytes": 138669
+        },
+        {
+          "entity": "YouTube",
+          "bytes": 122856,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 122856
+          },
+          "typedBytes": 122856
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 31176,
+          "mainThreadMs": 3.2,
+          "byType": {
+            "script": 28734,
+            "stylesheet": 2375,
+            "other": 67
+          },
+          "typedBytes": 31176
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 3491,
+          "mainThreadMs": 2,
+          "byType": {
+            "script": 3491
+          },
+          "typedBytes": 3491
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1164.9,
+      "byGroup": {
+        "scriptEvaluation": 642.3,
+        "other": 247.4,
+        "styleLayout": 147.2,
+        "scriptParseCompile": 64.3,
+        "parseHTML": 28.8,
+        "paintCompositeRender": 17.7,
+        "garbageCollection": 17.1
+      },
+      "bootupMs": 657.1,
+      "longTasks": 5,
+      "longestTaskMs": 233
+    },
+    "dom": {
+      "elements": 2524,
+      "depth": 18,
+      "maxChildren": 40
+    },
+    "waste": {
+      "unusedJsBytes": 184066,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1576,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 204049.19999999995,
+      "poorlyCachedCount": 42
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 29,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "tabindex",
+          "title": "Some elements have a `[tabindex]` value greater than 0",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 36
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4101,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-30T09:36:52.702Z",
+      "runtimeMs": 6986.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "x-served-by": "cache-bfi-krnt7300079-BFI"
+    },
+    "violations": 1,
+    "passes": 772,
+    "incomplete": 3,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "tabindex",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements should not have tabindex greater than zero",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#skip-to-main",
+            "snippet": "<a id=\"skip-to-main\" class=\"filled-button\" tabindex=\"1\" href=\"#site-content-title\">Skip to main content</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "dc73468b1052",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"82c1b558ab05e4f6c1691b81e817874e622f27793e7d206eea58381c2bdf6dff-br\"",
+          "last-modified": "Tue, 29 Dec 2026 20:36:35 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "dc73468b1052",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"82c1b558ab05e4f6c1691b81e817874e622f27793e7d206eea58381c2bdf6dff-br\"",
+          "last-modified": "Tue, 29 Dec 2026 20:36:35 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "dc73468b1052",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"82c1b558ab05e4f6c1691b81e817874e622f27793e7d206eea58381c2bdf6dff-br\"",
+          "last-modified": "Tue, 29 Dec 2026 20:36:35 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "dc73468b1052",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"82c1b558ab05e4f6c1691b81e817874e622f27793e7d206eea58381c2bdf6dff-br\"",
+          "last-modified": "Tue, 29 Dec 2026 20:36:35 GMT",
+          "x-cache": "HIT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
