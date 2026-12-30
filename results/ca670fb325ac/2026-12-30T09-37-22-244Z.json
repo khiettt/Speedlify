@@ -1,0 +1,340 @@
+{
+  "url": "https://flamedfury.com/",
+  "name": "flamedfury.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798623442244,
+  "date": "2026-12-30T09:37:22.244Z",
+  "runId": "2026-12-30T09-30-47-100Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 31926,
+  "error": null,
+  "variance": {
+    "min": 84,
+    "max": 87,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://flamedfury.com/",
+    "finalUrl": "https://flamedfury.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 85,
+      "accessibility": 92,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1629,
+      "lcp": 4285,
+      "si": 1629,
+      "tbt": 0,
+      "tti": 4382,
+      "cls": 0.006,
+      "ttfb": 610,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 7,
+      "networkRtt": 0.1,
+      "networkServerLatency": 176
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 9.3,
+      "resourceLoadDelay": 154,
+      "resourceLoadDuration": 9.1,
+      "elementRenderDelay": 121.9
+    },
+    "weight": {
+      "total": 1215254,
+      "requests": 47,
+      "mainDocument": 14460,
+      "byType": {
+        "total": {
+          "bytes": 1214909,
+          "requests": 45
+        },
+        "image": {
+          "bytes": 932261,
+          "requests": 30
+        },
+        "font": {
+          "bytes": 222722,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 32580,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 14460,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 11205,
+          "requests": 5
+        },
+        "script": {
+          "bytes": 1681,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 16290,
+          "requests": 3
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 2,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 16627,
+      "mainThreadMs": 1.9,
+      "top": [
+        {
+          "entity": "Fastly",
+          "bytes": 14609,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 14609
+          },
+          "typedBytes": 14609
+        },
+        {
+          "entity": "neatstats.net",
+          "bytes": 2018,
+          "mainThreadMs": 1.9,
+          "byType": {
+            "script": 1681,
+            "other": 337
+          },
+          "typedBytes": 2018
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 794.5,
+      "byGroup": {
+        "styleLayout": 317.9,
+        "other": 303,
+        "scriptEvaluation": 74.4,
+        "paintCompositeRender": 71.6,
+        "parseHTML": 21.3,
+        "scriptParseCompile": 6.2
+      },
+      "bootupMs": 71,
+      "longTasks": 2,
+      "longestTaskMs": 121
+    },
+    "dom": {
+      "elements": 553,
+      "depth": 12,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 11887,
+      "renderBlockingMs": 1319,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 672.4000000000001,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 27,
+      "failingNodes": 19,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 13
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 6
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 6
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 6,
+      "baselineLimitedFeatures": 38
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2511.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-30T09:37:44.242Z",
+      "runtimeMs": 8613.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "3.2.0",
+      "source": "meta",
+      "raw": "Eleventy v3.2.0"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v3.2.0"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "bunny",
+      "name": "Bunny CDN",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "BunnyCDN-ASB1-1310"
+    },
+    "violations": 14,
+    "passes": 1205,
+    "incomplete": 39,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 13,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#ticker-spin-label",
+            "snippet": "<span id=\"ticker-spin-label\">Last spin</span>"
+          },
+          {
+            "selector": "#ticker-spin-artist",
+            "snippet": "<span id=\"ticker-spin-artist\"> - Gin Wigmore</span>"
+          },
+          {
+            "selector": ".home-welcome__lede > b",
+            "snippet": "<b>Millennial vibes.</b>"
+          },
+          {
+            "selector": "#home-wx-heading > b",
+            "snippet": "<b>Makaurau</b>"
+          },
+          {
+            "selector": "#site-clock-time",
+            "snippet": "<b id=\"site-clock-time\">22:37</b>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ticker",
+            "snippet": "<div class=\"ticker\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e249340d252b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"dnx3hr6i21hf-188y-gzip\"",
+          "last-modified": "Tue, 29 Dec 2026 09:05:27 GMT"
+        }
+      },
+      {
+        "hash": "e249340d252b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"dnx3hr6i21hf-188y-gzip\"",
+          "last-modified": "Tue, 29 Dec 2026 09:05:27 GMT"
+        }
+      },
+      {
+        "hash": "e249340d252b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"dnx3hr6i21hf-188y-gzip\"",
+          "last-modified": "Tue, 29 Dec 2026 09:05:27 GMT"
+        }
+      },
+      {
+        "hash": "e249340d252b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"dnx3hr6i21hf-188y-gzip\"",
+          "last-modified": "Tue, 29 Dec 2026 09:05:27 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

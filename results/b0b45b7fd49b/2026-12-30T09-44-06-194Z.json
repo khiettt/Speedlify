@@ -1,0 +1,484 @@
+{
+  "url": "https://jamescowebdesigns.com/",
+  "name": "jamescowebdesigns.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798623846194,
+  "date": "2026-12-30T09:44:06.194Z",
+  "runId": "2026-12-30T09-30-47-100Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 50781,
+  "error": null,
+  "variance": {
+    "min": 53,
+    "max": 55,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://jamescowebdesigns.com/",
+    "finalUrl": "https://jamescowebdesigns.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 53,
+      "accessibility": 83,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1895,
+      "lcp": 9177,
+      "si": 2253,
+      "tbt": 911,
+      "tti": 16958,
+      "cls": 0.005,
+      "ttfb": 616,
+      "maxPotentialFid": 1041,
+      "serverResponseTime": 287,
+      "networkRtt": 78,
+      "networkServerLatency": 166
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 344.8,
+      "resourceLoadDelay": 10.9,
+      "resourceLoadDuration": 298.1,
+      "elementRenderDelay": 33.1
+    },
+    "weight": {
+      "total": 7406745,
+      "requests": 65,
+      "mainDocument": 22143,
+      "byType": {
+        "total": {
+          "bytes": 7403797,
+          "requests": 64
+        },
+        "image": {
+          "bytes": 5436464,
+          "requests": 15
+        },
+        "script": {
+          "bytes": 1854294,
+          "requests": 21
+        },
+        "font": {
+          "bytes": 65499,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 26076,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 15704,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 5760,
+          "requests": 12
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1727372,
+          "requests": 38
+        }
+      },
+      "scripts": 21,
+      "stylesheets": 5,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 8,
+      "bytes": 977773,
+      "mainThreadMs": 309.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 491716,
+          "mainThreadMs": 132,
+          "byType": {
+            "script": 491716
+          },
+          "typedBytes": 491716
+        },
+        {
+          "entity": "Stripe",
+          "bytes": 290477,
+          "mainThreadMs": 67.5,
+          "byType": {
+            "script": 290477
+          },
+          "typedBytes": 290477
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 69536,
+          "mainThreadMs": 1.4,
+          "byType": {
+            "stylesheet": 4037,
+            "font": 65499
+          },
+          "typedBytes": 69536
+        },
+        {
+          "entity": "Netlify",
+          "bytes": 55301,
+          "mainThreadMs": 37.4,
+          "byType": {
+            "script": 55301
+          },
+          "typedBytes": 55301
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 31406,
+          "mainThreadMs": 9.6,
+          "byType": {
+            "script": 31406
+          },
+          "typedBytes": 31406
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3753.8,
+      "byGroup": {
+        "scriptEvaluation": 2168.1,
+        "other": 696.4,
+        "styleLayout": 330.6,
+        "scriptParseCompile": 313.5,
+        "paintCompositeRender": 136.2,
+        "garbageCollection": 58.1,
+        "parseHTML": 50.8
+      },
+      "bootupMs": 2316.4,
+      "longTasks": 10,
+      "longestTaskMs": 1041
+    },
+    "dom": {
+      "elements": 797,
+      "depth": 12,
+      "maxChildren": 45
+    },
+    "waste": {
+      "unusedJsBytes": 496595,
+      "unusedCssBytes": 21305,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 13107,
+      "renderBlockingMs": 782,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 314266.1217013889,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 22,
+      "failingNodes": 36,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 16
+        },
+        {
+          "id": "listitem",
+          "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+          "weight": 7,
+          "nodes": 15
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 9
+        },
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 33
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2452.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-30T09:44:07.522Z",
+      "runtimeMs": 15831.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a7201bc1fae8abce-IAD",
+      "server": "cloudflare",
+      "x-nf-request-id": "01MB35D59VPMN6CDZJTKN87FMY"
+    },
+    "violations": 77,
+    "passes": 517,
+    "incomplete": 41,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 41,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".skip",
+            "snippet": "<a class=\"skip\" aria-label=\"skip to main content\" href=\"#main\">Click To Skip To Main Content</a>"
+          },
+          {
+            "selector": ".container > h1",
+            "snippet": "<h1>Web Design &amp; Development</h1>"
+          },
+          {
+            "selector": "#landing > .container > h2",
+            "snippet": "<h2>Drive success online with our 100% hand-coded websites, delivering superior results for only $150 a month!</h2>"
+          },
+          {
+            "selector": ".mock-up.mobile-display",
+            "snippet": "<img class=\"mock-up mobile-display\" src=\"/assets/images/landing/mock-up-replace.png\" alt=\"a mockup of a website on computer desktop and phone\">"
+          },
+          {
+            "selector": ".what-we-do-topper > h2",
+            "snippet": "<h2> <span>WHAT </span> WE DO </h2>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 16,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".what-we-do-topper > h2 > span",
+            "snippet": "<span>WHAT </span>"
+          },
+          {
+            "selector": ".what-we-do-topper > p > a",
+            "snippet": "<a href=\"/blog/what-is-the-difference-between-hand-coded-websites-and-wordpress-sites#blog-post\">LEARN MORE</a>"
+          },
+          {
+            "selector": ".left-text-group > h2 > span:nth-child(1)",
+            "snippet": "<span>$0</span>"
+          },
+          {
+            "selector": "h2 > span:nth-child(2)",
+            "snippet": "<span>$150</span>"
+          },
+          {
+            "selector": "#portfolio2 > h2 > span",
+            "snippet": "<span>OUR </span>"
+          }
+        ]
+      },
+      {
+        "id": "listitem",
+        "impact": "serious",
+        "nodes": 15,
+        "help": "<li> elements must be contained in a <ul> or <ol>",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".price-box:nth-child(1) > ul > .plan-features.fadeIn > li:nth-child(1)",
+            "snippet": "<li><img aria-hidden=\"true\" src=\"/assets/svgs/tick.svg\" alt=\"\"> Custom CMS</li>"
+          },
+          {
+            "selector": ".price-box:nth-child(1) > ul > .plan-features.fadeIn > li:nth-child(2)",
+            "snippet": "<li><img aria-hidden=\"true\" src=\"/assets/svgs/tick.svg\" alt=\"\"> 1000+ Word Post + SEO</li>"
+          },
+          {
+            "selector": ".price-box:nth-child(1) > ul > .plan-features.fadeIn > li:nth-child(3)",
+            "snippet": "<li><img aria-hidden=\"true\" src=\"/assets/svgs/tick.svg\" alt=\"\"> 1 Post Per Month</li>"
+          },
+          {
+            "selector": ".price-box:nth-child(1) > ul > .plan-features.fadeIn > li:nth-child(4)",
+            "snippet": "<li><img aria-hidden=\"true\" src=\"/assets/svgs/tick.svg\" alt=\"\"> $100 Per Extra Blog Post</li>"
+          },
+          {
+            "selector": ".price-box:nth-child(2) > ul > .plan-features.fadeIn > li:nth-child(1)",
+            "snippet": "<li><img aria-hidden=\"true\" src=\"/assets/svgs/tick.svg\" alt=\"\"> 5 Page Site</li>"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".price-box:nth-child(1) > ul",
+            "snippet": "<ul>"
+          },
+          {
+            "selector": ".price-box:nth-child(2) > ul",
+            "snippet": "<ul>"
+          },
+          {
+            "selector": ".price-box:nth-child(3) > ul",
+            "snippet": "<ul>"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".what-we-do-topper > p > a",
+            "snippet": "<a href=\"/blog/what-is-the-difference-between-hand-coded-websites-and-wordpress-sites#blog-post\">LEARN MORE</a>"
+          },
+          {
+            "selector": "a[href$=\"about\"]",
+            "snippet": "<a href=\"about\">LEARN MORE</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8821f312b0f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8821f312b0f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535984",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8821f312b0f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "31",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535969",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8821f312b0f0",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "45",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535955",
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
