@@ -1,0 +1,299 @@
+{
+  "url": "https://deno.com/deploy",
+  "name": "Deno Deploy",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798595924488,
+  "date": "2026-12-30T01:58:44.488Z",
+  "runId": "2026-12-30T01-55-46-286Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 78020,
+  "error": null,
+  "variance": {
+    "min": 52,
+    "max": 72,
+    "spread": 20,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://deno.com/deploy",
+    "finalUrl": "https://deno.com/deploy",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 53,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 28
+    },
+    "timings": {
+      "fcp": 1972,
+      "lcp": 6835,
+      "si": 2502,
+      "tbt": 0,
+      "tti": 6838,
+      "cls": 0.614,
+      "ttfb": 622,
+      "maxPotentialFid": 43,
+      "serverResponseTime": 44,
+      "networkRtt": 0,
+      "networkServerLatency": 22
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 45.5,
+      "resourceLoadDelay": 21.7,
+      "resourceLoadDuration": 124.6,
+      "elementRenderDelay": 247.3
+    },
+    "weight": {
+      "total": 3909534,
+      "requests": 58,
+      "mainDocument": 42325,
+      "byType": {
+        "total": {
+          "bytes": 3909534,
+          "requests": 55
+        },
+        "media": {
+          "bytes": 1967578,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 975262,
+          "requests": 18
+        },
+        "font": {
+          "bytes": 407156,
+          "requests": 5
+        },
+        "script": {
+          "bytes": 307346,
+          "requests": 23
+        },
+        "stylesheet": {
+          "bytes": 204663,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 42325,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 5204,
+          "requests": 2
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 23,
+      "stylesheets": 4,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 1840.6,
+      "byGroup": {
+        "other": 867.1,
+        "styleLayout": 539.7,
+        "scriptEvaluation": 268.9,
+        "paintCompositeRender": 81.8,
+        "parseHTML": 51,
+        "scriptParseCompile": 17.3,
+        "garbageCollection": 14.8
+      },
+      "bootupMs": 270.2,
+      "longTasks": 3,
+      "longestTaskMs": 154
+    },
+    "dom": {
+      "elements": 911,
+      "depth": 22,
+      "maxChildren": 15
+    },
+    "waste": {
+      "unusedJsBytes": 157652,
+      "unusedCssBytes": 47770,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1050,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 29,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 16,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 46
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2724,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-30T01:58:58.801Z",
+      "runtimeMs": 12796.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 663,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 9698.3,
+    "elementRenderDelay": 78.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": null,
+      "name": "deployd",
+      "icon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "deployd",
+      "via": "HTTP/2 ord.vultr.prod.deno-cluster.net"
+    },
+    "violations": 2,
+    "passes": 1101,
+    "incomplete": 18,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "nested-interactive",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Interactive controls must not be nested",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".lg\\:p-8.bg-deploy-dots[role=\"img\"]",
+            "snippet": "<div class=\"relative p-4 lg:p-8 ...\" role=\"img\" aria-label=\"Database management ...\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".my-4",
+            "snippet": "<div class=\"font-bold my-4 flex flex-wrap justify-start md:justify-center gap-y-2 gap-x-4 items-center flex-grow\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "fd1a44580b98",
+        "nonce": "a4cfccc4ace8",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "deno; fwd=bypass; detail=zero-ttl"
+        }
+      },
+      {
+        "hash": "fd1a44580b98",
+        "nonce": "41c36f403ecc",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "deno; fwd=bypass; detail=zero-ttl"
+        }
+      },
+      {
+        "hash": "fd1a44580b98",
+        "nonce": "d67399229dcd",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "deno; fwd=bypass; detail=zero-ttl"
+        }
+      },
+      {
+        "hash": "fd1a44580b98",
+        "nonce": "06bb3864681e",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "deno; fwd=bypass; detail=zero-ttl"
+        }
+      },
+      {
+        "hash": "fd1a44580b98",
+        "nonce": "041bfc0a0b0a",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "deno; fwd=bypass; detail=zero-ttl"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
