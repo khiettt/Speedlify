@@ -1,0 +1,264 @@
+{
+  "url": "https://dryan.com/",
+  "name": "dryan.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798730820553,
+  "date": "2026-12-31T15:27:00.553Z",
+  "runId": "2026-12-31T15-26-54-443Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 44251,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 69,
+    "max": 71,
+    "spread": 2,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://dryan.com/",
+    "finalUrl": "https://dryan.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 69,
+      "accessibility": 96,
+      "best-practices": 81,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1476,
+      "lcp": 3669,
+      "si": 3493,
+      "tbt": 820,
+      "tti": 3714,
+      "cls": 0,
+      "ttfb": 774,
+      "maxPotentialFid": 724,
+      "serverResponseTime": 645,
+      "networkRtt": 33.3,
+      "networkServerLatency": 193.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 773.6,
+      "resourceLoadDelay": 759.2,
+      "resourceLoadDuration": 153,
+      "elementRenderDelay": 409.1
+    },
+    "weight": {
+      "total": 585431,
+      "requests": 29,
+      "mainDocument": 15071,
+      "byType": {
+        "total": {
+          "bytes": 585431,
+          "requests": 29
+        },
+        "image": {
+          "bytes": 403727,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 72661,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 63428,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 23181,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 15071,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 7363,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 375426,
+          "requests": 6
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 5,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 375426,
+      "mainThreadMs": 36.3,
+      "top": [
+        {
+          "entity": "imagedelivery.net",
+          "bytes": 331831,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 331831
+          },
+          "typedBytes": 331831
+        },
+        {
+          "entity": "dryan.tech",
+          "bytes": 33122,
+          "mainThreadMs": 18,
+          "byType": {
+            "script": 33122
+          },
+          "typedBytes": 33122
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10473,
+          "mainThreadMs": 18.3,
+          "byType": {
+            "script": 10473
+          },
+          "typedBytes": 10473
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3670.2,
+      "byGroup": {
+        "scriptEvaluation": 1803.3,
+        "other": 992.9,
+        "styleLayout": 552.4,
+        "parseHTML": 194,
+        "paintCompositeRender": 108.7,
+        "scriptParseCompile": 11.7,
+        "garbageCollection": 7.3
+      },
+      "bootupMs": 1792.2,
+      "longTasks": 9,
+      "longestTaskMs": 724
+    },
+    "dom": {
+      "elements": 1135,
+      "depth": 14,
+      "maxChildren": 28
+    },
+    "waste": {
+      "unusedJsBytes": 26452,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10478,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 3859,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 253680.7083333334,
+      "poorlyCachedCount": 20
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 23,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 8
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 61
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2300.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T15:27:04.373Z",
+      "runtimeMs": 13789.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a72a4f42be45c03e-YUL",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "eddbc961e052",
+        "nonce": "a1161a8fcfbb",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "78841c97b937",
+        "nonce": "76849f10714f",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

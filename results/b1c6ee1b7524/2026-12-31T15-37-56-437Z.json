@@ -1,0 +1,381 @@
+{
+  "url": "https://vite.dev/",
+  "name": "Vite",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798731476437,
+  "date": "2026-12-31T15:37:56.437Z",
+  "runId": "2026-12-31T15-26-54-443Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 71302,
+  "error": null,
+  "variance": {
+    "min": 85,
+    "max": 93,
+    "spread": 8,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://vite.dev/",
+    "finalUrl": "https://vite.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 85,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 842,
+      "lcp": 3758,
+      "si": 1032,
+      "tbt": 237,
+      "tti": 3866,
+      "cls": 0.001,
+      "ttfb": 608,
+      "maxPotentialFid": 209,
+      "serverResponseTime": 11,
+      "networkRtt": 0.1,
+      "networkServerLatency": 21.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 13.1,
+      "elementRenderDelay": 160.2
+    },
+    "weight": {
+      "total": 2085696,
+      "requests": 82,
+      "mainDocument": 9160,
+      "byType": {
+        "total": {
+          "bytes": 2085696,
+          "requests": 57
+        },
+        "image": {
+          "bytes": 1041070,
+          "requests": 36
+        },
+        "other": {
+          "bytes": 686409,
+          "requests": 9
+        },
+        "script": {
+          "bytes": 156105,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 147277,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 45675,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 9160,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 24591,
+          "requests": 3
+        }
+      },
+      "scripts": 7,
+      "stylesheets": 1,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 24591,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "opencollective.com",
+          "bytes": 21979,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 21979
+          },
+          "typedBytes": 21979
+        },
+        {
+          "entity": "iconify.design",
+          "bytes": 2612,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 2612
+          },
+          "typedBytes": 2612
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3463.2,
+      "byGroup": {
+        "other": 1587.3,
+        "scriptEvaluation": 1239.8,
+        "styleLayout": 315.6,
+        "paintCompositeRender": 264,
+        "parseHTML": 30.8,
+        "garbageCollection": 19.8,
+        "scriptParseCompile": 5.7
+      },
+      "bootupMs": 1223.6,
+      "longTasks": 5,
+      "longestTaskMs": 209
+    },
+    "dom": {
+      "elements": 611,
+      "depth": 16,
+      "maxChildren": 15
+    },
+    "waste": {
+      "unusedJsBytes": 50929,
+      "unusedCssBytes": 32834,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 300,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 61497.39999999999,
+      "poorlyCachedCount": 32
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 3
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 60
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2794.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T15:38:19.928Z",
+      "runtimeMs": 10482.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127,
+    "elementRenderDelay": 1240.4
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "vitepress",
+      "name": "VitePress",
+      "icon": "Vitepress",
+      "version": "2.0.0",
+      "source": "meta",
+      "raw": "VitePress v2.0.0-alpha.21"
+    },
+    "probe": {
+      "metas": [
+        "VitePress v2.0.0-alpha.21"
+      ],
+      "marks": [
+        "vue"
+      ],
+      "markVersions": {
+        "vue": "3.5.48"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB6C2EPB0SGDQWS47XEWNNYV"
+    },
+    "violations": 42,
+    "passes": 642,
+    "incomplete": 32,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 38,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".md\\:items-start.md\\:text-left.text-center",
+            "snippet": "<div class=\"flex flex-col gap-5 items-center md:items-start text-center md:text-left\">"
+          },
+          {
+            "selector": ".sm\\:min-h-\\[30rem\\]",
+            "snippet": "<div class=\"flex flex-col sm:min-h-[30rem]\"><div class=\"relative px-10 pb-10 md:pt-10 h-full flex flex-col justify-center overflow-clip\"><div class=\"touch-none select-none pointer-events-none\"><canva…"
+          },
+          {
+            "selector": ".md\\:py-8",
+            "snippet": "<section class=\"wrapper wrapper--ticks border-t px-10 py-6 md:py-8 flex flex-col justify-center gap-5\" data-v-fb4ec388=\"\"><h6 class=\"text-center md:text-start text-white\" data-v-fb4ec388=\"\">Trusted b…"
+          },
+          {
+            "selector": ".wrapper--ticks[data-v-fb4ec388=\"\"]:nth-child(4)",
+            "snippet": "<section class=\"wrapper wrapper--ticks border-t\" data-v-fb4ec388=\"\">"
+          },
+          {
+            "selector": ".sm\\:py-28.py-14.sm\\:px-10:nth-child(5)",
+            "snippet": "<section class=\"wrapper border-t px-5 sm:px-10 py-14 sm:py-28 flex flex-col justify-center gap-3 text-center items-center\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h6",
+            "snippet": "<h6 class=\"text-center md:text-start text-white\" data-v-fb4ec388=\"\">Trusted by the world's best software teams</h6>"
+          },
+          {
+            "selector": ".gap-3.justify-between.flex-col:nth-child(1) > .p-5.sm\\:p-10.gap-3 > .sm\\:text-pretty",
+            "snippet": "<h5 class=\"text-balance sm:text-pretty text-white\"> Instant Server Start </h5>"
+          },
+          {
+            "selector": ".lg\\:grid-cols-2.divide-x.divide-y:nth-child(8) > .p-5.sm\\:p-10.gap-3:nth-child(1) > .sm\\:text-pretty",
+            "snippet": "<h5 class=\"text-balance sm:text-pretty text-white\"> Flexible Plugin System </h5>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en-US\" dir=\"ltr\" data-variant=\"vite\" data-theme=\"dark\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8b5db8e1cf5d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "43766",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31492234",
+          "etag": "W/\"fdc2f81403741628042fb164591be01a-ssl\""
+        }
+      },
+      {
+        "hash": "8b5db8e1cf5d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "43777",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31492223",
+          "etag": "W/\"fdc2f81403741628042fb164591be01a-ssl\""
+        }
+      },
+      {
+        "hash": "8b5db8e1cf5d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "43788",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31492211",
+          "etag": "W/\"fdc2f81403741628042fb164591be01a-ssl\""
+        }
+      },
+      {
+        "hash": "8b5db8e1cf5d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "43799",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31492201",
+          "etag": "W/\"fdc2f81403741628042fb164591be01a-ssl\""
+        }
+      },
+      {
+        "hash": "8b5db8e1cf5d",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31492166",
+          "etag": "W/\"fdc2f81403741628042fb164591be01a-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
