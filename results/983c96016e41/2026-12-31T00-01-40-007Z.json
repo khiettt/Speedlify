@@ -1,0 +1,304 @@
+{
+  "url": "https://laybl.app/",
+  "name": "laybl.app",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798675300007,
+  "date": "2026-12-31T00:01:40.007Z",
+  "runId": "2026-12-30T23-44-54-833Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 21678,
+  "error": null,
+  "variance": {
+    "min": 75,
+    "max": 81,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://laybl.app/",
+    "finalUrl": "https://laybl.app/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 79,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1546,
+      "lcp": 5574,
+      "si": 1546,
+      "tbt": 30,
+      "tti": 6417,
+      "cls": 0,
+      "ttfb": 623,
+      "maxPotentialFid": 96,
+      "serverResponseTime": 37,
+      "networkRtt": 0.1,
+      "networkServerLatency": 24
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 38.9,
+      "resourceLoadDelay": 7.2,
+      "resourceLoadDuration": 29.8,
+      "elementRenderDelay": 52.3
+    },
+    "weight": {
+      "total": 1001146,
+      "requests": 19,
+      "mainDocument": 6478,
+      "byType": {
+        "total": {
+          "bytes": 1000568,
+          "requests": 18
+        },
+        "image": {
+          "bytes": 534530,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 406588,
+          "requests": 8
+        },
+        "font": {
+          "bytes": 35540,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 16488,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 6478,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 844,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 100,
+          "requests": 1
+        },
+        "third-party": {
+          "bytes": 222095,
+          "requests": 4
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 2,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 222095,
+      "mainThreadMs": 41.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 185720,
+          "mainThreadMs": 41.2,
+          "byType": {
+            "script": 185300,
+            "image": 420
+          },
+          "typedBytes": 185720
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 36375,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 835,
+            "font": 35540
+          },
+          "typedBytes": 36375
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 617.5,
+      "byGroup": {
+        "scriptEvaluation": 304,
+        "other": 170.8,
+        "styleLayout": 76.1,
+        "scriptParseCompile": 27.7,
+        "garbageCollection": 15.2,
+        "parseHTML": 13.4,
+        "paintCompositeRender": 10.3
+      },
+      "bootupMs": 309.8,
+      "longTasks": 2,
+      "longestTaskMs": 96
+    },
+    "dom": {
+      "elements": 143,
+      "depth": 14,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 192665,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 923,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 23,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 3
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 36
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3252.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T00:01:48.308Z",
+      "runtimeMs": 6324.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "vite",
+      "name": "Vite",
+      "icon": "Vite",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "react",
+        "vite"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a725034e4ac7d600-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 3,
+    "passes": 310,
+    "incomplete": 6,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "nav[aria-label=\"Site\"] > .text-brass.label",
+            "snippet": "<p class=\"label text-brass\">Site</p>"
+          },
+          {
+            "selector": "nav[aria-label=\"Company\"] > .text-brass.label",
+            "snippet": "<p class=\"label text-brass\">Company</p>"
+          },
+          {
+            "selector": "div:nth-child(4) > .text-brass.label",
+            "snippet": "<p class=\"label text-brass\">Elsewhere</p>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8612a39f8809",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "24209e74390f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "f49ec2b47d4f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "b8966eefedf5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
