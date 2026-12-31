@@ -1,0 +1,324 @@
+{
+  "url": "https://blog.mozilla.org/addons",
+  "name": "blog.mozilla.org",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798674432402,
+  "date": "2026-12-30T23:47:12.402Z",
+  "runId": "2026-12-30T23-44-56-331Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23314,
+  "error": null,
+  "variance": {
+    "min": 100,
+    "max": 100,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://blog.mozilla.org/addons",
+    "finalUrl": "https://blog.mozilla.org/addons/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 83,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1284,
+      "lcp": 1681,
+      "si": 1284,
+      "tbt": 59,
+      "tti": 3231,
+      "cls": 0,
+      "ttfb": 481,
+      "maxPotentialFid": 89,
+      "serverResponseTime": 110,
+      "networkRtt": 0,
+      "networkServerLatency": 43.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 200.9,
+      "resourceLoadDelay": 63.6,
+      "resourceLoadDuration": 34.9,
+      "elementRenderDelay": 34.3
+    },
+    "weight": {
+      "total": 358915,
+      "requests": 22,
+      "mainDocument": 11257,
+      "byType": {
+        "total": {
+          "bytes": 358915,
+          "requests": 22
+        },
+        "script": {
+          "bytes": 220022,
+          "requests": 6
+        },
+        "font": {
+          "bytes": 70247,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 28713,
+          "requests": 7
+        },
+        "stylesheet": {
+          "bytes": 27790,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 11257,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 886,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 358915,
+          "requests": 22
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 3,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 177756,
+      "mainThreadMs": 40.6,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 177756,
+          "mainThreadMs": 40.6,
+          "byType": {
+            "script": 177756
+          },
+          "typedBytes": 177756
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 556.8,
+      "byGroup": {
+        "scriptEvaluation": 202.4,
+        "other": 158.5,
+        "styleLayout": 111.8,
+        "scriptParseCompile": 29.5,
+        "parseHTML": 24.7,
+        "paintCompositeRender": 21.7,
+        "garbageCollection": 8.1
+      },
+      "bootupMs": 197,
+      "longTasks": 3,
+      "longestTaskMs": 89
+    },
+    "dom": {
+      "elements": 575,
+      "depth": 11,
+      "maxChildren": 273
+    },
+    "waste": {
+      "unusedJsBytes": 75726,
+      "unusedCssBytes": 14211,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 459,
+      "renderBlockingCount": 8,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 26,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 9
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 781.2,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 16
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2969.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-30T23:47:21.283Z",
+      "runtimeMs": 6772.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a724ee058a2b9200-MSP",
+      "server": "cloudflare",
+      "x-powered-by": "WP Engine"
+    },
+    "violations": 5,
+    "passes": 545,
+    "incomplete": 12,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#nav-global",
+            "snippet": "<nav id=\"nav-global\" class=\"nav-global can-stick\">"
+          },
+          {
+            "selector": "#sidebar",
+            "snippet": "<aside id=\"sidebar\" class=\"section widgets can-stick is-active\" style=\"display: block;\">"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"foundation.mozilla.org\"]",
+            "snippet": "<a href=\"https://foundation.mozilla.org\" data-link-type=\"footer\" data-link-name=\"Mozilla Foundation\">Mozilla Foundation</a>"
+          },
+          {
+            "selector": "a[rel=\"external license\"]",
+            "snippet": "<a href=\"https://www.mozilla.org/foundation/licensing/website-content/\" rel=\"external license\">Creative Commons license</a>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".mozilla > h5",
+            "snippet": "<h5><a href=\"https://www.mozilla.org/?utm_source=blog.mozilla.org&amp;utm_campaign=footer&amp;utm_medium=referral\" data-link-type=\"footer\" data-link-name=\"Mozilla\">Mozilla</a></h5>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "556f8b7becd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "x-cache": "HIT: 1"
+        }
+      },
+      {
+        "hash": "556f8b7becd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "x-cache": "HIT: 1"
+        }
+      },
+      {
+        "hash": "556f8b7becd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC",
+          "x-cache": "HIT: 2"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
