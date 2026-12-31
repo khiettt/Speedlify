@@ -1,0 +1,318 @@
+{
+  "url": "https://itk.la/",
+  "name": "itk.la",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798755144820,
+  "date": "2026-12-31T22:12:24.820Z",
+  "runId": "2026-12-31T21-56-41-729Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23763,
+  "error": null,
+  "variance": {
+    "min": 95,
+    "max": 97,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://itk.la/",
+    "finalUrl": "https://itk.la/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 96,
+      "accessibility": 91,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 827,
+      "lcp": 827,
+      "si": 827,
+      "tbt": 218,
+      "tti": 3565,
+      "cls": 0,
+      "ttfb": 620,
+      "maxPotentialFid": 162,
+      "serverResponseTime": 19,
+      "networkRtt": 0.2,
+      "networkServerLatency": 35.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 21,
+      "elementRenderDelay": 91.4
+    },
+    "weight": {
+      "total": 400774,
+      "requests": 11,
+      "mainDocument": 6752,
+      "byType": {
+        "total": {
+          "bytes": 398920,
+          "requests": 10
+        },
+        "script": {
+          "bytes": 353425,
+          "requests": 4
+        },
+        "font": {
+          "bytes": 27072,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 6752,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 5916,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 5755,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 350073,
+          "requests": 4
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 350073,
+      "mainThreadMs": 100.1,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 175554,
+          "mainThreadMs": 53.7,
+          "byType": {
+            "script": 175554
+          },
+          "typedBytes": 175554
+        },
+        {
+          "entity": "posthog.com",
+          "bytes": 174519,
+          "mainThreadMs": 46.4,
+          "byType": {
+            "script": 174086,
+            "other": 433
+          },
+          "typedBytes": 174519
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 649.1,
+      "byGroup": {
+        "scriptEvaluation": 367.5,
+        "other": 110.6,
+        "scriptParseCompile": 80.3,
+        "styleLayout": 53.1,
+        "paintCompositeRender": 17.5,
+        "parseHTML": 15.5,
+        "garbageCollection": 4.8
+      },
+      "bootupMs": 430.4,
+      "longTasks": 3,
+      "longestTaskMs": 162
+    },
+    "dom": {
+      "elements": 707,
+      "depth": 10,
+      "maxChildren": 25
+    },
+    "waste": {
+      "unusedJsBytes": 196245,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 4757,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 115963.125,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 13,
+      "failingNodes": 69,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 69
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 29
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2545,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T22:12:33.744Z",
+      "runtimeMs": 6862.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "6.0.4",
+      "source": "meta",
+      "raw": "Astro v6.0.4"
+    },
+    "probe": {
+      "metas": [
+        "Astro v6.0.4"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB72KAHXS02VW3EKG82HS5NH"
+    },
+    "violations": 69,
+    "passes": 1343,
+    "incomplete": 0,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 69,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".sm\\:min-w-\\[36\\%\\].md\\:min-w-\\[36\\%\\].lg\\:min-w-\\[27\\%\\]:nth-child(1) > .ml-8 > .py-5.last\\:border-b-0:nth-child(1) > .space-y-2 > .flex-wrap.gap-1.flex > .text-music.tracking-wider.uppercase",
+            "snippet": "<p class=\"text-xs leading-none tracking-wider uppercase text-music\">#Music</p>"
+          },
+          {
+            "selector": ".sm\\:min-w-\\[36\\%\\].md\\:min-w-\\[36\\%\\].lg\\:min-w-\\[27\\%\\]:nth-child(1) > .ml-8 > .py-5.last\\:border-b-0:nth-child(2) > .space-y-2 > .flex-wrap.gap-1.flex > .text-music.tracking-wider.uppercase",
+            "snippet": "<p class=\"text-xs leading-none tracking-wider uppercase text-music\">#Music</p>"
+          },
+          {
+            "selector": ".sm\\:min-w-\\[36\\%\\].md\\:min-w-\\[36\\%\\].lg\\:min-w-\\[27\\%\\]:nth-child(1) > .ml-8 > .py-5.last\\:border-b-0:nth-child(3) > .space-y-2 > .flex-wrap.gap-1.flex > .text-comedy.tracking-wider.uppercase",
+            "snippet": "<p class=\"text-xs leading-none tracking-wider uppercase text-comedy\">#Comedy</p>"
+          },
+          {
+            "selector": "a[href$=\"peacock-2026-12-31\"] > .flex-wrap.gap-1.flex > .text-comedy.tracking-wider.uppercase",
+            "snippet": "<p class=\"text-xs leading-none tracking-wider uppercase text-comedy\">#Comedy</p>"
+          },
+          {
+            "selector": "a[href$=\"djlistla-2026-12-31\"] > .flex-wrap.gap-1.flex > .text-dj.tracking-wider.uppercase",
+            "snippet": "<p class=\"text-xs leading-none tracking-wider uppercase text-dj\">#DJ</p>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f72c7e82bb8c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7701",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31528300",
+          "etag": "W/\"0672c23882036b06f1aeb37fcca95edd-ssl\""
+        }
+      },
+      {
+        "hash": "f72c7e82bb8c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7708",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31528293",
+          "etag": "W/\"0672c23882036b06f1aeb37fcca95edd-ssl\""
+        }
+      },
+      {
+        "hash": "f72c7e82bb8c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7715",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31528286",
+          "etag": "W/\"0672c23882036b06f1aeb37fcca95edd-ssl\""
+        }
+      },
+      {
+        "hash": "f72c7e82bb8c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31528280",
+          "etag": "W/\"0672c23882036b06f1aeb37fcca95edd-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

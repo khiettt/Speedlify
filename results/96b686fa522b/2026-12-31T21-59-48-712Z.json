@@ -1,0 +1,297 @@
+{
+  "url": "https://aspire.dev/",
+  "name": "aspire.dev",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798754388712,
+  "date": "2026-12-31T21:59:48.712Z",
+  "runId": "2026-12-31T21-56-41-729Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 35793,
+  "error": null,
+  "variance": {
+    "min": 91,
+    "max": 96,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://aspire.dev/",
+    "finalUrl": "https://aspire.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 91,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1521,
+      "lcp": 3246,
+      "si": 1679,
+      "tbt": 134,
+      "tti": 4647,
+      "cls": 0.005,
+      "ttfb": 621,
+      "maxPotentialFid": 84,
+      "serverResponseTime": 175,
+      "networkRtt": 9.4,
+      "networkServerLatency": 224.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 176.3,
+      "resourceLoadDelay": 14.8,
+      "resourceLoadDuration": 72.1,
+      "elementRenderDelay": 150.4
+    },
+    "weight": {
+      "total": 525560,
+      "requests": 94,
+      "mainDocument": 33331,
+      "byType": {
+        "total": {
+          "bytes": 523504,
+          "requests": 92
+        },
+        "script": {
+          "bytes": 224819,
+          "requests": 50
+        },
+        "stylesheet": {
+          "bytes": 111082,
+          "requests": 18
+        },
+        "font": {
+          "bytes": 75107,
+          "requests": 6
+        },
+        "image": {
+          "bytes": 69790,
+          "requests": 12
+        },
+        "document": {
+          "bytes": 33331,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 9375,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 105605,
+          "requests": 5
+        }
+      },
+      "scripts": 50,
+      "stylesheets": 18,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 105605,
+      "mainThreadMs": 13.2,
+      "top": [
+        {
+          "entity": "Bing Ads",
+          "bytes": 53625,
+          "mainThreadMs": 2.5,
+          "byType": {
+            "script": 53533,
+            "other": 92
+          },
+          "typedBytes": 53625
+        },
+        {
+          "entity": "azure.com",
+          "bytes": 51980,
+          "mainThreadMs": 10.7,
+          "byType": {
+            "script": 51980
+          },
+          "typedBytes": 51980
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3302.1,
+      "byGroup": {
+        "styleLayout": 1511.6,
+        "other": 1084.9,
+        "scriptEvaluation": 390.3,
+        "paintCompositeRender": 165.1,
+        "parseHTML": 123.3,
+        "scriptParseCompile": 27
+      },
+      "bootupMs": 267.8,
+      "longTasks": 10,
+      "longestTaskMs": 123
+    },
+    "dom": {
+      "elements": 2693,
+      "depth": 27,
+      "maxChildren": 34
+    },
+    "waste": {
+      "unusedJsBytes": 30486,
+      "unusedCssBytes": 51904,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2777,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 600,
+      "renderBlockingCount": 17,
+      "poorlyCachedBytes": 96135.20833333334,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 29,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 7
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 66
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2563.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T22:00:00.844Z",
+      "runtimeMs": 10685.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.13",
+      "source": "meta",
+      "raw": "Astro v7.4.13"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.13",
+        "Starlight v0.43.1"
+      ],
+      "marks": [
+        "astro",
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 0,
+    "passes": 2077,
+    "incomplete": 76,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c57e12e7e238",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"PadF4JM9E9TmDYl71fYMqQ==\"",
+          "last-modified": "Thu, 17 Dec 2026 15:34:25 GMT",
+          "x-cache": "CONFIG_NOCACHE"
+        }
+      },
+      {
+        "hash": "c57e12e7e238",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"PadF4JM9E9TmDYl71fYMqQ==\"",
+          "last-modified": "Thu, 17 Dec 2026 15:34:25 GMT",
+          "x-cache": "CONFIG_NOCACHE"
+        }
+      },
+      {
+        "hash": "c57e12e7e238",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"PadF4JM9E9TmDYl71fYMqQ==\"",
+          "last-modified": "Thu, 17 Dec 2026 15:34:25 GMT",
+          "x-cache": "CONFIG_NOCACHE"
+        }
+      },
+      {
+        "hash": "c57e12e7e238",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"PadF4JM9E9TmDYl71fYMqQ==\"",
+          "last-modified": "Thu, 17 Dec 2026 15:34:25 GMT",
+          "x-cache": "CONFIG_NOCACHE"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

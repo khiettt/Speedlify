@@ -1,0 +1,422 @@
+{
+  "url": "https://labelstud.io/",
+  "name": "labelstud.io",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798755227845,
+  "date": "2026-12-31T22:13:47.845Z",
+  "runId": "2026-12-31T21-56-41-729Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 40179,
+  "error": null,
+  "variance": {
+    "min": 67,
+    "max": 69,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://labelstud.io/",
+    "finalUrl": "https://labelstud.io/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 69,
+      "accessibility": 89,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2302,
+      "lcp": 2884,
+      "si": 2811,
+      "tbt": 1168,
+      "tti": 18854,
+      "cls": 0.002,
+      "ttfb": 762,
+      "maxPotentialFid": 404,
+      "serverResponseTime": 90,
+      "networkRtt": 57.9,
+      "networkServerLatency": 276.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 264.8,
+      "elementRenderDelay": 257.6
+    },
+    "weight": {
+      "total": 2861849,
+      "requests": 109,
+      "mainDocument": 130097,
+      "byType": {
+        "total": {
+          "bytes": 2861849,
+          "requests": 107
+        },
+        "script": {
+          "bytes": 1625647,
+          "requests": 30
+        },
+        "image": {
+          "bytes": 1030843,
+          "requests": 35
+        },
+        "document": {
+          "bytes": 130335,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 33142,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 33022,
+          "requests": 36
+        },
+        "stylesheet": {
+          "bytes": 8860,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 2683918,
+          "requests": 99
+        }
+      },
+      "scripts": 30,
+      "stylesheets": 3,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 24,
+      "bytes": 2697941,
+      "mainThreadMs": 679.2,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 727314,
+          "mainThreadMs": 285.3,
+          "byType": {
+            "script": 727248,
+            "image": 66
+          },
+          "typedBytes": 727314
+        },
+        {
+          "entity": "sanity.io",
+          "bytes": 577698,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 577698
+          },
+          "typedBytes": 577698
+        },
+        {
+          "entity": "GitHub",
+          "bytes": 474661,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 448312,
+            "other": 26349
+          },
+          "typedBytes": 474661
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 308425,
+          "mainThreadMs": 119.6,
+          "byType": {
+            "script": 308388,
+            "image": 37
+          },
+          "typedBytes": 308425
+        },
+        {
+          "entity": "TikTok",
+          "bytes": 156959,
+          "mainThreadMs": 62.6,
+          "byType": {
+            "script": 154408,
+            "other": 2551
+          },
+          "typedBytes": 156959
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4376.8,
+      "byGroup": {
+        "scriptEvaluation": 2828.9,
+        "other": 615.7,
+        "scriptParseCompile": 410.9,
+        "styleLayout": 315.9,
+        "parseHTML": 87.9,
+        "paintCompositeRender": 77.8,
+        "garbageCollection": 39.6
+      },
+      "bootupMs": 2993.3,
+      "longTasks": 17,
+      "longestTaskMs": 404
+    },
+    "dom": {
+      "elements": 999,
+      "depth": 15,
+      "maxChildren": 176
+    },
+    "waste": {
+      "unusedJsBytes": 583904,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 67979,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 152,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 913447.0524999999,
+      "poorlyCachedCount": 34
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 22,
+      "failingNodes": 12,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 9
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 15
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 55
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2553,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T22:13:49.092Z",
+      "runtimeMs": 11197.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "6.3.2",
+      "source": "meta",
+      "raw": "Astro v6.3.2"
+    },
+    "probe": {
+      "metas": [
+        "Astro v6.3.2"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB72P9TTT4GQGNDT8R13EJHJ"
+    },
+    "violations": 13,
+    "passes": 1044,
+    "incomplete": 9,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 9,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".Badge[data-astro-cid-ianpvmcg=\"\"]",
+            "snippet": "<span class=\"Badge\" data-astro-cid-ianpvmcg=\"\">NEW</span>"
+          },
+          {
+            "selector": ".WordHighlight",
+            "snippet": "<span node=\"[object Object]\" index=\"1\" isinline=\"true\" data-astro-cid-jym5v2vw=\"true\" class=\"WordHighlight\"> data </span>"
+          },
+          {
+            "selector": "a[href$=\"#PIP\"] > .TabsLinksText.Eyebrow[data-astro-cid-xlvzfuxv=\"true\"]",
+            "snippet": "<span data-astro-cid-xlvzfuxv=\"true\" data-astro-cid-yzlqzfct=\"true\" class=\"Text Eyebrow TabsLinksText\"> PIP </span>"
+          },
+          {
+            "selector": "li:nth-child(1) > .ContributorsContributor[rel=\"noopener noreferrer\"][target=\"_blank\"] > .ContributorsGitHubAccount",
+            "snippet": "<span class=\"ContributorsGitHubAccount\">@nick-skriabin</span>"
+          },
+          {
+            "selector": "li:nth-child(2) > .ContributorsContributor[rel=\"noopener noreferrer\"][target=\"_blank\"] > .ContributorsGitHubAccount",
+            "snippet": "<span class=\"ContributorsGitHubAccount\">@carly-bartel</span>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#agentic-traces",
+            "snippet": "<h4 id=\"agentic-traces\" data-astro-cid-u4qoyrkz=\"true\" class=\"Heading XSmall\"> Agentic Traces </h4>"
+          },
+          {
+            "selector": ".Feature[data-astro-cid-i2flnzt3=\"\"]:nth-child(1) > .FeatureHeading[data-astro-cid-i2flnzt3=\"true\"]",
+            "snippet": "<h3 data-astro-cid-i2flnzt3=\"true\" data-astro-cid-u4qoyrkz=\"true\" class=\"Heading XSmall FeatureHeading\"> Programmable Interfaces </h3>"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".HeaderLogo",
+            "snippet": "<a href=\"/\" class=\"HeaderLogo\" arial-label=\"Homepage\" data-astro-cid-gfykqide=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".Alert",
+            "snippet": "<a href=\"https://humansignal.com/blog/we-built-courses-to-train-our-own-annotators/?__hstc=90244869.2773c006755752e40348abaa47dd399f.1798755230747.1798755230747.1798755230747.1&__hssc=90244869.4.1798…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f6a1e9de2aab",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"4eaa7f2137fb40fa899d21a8029aaf50-ssl\""
+        }
+      },
+      {
+        "hash": "f6a1e9de2aab",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "11",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535989",
+          "etag": "W/\"4eaa7f2137fb40fa899d21a8029aaf50-ssl\""
+        }
+      },
+      {
+        "hash": "f6a1e9de2aab",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "26",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535974",
+          "etag": "W/\"4eaa7f2137fb40fa899d21a8029aaf50-ssl\""
+        }
+      },
+      {
+        "hash": "a0f15dd2b66f",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535965",
+          "etag": "W/\"4eaa7f2137fb40fa899d21a8029aaf50-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

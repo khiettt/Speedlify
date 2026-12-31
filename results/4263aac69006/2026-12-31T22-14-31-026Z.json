@@ -1,0 +1,412 @@
+{
+  "url": "https://ledefile.renault.com/",
+  "name": "ledefile.renault.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798755271026,
+  "date": "2026-12-31T22:14:31.026Z",
+  "runId": "2026-12-31T21-56-41-729Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 74135,
+  "error": null,
+  "variance": {
+    "min": 37,
+    "max": 41,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://ledefile.renault.com/",
+    "finalUrl": "https://ledefile.renault.com/en/",
+    "redirect": {
+      "from": "https://ledefile.renault.com/",
+      "to": "https://ledefile.renault.com/en",
+      "chain": [
+        {
+          "url": "https://ledefile.renault.com/",
+          "status": 301
+        },
+        {
+          "url": "https://ledefile.renault.com/en/",
+          "status": 200
+        }
+      ],
+      "statuses": [
+        301
+      ],
+      "change": "path",
+      "permanent": true,
+      "schemeUpgrade": false,
+      "hops": 1
+    },
+    "statusCode": "ok",
+    "scores": {
+      "performance": 41,
+      "accessibility": 92,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2008,
+      "lcp": 13189,
+      "si": 8286,
+      "tbt": 1288,
+      "tti": 15013,
+      "cls": 0.025,
+      "ttfb": 719,
+      "maxPotentialFid": 286,
+      "serverResponseTime": 118,
+      "networkRtt": 0.5,
+      "networkServerLatency": 119.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 238.9,
+      "elementRenderDelay": 1090.4
+    },
+    "weight": {
+      "total": 8073494,
+      "requests": 168,
+      "mainDocument": 37575,
+      "byType": {
+        "total": {
+          "bytes": 8073494,
+          "requests": 168
+        },
+        "media": {
+          "bytes": 5267189,
+          "requests": 9
+        },
+        "script": {
+          "bytes": 1531428,
+          "requests": 108
+        },
+        "image": {
+          "bytes": 1018662,
+          "requests": 28
+        },
+        "font": {
+          "bytes": 122694,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 54793,
+          "requests": 17
+        },
+        "stylesheet": {
+          "bytes": 41153,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 37575,
+          "requests": 1
+        },
+        "third-party": {
+          "bytes": 1595655,
+          "requests": 21
+        }
+      },
+      "scripts": 108,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 1595676,
+      "mainThreadMs": 545.7,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 901886,
+          "mainThreadMs": 491.1,
+          "byType": {
+            "script": 901886
+          },
+          "typedBytes": 901886
+        },
+        {
+          "entity": "Optanon",
+          "bytes": 561203,
+          "mainThreadMs": 54.6,
+          "byType": {
+            "script": 131723,
+            "image": 385784,
+            "other": 43696
+          },
+          "typedBytes": 561203
+        },
+        {
+          "entity": "renaultgroup.com",
+          "bytes": 91532,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 91532
+          },
+          "typedBytes": 91532
+        },
+        {
+          "entity": "Vimeo",
+          "bytes": 40939,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 40939
+          },
+          "typedBytes": 40939
+        },
+        {
+          "entity": "Sentry",
+          "bytes": 95,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 95
+          },
+          "typedBytes": 95
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 17323.9,
+      "byGroup": {
+        "scriptEvaluation": 11072.8,
+        "other": 4155.1,
+        "styleLayout": 1105.7,
+        "paintCompositeRender": 508.8,
+        "scriptParseCompile": 280.7,
+        "garbageCollection": 102.6,
+        "parseHTML": 98.4
+      },
+      "bootupMs": 11307.5,
+      "longTasks": 20,
+      "longestTaskMs": 286
+    },
+    "dom": {
+      "elements": 1319,
+      "depth": 18,
+      "maxChildren": 27
+    },
+    "waste": {
+      "unusedJsBytes": 527643,
+      "unusedCssBytes": 48214,
+      "legacyJsBytes": 15510,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 921,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 207002.80000000002,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 26,
+      "failingNodes": 27,
+      "failing": [
+        {
+          "id": "aria-prohibited-attr",
+          "title": "Elements use prohibited ARIA attributes",
+          "weight": 7,
+          "nodes": 25
+        },
+        {
+          "id": "tabindex",
+          "title": "Some elements have a `[tabindex]` value greater than 0",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are not crawlable",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 869.2,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 65
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2560,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T22:14:51.420Z",
+      "runtimeMs": 18446.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.13",
+      "source": "meta",
+      "raw": "Astro v7.4.13"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.13"
+      ],
+      "marks": [
+        "astro",
+        "vue"
+      ],
+      "markVersions": {
+        "vue": "3.5.42"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "Varnish",
+      "detailIcon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "Varnish"
+    },
+    "violations": 28,
+    "passes": 655,
+    "incomplete": 29,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 25,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "g[aria-label=\"L\"][font-size=\"118\"][font-family=\"NouvelR\"]:nth-child(1)",
+            "snippet": "<g id=\"321\" transform=\"matrix(0.8999999761581421,0,0,0.8999999761581421,870,381.6000061035156)\" opacity=\"1\" fill=\"rgb(0,0,0)\" font-size=\"118\" font-family=\"NouvelR\" font-style=\"normal\" font-weight=\"70…"
+          },
+          {
+            "selector": "g[aria-label=\"E\"][font-size=\"118\"][font-family=\"NouvelR\"]:nth-child(2)",
+            "snippet": "<g id=\"320\" transform=\"matrix(0.8999999761581421,0,0,0.8999999761581421,870,381.6000061035156)\" opacity=\"1\" fill=\"rgb(0,0,0)\" font-size=\"118\" font-family=\"NouvelR\" font-style=\"normal\" font-weight=\"70…"
+          },
+          {
+            "selector": "g[aria-label=\"D\"]",
+            "snippet": "<g id=\"319\" transform=\"matrix(0.8999999761581421,0,0,0.8999999761581421,870,381.6000061035156)\" opacity=\"1\" fill=\"rgb(0,0,0)\" font-size=\"118\" font-family=\"NouvelR\" font-style=\"normal\" font-weight=\"70…"
+          },
+          {
+            "selector": "g[aria-label=\"É\"][font-size=\"118\"][font-family=\"NouvelR\"]:nth-child(4)",
+            "snippet": "<g id=\"318\" transform=\"matrix(0.8999999761581421,0,0,0.8999999761581421,870,381.6000061035156)\" opacity=\"1\" fill=\"rgb(0,0,0)\" font-size=\"118\" font-family=\"NouvelR\" font-style=\"normal\" font-weight=\"70…"
+          },
+          {
+            "selector": "g[aria-label=\"F\"]",
+            "snippet": "<g id=\"317\" transform=\"matrix(0.8999999761581421,0,0,0.8999999761581421,870,381.6000061035156)\" opacity=\"1\" fill=\"rgb(0,0,0)\" font-size=\"118\" font-family=\"NouvelR\" font-style=\"normal\" font-weight=\"70…"
+          }
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ot-cookie-policy-link",
+            "snippet": "<a class=\"ot-cookie-policy-link\" href=\"https://ledefile.renault.com/en/legal/cookies\" aria-label=\"More information about your privacy, opens in a new tab\" rel=\"noopener\" target=\"_blank\">Cookie Policy…"
+          }
+        ]
+      },
+      {
+        "id": "role-img-alt",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "[role=\"img\"] and [role=\"image\"] elements must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div[alt=\"Logo animé le défilé renault®\"]",
+            "snippet": "<div class=\"logo\" role=\"img\" alt=\"Logo animé le défilé renault®\" style=\"opacity: 1;\" data-v-38a502f2=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "tabindex",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements should not have tabindex greater than zero",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#scrollToMain",
+            "snippet": "<a id=\"scrollToMain\" href=\"#main\" tabindex=\"1\" data-v-c97d007e=\"\">go to main content</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "418bd1d0be2b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "722027"
+        }
+      },
+      {
+        "hash": "7f7615742193",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "722046"
+        }
+      },
+      {
+        "hash": "7f7615742193",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "722065"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
