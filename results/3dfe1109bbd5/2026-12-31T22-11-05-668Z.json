@@ -1,0 +1,425 @@
+{
+  "url": "https://liamhood.com/",
+  "name": "liamhood.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798755065668,
+  "date": "2026-12-31T22:11:05.668Z",
+  "runId": "2026-12-31T21-56-37-349Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 42302,
+  "error": null,
+  "variance": {
+    "min": 69,
+    "max": 85,
+    "spread": 16,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://liamhood.com/",
+    "finalUrl": "https://liamhood.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 84,
+      "accessibility": 96,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 2428,
+      "lcp": 2722,
+      "si": 2428,
+      "tbt": 367,
+      "tti": 8450,
+      "cls": 0,
+      "ttfb": 613,
+      "maxPotentialFid": 166,
+      "serverResponseTime": 7,
+      "networkRtt": 0.2,
+      "networkServerLatency": 197.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 8.5,
+      "resourceLoadDelay": 16.7,
+      "resourceLoadDuration": 35.1,
+      "elementRenderDelay": 55.4
+    },
+    "weight": {
+      "total": 4192682,
+      "requests": 38,
+      "mainDocument": 16863,
+      "byType": {
+        "total": {
+          "bytes": 4192682,
+          "requests": 38
+        },
+        "script": {
+          "bytes": 2518643,
+          "requests": 17
+        },
+        "stylesheet": {
+          "bytes": 1400483,
+          "requests": 5
+        },
+        "font": {
+          "bytes": 193241,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 47619,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 29555,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 3141,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 4127068,
+          "requests": 26
+        }
+      },
+      "scripts": 17,
+      "stylesheets": 5,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 719362,
+      "mainThreadMs": 168.1,
+      "top": [
+        {
+          "entity": "Google CDN",
+          "bytes": 367825,
+          "mainThreadMs": 108.1,
+          "byType": {
+            "other": 367825
+          },
+          "typedBytes": 367825
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 185779,
+          "mainThreadMs": 56.1,
+          "byType": {
+            "script": 185779
+          },
+          "typedBytes": 185779
+        },
+        {
+          "entity": "Adobe TypeKit",
+          "bytes": 159763,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 1222,
+            "font": 158541
+          },
+          "typedBytes": 159763
+        },
+        {
+          "entity": "Calendly",
+          "bytes": 4957,
+          "mainThreadMs": 2.9,
+          "byType": {
+            "script": 4957
+          },
+          "typedBytes": 4957
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 1038,
+          "mainThreadMs": 0.6,
+          "byType": {
+            "script": 1038
+          },
+          "typedBytes": 1038
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2173.1,
+      "byGroup": {
+        "scriptEvaluation": 1151.7,
+        "other": 548.8,
+        "styleLayout": 212.3,
+        "scriptParseCompile": 116.5,
+        "paintCompositeRender": 77.6,
+        "garbageCollection": 41.9,
+        "parseHTML": 24.3
+      },
+      "bootupMs": 1188.5,
+      "longTasks": 8,
+      "longestTaskMs": 166
+    },
+    "dom": {
+      "elements": 551,
+      "depth": 14,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 271028,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1514,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 70538.45833333333,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 32,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "autocomplete-valid",
+          "title": "`autocomplete` attributes are not used correctly",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 72
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2736,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T22:11:33.647Z",
+      "runtimeMs": 10528.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "5.18.0",
+      "source": "meta",
+      "raw": "Astro v5.18.0"
+    },
+    "probe": {
+      "metas": [
+        "Astro v5.18.0"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "iad1::xccb8-1798755103182-60d1f06fcc9a"
+    },
+    "violations": 10,
+    "passes": 752,
+    "incomplete": 14,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "autocomplete-valid",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "autocomplete attribute must be used correctly",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/autocomplete-valid?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#first-name",
+            "snippet": "<input id=\"first-name\" type=\"text\" class=\"border border-off-white/30 rounded-none focus:outline-none focus:border-off-white/70 bg-transparent text-gray-50 placeholder-off-white/80 px-3 py-2 w-full tr…"
+          },
+          {
+            "selector": "#last-name",
+            "snippet": "<input id=\"last-name\" type=\"text\" class=\"border border-off-white/30 rounded-none focus:outline-none focus:border-off-white/70 bg-transparent text-gray-50 placeholder-off-white/80 px-3 py-2 w-full tra…"
+          },
+          {
+            "selector": "#phone",
+            "snippet": "<input id=\"phone\" type=\"tel\" class=\"border border-off-wh...\" autocomplete=\"phone\" required=\"\" name=\"phone\" data-phone-input=\"\" pattern=\"[0-9]{3}-[0-9]{3}-[0...\" title=\"Phone number format:...\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-\\[0\\.65rem\\]",
+            "snippet": "<p class=\"mt-4 text-center text-[0.65rem] opacity-40\">"
+          },
+          {
+            "selector": ".hover\\:opacity-70[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(1)",
+            "snippet": "<a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline hover:opacity-70\">Privacy Policy</a>"
+          },
+          {
+            "selector": ".hover\\:opacity-70[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(2)",
+            "snippet": "<a href=\"https://policies.google.com/terms\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline hover:opacity-70\">Terms of Service</a>"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".-mx-5",
+            "snippet": "<ul class=\"-mx-5 flex max-w-[75rem] snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 [scrollbar-width:none] sm:mx-auto sm:grid sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:px-0 md:gap-8…"
+          },
+          {
+            "selector": ".overflow-y-auto",
+            "snippet": "<div class=\"flex-1 overflow-y-auto p-6\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "nav[data-nav=\"\"]",
+            "snippet": "<nav class=\"section-container border-dark-grey-2 z-50 mx-auto flex w-full items-center justify-between border-r border-b border-l py-5\" data-nav=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".py-4",
+            "snippet": "<a href=\"/#contact\" class=\"bg-accent-grey px-6 py-4 text-center font-sans text-sm tracking-widest text-white uppercase\" data-scroll-link=\"\" data-mobile-nav-link=\"\"> Book a Free Intro Call </a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "660a1419c03a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "936808",
+          "etag": "W/\"ee1ccf6f5af9f440b7252cc565fbd160\"",
+          "last-modified": "Mon, 21 Dec 2026 01:57:38 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "660a1419c03a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "936824",
+          "etag": "W/\"ee1ccf6f5af9f440b7252cc565fbd160\"",
+          "last-modified": "Mon, 21 Dec 2026 01:57:38 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "660a1419c03a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "936835",
+          "etag": "W/\"ee1ccf6f5af9f440b7252cc565fbd160\"",
+          "last-modified": "Mon, 21 Dec 2026 01:57:38 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "660a1419c03a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"ee1ccf6f5af9f440b7252cc565fbd160\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

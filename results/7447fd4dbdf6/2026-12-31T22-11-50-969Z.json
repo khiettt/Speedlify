@@ -1,0 +1,351 @@
+{
+  "url": "https://limpbizkit.com/",
+  "name": "limpbizkit.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798755110969,
+  "date": "2026-12-31T22:11:50.969Z",
+  "runId": "2026-12-31T21-56-37-349Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 32824,
+  "error": null,
+  "variance": {
+    "min": 58,
+    "max": 64,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://limpbizkit.com/",
+    "finalUrl": "https://limpbizkit.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 64,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2370,
+      "lcp": 58672,
+      "si": 2370,
+      "tbt": 348,
+      "tti": 58672,
+      "cls": 0,
+      "ttfb": 694,
+      "maxPotentialFid": 213,
+      "serverResponseTime": 121,
+      "networkRtt": 61.1,
+      "networkServerLatency": 129.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 294.6,
+      "resourceLoadDelay": 9.5,
+      "resourceLoadDuration": 516.2,
+      "elementRenderDelay": 174.8
+    },
+    "weight": {
+      "total": 11625977,
+      "requests": 33,
+      "mainDocument": 27811,
+      "byType": {
+        "total": {
+          "bytes": 11625362,
+          "requests": 31
+        },
+        "image": {
+          "bytes": 11040141,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 460441,
+          "requests": 8
+        },
+        "stylesheet": {
+          "bytes": 52269,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 39363,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 30484,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 2664,
+          "requests": 7
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 501215,
+          "requests": 20
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 3,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 495458,
+      "mainThreadMs": 146.7,
+      "top": [
+        {
+          "entity": "Facebook",
+          "bytes": 253426,
+          "mainThreadMs": 86.8,
+          "byType": {
+            "script": 253406,
+            "image": 20
+          },
+          "typedBytes": 253426
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 151848,
+          "mainThreadMs": 52.8,
+          "byType": {
+            "script": 151848
+          },
+          "typedBytes": 151848
+        },
+        {
+          "entity": "The Trade Desk",
+          "bytes": 48409,
+          "mainThreadMs": 6.7,
+          "byType": {
+            "script": 48060,
+            "other": 349
+          },
+          "typedBytes": 48409
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 41732,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 2369,
+            "font": 39363
+          },
+          "typedBytes": 41732
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 22,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 22
+          },
+          "typedBytes": 22
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1152.5,
+      "byGroup": {
+        "scriptEvaluation": 536.7,
+        "other": 347.7,
+        "styleLayout": 116.5,
+        "scriptParseCompile": 100.1,
+        "paintCompositeRender": 20.4,
+        "garbageCollection": 17.2,
+        "parseHTML": 13.8
+      },
+      "bootupMs": 603.5,
+      "longTasks": 5,
+      "longestTaskMs": 213
+    },
+    "dom": {
+      "elements": 185,
+      "depth": 10,
+      "maxChildren": 11
+    },
+    "waste": {
+      "unusedJsBytes": 186425,
+      "unusedCssBytes": 16885,
+      "legacyJsBytes": 10920,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2559,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 11369069.966666667,
+      "poorlyCachedCount": 15
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 7
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 22
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2703.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T22:11:52.239Z",
+      "runtimeMs": 13149.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "nginx",
+      "detailIcon": "Nginx",
+      "source": "server"
+    },
+    "headers": {
+      "server": "nginx",
+      "x-powered-by": "PleskLin"
+    },
+    "violations": 3,
+    "passes": 131,
+    "incomplete": 1,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h1",
+            "snippet": "<h1 class=\"sr-only\" data-astro-cid-lcdefpme=\"\">Limp Bizkit — Official Site</h1>"
+          },
+          {
+            "selector": ".lb-logo-spray",
+            "snippet": "<img class=\"lb-logo-spray\" src=\"/assets/img/boombox/lb-logo-spray.png\" alt=\"Limp Bizkit\" draggable=\"false\" data-astro-cid-2reevcse=\"\">"
+          },
+          {
+            "selector": "#lb-boombox",
+            "snippet": "<div class=\"lb-boombox\" id=\"lb-boombox\" data-state=\"closed\" data-astro-cid-2reevcse=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8be5fe667677",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6ae896f4-6bfa\"",
+          "last-modified": "Mon, 02 Nov 2026 13:58:12 GMT"
+        }
+      },
+      {
+        "hash": "8be5fe667677",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6ae896f4-6bfa\"",
+          "last-modified": "Mon, 02 Nov 2026 13:58:12 GMT"
+        }
+      },
+      {
+        "hash": "8be5fe667677",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6ae896f4-6bfa\"",
+          "last-modified": "Mon, 02 Nov 2026 13:58:12 GMT"
+        }
+      },
+      {
+        "hash": "8be5fe667677",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"6ae896f4-6bfa\"",
+          "last-modified": "Mon, 02 Nov 2026 13:58:12 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
