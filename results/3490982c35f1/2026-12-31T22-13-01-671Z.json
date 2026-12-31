@@ -1,0 +1,486 @@
+{
+  "url": "https://mrvast.com/",
+  "name": "mrvast.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798755181671,
+  "date": "2026-12-31T22:13:01.671Z",
+  "runId": "2026-12-31T21-56-37-172Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 35693,
+  "error": null,
+  "variance": {
+    "min": 66,
+    "max": 80,
+    "spread": 14,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://mrvast.com/",
+    "finalUrl": "https://mrvast.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 80,
+      "accessibility": 79,
+      "best-practices": 69,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2351,
+      "lcp": 4551,
+      "si": 3300,
+      "tbt": 30,
+      "tti": 6408,
+      "cls": 0,
+      "ttfb": 622,
+      "maxPotentialFid": 77,
+      "serverResponseTime": 23,
+      "networkRtt": 0.9,
+      "networkServerLatency": 21.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 25.4,
+      "resourceLoadDelay": 9.3,
+      "resourceLoadDuration": 104.8,
+      "elementRenderDelay": 48
+    },
+    "weight": {
+      "total": 5681118,
+      "requests": 87,
+      "mainDocument": 22364,
+      "byType": {
+        "total": {
+          "bytes": 5681118,
+          "requests": 87
+        },
+        "image": {
+          "bytes": 4248288,
+          "requests": 39
+        },
+        "script": {
+          "bytes": 1110224,
+          "requests": 24
+        },
+        "document": {
+          "bytes": 148222,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 96655,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 72242,
+          "requests": 7
+        },
+        "other": {
+          "bytes": 5487,
+          "requests": 9
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1292115,
+          "requests": 30
+        }
+      },
+      "scripts": 24,
+      "stylesheets": 7,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 2405.9,
+      "byGroup": {
+        "other": 956.5,
+        "scriptEvaluation": 653.3,
+        "styleLayout": 526,
+        "paintCompositeRender": 177.8,
+        "parseHTML": 78.9,
+        "garbageCollection": 8.7,
+        "scriptParseCompile": 4.7
+      },
+      "bootupMs": 522,
+      "longTasks": 3,
+      "longestTaskMs": 77
+    },
+    "dom": {
+      "elements": 646,
+      "depth": 13,
+      "maxChildren": 29
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 38685.61875,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 27,
+      "failingNodes": 19,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 9
+        },
+        {
+          "id": "listitem",
+          "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+          "weight": 7,
+          "nodes": 7
+        },
+        {
+          "id": "frame-title",
+          "title": "`<frame>` or `<iframe>` elements do not have a title",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 1
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 3
+        },
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 6
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 6,
+      "baselineLimitedFeatures": 49
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2737,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T22:13:14.469Z",
+      "runtimeMs": 10276.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.5.1",
+      "source": "meta",
+      "raw": "Astro v7.5.1"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.5.1"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB72MRZKP2GCA6FWB7SN6A6D"
+    },
+    "violations": 26,
+    "passes": 844,
+    "incomplete": 27,
+    "violationRules": 9,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 9,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#introTarget > .word:nth-child(1)",
+            "snippet": "<div class=\"word\" style=\"display: inline-block;\">Who</div>"
+          },
+          {
+            "selector": "#introTarget > .word:nth-child(2)",
+            "snippet": "<div class=\"word\" style=\"display: inline-block;\">is</div>"
+          },
+          {
+            "selector": "#introTarget > .word:nth-child(3)",
+            "snippet": "<div class=\"word\" style=\"display: inline-block;\">Mr</div>"
+          },
+          {
+            "selector": "#introTarget > .word:nth-child(4)",
+            "snippet": "<div class=\"word\" style=\"display: inline-block;\">Vast?</div>"
+          },
+          {
+            "selector": ".intro[data-blend=\"difference\"][data-astro-cid-eczmuc6j=\"\"]:nth-child(13) > .flow[data-astro-cid-eczmuc6j=\"\"] > .red[data-astro-cid-eczmuc6j=\"true\"][data-astro-cid-oaxrxw2l=\"true\"]",
+            "snippet": "<h3 class=\"red\" data-astro-cid-oaxrxw2l=\"true\" data-astro-cid-eczmuc6j=\"true\">HENGE</h3>"
+          }
+        ]
+      },
+      {
+        "id": "listitem",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "<li> elements must be contained in a <ul> or <ol>",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".marquee--reverse.marquee[data-astro-cid-wpvy4v7s=\"\"]:nth-child(1) > li:nth-child(1)",
+            "snippet": "<li class=\"no-mo marquee__group\" data-astro-cid-wpvy4v7s=\"\">"
+          },
+          {
+            "selector": ".marquee[data-astro-cid-wpvy4v7s=\"\"]:nth-child(2) > li:nth-child(1)",
+            "snippet": "<li class=\"no-mo marquee__group\" data-astro-cid-wpvy4v7s=\"\">"
+          },
+          {
+            "selector": ".marquee--reverse.marquee[data-astro-cid-wpvy4v7s=\"\"]:nth-child(3) > li:nth-child(1)",
+            "snippet": "<li class=\"no-mo marquee__group\" data-astro-cid-wpvy4v7s=\"\"><a href=\"#discography\" data-astro-cid-wpvy4v7s=\"\"><span data-astro-cid-wpvy4v7s=\"\">discography</span></a><a href=\"#discography\" data-astro-…"
+          },
+          {
+            "selector": ".marquee[data-astro-cid-wpvy4v7s=\"\"]:nth-child(4) > li:nth-child(1)",
+            "snippet": "<li class=\"no-mo marquee__group\" data-astro-cid-wpvy4v7s=\"\">"
+          },
+          {
+            "selector": ".marquee--reverse.marquee[data-astro-cid-wpvy4v7s=\"\"]:nth-child(5) > li:nth-child(1)",
+            "snippet": "<li class=\"no-mo marquee__group\" data-astro-cid-wpvy4v7s=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "nodes": 2,
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#youtube > iframe >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=d5RU1gJIyRg\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">M…"
+          },
+          {
+            "selector": ".story > iframe >>> .ytmVideoInfoVideoTitle",
+            "snippet": "<a class=\"ytmVideoInfoVideoTitle\" aria-level=\"2\" href=\"https://www.youtube.com/watch?v=yMRLi1sWPGY\"><span class=\"ytAttributedStringHost ytmVideoInfoLink ytAttributedStringWhiteSpaceNoWrap\" style=\"\">S…"
+          }
+        ]
+      },
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#youtube > iframe >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player ytp-hide-controls ytp-exp-bottom-control-flexbox ytp-modern-caption ytp-livebadge-color unstarted-mode ytp-small-mode\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/pl…"
+          },
+          {
+            "selector": ".story > iframe >>> #movie_player",
+            "snippet": "<div class=\"html5-video-player y...\" tabindex=\"\" id=\"movie_player\" data-version=\"/s/player/e03ac44d/p...\" aria-label=\"YouTube Video Player\">"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 2,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#youtube > iframe >>> .ytmVideoInfoChannelAvatar",
+            "snippet": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspect…"
+          },
+          {
+            "selector": ".story > iframe >>> .ytmVideoInfoChannelAvatar",
+            "snippet": "<button class=\"ytmVideoInfoLink ytmVideoInfoChannelAvatar\"><img class=\"ytCoreImageHost ytmVideoInfoChannelLogo ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspect…"
+          }
+        ]
+      },
+      {
+        "id": "frame-title",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Frames must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#youtube > iframe",
+            "snippet": "<iframe allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" frameborder=\"0\" src=\"https://www.youtube.com/embed/d5RU1gJIyRg?si=FCiNutbza…"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 1,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "img[alt=\" \"]",
+            "snippet": "<img alt=\" \" decoding=\"async\" height=\"1744\" loading=\"lazy\" src=\"/assets/intro_bg.BQ7...\" width=\"4194\" sizes=\"(max-width: 360px) 2...\" srcset=\"/assets/intro_bg.BQ7...\" data-astro-cid-vn7hw...=\"true\">"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#nav-list",
+            "snippet": "<ul class=\"nav-list\" data-astro-cid-wpvy4v7s=\"\" data-visible=\"false\" id=\"nav-list\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".swiper-container",
+            "snippet": "<div class=\"no-mo swiper-container\" data-astro-cid-mfmfvkfu=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "a07cf78fc234",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"9ee8c9ea75231a36e84fc01157def49f-ssl\""
+        }
+      },
+      {
+        "hash": "a07cf78fc234",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "11",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535989",
+          "etag": "W/\"9ee8c9ea75231a36e84fc01157def49f-ssl\""
+        }
+      },
+      {
+        "hash": "a07cf78fc234",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "22",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535978",
+          "etag": "W/\"9ee8c9ea75231a36e84fc01157def49f-ssl\""
+        }
+      },
+      {
+        "hash": "a07cf78fc234",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535969",
+          "etag": "W/\"9ee8c9ea75231a36e84fc01157def49f-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

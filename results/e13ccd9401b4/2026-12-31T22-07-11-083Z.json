@@ -1,0 +1,361 @@
+{
+  "url": "https://docs.warp.dev/",
+  "name": "docs.warp.dev",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798754831083,
+  "date": "2026-12-31T22:07:11.083Z",
+  "runId": "2026-12-31T21-56-37-172Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 28480,
+  "error": null,
+  "variance": {
+    "min": 64,
+    "max": 85,
+    "spread": 21,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://docs.warp.dev/",
+    "finalUrl": "https://docs.warp.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 84,
+      "accessibility": 96,
+      "best-practices": 73,
+      "seo": 92,
+      "agentic-browsing": 73
+    },
+    "timings": {
+      "fcp": 1194,
+      "lcp": 1194,
+      "si": 2074,
+      "tbt": 630,
+      "tti": 10608,
+      "cls": 0.002,
+      "ttfb": 639,
+      "maxPotentialFid": 409,
+      "serverResponseTime": 21,
+      "networkRtt": 21,
+      "networkServerLatency": 171.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 125.5,
+      "elementRenderDelay": 212.9
+    },
+    "weight": {
+      "total": 1380959,
+      "requests": 46,
+      "mainDocument": 35479,
+      "byType": {
+        "total": {
+          "bytes": 1380959,
+          "requests": 46
+        },
+        "script": {
+          "bytes": 1160195,
+          "requests": 26
+        },
+        "font": {
+          "bytes": 82992,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 68959,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 64267,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 2294,
+          "requests": 9
+        },
+        "image": {
+          "bytes": 2252,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1037915,
+          "requests": 16
+        }
+      },
+      "scripts": 26,
+      "stylesheets": 6,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 936896,
+      "mainThreadMs": 242.3,
+      "top": [
+        {
+          "entity": "kapa.ai",
+          "bytes": 455650,
+          "mainThreadMs": 126,
+          "byType": {
+            "script": 455399,
+            "other": 251
+          },
+          "typedBytes": 455650
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 368324,
+          "mainThreadMs": 90.6,
+          "byType": {
+            "other": 368324
+          },
+          "typedBytes": 368324
+        },
+        {
+          "entity": "rudderlabs.com",
+          "bytes": 60715,
+          "mainThreadMs": 24.5,
+          "byType": {
+            "script": 60715
+          },
+          "typedBytes": 60715
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 49746,
+          "mainThreadMs": 0.3,
+          "byType": {
+            "stylesheet": 1454,
+            "font": 48292
+          },
+          "typedBytes": 49746
+        },
+        {
+          "entity": "rudderstack.com",
+          "bytes": 1382,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "other": 1382
+          },
+          "typedBytes": 1382
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2399.7,
+      "byGroup": {
+        "scriptEvaluation": 1449,
+        "other": 429.9,
+        "styleLayout": 206.1,
+        "scriptParseCompile": 199.4,
+        "garbageCollection": 46.4,
+        "parseHTML": 41.9,
+        "paintCompositeRender": 27.1
+      },
+      "bootupMs": 1509.1,
+      "longTasks": 10,
+      "longestTaskMs": 409
+    },
+    "dom": {
+      "elements": 1067,
+      "depth": 19,
+      "maxChildren": 26
+    },
+    "waste": {
+      "unusedJsBytes": 523309,
+      "unusedCssBytes": 46131,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 6490,
+      "renderBlockingMs": 171,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 417674.2833333333,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 25,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "aria-hidden-focus",
+          "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 1
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 49
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2684,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T22:07:12.338Z",
+      "runtimeMs": 8206.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.14",
+      "source": "meta",
+      "raw": "Astro v7.4.14"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.14",
+        "Starlight v0.41.4"
+      ],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "sfo1::8f6c6-1798754856238-1da580ef76ca"
+    },
+    "violations": 1,
+    "passes": 465,
+    "incomplete": 0,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "ARIA hidden element must not be focusable or contain focusable elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".llms-directive",
+            "snippet": "<div class=\"llms-directive sr-only astro-wwttrs33\" aria-hidden=\"true\">For the complete documentation in markdown, see <a href=\"/llms.txt\" class=\"astro-wwttrs33\">llms.txt</a>. Markdown versions of eac…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "92bc08056ef6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7511",
+          "etag": "W/\"0a9f915b5173e17eb44b5ac1f6973599\"",
+          "last-modified": "Thu, 31 Dec 2026 20:02:01 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "92bc08056ef6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7519",
+          "etag": "W/\"0a9f915b5173e17eb44b5ac1f6973599\"",
+          "last-modified": "Thu, 31 Dec 2026 20:02:01 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "92bc08056ef6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "7528",
+          "etag": "W/\"0a9f915b5173e17eb44b5ac1f6973599\"",
+          "last-modified": "Thu, 31 Dec 2026 20:02:01 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "92bc08056ef6",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"0a9f915b5173e17eb44b5ac1f6973599\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

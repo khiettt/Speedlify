@@ -1,0 +1,343 @@
+{
+  "url": "https://docs.duendesoftware.com/",
+  "name": "docs.duendesoftware.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798754796894,
+  "date": "2026-12-31T22:06:36.894Z",
+  "runId": "2026-12-31T21-56-37-172Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 31188,
+  "error": null,
+  "variance": {
+    "min": 62,
+    "max": 76,
+    "spread": 14,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://docs.duendesoftware.com/",
+    "finalUrl": "https://docs.duendesoftware.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 75,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2734,
+      "lcp": 2734,
+      "si": 3552,
+      "tbt": 620,
+      "tti": 19505,
+      "cls": 0,
+      "ttfb": 704,
+      "maxPotentialFid": 395,
+      "serverResponseTime": 207,
+      "networkRtt": 4.6,
+      "networkServerLatency": 104.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 209.2,
+      "elementRenderDelay": 379.3
+    },
+    "weight": {
+      "total": 3225526,
+      "requests": 45,
+      "mainDocument": 20453,
+      "byType": {
+        "total": {
+          "bytes": 3209617,
+          "requests": 44
+        },
+        "script": {
+          "bytes": 2817241,
+          "requests": 19
+        },
+        "other": {
+          "bytes": 225581,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 101060,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 31924,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 20453,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 13358,
+          "requests": 9
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1027185,
+          "requests": 28
+        }
+      },
+      "scripts": 19,
+      "stylesheets": 3,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 1027226,
+      "mainThreadMs": 308.7,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 675763,
+          "mainThreadMs": 231.1,
+          "byType": {
+            "script": 675763
+          },
+          "typedBytes": 675763
+        },
+        {
+          "entity": "Hubspot",
+          "bytes": 343022,
+          "mainThreadMs": 74.3,
+          "byType": {
+            "script": 335608,
+            "other": 5008,
+            "image": 2406
+          },
+          "typedBytes": 343022
+        },
+        {
+          "entity": "ahrefs.com",
+          "bytes": 5122,
+          "mainThreadMs": 2.5,
+          "byType": {
+            "script": 5122
+          },
+          "typedBytes": 5122
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 3137,
+          "mainThreadMs": 0.8,
+          "byType": {
+            "script": 3137
+          },
+          "typedBytes": 3137
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 105,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 64,
+            "other": 41
+          },
+          "typedBytes": 105
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2949,
+      "byGroup": {
+        "scriptEvaluation": 1452.2,
+        "other": 962.9,
+        "styleLayout": 225.9,
+        "scriptParseCompile": 181.3,
+        "paintCompositeRender": 53.4,
+        "parseHTML": 39.4,
+        "garbageCollection": 33.8
+      },
+      "bootupMs": 1504,
+      "longTasks": 11,
+      "longestTaskMs": 459
+    },
+    "dom": {
+      "elements": 556,
+      "depth": 17,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 2178055,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 13353,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 323585.135,
+      "poorlyCachedCount": 8
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 29,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 54
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2621.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T22:06:48.924Z",
+      "runtimeMs": 8806.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.5.2",
+      "source": "meta",
+      "raw": "Astro v7.5.2"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.5.2",
+        "Starlight v0.43.4"
+      ],
+      "marks": [
+        "astro",
+        "svelte",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "Kestrel",
+      "detailIcon": "Dotnet",
+      "source": "server"
+    },
+    "headers": {
+      "server": "Kestrel",
+      "via": "1.1 3364d01d27e5eefe2ce5d7ce499e55b2.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "dNyk4Bq12r6hUD7H44PSVTz_4ySo7ILgTtlZ07NBJiBNv8bZSGOfkA=="
+    },
+    "violations": 1,
+    "passes": 754,
+    "incomplete": 4,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "pre",
+            "snippet": "<pre data-commands=\"\" data-astro-cid-dcwno5ig=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "bd4b006fc7e9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "bd4b006fc7e9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "bd4b006fc7e9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "bd4b006fc7e9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "x-cache": "Miss from cloudfront"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

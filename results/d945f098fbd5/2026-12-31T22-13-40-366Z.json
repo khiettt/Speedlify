@@ -1,0 +1,331 @@
+{
+  "url": "https://nordvpn.com/",
+  "name": "nordvpn.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798755220366,
+  "date": "2026-12-31T22:13:40.366Z",
+  "runId": "2026-12-31T21-56-37-172Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 31406,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 78,
+    "max": 86,
+    "spread": 8,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://nordvpn.com/",
+    "finalUrl": "https://nordvpn.com/",
+    "redirect": null,
+    "statusCode": "error",
+    "scores": {
+      "performance": 78,
+      "accessibility": 93,
+      "best-practices": 96,
+      "seo": 36,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 943,
+      "lcp": 943,
+      "si": 943,
+      "tbt": 1061,
+      "tti": 5147,
+      "cls": 0.004,
+      "ttfb": 465,
+      "maxPotentialFid": 381,
+      "serverResponseTime": 15,
+      "networkRtt": 10.7,
+      "networkServerLatency": 74.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 32.4,
+      "elementRenderDelay": 249.8
+    },
+    "weight": {
+      "total": 1954455,
+      "requests": 20,
+      "mainDocument": 7596,
+      "byType": {
+        "total": {
+          "bytes": 1949614,
+          "requests": 12
+        },
+        "other": {
+          "bytes": 1306720,
+          "requests": 6
+        },
+        "script": {
+          "bytes": 324478,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 309851,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 8565,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1506025,
+          "requests": 7
+        }
+      },
+      "scripts": 8,
+      "stylesheets": 0,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 29625,
+      "mainThreadMs": 12.5,
+      "top": [
+        {
+          "entity": "cloudflare.com",
+          "bytes": 29625,
+          "mainThreadMs": 12.5,
+          "byType": {
+            "script": 29625
+          },
+          "typedBytes": 29625
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1789,
+      "byGroup": {
+        "scriptEvaluation": 1436.8,
+        "other": 194.3,
+        "scriptParseCompile": 77.1,
+        "garbageCollection": 41.9,
+        "styleLayout": 22.7,
+        "parseHTML": 9.1,
+        "paintCompositeRender": 7
+      },
+      "bootupMs": 1511.8,
+      "longTasks": 8,
+      "longestTaskMs": 381
+    },
+    "dom": {
+      "elements": 36,
+      "depth": 8,
+      "maxChildren": 7
+    },
+    "waste": {
+      "unusedJsBytes": 56489,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 2392,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "meta-refresh",
+          "title": "The document uses `<meta http-equiv=\"refresh\">`",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 16,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 4,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "weight": 4.043478260869565,
+          "nodes": 1
+        },
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has unsuccessful HTTP status code",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 1,
+      "protocol": "http/1.1",
+      "legacyHttpRequests": 0,
+      "redirectMs": 764.7,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 36
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2720,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T22:13:56.957Z",
+      "runtimeMs": 7416.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "solid"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a72ca2b06b945565-LAX",
+      "server": "cloudflare"
+    },
+    "violations": 5,
+    "passes": 2661,
+    "incomplete": 50,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 4,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "p[data-hk=\"s3000100\"]",
+            "snippet": "<p data-hk=\"s3000100\" class=\"flex gap-1\"><slot data-hk=\"s3000101\" name=\"IPText\"><astro-slot name=\"IPText\">Your IP:</astro-slot></slot><span data-hk=\"s3000102\">20.168.94.70</span></p>"
+          },
+          {
+            "selector": "p[data-hk=\"s3000200\"]",
+            "snippet": "<p data-hk=\"s3000200\" class=\"\">·</p>"
+          },
+          {
+            "selector": "span[data-hk=\"s3000501\"]",
+            "snippet": "<span data-hk=\"s3000501\" slot=\"statusText\"><!--$--><astro-slot name=\"statusText\">Your Status:</astro-slot><!--/--> </span>"
+          },
+          {
+            "selector": "a[data-ga-slug=\"Unprotected\"]",
+            "snippet": "<a data-ga-slug=\"Unprotected\" class=\"align-bottom transition-colors ease-out focus-visible:outline-none focus-visible:shadow-focus text-accent hover:text-accent-active active:text-accent\" href=\"/pric…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#EffectiveDigitalSecurity_03",
+            "snippet": "<aside data-section=\"EffectiveDigitalSecurity\" data-has-heading=\"false\" class=\"group/section has-[.overflow-layout]:overflow-hidden\" data-index=\"3\" id=\"EffectiveDigitalSecurity_03\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "ddf08c046d4b",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "MISS",
+          "last-modified": "Fri, 18 Dec 2026 12:19:17 GMT"
+        }
+      },
+      {
+        "hash": "d0b8c2e5722a",
+        "nonce": "6f9d6da22d2e",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
