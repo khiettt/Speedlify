@@ -1,0 +1,396 @@
+{
+  "url": "https://vuejs.org/",
+  "name": "Vue",
+  "group": "dev-tooling",
+  "groupName": "Developer Tooling",
+  "timestamp": 1798731614639,
+  "date": "2026-12-31T15:40:14.639Z",
+  "runId": "2026-12-31T15-26-51-548Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 42039,
+  "error": null,
+  "variance": {
+    "min": 90,
+    "max": 90,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://vuejs.org/",
+    "finalUrl": "https://vuejs.org/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 90,
+      "accessibility": 91,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 90
+    },
+    "timings": {
+      "fcp": 1838,
+      "lcp": 1838,
+      "si": 1838,
+      "tbt": 83,
+      "tti": 2842,
+      "cls": 0.175,
+      "ttfb": 613,
+      "maxPotentialFid": 129,
+      "serverResponseTime": 8,
+      "networkRtt": 0,
+      "networkServerLatency": 66
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 9.8,
+      "elementRenderDelay": 108.3
+    },
+    "weight": {
+      "total": 220637,
+      "requests": 25,
+      "mainDocument": 11987,
+      "byType": {
+        "total": {
+          "bytes": 220637,
+          "requests": 25
+        },
+        "script": {
+          "bytes": 78188,
+          "requests": 13
+        },
+        "font": {
+          "bytes": 71767,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 39502,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 18758,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 11987,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 435,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 11583,
+          "requests": 5
+        }
+      },
+      "scripts": 13,
+      "stylesheets": 3,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 11583,
+      "mainThreadMs": 9.6,
+      "top": [
+        {
+          "entity": "bitterbrains.com",
+          "bytes": 7546,
+          "mainThreadMs": 7.4,
+          "byType": {
+            "script": 6937,
+            "other": 609
+          },
+          "typedBytes": 7546
+        },
+        {
+          "entity": "Fathom Analytics",
+          "bytes": 3215,
+          "mainThreadMs": 1.8,
+          "byType": {
+            "script": 2780,
+            "image": 435
+          },
+          "typedBytes": 3215
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 822,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 822
+          },
+          "typedBytes": 822
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 535.8,
+      "byGroup": {
+        "scriptEvaluation": 228.6,
+        "other": 178.8,
+        "styleLayout": 78.4,
+        "parseHTML": 21.8,
+        "paintCompositeRender": 19.1,
+        "scriptParseCompile": 9.1
+      },
+      "bootupMs": 188,
+      "longTasks": 2,
+      "longestTaskMs": 129
+    },
+    "dom": {
+      "elements": 565,
+      "depth": 18,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 34752,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 3371,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1074,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 4717.16,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 26,
+      "failingNodes": 12,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 10
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 16
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2560,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T15:40:22.999Z",
+      "runtimeMs": 6373.3
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127,
+    "elementRenderDelay": 1514.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "vitepress",
+      "name": "VitePress",
+      "icon": "Vitepress",
+      "version": "2.0.0",
+      "source": "meta",
+      "raw": "VitePress v2.0.0-alpha.17"
+    },
+    "probe": {
+      "metas": [
+        "VitePress v2.0.0-alpha.17"
+      ],
+      "marks": [
+        "vitepress",
+        "vue"
+      ],
+      "markVersions": {
+        "vue": "3.5.45"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB6C5SGW7GZ7N3V96HQC9JT7"
+    },
+    "violations": 13,
+    "passes": 473,
+    "incomplete": 2,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 10,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".description",
+            "snippet": "<p class=\"description\" data-v-7d4b747f=\"\"> An approachable, performant and versatile framework for building web user interfaces. </p>"
+          },
+          {
+            "selector": "#vuemastery-action",
+            "snippet": "<a id=\"vuemastery-action\" class=\"why-vue\" href=\"javascript:;\" data-v-bf2d099b=\"\">"
+          },
+          {
+            "selector": "a[href$=\"sponsor/#tier-benefits\"]",
+            "snippet": "<a href=\"/sponsor/#tier-benefits\" data-v-7d4b747f=\"\"> Special Sponsor slot is now vacant - Inquire now </a>"
+          },
+          {
+            "selector": ".vt-box[data-v-7d4b747f=\"\"]:nth-child(1) > p",
+            "snippet": "<p data-v-7d4b747f=\"\"> A rich, incrementally adoptable ecosystem that scales between a library and a full-featured framework. </p>"
+          },
+          {
+            "selector": ".vt-box[data-v-7d4b747f=\"\"]:nth-child(2) > p",
+            "snippet": "<p data-v-7d4b747f=\"\"> Builds on top of standard HTML, CSS and JavaScript with intuitive API and world-class documentation. </p>"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".sitemap-col:nth-child(1) > h4",
+            "snippet": "<h4>Docs</h4>"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[data-v-d85f39a1=\"\"][rel=\"noopener noreferrer\"][target=\"_blank\"]",
+            "snippet": "<a class=\"vt-link link link\" href=\"https://opensource.org/licenses/MIT\" target=\"_blank\" rel=\"noopener noreferrer\" data-v-d85f39a1=\"\"><!--[-->MIT License<!--]--><!----><!----></a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".VPFooter",
+            "snippet": "<div class=\"VPFooter\" data-v-d85f39a1=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "2afd70fccf0e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "257",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535743",
+          "etag": "W/\"8990d65cfdb0d8fce56ef4b3c72d39eb-ssl\""
+        }
+      },
+      {
+        "hash": "2afd70fccf0e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "264",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535736",
+          "etag": "W/\"8990d65cfdb0d8fce56ef4b3c72d39eb-ssl\""
+        }
+      },
+      {
+        "hash": "2afd70fccf0e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "270",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535730",
+          "etag": "W/\"8990d65cfdb0d8fce56ef4b3c72d39eb-ssl\""
+        }
+      },
+      {
+        "hash": "2afd70fccf0e",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "277",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535723",
+          "etag": "W/\"8990d65cfdb0d8fce56ef4b3c72d39eb-ssl\""
+        }
+      },
+      {
+        "hash": "fcd0e54301a8",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535998",
+          "etag": "W/\"a3c96b60205ee4a5e636e6841ebf9fd3-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
