@@ -1,0 +1,302 @@
+{
+  "url": "https://flag.london/",
+  "name": "flag.london",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798754656873,
+  "date": "2026-12-31T22:04:16.873Z",
+  "runId": "2026-12-31T21-56-34-164Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23929,
+  "error": null,
+  "variance": {
+    "min": 91,
+    "max": 95,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://flag.london/",
+    "finalUrl": "https://flag.london/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 94,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2369,
+      "lcp": 2369,
+      "si": 2369,
+      "tbt": 93,
+      "tti": 4781,
+      "cls": 0.002,
+      "ttfb": 605,
+      "maxPotentialFid": 128,
+      "serverResponseTime": 109,
+      "networkRtt": 0.1,
+      "networkServerLatency": 110.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 110.1,
+      "resourceLoadDelay": 8.9,
+      "resourceLoadDuration": 40,
+      "elementRenderDelay": 227.1
+    },
+    "weight": {
+      "total": 1360586,
+      "requests": 57,
+      "mainDocument": 13790,
+      "byType": {
+        "total": {
+          "bytes": 1360586,
+          "requests": 57
+        },
+        "media": {
+          "bytes": 631056,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 428186,
+          "requests": 38
+        },
+        "script": {
+          "bytes": 267732,
+          "requests": 10
+        },
+        "document": {
+          "bytes": 13790,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 12869,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 4980,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 1973,
+          "requests": 3
+        },
+        "third-party": {
+          "bytes": 264811,
+          "requests": 7
+        }
+      },
+      "scripts": 10,
+      "stylesheets": 3,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 264811,
+      "mainThreadMs": 64.5,
+      "top": [
+        {
+          "entity": "posthog.com",
+          "bytes": 250917,
+          "mainThreadMs": 64.3,
+          "byType": {
+            "script": 250321,
+            "other": 596
+          },
+          "typedBytes": 250917
+        },
+        {
+          "entity": "Adobe TypeKit",
+          "bytes": 13894,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1025,
+            "font": 12869
+          },
+          "typedBytes": 13894
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1218,
+      "byGroup": {
+        "other": 446.4,
+        "scriptEvaluation": 350.6,
+        "paintCompositeRender": 203.7,
+        "styleLayout": 147.7,
+        "scriptParseCompile": 34.6,
+        "parseHTML": 22.1,
+        "garbageCollection": 12.9
+      },
+      "bootupMs": 296.5,
+      "longTasks": 2,
+      "longestTaskMs": 128
+    },
+    "dom": {
+      "elements": 420,
+      "depth": 17,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 157816,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 11298,
+      "duplicatedJsBytes": 1416,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1765,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 17.199999999999996,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 25,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 20
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3489.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T22:04:26.071Z",
+      "runtimeMs": 7190.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "2.5.6",
+      "source": "meta",
+      "raw": "Astro v2.5.6"
+    },
+    "probe": {
+      "metas": [
+        "Astro v2.5.6"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB724EJM4CARV2R04B1RBBVJ"
+    },
+    "violations": 1,
+    "passes": 811,
+    "incomplete": 18,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".mx-auto",
+            "snippet": "<img class=\"mx-auto mb-4 mt-8 block w-10\" src=\"/icons/favicon.svg\" alt=\"Flag of London\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7a9310aa4b7c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200"
+        }
+      },
+      {
+        "hash": "7a9310aa4b7c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200"
+        }
+      },
+      {
+        "hash": "7a9310aa4b7c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200"
+        }
+      },
+      {
+        "hash": "7a9310aa4b7c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss; fwd-status=200"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
