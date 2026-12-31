@@ -1,0 +1,402 @@
+{
+  "url": "https://gurumedia.com/",
+  "name": "gurumedia.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798699937277,
+  "date": "2026-12-31T06:52:17.277Z",
+  "runId": "2026-12-31T06-46-27-375Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 26894,
+  "error": null,
+  "variance": {
+    "min": 68,
+    "max": 71,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://gurumedia.com/",
+    "finalUrl": "https://gurumedia.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 70,
+      "accessibility": 92,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 932,
+      "lcp": 5988,
+      "si": 1780,
+      "tbt": 347,
+      "tti": 6020,
+      "cls": 0.001,
+      "ttfb": 618,
+      "maxPotentialFid": 172,
+      "serverResponseTime": 11,
+      "networkRtt": 0,
+      "networkServerLatency": 83.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 12.5,
+      "elementRenderDelay": 1310.8
+    },
+    "weight": {
+      "total": 825166,
+      "requests": 34,
+      "mainDocument": 14612,
+      "byType": {
+        "total": {
+          "bytes": 825166,
+          "requests": 34
+        },
+        "script": {
+          "bytes": 611664,
+          "requests": 14
+        },
+        "image": {
+          "bytes": 107464,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 77048,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 14612,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 12261,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 2117,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 441708,
+          "requests": 8
+        }
+      },
+      "scripts": 14,
+      "stylesheets": 1,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 441708,
+      "mainThreadMs": 113.2,
+      "top": [
+        {
+          "entity": "Facebook",
+          "bytes": 215411,
+          "mainThreadMs": 68.5,
+          "byType": {
+            "script": 215285,
+            "image": 126
+          },
+          "typedBytes": 215411
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 203525,
+          "mainThreadMs": 35.4,
+          "byType": {
+            "script": 203525
+          },
+          "typedBytes": 203525
+        },
+        {
+          "entity": "LinkedIn Ads",
+          "bytes": 22715,
+          "mainThreadMs": 9.3,
+          "byType": {
+            "script": 21924,
+            "other": 480,
+            "image": 311
+          },
+          "typedBytes": 22715
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 57,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 57
+          },
+          "typedBytes": 57
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3972.8,
+      "byGroup": {
+        "other": 2332.2,
+        "scriptEvaluation": 1029.1,
+        "styleLayout": 312.7,
+        "scriptParseCompile": 138.8,
+        "paintCompositeRender": 134.2,
+        "parseHTML": 17,
+        "garbageCollection": 8.8
+      },
+      "bootupMs": 1087.6,
+      "longTasks": 6,
+      "longestTaskMs": 172
+    },
+    "dom": {
+      "elements": 499,
+      "depth": 10,
+      "maxChildren": 41
+    },
+    "waste": {
+      "unusedJsBytes": 219814,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 24996,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 199375.0166666667,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 23,
+      "failingNodes": 6,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 5
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 8
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 33
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2448.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T06:52:26.751Z",
+      "runtimeMs": 8667.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "cle1::iad1::kqlcl-1798699962317-995c2f02d48e"
+    },
+    "violations": 79,
+    "passes": 542,
+    "incomplete": 37,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 73,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".stats",
+            "snippet": "<section class=\"stats\">"
+          },
+          {
+            "selector": "#offers",
+            "snippet": "<section class=\"pad\" id=\"offers\">"
+          },
+          {
+            "selector": ".wrap > .center.shead.rv",
+            "snippet": "<div class=\"shead center rv\">"
+          },
+          {
+            "selector": ".lead.bcard.rv > h3",
+            "snippet": "<h3>Better payouts</h3>"
+          },
+          {
+            "selector": ".lead.bcard.rv > p",
+            "snippet": "<p>Exclusive, high-converting offers at rates above network standard. And when your volume earns it, ask for a bump. We say yes more than we say no.</p>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".rail-hint",
+            "snippet": "<span class=\"rail-hint\">drag to browse →</span>"
+          },
+          {
+            "selector": ".crossing",
+            "snippet": "<div class=\"crossing\">↑ That was for traffic partners<!-- --> &nbsp;·&nbsp; <span class=\"down\">↓</span> <b>Below: for advertisers &amp; brand owners</b></div>"
+          },
+          {
+            "selector": ".addr",
+            "snippet": "<p class=\"addr\">The exclusive CPS affiliate network.<br>17 Ha-Kisufim St., Jerusalem, Israel</p>"
+          },
+          {
+            "selector": ".fcopy > span:nth-child(1)",
+            "snippet": "<span>© <!-- -->2010<!-- -->-<span>2026</span> <!-- -->Guru Media LTD.</span>"
+          },
+          {
+            "selector": ".fcopy > span:nth-child(1) > span",
+            "snippet": "<span>2026</span>"
+          }
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".foot-cta > a",
+            "snippet": "<a href=\"https://stats.gurumedia.com/affiliate/signup\">Get started →</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "24b030bdac51",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2310",
+          "etag": "W/\"d8v6237pi71wsz\"",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "24b030bdac51",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2318",
+          "etag": "W/\"d8v6237pi71wsz\"",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "24b030bdac51",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2327",
+          "etag": "W/\"d8v6237pi71wsz\"",
+          "x-nextjs-prerender": "1",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "24b030bdac51",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "2334",
+          "etag": "\"d8v6237pi71wsz\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
