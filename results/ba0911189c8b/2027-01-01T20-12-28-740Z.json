@@ -1,0 +1,344 @@
+{
+  "url": "https://www.porijazz.fi/",
+  "name": "www.porijazz.fi",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834348740,
+  "date": "2027-01-01T20:12:28.740Z",
+  "runId": "2027-01-01T20-00-09-690Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 29306,
+  "error": null,
+  "variance": {
+    "min": 74,
+    "max": 79,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.porijazz.fi/",
+    "finalUrl": "https://www.porijazz.fi/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 78,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 885,
+      "lcp": 5892,
+      "si": 2620,
+      "tbt": 37,
+      "tti": 7048,
+      "cls": 0.009,
+      "ttfb": 707,
+      "maxPotentialFid": 73,
+      "serverResponseTime": 108,
+      "networkRtt": 0.1,
+      "networkServerLatency": 116.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 109.8,
+      "resourceLoadDelay": 8.4,
+      "resourceLoadDuration": 426.8,
+      "elementRenderDelay": 43.4
+    },
+    "weight": {
+      "total": 1582832,
+      "requests": 41,
+      "mainDocument": 7355,
+      "byType": {
+        "total": {
+          "bytes": 1582832,
+          "requests": 39
+        },
+        "image": {
+          "bytes": 1163267,
+          "requests": 26
+        },
+        "script": {
+          "bytes": 305711,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 95695,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 8173,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 7313,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 2673,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 405183,
+          "requests": 9
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 3,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 404365,
+      "mainThreadMs": 54.7,
+      "top": [
+        {
+          "entity": "Cookiebot",
+          "bytes": 176539,
+          "mainThreadMs": 25.7,
+          "byType": {
+            "script": 175936,
+            "other": 603
+          },
+          "typedBytes": 176539
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 129775,
+          "mainThreadMs": 28.6,
+          "byType": {
+            "script": 129775
+          },
+          "typedBytes": 129775
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 98051,
+          "mainThreadMs": 0.4,
+          "byType": {
+            "stylesheet": 2356,
+            "font": 95695
+          },
+          "typedBytes": 98051
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 757.5,
+      "byGroup": {
+        "other": 268.9,
+        "scriptEvaluation": 251.3,
+        "styleLayout": 86.6,
+        "scriptParseCompile": 54.5,
+        "paintCompositeRender": 36.5,
+        "parseHTML": 31.5,
+        "garbageCollection": 28.2
+      },
+      "bootupMs": 304.1,
+      "longTasks": 4,
+      "longestTaskMs": 73
+    },
+    "dom": {
+      "elements": 678,
+      "depth": 22,
+      "maxChildren": 25
+    },
+    "waste": {
+      "unusedJsBytes": 126338,
+      "unusedCssBytes": 15907,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 773,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 85385.74760416664,
+      "poorlyCachedCount": 7
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 30,
+      "failingNodes": 2,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 21
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2892.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:12:47.794Z",
+      "runtimeMs": 8337.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "LiteSpeed",
+      "detailIcon": null,
+      "source": "server"
+    },
+    "headers": {
+      "server": "LiteSpeed"
+    },
+    "violations": 4,
+    "passes": 685,
+    "incomplete": 6,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[aria-label=\"Suomi\"]",
+            "snippet": "<a href=\"/fi/etusivu\" aria-label=\"Suomi\" aria-current=\"page\" lang=\"fi\" hreflang=\"fi\" data-astro-cid-fe4j42sm=\"\">Fi</a>"
+          },
+          {
+            "selector": "a[href$=\"front-page\"]",
+            "snippet": "<a href=\"/en/front-page\" aria-label=\"English\" lang=\"en\" hreflang=\"en\" data-astro-cid-fe4j42sm=\"\">En</a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".skip-link",
+            "snippet": "<a href=\"#content\" class=\"skip-link\">Siirry pääsisältöön</a>"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#CybotCookiebotDialogBodyContent",
+            "snippet": "<div id=\"CybotCookiebotDialogBodyContent\" class=\"CybotCookiebotScrollArea\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "d46138bfb550",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 30 Dec 2026 07:19:24 GMT"
+        }
+      },
+      {
+        "hash": "d46138bfb550",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 30 Dec 2026 07:19:24 GMT"
+        }
+      },
+      {
+        "hash": "d46138bfb550",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 30 Dec 2026 07:19:24 GMT"
+        }
+      },
+      {
+        "hash": "d46138bfb550",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "last-modified": "Wed, 30 Dec 2026 07:19:24 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

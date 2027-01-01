@@ -1,0 +1,324 @@
+{
+  "url": "https://www.rigdesigner.com/",
+  "name": "www.rigdesigner.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834420192,
+  "date": "2027-01-01T20:13:40.192Z",
+  "runId": "2027-01-01T20-00-09-690Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 43479,
+  "error": null,
+  "variance": {
+    "min": 96,
+    "max": 100,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.rigdesigner.com/",
+    "finalUrl": "https://www.rigdesigner.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 98,
+      "accessibility": 94,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1073,
+      "lcp": 2273,
+      "si": 1073,
+      "tbt": 26,
+      "tti": 3603,
+      "cls": 0,
+      "ttfb": 623,
+      "maxPotentialFid": 76,
+      "serverResponseTime": 99,
+      "networkRtt": 9.4,
+      "networkServerLatency": 58.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 138,
+      "resourceLoadDelay": 12,
+      "resourceLoadDuration": 75.3,
+      "elementRenderDelay": 69.4
+    },
+    "weight": {
+      "total": 1515406,
+      "requests": 138,
+      "mainDocument": 34335,
+      "byType": {
+        "total": {
+          "bytes": 1515406,
+          "requests": 138
+        },
+        "image": {
+          "bytes": 841760,
+          "requests": 40
+        },
+        "script": {
+          "bytes": 557189,
+          "requests": 91
+        },
+        "font": {
+          "bytes": 42181,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 38500,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 34335,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1441,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 186099,
+          "requests": 2
+        }
+      },
+      "scripts": 91,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 186099,
+      "mainThreadMs": 39.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 185539,
+          "mainThreadMs": 39.5,
+          "byType": {
+            "script": 185539
+          },
+          "typedBytes": 185539
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 560,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 560
+          },
+          "typedBytes": 560
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2218.1,
+      "byGroup": {
+        "other": 937.3,
+        "scriptEvaluation": 637.5,
+        "styleLayout": 337.8,
+        "paintCompositeRender": 208.2,
+        "parseHTML": 44.6,
+        "scriptParseCompile": 36.1,
+        "garbageCollection": 16.7
+      },
+      "bootupMs": 653.1,
+      "longTasks": 2,
+      "longestTaskMs": 76
+    },
+    "dom": {
+      "elements": 3238,
+      "depth": 19,
+      "maxChildren": 34
+    },
+    "waste": {
+      "unusedJsBytes": 103412,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 413242.8000000001,
+      "poorlyCachedCount": 20
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 25,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "image-aspect-ratio",
+          "title": "Displays images with incorrect aspect ratio",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "charset",
+          "title": "Charset declaration is missing or occurs too late in the HTML",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 0,
+      "bfCacheFailures": 3,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 40
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2875,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:13:41.419Z",
+      "runtimeMs": 13612.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.3.8",
+      "source": "meta",
+      "raw": "Astro v7.3.8"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.3.8"
+      ],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a73430961ba85d0d-IAD",
+      "server": "cloudflare",
+      "via": "1.1 Caddy"
+    },
+    "violations": 2,
+    "passes": 1313,
+    "incomplete": 12,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".lg\\:gap-8",
+            "snippet": "<nav class=\"flex items-center lg:gap-8 xl:gap-9\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "af6b25c56315",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "af6b25c56315",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "af6b25c56315",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "af6b25c56315",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

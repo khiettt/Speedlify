@@ -1,0 +1,337 @@
+{
+  "url": "https://www.samuelsiau.com/",
+  "name": "www.samuelsiau.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834466673,
+  "date": "2027-01-01T20:14:26.673Z",
+  "runId": "2027-01-01T20-00-09-690Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 24076,
+  "error": null,
+  "variance": {
+    "min": 65,
+    "max": 77,
+    "spread": 12,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.samuelsiau.com/",
+    "finalUrl": "https://www.samuelsiau.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 74,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 97
+    },
+    "timings": {
+      "fcp": 2409,
+      "lcp": 5190,
+      "si": 2409,
+      "tbt": 157,
+      "tti": 6704,
+      "cls": 0.081,
+      "ttfb": 643,
+      "maxPotentialFid": 166,
+      "serverResponseTime": 55,
+      "networkRtt": 71.6,
+      "networkServerLatency": 80.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 135.8,
+      "resourceLoadDelay": 72.2,
+      "resourceLoadDuration": 53.6,
+      "elementRenderDelay": 42.8
+    },
+    "weight": {
+      "total": 1998738,
+      "requests": 41,
+      "mainDocument": 15083,
+      "byType": {
+        "total": {
+          "bytes": 1997621,
+          "requests": 39
+        },
+        "media": {
+          "bytes": 740862,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 605870,
+          "requests": 10
+        },
+        "script": {
+          "bytes": 534002,
+          "requests": 14
+        },
+        "font": {
+          "bytes": 94448,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 15083,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 6060,
+          "requests": 9
+        },
+        "stylesheet": {
+          "bytes": 1296,
+          "requests": 1
+        },
+        "third-party": {
+          "bytes": 593308,
+          "requests": 25
+        }
+      },
+      "scripts": 14,
+      "stylesheets": 1,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 9,
+      "bytes": 591719,
+      "mainThreadMs": 189.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 308153,
+          "mainThreadMs": 80.2,
+          "byType": {
+            "script": 308153
+          },
+          "typedBytes": 308153
+        },
+        {
+          "entity": "Hotjar",
+          "bytes": 66568,
+          "mainThreadMs": 42.6,
+          "byType": {
+            "script": 66192,
+            "other": 376
+          },
+          "typedBytes": 66568
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 59631,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1296,
+            "font": 58335
+          },
+          "typedBytes": 59631
+        },
+        {
+          "entity": "Cloudflare CDN",
+          "bytes": 44068,
+          "mainThreadMs": 31.6,
+          "byType": {
+            "script": 44068
+          },
+          "typedBytes": 44068
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 38274,
+          "mainThreadMs": 3.1,
+          "byType": {
+            "script": 38274
+          },
+          "typedBytes": 38274
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1605.1,
+      "byGroup": {
+        "scriptEvaluation": 842.6,
+        "other": 434.6,
+        "styleLayout": 116.7,
+        "scriptParseCompile": 106.2,
+        "paintCompositeRender": 48.2,
+        "garbageCollection": 34.9,
+        "parseHTML": 21.9
+      },
+      "bootupMs": 802.7,
+      "longTasks": 4,
+      "longestTaskMs": 166
+    },
+    "dom": {
+      "elements": 214,
+      "depth": 11,
+      "maxChildren": 15
+    },
+    "waste": {
+      "unusedJsBytes": 236336,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 4540,
+      "renderBlockingCount": 7,
+      "poorlyCachedBytes": 1291729.5750000002,
+      "poorlyCachedCount": 15
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 15,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 8
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 26
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2906,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:14:27.889Z",
+      "runtimeMs": 8142
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "5.11.0",
+      "source": "meta",
+      "raw": "Astro v5.11.0"
+    },
+    "probe": {
+      "metas": [
+        "Astro v5.11.0"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "2d0b86863e051e4a12b73452dcac9e7a6c152fad",
+      "x-github-request-id": "6BA0:D4CA1:F7378C:1199189:6B380923",
+      "x-served-by": "cache-iad-kcgs7200128-IAD"
+    },
+    "violations": 0,
+    "passes": 317,
+    "incomplete": 4,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "4d6b27d7e097",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"6868a6b4-f56f\"",
+          "last-modified": "Sat, 05 Jul 2025 04:14:44 GMT",
+          "x-cache": "MISS",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "4d6b27d7e097",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "etag": "W/\"6868a6b4-f56f\"",
+          "last-modified": "Sat, 05 Jul 2025 04:14:44 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "4d6b27d7e097",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "etag": "W/\"6868a6b4-f56f\"",
+          "last-modified": "Sat, 05 Jul 2025 04:14:44 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "4d6b27d7e097",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "19",
+          "etag": "W/\"6868a6b4-f56f\"",
+          "last-modified": "Sat, 05 Jul 2025 04:14:44 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

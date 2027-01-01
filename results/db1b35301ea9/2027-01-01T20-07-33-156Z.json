@@ -1,0 +1,409 @@
+{
+  "url": "https://www.c8.gg/",
+  "name": "www.c8.gg",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834053156,
+  "date": "2027-01-01T20:07:33.156Z",
+  "runId": "2027-01-01T20-00-09-690Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 48456,
+  "error": null,
+  "variance": {
+    "min": 75,
+    "max": 76,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.c8.gg/",
+    "finalUrl": "https://www.c8.gg/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 75,
+      "accessibility": 87,
+      "best-practices": 81,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2453,
+      "lcp": 5871,
+      "si": 2453,
+      "tbt": 73,
+      "tti": 5886,
+      "cls": 0,
+      "ttfb": 609,
+      "maxPotentialFid": 98,
+      "serverResponseTime": 18,
+      "networkRtt": 0.5,
+      "networkServerLatency": 98.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 19.4,
+      "resourceLoadDelay": 11.7,
+      "resourceLoadDuration": 32.2,
+      "elementRenderDelay": 74.1
+    },
+    "weight": {
+      "total": 26558357,
+      "requests": 53,
+      "mainDocument": 26224,
+      "byType": {
+        "total": {
+          "bytes": 26557344,
+          "requests": 50
+        },
+        "media": {
+          "bytes": 24227150,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 1612166,
+          "requests": 13
+        },
+        "script": {
+          "bytes": 632709,
+          "requests": 18
+        },
+        "font": {
+          "bytes": 30215,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 26224,
+          "requests": 2
+        },
+        "stylesheet": {
+          "bytes": 18622,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 10258,
+          "requests": 9
+        },
+        "third-party": {
+          "bytes": 24834802,
+          "requests": 24
+        }
+      },
+      "scripts": 19,
+      "stylesheets": 5,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 9,
+      "bytes": 21231272,
+      "mainThreadMs": 49.4,
+      "top": [
+        {
+          "entity": "Vimeo",
+          "bytes": 20624691,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 20624691
+          },
+          "typedBytes": 20624691
+        },
+        {
+          "entity": "Mapbox",
+          "bytes": 384164,
+          "mainThreadMs": 0.6,
+          "byType": {
+            "stylesheet": 5358,
+            "script": 378806
+          },
+          "typedBytes": 384164
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 167962,
+          "mainThreadMs": 44.2,
+          "byType": {
+            "script": 167962
+          },
+          "typedBytes": 167962
+        },
+        {
+          "entity": "cdn-cookieyes.com",
+          "bytes": 27690,
+          "mainThreadMs": 2.3,
+          "byType": {
+            "script": 16382,
+            "other": 7965,
+            "image": 3343
+          },
+          "typedBytes": 27690
+        },
+        {
+          "entity": "storyblok.com",
+          "bytes": 15912,
+          "mainThreadMs": 1.5,
+          "byType": {
+            "script": 15912
+          },
+          "typedBytes": 15912
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1703.8,
+      "byGroup": {
+        "other": 754.4,
+        "scriptEvaluation": 634.4,
+        "styleLayout": 158.9,
+        "paintCompositeRender": 49.4,
+        "parseHTML": 45.8,
+        "scriptParseCompile": 45.8,
+        "garbageCollection": 15.1
+      },
+      "bootupMs": 589.6,
+      "longTasks": 7,
+      "longestTaskMs": 98
+    },
+    "dom": {
+      "elements": 932,
+      "depth": 12,
+      "maxChildren": 20
+    },
+    "waste": {
+      "unusedJsBytes": 374383,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 7197,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2301,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 16698.7,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 3,
+      "applicableCount": 27,
+      "failingNodes": 12,
+      "failing": [
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 7
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 42
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2900,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:07:51.246Z",
+      "runtimeMs": 7956.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "5.18.2",
+      "source": "meta",
+      "raw": "Astro v5.18.2"
+    },
+    "probe": {
+      "metas": [
+        "Astro v5.18.2"
+      ],
+      "marks": [
+        "astro",
+        "alpine"
+      ],
+      "markVersions": {
+        "alpine": "3.17.5"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB9DVGGQKSEZC7GX6XEHX8QK"
+    },
+    "violations": 12,
+    "passes": 1007,
+    "incomplete": 7,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 7,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".xl\\:hidden",
+            "snippet": "<button class=\"hamburger xl:hidden\" @click=\"slideOverOpen=true\">"
+          },
+          {
+            "selector": ".mt-8.justify-center.lg\\:hidden > .swiper-button-prev-service.swiper-button-disabled.swiper-button",
+            "snippet": "<button class=\"swiper-button swiper-button-prev-service swiper-button-disabled\" data-astro-cid-wuceknig=\"\" disabled=\"\">"
+          },
+          {
+            "selector": ".mt-8.justify-center.lg\\:hidden > .swiper-button-next-service.swiper-button[data-astro-cid-wuceknig=\"\"]",
+            "snippet": "<button class=\"swiper-button swiper-button-next-service\" data-astro-cid-wuceknig=\"\">"
+          },
+          {
+            "selector": ".mt-8.justify-center.lg\\:hidden > .swiper-button-prev-project.swiper-button-disabled.swiper-button",
+            "snippet": "<button class=\"swiper-button swiper-button-prev-project swiper-button-disabled\" data-astro-cid-bgortalw=\"\" disabled=\"\">"
+          },
+          {
+            "selector": ".mt-8.justify-center.lg\\:hidden > .swiper-button-next-project.swiper-button[data-astro-cid-bgortalw=\"\"]",
+            "snippet": "<button class=\"swiper-button swiper-button-next-project\" data-astro-cid-bgortalw=\"\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "li:nth-child(1) > .hover\\:text-green-light[rel=\"noreferrer\"][target=\"_blank\"]",
+            "snippet": "<a href=\"https://www.facebook.com/wearec8/\" class=\"hover:text-green-light\" target=\"_blank\" rel=\"noreferrer\">"
+          },
+          {
+            "selector": "li:nth-child(2) > .hover\\:text-green-light[rel=\"noreferrer\"][target=\"_blank\"]",
+            "snippet": "<a href=\"https://www.instagram.com/c8ltd/\" class=\"hover:text-green-light\" target=\"_blank\" rel=\"noreferrer\">"
+          },
+          {
+            "selector": "li:nth-child(3) > .hover\\:text-green-light[rel=\"noreferrer\"][target=\"_blank\"]",
+            "snippet": "<a href=\"https://gg.linkedin.com/company/c8-mechanical-&-electrical\" class=\"hover:text-green-light\" target=\"_blank\" rel=\"noreferrer\">"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".\\[\\&_h2\\]\\:mb-8.\\[\\&_h2\\]\\:text-green[data-astro-cid-px74q6hl=\"\"] > h2",
+            "snippet": "<h2>Smart, reliable M&amp;E solutions for commercial environments.</h2>"
+          },
+          {
+            "selector": "span[data-astro-cid-px74q6hl=\"\"]",
+            "snippet": "<span data-astro-cid-px74q6hl=\"\">Learn more about C8</span>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "528fab1dc416",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "5829",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31530171",
+          "etag": "W/\"b79679badaf3049a29805097077ce191-ssl\""
+        }
+      },
+      {
+        "hash": "528fab1dc416",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "5838",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31530162",
+          "etag": "W/\"b79679badaf3049a29805097077ce191-ssl\""
+        }
+      },
+      {
+        "hash": "528fab1dc416",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "5846",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31530154",
+          "etag": "W/\"b79679badaf3049a29805097077ce191-ssl\""
+        }
+      },
+      {
+        "hash": "528fab1dc416",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31530147",
+          "etag": "W/\"b79679badaf3049a29805097077ce191-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
