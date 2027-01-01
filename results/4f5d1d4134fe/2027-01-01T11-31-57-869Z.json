@@ -1,0 +1,298 @@
+{
+  "url": "https://olivernorred.com/blog",
+  "name": "olivernorred.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798803117869,
+  "date": "2027-01-01T11:31:57.869Z",
+  "runId": "2027-01-01T11-23-22-660Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 20076,
+  "error": null,
+  "variance": {
+    "min": 90,
+    "max": 93,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://olivernorred.com/blog",
+    "finalUrl": "https://olivernorred.com/blog/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 91,
+      "accessibility": 81,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 2295,
+      "lcp": 3159,
+      "si": 2295,
+      "tbt": 5,
+      "tti": 3908,
+      "cls": 0.03,
+      "ttfb": 459,
+      "maxPotentialFid": 60,
+      "serverResponseTime": 9,
+      "networkRtt": 1.5,
+      "networkServerLatency": 43
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 20,
+      "elementRenderDelay": 103.4
+    },
+    "weight": {
+      "total": 497258,
+      "requests": 20,
+      "mainDocument": 3041,
+      "byType": {
+        "total": {
+          "bytes": 497258,
+          "requests": 20
+        },
+        "font": {
+          "bytes": 250936,
+          "requests": 5
+        },
+        "script": {
+          "bytes": 234917,
+          "requests": 5
+        },
+        "stylesheet": {
+          "bytes": 7084,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 3041,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1280,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 236168,
+          "requests": 8
+        }
+      },
+      "scripts": 5,
+      "stylesheets": 5,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 236168,
+      "mainThreadMs": 33.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 164192,
+          "mainThreadMs": 27.5,
+          "byType": {
+            "script": 164192
+          },
+          "typedBytes": 164192
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 70124,
+          "mainThreadMs": 5.8,
+          "byType": {
+            "script": 70124
+          },
+          "typedBytes": 70124
+        },
+        {
+          "entity": "Adobe TypeKit",
+          "bytes": 1602,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "stylesheet": 1602
+          },
+          "typedBytes": 1602
+        },
+        {
+          "entity": "Firebase",
+          "bytes": 250,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 250
+          },
+          "typedBytes": 250
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 340.3,
+      "byGroup": {
+        "scriptEvaluation": 147.7,
+        "other": 96.6,
+        "styleLayout": 47.8,
+        "scriptParseCompile": 25.7,
+        "parseHTML": 9.1,
+        "paintCompositeRender": 7.1,
+        "garbageCollection": 6.2
+      },
+      "bootupMs": 135.2,
+      "longTasks": 1,
+      "longestTaskMs": 60
+    },
+    "dom": {
+      "elements": 147,
+      "depth": 9,
+      "maxChildren": 26
+    },
+    "waste": {
+      "unusedJsBytes": 122018,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 4175,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 2897,
+      "renderBlockingCount": 9,
+      "poorlyCachedBytes": 205632.40000000002,
+      "poorlyCachedCount": 10
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 11,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "link-in-text-block",
+          "title": "Links rely on color to be distinguishable.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 7,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 758.9,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 8
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4294,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T11:32:12.035Z",
+      "runtimeMs": 5695
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "x-served-by": "cache-chi-kmdw8640020-CHI"
+    },
+    "violations": 1,
+    "passes": 342,
+    "incomplete": 1,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href=\"mailto:olivernorred@gmail.com\"]",
+            "snippet": "<a href=\"mailto:olivernorred@gmail.com\">email</a>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "63d57324eb1c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"ed93aafa36361d864e5e9b10542c80f8cbd16c03af6e56cec2015b89ce42261e-br\"",
+          "last-modified": "Fri, 23 Oct 2026 17:29:50 GMT",
+          "x-cache": "MISS"
+        }
+      },
+      {
+        "hash": "63d57324eb1c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"ed93aafa36361d864e5e9b10542c80f8cbd16c03af6e56cec2015b89ce42261e-br\"",
+          "last-modified": "Fri, 23 Oct 2026 17:29:50 GMT",
+          "x-cache": "HIT"
+        }
+      },
+      {
+        "hash": "63d57324eb1c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"ed93aafa36361d864e5e9b10542c80f8cbd16c03af6e56cec2015b89ce42261e-br\"",
+          "last-modified": "Fri, 23 Oct 2026 17:29:50 GMT",
+          "x-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
