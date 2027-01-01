@@ -1,0 +1,326 @@
+{
+  "url": "https://quadweb.uk/",
+  "name": "quadweb.uk",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798833688268,
+  "date": "2027-01-01T20:01:28.268Z",
+  "runId": "2027-01-01T20-00-10-469Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 29662,
+  "error": null,
+  "variance": {
+    "min": 93,
+    "max": 93,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://quadweb.uk/",
+    "finalUrl": "https://quadweb.uk/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 93,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1139,
+      "lcp": 1139,
+      "si": 1139,
+      "tbt": 311,
+      "tti": 6811,
+      "cls": 0.038,
+      "ttfb": 700,
+      "maxPotentialFid": 261,
+      "serverResponseTime": 117,
+      "networkRtt": 0.1,
+      "networkServerLatency": 99.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 118.6,
+      "elementRenderDelay": 247.4
+    },
+    "weight": {
+      "total": 855134,
+      "requests": 37,
+      "mainDocument": 23291,
+      "byType": {
+        "total": {
+          "bytes": 855134,
+          "requests": 34
+        },
+        "script": {
+          "bytes": 410654,
+          "requests": 12
+        },
+        "font": {
+          "bytes": 336486,
+          "requests": 5
+        },
+        "image": {
+          "bytes": 54308,
+          "requests": 8
+        },
+        "document": {
+          "bytes": 23291,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 18843,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 11552,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 393852,
+          "requests": 8
+        }
+      },
+      "scripts": 12,
+      "stylesheets": 3,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 393873,
+      "mainThreadMs": 176.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 366531,
+          "mainThreadMs": 119.1,
+          "byType": {
+            "script": 366531
+          },
+          "typedBytes": 366531
+        },
+        {
+          "entity": "Clarity",
+          "bytes": 27273,
+          "mainThreadMs": 57.4,
+          "byType": {
+            "script": 26725,
+            "other": 548
+          },
+          "typedBytes": 27273
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 48,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 48
+          },
+          "typedBytes": 48
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 21,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 21
+          },
+          "typedBytes": 21
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2830.5,
+      "byGroup": {
+        "scriptEvaluation": 1198.2,
+        "other": 957.8,
+        "styleLayout": 357.4,
+        "paintCompositeRender": 196.3,
+        "scriptParseCompile": 78.8,
+        "parseHTML": 22.6,
+        "garbageCollection": 19.4
+      },
+      "bootupMs": 1259.3,
+      "longTasks": 5,
+      "longestTaskMs": 261
+    },
+    "dom": {
+      "elements": 904,
+      "depth": 18,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 156423,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 10343.6,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 23,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 5
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 32
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3071.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:01:39.270Z",
+      "runtimeMs": 8868.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "6.4.4",
+      "source": "meta",
+      "raw": "Astro v6.4.4"
+    },
+    "probe": {
+      "metas": [
+        "Astro v6.4.4"
+      ],
+      "marks": [
+        "astro",
+        "preact"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "icon": null,
+      "detail": "Apache",
+      "detailIcon": "Apache",
+      "source": "server"
+    },
+    "headers": {
+      "server": "Apache"
+    },
+    "violations": 1,
+    "passes": 824,
+    "incomplete": 7,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "nested-interactive",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Interactive controls must not be nested",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ta",
+            "snippet": "<div class=\"ta ta--m\" role=\"img\" aria-label=\"Animation: SEO, AI search, paid ads and social bring visitors to your website, the enquiry form turns them into leads, and the leads arrive in your inbox.…"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "579fe2bec8d3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"15e29-6621f62bfd7a2\"",
+          "last-modified": "Tue, 08 Dec 2026 13:33:20 GMT"
+        }
+      },
+      {
+        "hash": "579fe2bec8d3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"15e29-6621f62bfd7a2\"",
+          "last-modified": "Tue, 08 Dec 2026 13:33:20 GMT"
+        }
+      },
+      {
+        "hash": "579fe2bec8d3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"15e29-6621f62bfd7a2\"",
+          "last-modified": "Tue, 08 Dec 2026 13:33:20 GMT"
+        }
+      },
+      {
+        "hash": "579fe2bec8d3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"15e29-6621f62bfd7a2\"",
+          "last-modified": "Tue, 08 Dec 2026 13:33:20 GMT"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,331 @@
+{
+  "url": "https://typescript.tv/",
+  "name": "typescript.tv",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798833966041,
+  "date": "2027-01-01T20:06:06.041Z",
+  "runId": "2027-01-01T20-00-10-469Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 26922,
+  "error": null,
+  "variance": {
+    "min": 97,
+    "max": 100,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://typescript.tv/",
+    "finalUrl": "https://typescript.tv/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 97,
+      "best-practices": 81,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 902,
+      "lcp": 2102,
+      "si": 902,
+      "tbt": 52,
+      "tti": 3703,
+      "cls": 0.003,
+      "ttfb": 602,
+      "maxPotentialFid": 154,
+      "serverResponseTime": 9,
+      "networkRtt": 30.9,
+      "networkServerLatency": 120
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 11.4,
+      "resourceLoadDelay": 28.5,
+      "resourceLoadDuration": 10.1,
+      "elementRenderDelay": 71.7
+    },
+    "weight": {
+      "total": 1213747,
+      "requests": 86,
+      "mainDocument": 12373,
+      "byType": {
+        "total": {
+          "bytes": 1213748,
+          "requests": 84
+        },
+        "script": {
+          "bytes": 673604,
+          "requests": 8
+        },
+        "image": {
+          "bytes": 280468,
+          "requests": 20
+        },
+        "other": {
+          "bytes": 190808,
+          "requests": 48
+        },
+        "stylesheet": {
+          "bytes": 31816,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 24056,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 12996,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 1026919,
+          "requests": 27
+        }
+      },
+      "scripts": 9,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 314505,
+      "mainThreadMs": 49.9,
+      "top": [
+        {
+          "entity": "posthog.com",
+          "bytes": 167197,
+          "mainThreadMs": 45.5,
+          "byType": {
+            "script": 166576,
+            "other": 621
+          },
+          "typedBytes": 167197
+        },
+        {
+          "entity": "YouTube",
+          "bytes": 141046,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 141046
+          },
+          "typedBytes": 141046
+        },
+        {
+          "entity": "vercel-storage.com",
+          "bytes": 6262,
+          "mainThreadMs": 4.4,
+          "byType": {
+            "script": 6262
+          },
+          "typedBytes": 6262
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 888.3,
+      "byGroup": {
+        "scriptEvaluation": 362.8,
+        "other": 297.6,
+        "styleLayout": 101.8,
+        "scriptParseCompile": 60.2,
+        "parseHTML": 28.2,
+        "paintCompositeRender": 26.4,
+        "garbageCollection": 11.3
+      },
+      "bootupMs": 365,
+      "longTasks": 1,
+      "longestTaskMs": 154
+    },
+    "dom": {
+      "elements": 197,
+      "depth": 11,
+      "maxChildren": 9
+    },
+    "waste": {
+      "unusedJsBytes": 115919,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 273163.5833333333,
+      "poorlyCachedCount": 25
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 28,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 63
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3041,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:06:23.764Z",
+      "runtimeMs": 7280.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "25dd4b644cf96073bc23b7c1e2d9e37416f5743d",
+      "x-github-request-id": "F8F0:148FBB:DF87CA:1008E3C:6B37FF48",
+      "x-served-by": "cache-chi-kmdw8640025-CHI"
+    },
+    "violations": 1,
+    "passes": 299,
+    "incomplete": 23,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".open > span:nth-child(2)",
+            "snippet": "<span>Ask AI</span>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "81c8c2f794bf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"6b3662a4-9451\"",
+          "last-modified": "Thu, 31 Dec 2026 14:11:48 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "REVALIDATED"
+        }
+      },
+      {
+        "hash": "81c8c2f794bf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "9",
+          "etag": "W/\"6b3662a4-9451\"",
+          "last-modified": "Thu, 31 Dec 2026 14:11:48 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "REVALIDATED"
+        }
+      },
+      {
+        "hash": "81c8c2f794bf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "16",
+          "etag": "W/\"6b3662a4-9451\"",
+          "last-modified": "Thu, 31 Dec 2026 14:11:48 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "REVALIDATED"
+        }
+      },
+      {
+        "hash": "81c8c2f794bf",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "20",
+          "etag": "W/\"6b3662a4-9451\"",
+          "last-modified": "Thu, 31 Dec 2026 14:11:48 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "REVALIDATED"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,319 @@
+{
+  "url": "https://passgenau.digital/en",
+  "name": "passgenau.digital",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798833655767,
+  "date": "2027-01-01T20:00:55.767Z",
+  "runId": "2027-01-01T20-00-10-469Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 29500,
+  "error": null,
+  "variance": {
+    "min": 99,
+    "max": 100,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://passgenau.digital/en",
+    "finalUrl": "https://passgenau.digital/en/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 98,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1049,
+      "lcp": 1716,
+      "si": 2145,
+      "tbt": 0,
+      "tti": 1723,
+      "cls": 0.049,
+      "ttfb": 675,
+      "maxPotentialFid": 45,
+      "serverResponseTime": 124,
+      "networkRtt": 24.8,
+      "networkServerLatency": 652.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 675.2,
+      "elementRenderDelay": 522.5
+    },
+    "weight": {
+      "total": 391617,
+      "requests": 47,
+      "mainDocument": 9449,
+      "byType": {
+        "total": {
+          "bytes": 391617,
+          "requests": 47
+        },
+        "image": {
+          "bytes": 191365,
+          "requests": 25
+        },
+        "font": {
+          "bytes": 106080,
+          "requests": 4
+        },
+        "script": {
+          "bytes": 65215,
+          "requests": 9
+        },
+        "stylesheet": {
+          "bytes": 17286,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 9449,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 2222,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 85297,
+          "requests": 7
+        }
+      },
+      "scripts": 9,
+      "stylesheets": 4,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 85297,
+      "mainThreadMs": 12.6,
+      "top": [
+        {
+          "entity": "we-make.ai",
+          "bytes": 74823,
+          "mainThreadMs": 5.5,
+          "byType": {
+            "script": 22859,
+            "image": 51515,
+            "other": 449
+          },
+          "typedBytes": 74823
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 7.1,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 689.3,
+      "byGroup": {
+        "other": 322.9,
+        "scriptEvaluation": 135.9,
+        "styleLayout": 135.3,
+        "paintCompositeRender": 57,
+        "parseHTML": 19.9,
+        "garbageCollection": 9.8,
+        "scriptParseCompile": 8.6
+      },
+      "bootupMs": 84.2,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 296,
+      "depth": 13,
+      "maxChildren": 18
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 20032.52691666667,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 23,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 885.2,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 25
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3000,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:00:57.041Z",
+      "runtimeMs": 9523.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "2.1.9",
+      "source": "meta",
+      "raw": "Astro v2.1.9"
+    },
+    "probe": {
+      "metas": [
+        "Astro v2.1.9"
+      ],
+      "marks": [
+        "astro",
+        "vue"
+      ],
+      "markVersions": {
+        "vue": "3.2.47"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7341d678837a1cf-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 15,
+    "passes": 492,
+    "incomplete": 0,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 14,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".md\\:w-\\[590px\\]",
+            "snippet": "<div class=\"flex flex-col astro-DHFOTATX md:w-[590px]\">"
+          },
+          {
+            "selector": "#landing",
+            "snippet": "<section class=\"flex flex-col items-center astro-DHFOTATX lg:w-11/12 2xl:w-8/12 mt-8 xl:w-9/12\" id=\"landing\">"
+          },
+          {
+            "selector": "#services > .lg\\:w-7\\/12.md\\:w-9\\/12.py-12 > .text-4xl",
+            "snippet": "<h2 class=\"font-header md:ml-0 ml-3 text-4xl\">Our services</h2>"
+          },
+          {
+            "selector": "#contact > .lg\\:w-7\\/12.md\\:w-9\\/12.py-12 > .text-4xl",
+            "snippet": "<h2 class=\"font-header md:ml-0 ml-3 text-4xl\">Contact us</h2>"
+          },
+          {
+            "selector": "#contact > .lg\\:w-7\\/12.md\\:w-9\\/12.py-12 > .lg\\:ml-12.lg\\:w-\\[550px\\].mx-3",
+            "snippet": "<p class=\"mt-12 leading-10 lg:ml-12 lg:w-[550px] mx-3\">Arrange a free, personal consultation appointment right away! We will be happy to advise you on areas of application, process optimization and t…"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c6d7b6c51f41",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "c6d7b6c51f41",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "c6d7b6c51f41",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

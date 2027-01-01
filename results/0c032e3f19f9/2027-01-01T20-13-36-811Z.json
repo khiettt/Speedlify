@@ -1,0 +1,314 @@
+{
+  "url": "https://www.ridelunatrain.com/",
+  "name": "www.ridelunatrain.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834416811,
+  "date": "2027-01-01T20:13:36.811Z",
+  "runId": "2027-01-01T20-00-10-469Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 20719,
+  "error": null,
+  "variance": {
+    "min": 99,
+    "max": 99,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.ridelunatrain.com/",
+    "finalUrl": "https://www.ridelunatrain.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 98,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 929,
+      "lcp": 929,
+      "si": 929,
+      "tbt": 96,
+      "tti": 3115,
+      "cls": 0.011,
+      "ttfb": 629,
+      "maxPotentialFid": 115,
+      "serverResponseTime": 24,
+      "networkRtt": 0.1,
+      "networkServerLatency": 40
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 26.3,
+      "elementRenderDelay": 72.4
+    },
+    "weight": {
+      "total": 325975,
+      "requests": 10,
+      "mainDocument": 4257,
+      "byType": {
+        "total": {
+          "bytes": 314092,
+          "requests": 8
+        },
+        "script": {
+          "bytes": 196165,
+          "requests": 2
+        },
+        "font": {
+          "bytes": 81850,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 31364,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 4257,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 456,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 196165,
+          "requests": 2
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 1,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 2,
+      "bytes": 196165,
+      "mainThreadMs": 58.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 185818,
+          "mainThreadMs": 51,
+          "byType": {
+            "script": 185818
+          },
+          "typedBytes": 185818
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 7.5,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 495.6,
+      "byGroup": {
+        "scriptEvaluation": 222.1,
+        "other": 112.3,
+        "styleLayout": 96.4,
+        "scriptParseCompile": 32.4,
+        "parseHTML": 11.3,
+        "paintCompositeRender": 11.2,
+        "garbageCollection": 10
+      },
+      "bootupMs": 233.2,
+      "longTasks": 2,
+      "longestTaskMs": 115
+    },
+    "dom": {
+      "elements": 100,
+      "depth": 8,
+      "maxChildren": 17
+    },
+    "waste": {
+      "unusedJsBytes": 79360,
+      "unusedCssBytes": 28653,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 4138.8,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 9,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 22
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3119,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:13:44.698Z",
+      "runtimeMs": 6163.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "fontawesome"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7342ffaae7bf310-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 4,
+    "passes": 246,
+    "incomplete": 0,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".container",
+            "snippet": "<div class=\"container flex-grow-1 bg-white mw-100 p-0 m-auto\">"
+          },
+          {
+            "selector": ".footer-content",
+            "snippet": "<div class=\"footer-content\">"
+          },
+          {
+            "selector": ".footer-disclaimer",
+            "snippet": "<div class=\"footer-disclaimer\">"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "0c9e19753652",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "0c9e19753652",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "0c9e19753652",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "0c9e19753652",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

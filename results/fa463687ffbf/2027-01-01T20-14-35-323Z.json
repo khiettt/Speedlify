@@ -1,0 +1,347 @@
+{
+  "url": "https://www.scoutmotors.com/",
+  "name": "www.scoutmotors.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834475323,
+  "date": "2027-01-01T20:14:35.323Z",
+  "runId": "2027-01-01T20-00-10-469Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 52283,
+  "error": null,
+  "variance": {
+    "min": 52,
+    "max": 55,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.scoutmotors.com/",
+    "finalUrl": "https://www.scoutmotors.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 55,
+      "accessibility": 100,
+      "best-practices": 73,
+      "seo": 85,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1071,
+      "lcp": 10222,
+      "si": 5922,
+      "tbt": 584,
+      "tti": 20138,
+      "cls": 0.014,
+      "ttfb": 620,
+      "maxPotentialFid": 233,
+      "serverResponseTime": 16,
+      "networkRtt": 38,
+      "networkServerLatency": 56.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 18.2,
+      "elementRenderDelay": 235.5
+    },
+    "weight": {
+      "total": 15234670,
+      "requests": 160,
+      "mainDocument": 25091,
+      "byType": {
+        "total": {
+          "bytes": 15234670,
+          "requests": 153
+        },
+        "image": {
+          "bytes": 9109690,
+          "requests": 19
+        },
+        "media": {
+          "bytes": 3839366,
+          "requests": 4
+        },
+        "script": {
+          "bytes": 1985912,
+          "requests": 100
+        },
+        "font": {
+          "bytes": 153926,
+          "requests": 7
+        },
+        "stylesheet": {
+          "bytes": 84620,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 56170,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 4986,
+          "requests": 15
+        },
+        "third-party": {
+          "bytes": 1521885,
+          "requests": 50
+        }
+      },
+      "scripts": 100,
+      "stylesheets": 2,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 12,
+      "bytes": 3534959,
+      "mainThreadMs": 301.4,
+      "top": [
+        {
+          "entity": "ctfassets.net",
+          "bytes": 2097699,
+          "mainThreadMs": 0,
+          "byType": {
+            "media": 2097699
+          },
+          "typedBytes": 2097699
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 516307,
+          "mainThreadMs": 97.9,
+          "byType": {
+            "script": 516307
+          },
+          "typedBytes": 516307
+        },
+        {
+          "entity": "Google CDN",
+          "bytes": 367825,
+          "mainThreadMs": 43.6,
+          "byType": {
+            "other": 367825
+          },
+          "typedBytes": 367825
+        },
+        {
+          "entity": "Stripe",
+          "bytes": 290194,
+          "mainThreadMs": 58.2,
+          "byType": {
+            "script": 290194
+          },
+          "typedBytes": 290194
+        },
+        {
+          "entity": "datadoghq-browser-agent.com",
+          "bytes": 73798,
+          "mainThreadMs": 51.5,
+          "byType": {
+            "script": 73798
+          },
+          "typedBytes": 73798
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 5952.3,
+      "byGroup": {
+        "scriptEvaluation": 2707.3,
+        "other": 1907.7,
+        "styleLayout": 571.6,
+        "scriptParseCompile": 354.9,
+        "paintCompositeRender": 280.7,
+        "parseHTML": 68,
+        "garbageCollection": 62.3
+      },
+      "bootupMs": 2794.7,
+      "longTasks": 17,
+      "longestTaskMs": 233
+    },
+    "dom": {
+      "elements": 781,
+      "depth": 15,
+      "maxChildren": 32
+    },
+    "waste": {
+      "unusedJsBytes": 825428,
+      "unusedCssBytes": 40896,
+      "legacyJsBytes": 18986,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 452230.2733333334,
+      "poorlyCachedCount": 12
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 30,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 4,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 12
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "hreflang",
+          "title": "Document doesn't have a valid `hreflang`",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 56
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3093.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:14:54.720Z",
+      "runtimeMs": 17324.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.11",
+      "source": "meta",
+      "raw": "Astro v7.4.11"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.11"
+      ],
+      "marks": [
+        "astro",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a734322478af8569-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 0,
+    "passes": 919,
+    "incomplete": 55,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "754fdd702209",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "481",
+          "cf-cache-status": "HIT",
+          "last-modified": "Fri, 01 Jan 2027 20:08:39 GMT"
+        }
+      },
+      {
+        "hash": "754fdd702209",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "499",
+          "cf-cache-status": "HIT",
+          "last-modified": "Fri, 01 Jan 2027 20:08:39 GMT"
+        }
+      },
+      {
+        "hash": "754fdd702209",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "516",
+          "cf-cache-status": "HIT",
+          "last-modified": "Fri, 01 Jan 2027 20:08:39 GMT"
+        }
+      },
+      {
+        "hash": "754fdd702209",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "529",
+          "cf-cache-status": "HIT",
+          "last-modified": "Fri, 01 Jan 2027 20:08:39 GMT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
