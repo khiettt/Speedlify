@@ -1,0 +1,394 @@
+{
+  "url": "https://www.rollins.edu/",
+  "name": "www.rollins.edu",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834221468,
+  "date": "2027-01-01T20:10:21.468Z",
+  "runId": "2027-01-01T20-00-12-890Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 66659,
+  "error": null,
+  "variance": {
+    "min": 42,
+    "max": 65,
+    "spread": 23,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.rollins.edu/",
+    "finalUrl": "https://www.rollins.edu/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 65,
+      "accessibility": 97,
+      "best-practices": 77,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 915,
+      "lcp": 915,
+      "si": 7617,
+      "tbt": 1802,
+      "tti": 31053,
+      "cls": 0,
+      "ttfb": 615,
+      "maxPotentialFid": 496,
+      "serverResponseTime": 4,
+      "networkRtt": 75.1,
+      "networkServerLatency": 298.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 5.6,
+      "elementRenderDelay": 108.8
+    },
+    "weight": {
+      "total": 6466650,
+      "requests": 662,
+      "mainDocument": 13082,
+      "byType": {
+        "total": {
+          "bytes": 6451200,
+          "requests": 658
+        },
+        "script": {
+          "bytes": 3682310,
+          "requests": 543
+        },
+        "image": {
+          "bytes": 1820006,
+          "requests": 32
+        },
+        "font": {
+          "bytes": 743386,
+          "requests": 17
+        },
+        "stylesheet": {
+          "bytes": 110582,
+          "requests": 15
+        },
+        "document": {
+          "bytes": 69593,
+          "requests": 7
+        },
+        "other": {
+          "bytes": 25323,
+          "requests": 44
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 6067076,
+          "requests": 637
+        }
+      },
+      "scripts": 543,
+      "stylesheets": 15,
+      "fonts": 17
+    },
+    "thirdParty": {
+      "count": 21,
+      "bytes": 2639327,
+      "mainThreadMs": 1905.2,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 840042,
+          "mainThreadMs": 306.5,
+          "byType": {
+            "script": 840042
+          },
+          "typedBytes": 840042
+        },
+        {
+          "entity": "sanity.io",
+          "bytes": 373738,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 373738
+          },
+          "typedBytes": 373738
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 311284,
+          "mainThreadMs": 260.1,
+          "byType": {
+            "script": 311284
+          },
+          "typedBytes": 311284
+        },
+        {
+          "entity": "audioeye.com",
+          "bytes": 308371,
+          "mainThreadMs": 1013.3,
+          "byType": {
+            "script": 294236,
+            "stylesheet": 12917,
+            "font": 1097,
+            "other": 121
+          },
+          "typedBytes": 308371
+        },
+        {
+          "entity": "heyhalda.com",
+          "bytes": 264562,
+          "mainThreadMs": 41.9,
+          "byType": {
+            "script": 258811,
+            "other": 5751
+          },
+          "typedBytes": 264562
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 10825.7,
+      "byGroup": {
+        "scriptEvaluation": 8117.8,
+        "other": 1202.8,
+        "scriptParseCompile": 599,
+        "styleLayout": 597.7,
+        "garbageCollection": 162.6,
+        "paintCompositeRender": 87.3,
+        "parseHTML": 58.7
+      },
+      "bootupMs": 8412.8,
+      "longTasks": 20,
+      "longestTaskMs": 496
+    },
+    "dom": {
+      "elements": 704,
+      "depth": 14,
+      "maxChildren": 55
+    },
+    "waste": {
+      "unusedJsBytes": 891466,
+      "unusedCssBytes": 26655,
+      "legacyJsBytes": 57988,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 2495,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 2016574.658333333,
+      "poorlyCachedCount": 45
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 29,
+      "failingNodes": 3,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 39
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": null,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 75
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2523.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:10:43.479Z",
+      "runtimeMs": 20350.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.4.0",
+      "source": "meta",
+      "raw": "Astro v7.4.0"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.4.0"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "amazons3",
+      "name": "Amazon S3",
+      "icon": "Amazon",
+      "source": "server"
+    },
+    "headers": {
+      "server": "AmazonS3",
+      "via": "1.1 7351ee5d4ab750ddb9c643ff1640a5ce.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "o3fm2Oi6UMo6sNeZU_BKFcVvwwYX44-oeHIweRGfML3142D3yJSLFw=="
+    },
+    "violations": 6,
+    "passes": 898,
+    "incomplete": 29,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#toggle-menu",
+            "snippet": "<button type=\"button\" id=\"toggle-menu\" class=\"header__hamburger\" aria-controls=\"mobile-menu-wrapper\" aria-label=\"Menu\" aria-haspopup=\"dialog\"> Toggle Menu </button>"
+          },
+          {
+            "selector": "#virtualtour_iframe_0 >>> #href",
+            "snippet": "<a class=\"YouVisitThreeSixtyAd...\" aria-label=\"Explore Our Campus N...\" alt=\"Explore Our Campus N...\" id=\"href\" href=\"https://www.youvisit...\" style=\"width:100%;height:10...\" onmouseover=\"_onmouseove…"
+          },
+          {
+            "selector": "#halda-hub-medallion-container #halda-hub-medallion",
+            "snippet": "<button id=\"halda-hub-medallion\" aria-label=\"Toggle Personalized ...\" style=\" all: unset; ...\" onmouseover=\"this.style.transform...\" onmouseout=\"this.style.transform...\" aria-haspopup=\"dialog\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 3,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#hs-eu-policy-wording",
+            "snippet": "<div id=\"hs-eu-policy-wording\">"
+          },
+          {
+            "selector": ".focus\\:not-sr-only",
+            "snippet": "<a href=\"#main-content\" class=\"sr-only focus:not-sr-only focus:absolute focus:z-[10000] focus:bg-white focus:px-4 focus:py-2 focus:font-bold focus:text-blue-800\">Skip to main content</a>"
+          },
+          {
+            "selector": "#banners",
+            "snippet": "<div id=\"banners\" class=\"banners\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "3305d024d55a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "36526",
+          "etag": "W/\"5dae447678bad458779f24c5d51caae1\"",
+          "last-modified": "Fri, 18 Dec 2026 19:22:28 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "3305d024d55a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "36547",
+          "etag": "W/\"5dae447678bad458779f24c5d51caae1\"",
+          "last-modified": "Fri, 18 Dec 2026 19:22:28 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "3305d024d55a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "36568",
+          "etag": "W/\"5dae447678bad458779f24c5d51caae1\"",
+          "last-modified": "Fri, 18 Dec 2026 19:22:28 GMT",
+          "x-cache": "Hit from cloudfront"
+        }
+      },
+      {
+        "hash": "3305d024d55a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "36582",
+          "etag": "W/\"5dae447678bad458779f24c5d51caae1\"",
+          "last-modified": "Fri, 18 Dec 2026 19:22:28 GMT",
+          "x-cache": "Hit from cloudfront"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

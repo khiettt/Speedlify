@@ -1,0 +1,414 @@
+{
+  "url": "https://yardsale.day/",
+  "name": "yardsale.day",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834566044,
+  "date": "2027-01-01T20:16:06.044Z",
+  "runId": "2027-01-01T20-00-12-890Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 50004,
+  "error": null,
+  "variance": {
+    "min": 45,
+    "max": 49,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://yardsale.day/",
+    "finalUrl": "https://yardsale.day/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 46,
+      "accessibility": 95,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 39
+    },
+    "timings": {
+      "fcp": 1275,
+      "lcp": 6049,
+      "si": 4414,
+      "tbt": 1156,
+      "tti": 12554,
+      "cls": 0.141,
+      "ttfb": 617,
+      "maxPotentialFid": 497,
+      "serverResponseTime": 21,
+      "networkRtt": 1.3,
+      "networkServerLatency": 69.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 22.4,
+      "resourceLoadDelay": 42,
+      "resourceLoadDuration": 59,
+      "elementRenderDelay": 101.7
+    },
+    "weight": {
+      "total": 14091309,
+      "requests": 158,
+      "mainDocument": 104808,
+      "byType": {
+        "total": {
+          "bytes": 14089451,
+          "requests": 157
+        },
+        "media": {
+          "bytes": 11675777,
+          "requests": 2
+        },
+        "image": {
+          "bytes": 1059668,
+          "requests": 29
+        },
+        "script": {
+          "bytes": 953087,
+          "requests": 81
+        },
+        "font": {
+          "bytes": 233178,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 104808,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 58576,
+          "requests": 37
+        },
+        "stylesheet": {
+          "bytes": 4357,
+          "requests": 3
+        },
+        "third-party": {
+          "bytes": 739244,
+          "requests": 66
+        }
+      },
+      "scripts": 81,
+      "stylesheets": 3,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 13,
+      "bytes": 739286,
+      "mainThreadMs": 228.2,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 526348,
+          "mainThreadMs": 167.6,
+          "byType": {
+            "script": 526348
+          },
+          "typedBytes": 526348
+        },
+        {
+          "entity": "Klaviyo",
+          "bytes": 119953,
+          "mainThreadMs": 44.4,
+          "byType": {
+            "script": 113517,
+            "other": 6436
+          },
+          "typedBytes": 119953
+        },
+        {
+          "entity": "myshopify.com",
+          "bytes": 41484,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 41484
+          },
+          "typedBytes": 41484
+        },
+        {
+          "entity": "cdn-cookieyes.com",
+          "bytes": 30258,
+          "mainThreadMs": 6.4,
+          "byType": {
+            "script": 18011,
+            "other": 8904,
+            "image": 3343
+          },
+          "typedBytes": 30258
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 8,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 5552.4,
+      "byGroup": {
+        "scriptEvaluation": 2548.8,
+        "other": 1632.5,
+        "styleLayout": 630.4,
+        "parseHTML": 275.3,
+        "paintCompositeRender": 167.8,
+        "scriptParseCompile": 156.2,
+        "garbageCollection": 141.5
+      },
+      "bootupMs": 2510.8,
+      "longTasks": 14,
+      "longestTaskMs": 497
+    },
+    "dom": {
+      "elements": 4131,
+      "depth": 19,
+      "maxChildren": 32
+    },
+    "waste": {
+      "unusedJsBytes": 229561,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 29081,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 9738.33638888889,
+      "poorlyCachedCount": 4
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 32,
+      "failingNodes": 4,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 3
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "charset",
+          "title": "Charset declaration is missing or occurs too late in the HTML",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 6
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 53
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2531.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:16:24.160Z",
+      "runtimeMs": 14301.2
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "5.7.13",
+      "source": "meta",
+      "raw": "Astro v5.7.13"
+    },
+    "probe": {
+      "metas": [
+        "Astro v5.7.13"
+      ],
+      "marks": [
+        "astro",
+        "alpine"
+      ],
+      "markVersions": {
+        "alpine": "3.14.9"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a73434318cedeb48-IAD",
+      "server": "cloudflare",
+      "x-nf-request-id": "01MB9D6HM0WF9FSFSTHT46RKHR"
+    },
+    "violations": 9,
+    "passes": 2767,
+    "incomplete": 5,
+    "violationRules": 4,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".section-mb-none.section-mt-none.section-grid:nth-child(6) > .content-grid > .content-grid-full-width.content-grid-item.content-grid-item--2-col > .content-grid-item--col-start-1.content-grid-item--mobile-col-start-1 > .card.card--4-5[data-astro-prefetch=\"true\"] > .feature__card--basic.feature__card--align-center.feature__card--clickable > .feature__card--content > .feature__card--content--text > .deck-style2-500.feature__card--title",
+            "snippet": "<span class=\"feature__card--title deck-style2-500\"> The Wool Sport Coat </span>"
+          },
+          {
+            "selector": ".section-mb-none.section-mt-none.section-grid:nth-child(6) > .content-grid > .content-grid-full-width.content-grid-item.content-grid-item--2-col > .content-grid-item--col-start-2.content-grid-item--mobile-col-start-1 > .card.card--4-5[data-astro-prefetch=\"true\"] > .feature__card--basic.feature__card--align-center.feature__card--clickable > .feature__card--content > .feature__card--content--text > .deck-style2-500.feature__card--title",
+            "snippet": "<span class=\"feature__card--title deck-style2-500\"> Travel Pants </span>"
+          },
+          {
+            "selector": ".section-mb-none.section-mt-none.section-grid:nth-child(8) > .content-grid > .content-grid-full-width.content-grid-item.content-grid-item--2-col > .content-grid-item--col-start-1.content-grid-item--mobile-col-start-1 > .card.card--4-5[data-astro-prefetch=\"true\"] > .feature__card--basic.feature__card--align-center.feature__card--clickable > .feature__card--content > .feature__card--content--text > .deck-style2-500.feature__card--title",
+            "snippet": "<span class=\"feature__card--title deck-style2-500\"> Surf Sweater </span>"
+          },
+          {
+            "selector": ".section-mb-none.section-mt-none.section-grid:nth-child(8) > .content-grid > .content-grid-full-width.content-grid-item.content-grid-item--2-col > .content-grid-item--col-start-2.content-grid-item--mobile-col-start-1 > .card.card--4-5[data-astro-prefetch=\"true\"] > .feature__card--basic.feature__card--align-center.feature__card--clickable > .feature__card--content > .feature__card--content--text > .deck-style2-500.feature__card--title",
+            "snippet": "<span class=\"feature__card--title deck-style2-500\"> The Dinner Sweater </span>"
+          },
+          {
+            "selector": ".section-mb-small.section-mt-none.section-grid > .content-grid > .content-grid-full-width.content-grid-item.content-grid-item--2-col > .content-grid-item--col-start-1.content-grid-item--mobile-col-start-1 > .card.card--4-5[data-astro-prefetch=\"true\"] > .feature__card--basic.feature__card--align-center.feature__card--clickable > .feature__card--content > .feature__card--content--text > .deck-style2-500.feature__card--title",
+            "snippet": "<span class=\"feature__card--title deck-style2-500\"> 55L Duffel Bag </span>"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "aside",
+            "snippet": "<aside class=\"cart\" x-data=\"cart('us')\" :class=\"{ 'is-open': $store.orbitcart.isOpen }\" role=\"dialog\" aria-modal=\"true\" :aria-label=\"translations.title\" x-show=\"isReady\" aria-label=\"Bag\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".portable-text > h3",
+            "snippet": "<h3 class=\"title-style4-500 desktop:title-style4-600\">“Solves the big <br>problems with <br>skiing’s least <br>appreciated gear”<br></h3>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".skifree-game__background",
+            "snippet": "<div class=\"skifree-game__background\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "01657d4106e3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "01657d4106e3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "01657d4106e3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass\n\"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "01657d4106e3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss; fwd-status=200",
+          "cf-cache-status": "DYNAMIC"
+        },
+        "fromCache": true
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

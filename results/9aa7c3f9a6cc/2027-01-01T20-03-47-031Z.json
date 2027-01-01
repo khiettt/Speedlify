@@ -1,0 +1,355 @@
+{
+  "url": "https://www.cityflo.com/",
+  "name": "www.cityflo.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798833827031,
+  "date": "2027-01-01T20:03:47.031Z",
+  "runId": "2027-01-01T20-00-12-890Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 59827,
+  "error": null,
+  "variance": {
+    "min": 48,
+    "max": 50,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.cityflo.com/",
+    "finalUrl": "https://www.cityflo.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 49,
+      "accessibility": 97,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 4600,
+      "lcp": 10941,
+      "si": 4786,
+      "tbt": 574,
+      "tti": 11154,
+      "cls": 0.008,
+      "ttfb": 456,
+      "maxPotentialFid": 234,
+      "serverResponseTime": 54,
+      "networkRtt": 10.7,
+      "networkServerLatency": 91.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 138.9,
+      "elementRenderDelay": 1165.8
+    },
+    "weight": {
+      "total": 10990419,
+      "requests": 70,
+      "mainDocument": 717589,
+      "byType": {
+        "total": {
+          "bytes": 10990419,
+          "requests": 69
+        },
+        "media": {
+          "bytes": 8868570,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 717589,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 538382,
+          "requests": 11
+        },
+        "script": {
+          "bytes": 531046,
+          "requests": 40
+        },
+        "font": {
+          "bytes": 286142,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 35439,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 13251,
+          "requests": 3
+        },
+        "third-party": {
+          "bytes": 498855,
+          "requests": 5
+        }
+      },
+      "scripts": 40,
+      "stylesheets": 3,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 498855,
+      "mainThreadMs": 138.2,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 339178,
+          "mainThreadMs": 138.2,
+          "byType": {
+            "script": 339178
+          },
+          "typedBytes": 339178
+        },
+        {
+          "entity": "cityflo.net",
+          "bytes": 157470,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 157470
+          },
+          "typedBytes": 157470
+        },
+        {
+          "entity": "ipapi.co",
+          "bytes": 1650,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 1650
+          },
+          "typedBytes": 1650
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 557,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 557
+          },
+          "typedBytes": 557
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3819.4,
+      "byGroup": {
+        "other": 1393.7,
+        "scriptEvaluation": 1203.2,
+        "styleLayout": 602.3,
+        "parseHTML": 248.3,
+        "paintCompositeRender": 169.7,
+        "scriptParseCompile": 145.5,
+        "garbageCollection": 56.7
+      },
+      "bootupMs": 1296.3,
+      "longTasks": 13,
+      "longestTaskMs": 234
+    },
+    "dom": {
+      "elements": 5367,
+      "depth": 20,
+      "maxChildren": 46
+    },
+    "waste": {
+      "unusedJsBytes": 154382,
+      "unusedCssBytes": 24248,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 14671,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 318,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 35,
+      "failingNodes": 10,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 10
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 5
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 5,
+      "baselineLimitedFeatures": 50
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2449.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:03:48.318Z",
+      "runtimeMs": 15099.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a734223a3e11e44c-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 13,
+    "passes": 1443,
+    "incomplete": 121,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 10,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "label[for=\"pickup\"]",
+            "snippet": "<label class=\"text-[#6B8190] text-...\" for=\"pickup\">"
+          },
+          {
+            "selector": "label[for=\"drop\"]",
+            "snippet": "<label class=\"text-[#6B8190] text-...\" for=\"drop\">"
+          },
+          {
+            "selector": ".mx-6.city-selection.border-b > .pt-1.text-\\[13px\\].pb-3:nth-child(2)",
+            "snippet": "<button class=\"flex-1 cursor-pointer ease-linear pb-3 pt-1 text-[13px] tracking-wide click transition-colors duration-200 text-neutral-400 font-medium\">HYDERABAD</button>"
+          },
+          {
+            "selector": ".mx-6.city-selection.border-b > .pt-1.text-\\[13px\\].pb-3:nth-child(3)",
+            "snippet": "<button class=\"flex-1 cursor-pointer ease-linear pb-3 pt-1 text-[13px] tracking-wide click transition-colors duration-200 text-neutral-400 font-medium\">DELHI</button>"
+          },
+          {
+            "selector": ".mx-6.city-selection.border-b > .pt-1.text-\\[13px\\].pb-3:nth-child(4)",
+            "snippet": "<button class=\"flex-1 cursor-pointer ease-linear pb-3 pt-1 text-[13px] tracking-wide click transition-colors duration-200 text-neutral-400 font-medium\">KOLKATA</button>"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#mockup-container",
+            "snippet": "<div id=\"mockup-container\" ...>"
+          },
+          {
+            "selector": ".stories",
+            "snippet": "<div class=\"overflow-x-auto snap-mandatory snap-x grid gap-x-8 stories hide-scroll-bar px-[50%] md:px-0 svelte-ie6d3z\" style=\"--cardsLength: 4\">"
+          }
+        ]
+      },
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "nodes": 1,
+        "help": "ARIA role should be appropriate for the element",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#splide01-slide01",
+            "snippet": "<li class=\"splide__slide rounded-2xl !my-2 is-active is-visible\" aria-roledescription=\"slide\" id=\"splide01-slide01\" role=\"group\" aria-label=\"1 of 46\" style=\"margin-right: 1rem; width: 280px;\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "25770f5cd9c9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "25770f5cd9c9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "25770f5cd9c9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      },
+      {
+        "hash": "25770f5cd9c9",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

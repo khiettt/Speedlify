@@ -1,0 +1,409 @@
+{
+  "url": "https://www.todoist.com/help",
+  "name": "www.todoist.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834382583,
+  "date": "2027-01-01T20:13:02.583Z",
+  "runId": "2027-01-01T20-00-12-890Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 27501,
+  "error": null,
+  "variance": {
+    "min": 90,
+    "max": 92,
+    "spread": 2,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.todoist.com/help",
+    "finalUrl": "https://www.todoist.com/help",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 92,
+      "accessibility": 87,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 2247,
+      "lcp": 2247,
+      "si": 2247,
+      "tbt": 234,
+      "tti": 5846,
+      "cls": 0.001,
+      "ttfb": 605,
+      "maxPotentialFid": 153,
+      "serverResponseTime": 8,
+      "networkRtt": 0.1,
+      "networkServerLatency": 22.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 9.8,
+      "elementRenderDelay": 124.3
+    },
+    "weight": {
+      "total": 1130396,
+      "requests": 72,
+      "mainDocument": 41731,
+      "byType": {
+        "total": {
+          "bytes": 1114973,
+          "requests": 68
+        },
+        "script": {
+          "bytes": 631243,
+          "requests": 45
+        },
+        "font": {
+          "bytes": 287066,
+          "requests": 6
+        },
+        "other": {
+          "bytes": 63443,
+          "requests": 10
+        },
+        "stylesheet": {
+          "bytes": 60686,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 41731,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 30804,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 321496,
+          "requests": 11
+        }
+      },
+      "scripts": 48,
+      "stylesheets": 1,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 321517,
+      "mainThreadMs": 157.9,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 190765,
+          "mainThreadMs": 79.4,
+          "byType": {
+            "script": 190765
+          },
+          "typedBytes": 190765
+        },
+        {
+          "entity": "Osano CMP",
+          "bytes": 84867,
+          "mainThreadMs": 67.7,
+          "byType": {
+            "script": 81968,
+            "other": 2899
+          },
+          "typedBytes": 84867
+        },
+        {
+          "entity": "Cloudinary",
+          "bytes": 30804,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 30804
+          },
+          "typedBytes": 30804
+        },
+        {
+          "entity": "requestmetrics.com",
+          "bytes": 15060,
+          "mainThreadMs": 10.8,
+          "byType": {
+            "script": 15060
+          },
+          "typedBytes": 15060
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 21,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 21
+          },
+          "typedBytes": 21
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1978.1,
+      "byGroup": {
+        "scriptEvaluation": 900.1,
+        "other": 534.5,
+        "styleLayout": 326.2,
+        "scriptParseCompile": 77.2,
+        "parseHTML": 61.6,
+        "paintCompositeRender": 49.6,
+        "garbageCollection": 28.9
+      },
+      "bootupMs": 964.6,
+      "longTasks": 8,
+      "longestTaskMs": 153
+    },
+    "dom": {
+      "elements": 583,
+      "depth": 21,
+      "maxChildren": 19
+    },
+    "waste": {
+      "unusedJsBytes": 257434,
+      "unusedCssBytes": 11118,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1955,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 13303,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 4,
+      "applicableCount": 31,
+      "failingNodes": 11,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 8
+        },
+        {
+          "id": "aria-command-name",
+          "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 1
+        },
+        {
+          "id": "listitem",
+          "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 54
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2533,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:13:12.402Z",
+      "runtimeMs": 8251.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react",
+        "lit"
+      ],
+      "markVersions": {
+        "lit": "2.8.0"
+      }
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {
+      "via": "1.1 411796dceb01ebdc0e24ce430282d2d4.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "I2eiUNC1OWrW6voLwVXkcvjlAWZzZDTswAnbPgiviFdQuIuD2Zadfg=="
+    },
+    "violations": 12,
+    "passes": 998,
+    "incomplete": 4,
+    "violationRules": 5,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 8,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".osano-cm-accept",
+            "snippet": "<button class=\" osano-cm-accept osano-cm-buttons__button osano-cm-button osano-cm-button--type_accept \" tabindex=\"0\"> <!--?lit$681840992$-->Accept </button>"
+          },
+          {
+            "selector": ".osano-cm-deny",
+            "snippet": "<button class=\" osano-cm-deny osano-cm-buttons__button osano-cm-button osano-cm-button--type_deny \" tabindex=\"0\"> <!--?lit$681840992$-->Deny Non-Essential </button>"
+          },
+          {
+            "selector": ".osano-cm-manage",
+            "snippet": "<button class=\" osano-cm-manage osano-cm-buttons__button osano-cm-button osano-cm-button--type_manage \" tabindex=\"0\"> <!--?lit$681840992$-->Manage Preferences </button>"
+          },
+          {
+            "selector": "article[data-theme=\"todoist\"] > .product-card__header.pi-24.pb-24 > .stack[data-astro-cid-gwobdmqt=\"true\"] > .stack--exception-4.text--medium.text--body-2xs",
+            "snippet": "<p data-astro-cid-gwobdmqt=\"true\" class=\"text text--body-2xs text--medium stack--exception-4 display-onlight-tertiary\"> Capture, plan, and finish your work </p>"
+          },
+          {
+            "selector": "article[data-theme=\"automations\"] > .product-card__header.pi-24.pb-24 > .stack[data-astro-cid-gwobdmqt=\"true\"] > .stack--exception-4.text--medium.text--body-2xs",
+            "snippet": "<p data-astro-cid-gwobdmqt=\"true\" class=\"text text--body-2xs text--medium stack--exception-4 display-onlight-tertiary\"> Describe a workflow, and it runs </p>"
+          }
+        ]
+      },
+      {
+        "id": "aria-command-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "ARIA commands must have an accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "._overlay_1d1qk_6",
+            "snippet": "<div role=\"button\" class=\"_overlay_1d1qk_6\" tabindex=\"-1\"></div>"
+          }
+        ]
+      },
+      {
+        "id": "label-title-only",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Form elements should have a visible label",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-title-only?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#article-search",
+            "snippet": "<input type=\"search\" placeholder=\"Search\" autocomplete=\"off\" class=\"_input_1vye5_45 _text_qx30j_1 _body-base_qx30j_205 _withIcon_1vye5_69 _withAction_1vye5_73 _input_ukqb5_1\" id=\"article-search\" aria…"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "._hidden-gt-lg_snh3y_36._hidden_snh3y_1 > ._end_l56yj_11._navbarSection_l56yj_1 > ._navbarItemGroup_ue8ah_1",
+            "snippet": "<ul class=\"_navbarItemGroup_ue8ah_1\" style=\"--navbar-item-group-gap:var(--space-4)\">"
+          }
+        ]
+      },
+      {
+        "id": "listitem",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<li> elements must be contained in a <ul> or <ol>",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "._hidden-gt-lg_snh3y_36._hidden_snh3y_1 > ._end_l56yj_11._navbarSection_l56yj_1 > ._navbarItemGroup_ue8ah_1 > astro-slot[name=\"langPicker\"] > .lang-picker[data-astro-cid-2jbx7wes=\"\"]",
+            "snippet": "<li class=\"lang-picker\" data-astro-cid-2jbx7wes=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f125bfd965ca",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"ZjR5BEs397rJnXYjeJeuB-cS1AtsUyIYTstg_-fpN-U\"",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "f125bfd965ca",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"ZjR5BEs397rJnXYjeJeuB-cS1AtsUyIYTstg_-fpN-U\"",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "f125bfd965ca",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "W/\"ZjR5BEs397rJnXYjeJeuB-cS1AtsUyIYTstg_-fpN-U\"",
+          "x-cache": "Miss from cloudfront"
+        }
+      },
+      {
+        "hash": "f125bfd965ca",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"ZjR5BEs397rJnXYjeJeuB-cS1AtsUyIYTstg_-fpN-U\"",
+          "x-cache": "Miss from cloudfront"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

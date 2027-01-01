@@ -1,0 +1,311 @@
+{
+  "url": "https://www.cypress.io/",
+  "name": "www.cypress.io",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798833889861,
+  "date": "2027-01-01T20:04:49.861Z",
+  "runId": "2027-01-01T20-00-12-890Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 37380,
+  "error": null,
+  "variance": {
+    "min": 57,
+    "max": 62,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.cypress.io/",
+    "finalUrl": "https://www.cypress.io/#create",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 57,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 90
+    },
+    "timings": {
+      "fcp": 2480,
+      "lcp": 3919,
+      "si": 2480,
+      "tbt": 889,
+      "tti": 9400,
+      "cls": 0.167,
+      "ttfb": 619,
+      "maxPotentialFid": 532,
+      "serverResponseTime": 60,
+      "networkRtt": 0.9,
+      "networkServerLatency": 33.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 62.2,
+      "elementRenderDelay": 242
+    },
+    "weight": {
+      "total": 1827314,
+      "requests": 135,
+      "mainDocument": 60335,
+      "byType": {
+        "total": {
+          "bytes": 1827316,
+          "requests": 130
+        },
+        "script": {
+          "bytes": 1047238,
+          "requests": 72
+        },
+        "image": {
+          "bytes": 487005,
+          "requests": 29
+        },
+        "font": {
+          "bytes": 125869,
+          "requests": 9
+        },
+        "document": {
+          "bytes": 60335,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 54841,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 38135,
+          "requests": 10
+        },
+        "media": {
+          "bytes": 13893,
+          "requests": 5
+        },
+        "third-party": {
+          "bytes": 534386,
+          "requests": 6
+        }
+      },
+      "scripts": 74,
+      "stylesheets": 4,
+      "fonts": 9
+    },
+    "thirdParty": {
+      "count": 5,
+      "bytes": 534407,
+      "mainThreadMs": 250,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 385979,
+          "mainThreadMs": 160.7,
+          "byType": {
+            "script": 385979
+          },
+          "typedBytes": 385979
+        },
+        {
+          "entity": "Osano CMP",
+          "bytes": 83273,
+          "mainThreadMs": 77.4,
+          "byType": {
+            "script": 83273
+          },
+          "typedBytes": 83273
+        },
+        {
+          "entity": "chilipiper.com",
+          "bytes": 54800,
+          "mainThreadMs": 6.5,
+          "byType": {
+            "script": 54800
+          },
+          "typedBytes": 54800
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10334,
+          "mainThreadMs": 5.4,
+          "byType": {
+            "script": 10334
+          },
+          "typedBytes": 10334
+        },
+        {
+          "entity": "Other Google APIs/SDKs",
+          "bytes": 21,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 21
+          },
+          "typedBytes": 21
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 5497.3,
+      "byGroup": {
+        "scriptEvaluation": 1885.6,
+        "other": 1718.7,
+        "styleLayout": 1149.6,
+        "paintCompositeRender": 412.1,
+        "scriptParseCompile": 140.9,
+        "parseHTML": 130.8,
+        "garbageCollection": 59.4
+      },
+      "bootupMs": 1884.6,
+      "longTasks": 13,
+      "longestTaskMs": 532
+    },
+    "dom": {
+      "elements": 2239,
+      "depth": 21,
+      "maxChildren": 24
+    },
+    "waste": {
+      "unusedJsBytes": 293767,
+      "unusedCssBytes": 43933,
+      "legacyJsBytes": 10339,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1505,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 4133.6,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 30,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 52
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2509.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:05:02.799Z",
+      "runtimeMs": 10926.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react",
+        "vue",
+        "lit"
+      ],
+      "markVersions": {
+        "vue": "3.5.34",
+        "lit": "2.8.0"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a73423792f57c8e0-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 0,
+    "passes": 1941,
+    "incomplete": 44,
+    "violationRules": 0,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "444340721242",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "444340721242",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "444340721242",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "444340721242",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
