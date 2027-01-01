@@ -1,0 +1,336 @@
+{
+  "url": "https://kushagra.dev/",
+  "name": "kushagra.dev",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798771954535,
+  "date": "2027-01-01T02:52:34.535Z",
+  "runId": "2027-01-01T02-51-03-843Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 26881,
+  "error": null,
+  "variance": {
+    "min": 98,
+    "max": 99,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://kushagra.dev/",
+    "finalUrl": "https://kushagra.dev/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1536,
+      "lcp": 1536,
+      "si": 1536,
+      "tbt": 102,
+      "tti": 3859,
+      "cls": 0.001,
+      "ttfb": 467,
+      "maxPotentialFid": 114,
+      "serverResponseTime": 13,
+      "networkRtt": 0.1,
+      "networkServerLatency": 39
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 15.2,
+      "elementRenderDelay": 2043.6
+    },
+    "weight": {
+      "total": 401333,
+      "requests": 12,
+      "mainDocument": 6028,
+      "byType": {
+        "total": {
+          "bytes": 400055,
+          "requests": 11
+        },
+        "script": {
+          "bytes": 377158,
+          "requests": 6
+        },
+        "font": {
+          "bytes": 15702,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 6028,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 721,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 446,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 200508,
+          "requests": 6
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 200508,
+      "mainThreadMs": 61.1,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 168802,
+          "mainThreadMs": 52.4,
+          "byType": {
+            "script": 168802
+          },
+          "typedBytes": 168802
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 16423,
+          "mainThreadMs": 0.1,
+          "byType": {
+            "stylesheet": 721,
+            "font": 15702
+          },
+          "typedBytes": 16423
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10347,
+          "mainThreadMs": 6.4,
+          "byType": {
+            "script": 10347
+          },
+          "typedBytes": 10347
+        },
+        {
+          "entity": "ahrefs.com",
+          "bytes": 4936,
+          "mainThreadMs": 2.2,
+          "byType": {
+            "script": 4936
+          },
+          "typedBytes": 4936
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 554.7,
+      "byGroup": {
+        "scriptEvaluation": 269.3,
+        "other": 192.7,
+        "styleLayout": 42.2,
+        "scriptParseCompile": 31.6,
+        "paintCompositeRender": 10,
+        "parseHTML": 8.9
+      },
+      "bootupMs": 227.1,
+      "longTasks": 3,
+      "longestTaskMs": 114
+    },
+    "dom": {
+      "elements": 35,
+      "depth": 6,
+      "maxChildren": 11
+    },
+    "waste": {
+      "unusedJsBytes": 193156,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10352,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 7709,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 769,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 7495.28,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 18
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2551.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T02:52:44.630Z",
+      "runtimeMs": 8096
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a72e3b2baf57bafe-IAD",
+      "server": "cloudflare",
+      "x-nf-request-id": "01MB7JMDTPEVVTW8PMXRWDEWZY"
+    },
+    "violations": 2,
+    "passes": 102,
+    "incomplete": 13,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "a[href$=\"app-store/\"]",
+            "snippet": "<a href=\"/app-store/\" data-anchor=\"Apps\" data-room=\"Apps\" aria-label=\"App Store\">Apps</a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".title-wrap",
+            "snippet": "<div class=\"title-wrap\"> <div class=\"js-sub-title sub-title\">Your creative guy</div> <h1 class=\"title\">Kushagra <br>Gour.</h1> <p><strike>Award winning</strike> Frontend Developer</p> </div>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "bde3fb84f001",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "bde3fb84f001",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "bde3fb84f001",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "17",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535983",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "bde3fb84f001",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "24",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535976",
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
