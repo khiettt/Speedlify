@@ -1,0 +1,355 @@
+{
+  "url": "https://heyflow.com/",
+  "name": "heyflow.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798772573652,
+  "date": "2027-01-01T03:02:53.652Z",
+  "runId": "2027-01-01T02-50-59-163Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 52695,
+  "error": null,
+  "variance": {
+    "min": 65,
+    "max": 72,
+    "spread": 7,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://heyflow.com/",
+    "finalUrl": "https://heyflow.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 66,
+      "accessibility": 99,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1114,
+      "lcp": 3948,
+      "si": 3469,
+      "tbt": 862,
+      "tti": 17598,
+      "cls": 0,
+      "ttfb": 618,
+      "maxPotentialFid": 279,
+      "serverResponseTime": 56,
+      "networkRtt": 5.4,
+      "networkServerLatency": 606.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 57.8,
+      "resourceLoadDelay": 84.4,
+      "resourceLoadDuration": 36.9,
+      "elementRenderDelay": 74.9
+    },
+    "weight": {
+      "total": 4185703,
+      "requests": 100,
+      "mainDocument": 60927,
+      "byType": {
+        "total": {
+          "bytes": 4182948,
+          "requests": 99
+        },
+        "script": {
+          "bytes": 1877522,
+          "requests": 39
+        },
+        "media": {
+          "bytes": 1807511,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 347707,
+          "requests": 29
+        },
+        "font": {
+          "bytes": 67257,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 61656,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 21295,
+          "requests": 26
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 3253863,
+          "requests": 78
+        }
+      },
+      "scripts": 39,
+      "stylesheets": 0,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 14,
+      "bytes": 3253278,
+      "mainThreadMs": 310,
+      "top": [
+        {
+          "entity": "Cloudinary",
+          "bytes": 2152793,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 345282,
+            "media": 1807511
+          },
+          "typedBytes": 2152793
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 348287,
+          "mainThreadMs": 25.8,
+          "byType": {
+            "script": 348287
+          },
+          "typedBytes": 348287
+        },
+        {
+          "entity": "Facebook",
+          "bytes": 309109,
+          "mainThreadMs": 96,
+          "byType": {
+            "script": 309092,
+            "image": 17
+          },
+          "typedBytes": 309109
+        },
+        {
+          "entity": "Hubspot",
+          "bytes": 137404,
+          "mainThreadMs": 114.3,
+          "byType": {
+            "script": 134061,
+            "other": 2209,
+            "image": 1134
+          },
+          "typedBytes": 137404
+        },
+        {
+          "entity": "Usercentrics CMP",
+          "bytes": 98953,
+          "mainThreadMs": 10.5,
+          "byType": {
+            "script": 90591,
+            "other": 7719,
+            "image": 643
+          },
+          "typedBytes": 98953
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 6452.8,
+      "byGroup": {
+        "scriptEvaluation": 2520.6,
+        "other": 1510.4,
+        "styleLayout": 1429.6,
+        "paintCompositeRender": 506.3,
+        "scriptParseCompile": 335.6,
+        "parseHTML": 77.2,
+        "garbageCollection": 73.1
+      },
+      "bootupMs": 2492.9,
+      "longTasks": 15,
+      "longestTaskMs": 279
+    },
+    "dom": {
+      "elements": 1151,
+      "depth": 12,
+      "maxChildren": 33
+    },
+    "waste": {
+      "unusedJsBytes": 817435,
+      "unusedCssBytes": 23932,
+      "legacyJsBytes": 41626,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 568325.5460055865,
+      "poorlyCachedCount": 18
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 27,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "svg-img-alt",
+          "title": "SVG elements with an `img` role do not have an accessible text alternative",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 10
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 7
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 70
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2952.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T03:03:28.970Z",
+      "runtimeMs": 15148.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "eleventy",
+      "name": "Eleventy",
+      "icon": "Eleventy",
+      "version": "3.1.2",
+      "source": "meta",
+      "raw": "Eleventy v3.1.2"
+    },
+    "probe": {
+      "metas": [
+        "Eleventy v3.1.2"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a72e4adeac87efcf-MSP",
+      "server": "cloudflare",
+      "x-nf-request-id": "01MB7K81T43VA5Y5EQ6V11J8JA"
+    },
+    "violations": 1,
+    "passes": 1527,
+    "incomplete": 175,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "svg-img-alt",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "<svg> elements with an img or image role must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "svg[viewBox=\"0 0 28 32\"]",
+            "snippet": "<svg viewBox=\"0 0 28 32\" role=\"img\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "8d40f8b0cca5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "4065",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31531936",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8d40f8b0cca5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "4083",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31531918",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8d40f8b0cca5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "4099",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31531902",
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "8d40f8b0cca5",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "4113",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31531888",
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
