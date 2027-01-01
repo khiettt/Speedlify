@@ -1,0 +1,302 @@
+{
+  "url": "https://www.madeingermanyawards.de/en",
+  "name": "www.madeingermanyawards.de",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834273828,
+  "date": "2027-01-01T20:11:13.828Z",
+  "runId": "2027-01-01T20-00-12-786Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 32033,
+  "error": null,
+  "variance": {
+    "min": 97,
+    "max": 98,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.madeingermanyawards.de/en",
+    "finalUrl": "https://www.madeingermanyawards.de/en/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 98,
+      "accessibility": 97,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 954,
+      "lcp": 2444,
+      "si": 954,
+      "tbt": 33,
+      "tti": 2444,
+      "cls": 0,
+      "ttfb": 644,
+      "maxPotentialFid": 83,
+      "serverResponseTime": 40,
+      "networkRtt": 0.1,
+      "networkServerLatency": 118.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 75.1,
+      "resourceLoadDelay": 36.3,
+      "resourceLoadDuration": 85.6,
+      "elementRenderDelay": 42.2
+    },
+    "weight": {
+      "total": 552162,
+      "requests": 31,
+      "mainDocument": 25675,
+      "byType": {
+        "total": {
+          "bytes": 544972,
+          "requests": 30
+        },
+        "image": {
+          "bytes": 316324,
+          "requests": 12
+        },
+        "script": {
+          "bytes": 151751,
+          "requests": 9
+        },
+        "font": {
+          "bytes": 33754,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 25675,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 13950,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 3518,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 8173,
+          "requests": 3
+        }
+      },
+      "scripts": 9,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 8173,
+      "mainThreadMs": 7.9,
+      "top": [
+        {
+          "entity": "simpleanalyticscdn.com",
+          "bytes": 8173,
+          "mainThreadMs": 7.9,
+          "byType": {
+            "script": 8078,
+            "image": 95
+          },
+          "typedBytes": 8173
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 695.4,
+      "byGroup": {
+        "other": 273.8,
+        "scriptEvaluation": 189.5,
+        "styleLayout": 127,
+        "parseHTML": 47.5,
+        "paintCompositeRender": 40.3,
+        "scriptParseCompile": 9.8,
+        "garbageCollection": 7.4
+      },
+      "bootupMs": 78.5,
+      "longTasks": 1,
+      "longestTaskMs": 83
+    },
+    "dom": {
+      "elements": 476,
+      "depth": 12,
+      "maxChildren": 18
+    },
+    "waste": {
+      "unusedJsBytes": 75914,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 2060.6,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 30,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 794,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 53
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2273.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:11:35.758Z",
+      "runtimeMs": 8250.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.3.5",
+      "source": "meta",
+      "raw": "Astro v7.3.5"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.3.5"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB9E250FKBKKPB4QD32MFVGY"
+    },
+    "violations": 1,
+    "passes": 723,
+    "incomplete": 21,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".text-white\\/40",
+            "snippet": "<div class=\"wrap text-label pb-8 tracking-wide text-white/40\"> © 2026 Made in Germany Awards </div>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "f0cd6ab9275a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored\n\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"86fda551b23af8e0b4671e29800890f4-ssl\""
+        }
+      },
+      {
+        "hash": "5c6c4f012a9a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "10",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535990\n\"Netlify Edge\"; fwd=stale; fwd-status=200; ttl=-5; stored",
+          "etag": "W/\"86fda551b23af8e0b4671e29800890f4-ssl\""
+        }
+      },
+      {
+        "hash": "5c6c4f012a9a",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "18",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535982\n\"Netlify Edge\"; fwd=stale; fwd-status=200; ttl=-4; stored",
+          "etag": "W/\"86fda551b23af8e0b4671e29800890f4-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

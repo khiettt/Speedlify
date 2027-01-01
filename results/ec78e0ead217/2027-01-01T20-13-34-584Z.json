@@ -1,0 +1,523 @@
+{
+  "url": "https://www.sakara.com/",
+  "name": "www.sakara.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834414584,
+  "date": "2027-01-01T20:13:34.584Z",
+  "runId": "2027-01-01T20-00-12-786Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 47459,
+  "error": null,
+  "variance": {
+    "min": 51,
+    "max": 69,
+    "spread": 18,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.sakara.com/",
+    "finalUrl": "https://www.sakara.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 60,
+      "accessibility": 76,
+      "best-practices": 73,
+      "seo": 85,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1571,
+      "lcp": 6949,
+      "si": 3837,
+      "tbt": 584,
+      "tti": 11554,
+      "cls": 0.037,
+      "ttfb": 649,
+      "maxPotentialFid": 315,
+      "serverResponseTime": 31,
+      "networkRtt": 2.6,
+      "networkServerLatency": 87.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 33.4,
+      "resourceLoadDelay": 44.5,
+      "resourceLoadDuration": 124.5,
+      "elementRenderDelay": 134.7
+    },
+    "weight": {
+      "total": 2868974,
+      "requests": 241,
+      "mainDocument": 105806,
+      "byType": {
+        "total": {
+          "bytes": 2867796,
+          "requests": 205
+        },
+        "image": {
+          "bytes": 1347407,
+          "requests": 37
+        },
+        "script": {
+          "bytes": 931835,
+          "requests": 132
+        },
+        "font": {
+          "bytes": 414514,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 105806,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 42604,
+          "requests": 5
+        },
+        "other": {
+          "bytes": 25630,
+          "requests": 23
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 508209,
+          "requests": 33
+        }
+      },
+      "scripts": 133,
+      "stylesheets": 5,
+      "fonts": 7
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 508209,
+      "mainThreadMs": 105.4,
+      "top": [
+        {
+          "entity": "kustomerapp.com",
+          "bytes": 234921,
+          "mainThreadMs": 36.9,
+          "byType": {
+            "script": 230648,
+            "other": 4273
+          },
+          "typedBytes": 234921
+        },
+        {
+          "entity": "ketchjs.com",
+          "bytes": 220595,
+          "mainThreadMs": 51.3,
+          "byType": {
+            "script": 220595
+          },
+          "typedBytes": 220595
+        },
+        {
+          "entity": "Impact Radius",
+          "bytes": 28444,
+          "mainThreadMs": 15.9,
+          "byType": {
+            "script": 28139,
+            "other": 305
+          },
+          "typedBytes": 28444
+        },
+        {
+          "entity": "ketchcdn.com",
+          "bytes": 20601,
+          "mainThreadMs": 1.3,
+          "byType": {
+            "script": 4260,
+            "other": 16341
+          },
+          "typedBytes": 20601
+        },
+        {
+          "entity": "myshopify.com",
+          "bytes": 3474,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 3474
+          },
+          "typedBytes": 3474
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 4503.6,
+      "byGroup": {
+        "scriptEvaluation": 2073.6,
+        "other": 1310.5,
+        "styleLayout": 581.8,
+        "scriptParseCompile": 211,
+        "paintCompositeRender": 171,
+        "parseHTML": 86.2,
+        "garbageCollection": 69.6
+      },
+      "bootupMs": 2167.6,
+      "longTasks": 15,
+      "longestTaskMs": 315
+    },
+    "dom": {
+      "elements": 1479,
+      "depth": 23,
+      "maxChildren": 49
+    },
+    "waste": {
+      "unusedJsBytes": 350028,
+      "unusedCssBytes": 54452,
+      "legacyJsBytes": 18378,
+      "duplicatedJsBytes": 16699,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 150,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 223771.14791666667,
+      "poorlyCachedCount": 3
+    },
+    "accessibility": {
+      "failingCount": 6,
+      "applicableCount": 25,
+      "failingNodes": 13,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 4
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 3
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 10,
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 2
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+          "weight": 10,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 3,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "weight": 5,
+          "nodes": 3
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 4
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 4
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements do not have `[alt]` attributes",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 4,
+      "baselineLimitedFeatures": 52
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2292.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:13:53.158Z",
+      "runtimeMs": 12967.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro",
+        "react",
+        "alpine"
+      ],
+      "markVersions": {
+        "alpine": "3.12.3"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "vercel",
+      "name": "Vercel",
+      "icon": "Vercel",
+      "source": "x-vercel-id"
+    },
+    "headers": {
+      "server": "Vercel",
+      "x-vercel-id": "sfo1::sc5rv-1798834457009-db5f46dc92fa"
+    },
+    "violations": 16,
+    "passes": 1372,
+    "incomplete": 3,
+    "violationRules": 8,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".campaign-sign-up__submit",
+            "snippet": "<button x-bind=\"trigger\" type=\"submit\" class=\"campaign-sign-up__submit button button--primary button--dark astro-mzrqzszr\" aria-label=\"Submit\" name=\"Submit\">SIGN UP</button>"
+          },
+          {
+            "selector": "#accordion-item-header-8b69543bdd3e",
+            "snippet": "<button id=\"accordion-item-heade...\" type=\"button\" class=\"accordion-item__butt...\" x-bind:aria-label=\"expanded ? 'close ac...\" x-bind:aria-expanded=\"expanded ? 'true' : ...\" x-bind:name=\"expanded ? '…"
+          },
+          {
+            "selector": "#accordion-item-header-0edcae12952a",
+            "snippet": "<button id=\"accordion-item-heade...\" type=\"button\" class=\"accordion-item__butt...\" x-bind:aria-label=\"expanded ? 'close ac...\" x-bind:aria-expanded=\"expanded ? 'true' : ...\" x-bind:name=\"expanded ? '…"
+          },
+          {
+            "selector": "#accordion-item-header-692197eab8f1",
+            "snippet": "<button id=\"accordion-item-heade...\" type=\"button\" class=\"accordion-item__butt...\" x-bind:aria-label=\"expanded ? 'close ac...\" x-bind:aria-expanded=\"expanded ? 'true' : ...\" x-bind:name=\"expanded ? '…"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 3,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "div:nth-child(2) > ._SearchButton_searchButton_M3vzW_1[aria-haspopup=\"menu\"]",
+            "snippet": "<button class=\"_SearchButton_searchButton_M3vzW_1\" aria-haspopup=\"menu\" aria-expanded=\"false\">"
+          },
+          {
+            "selector": "._SearchMenu_closeButton_6cdrK_70",
+            "snippet": "<button class=\"_SearchMenu_closeButton_6cdrK_70\" type=\"button\">"
+          },
+          {
+            "selector": ".dialog__close.astro-pmdqqxik[\\@click=\"close\"]",
+            "snippet": "<button class=\"dialog__close astro-pmdqqxik\" @click=\"close\" style=\"--maxWidth: 1088px;\">"
+          }
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "nodes": 2,
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "._Header_logoImage_lYfmt_47",
+            "snippet": "<img src=\"/logo.svg\" class=\"_Header_logoImage_lYfmt_47\">"
+          },
+          {
+            "selector": ".footer-logo",
+            "snippet": "<img src=\"/logo.svg\" class=\"footer-logo astro-yxcidvhi\">"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 2,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "._Header_logo_lYfmt_40",
+            "snippet": "<a class=\"_Header_logo_lYfmt_40\" href=\"/\"><img src=\"/logo.svg\" class=\"_Header_logoImage_lYfmt_47\"></a>"
+          },
+          {
+            "selector": ".section-email-campaign-extra-ctas > .astro-tedcrhq7[target=\"_blank\"]",
+            "snippet": "<a href=\"https://apps.apple.com/us/app/sakara-life/id1548743352\" target=\"_blank\" class=\"astro-tedcrhq7\">"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 2,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "._SearchMenu_input_6cdrK_65",
+            "snippet": "<input class=\"_SearchMenu_input_6cdrK_65\" placeholder=\"Search Sakara\" type=\"text\" name=\"q\">"
+          },
+          {
+            "selector": "._SearchMenu_recommendations_6cdrK_74",
+            "snippet": "<div class=\"_SearchMenu_recommendations_6cdrK_74\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "h5",
+            "snippet": "<h5 class=\"section-email-campaign-block type-label text-center astro-su3uha7w\">NEWSLETTER</h5>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".section-email-campaign-extra-ctas__social-links",
+            "snippet": "<nav class=\"section-email-campaign-extra-ctas__social-links astro-tedcrhq7\">"
+          }
+        ]
+      },
+      {
+        "id": "meta-viewport",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "meta[name=\"viewport\"]",
+            "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "506a39069e2c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "58510",
+          "etag": "W/\"1c522fb1abd872361a28b9efdce678b5\"",
+          "last-modified": "Fri, 01 Jan 2027 03:33:00 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "506a39069e2c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "60053",
+          "etag": "W/\"1c522fb1abd872361a28b9efdce678b5\"",
+          "last-modified": "Fri, 01 Jan 2027 03:33:00 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "506a39069e2c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "60066",
+          "etag": "W/\"1c522fb1abd872361a28b9efdce678b5\"",
+          "last-modified": "Fri, 01 Jan 2027 03:33:00 GMT",
+          "x-vercel-cache": "HIT"
+        }
+      },
+      {
+        "hash": "506a39069e2c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "etag": "\"1c522fb1abd872361a28b9efdce678b5\"",
+          "x-vercel-cache": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,311 @@
+{
+  "url": "https://www.elian.codes/",
+  "name": "www.elian.codes",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834246929,
+  "date": "2027-01-01T20:10:46.929Z",
+  "runId": "2027-01-01T20-00-12-786Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 23897,
+  "error": null,
+  "variance": {
+    "min": 99,
+    "max": 99,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.elian.codes/",
+    "finalUrl": "https://www.elian.codes/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 96,
+      "best-practices": 92,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1715,
+      "lcp": 1715,
+      "si": 1715,
+      "tbt": 74,
+      "tti": 3274,
+      "cls": 0.032,
+      "ttfb": 485,
+      "maxPotentialFid": 143,
+      "serverResponseTime": 32,
+      "networkRtt": 0,
+      "networkServerLatency": 34.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 33.9,
+      "elementRenderDelay": 98.5
+    },
+    "weight": {
+      "total": 375229,
+      "requests": 18,
+      "mainDocument": 15096,
+      "byType": {
+        "total": {
+          "bytes": 373836,
+          "requests": 17
+        },
+        "script": {
+          "bytes": 187190,
+          "requests": 3
+        },
+        "font": {
+          "bytes": 83528,
+          "requests": 6
+        },
+        "image": {
+          "bytes": 76081,
+          "requests": 3
+        },
+        "document": {
+          "bytes": 15096,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 8086,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 3855,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 185309,
+          "requests": 2
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 2,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 185309,
+      "mainThreadMs": 64.5,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 185309,
+          "mainThreadMs": 64.5,
+          "byType": {
+            "script": 185309
+          },
+          "typedBytes": 185309
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 581.9,
+      "byGroup": {
+        "scriptEvaluation": 249.1,
+        "other": 136.5,
+        "styleLayout": 97.4,
+        "scriptParseCompile": 41.1,
+        "parseHTML": 24.9,
+        "paintCompositeRender": 23.9,
+        "garbageCollection": 8.9
+      },
+      "bootupMs": 288.2,
+      "longTasks": 2,
+      "longestTaskMs": 143
+    },
+    "dom": {
+      "elements": 370,
+      "depth": 9,
+      "maxChildren": 15
+    },
+    "waste": {
+      "unusedJsBytes": 79168,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 26,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 1,
+      "baselineLimitedFeatures": 32
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2320,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:10:55.874Z",
+      "runtimeMs": 7051
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": "7.5.2",
+      "source": "meta",
+      "raw": "Astro v7.5.2"
+    },
+    "probe": {
+      "metas": [
+        "Astro v7.5.2"
+      ],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7342be6c9774622-DFW",
+      "server": "cloudflare"
+    },
+    "violations": 2,
+    "passes": 699,
+    "incomplete": 12,
+    "violationRules": 2,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".hero__sub",
+            "snippet": "<p class=\"hero__sub\" data-astro-cid-lcdefpme=\"\">CTO at Vulpo, Lead DevRel at React Bricks, Astro maintainer. I build AI experiments that probably shouldn't exist, and help run the conferences other s…"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".ticker__run[data-astro-cid-khwjafnv=\"\"]:nth-child(1)",
+            "snippet": "<span class=\"ticker__run\" data-astro-cid-khwjafnv=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "3946acd39234",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "3946acd39234",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "3946acd39234",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      },
+      {
+        "hash": "3946acd39234",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "HIT"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}

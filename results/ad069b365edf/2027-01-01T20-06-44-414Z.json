@@ -1,0 +1,376 @@
+{
+  "url": "https://tech.trivago.com/",
+  "name": "tech.trivago.com",
+  "group": "astro-showcase",
+  "groupName": "Astro Showcase",
+  "timestamp": 1798834004414,
+  "date": "2027-01-01T20:06:44.414Z",
+  "runId": "2027-01-01T20-00-12-786Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 41288,
+  "error": null,
+  "variance": {
+    "min": 68,
+    "max": 84,
+    "spread": 16,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tech.trivago.com/",
+    "finalUrl": "https://tech.trivago.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 80,
+      "accessibility": 97,
+      "best-practices": 81,
+      "seo": 100,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 1580,
+      "lcp": 4080,
+      "si": 2946,
+      "tbt": 286,
+      "tti": 7069,
+      "cls": 0.027,
+      "ttfb": 630,
+      "maxPotentialFid": 176,
+      "serverResponseTime": 29,
+      "networkRtt": 0.9,
+      "networkServerLatency": 540.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 30.6,
+      "resourceLoadDelay": 28.9,
+      "resourceLoadDuration": 151.2,
+      "elementRenderDelay": 94.9
+    },
+    "weight": {
+      "total": 1874223,
+      "requests": 58,
+      "mainDocument": 14379,
+      "byType": {
+        "total": {
+          "bytes": 1873484,
+          "requests": 55
+        },
+        "image": {
+          "bytes": 1125159,
+          "requests": 24
+        },
+        "script": {
+          "bytes": 713432,
+          "requests": 18
+        },
+        "document": {
+          "bytes": 15779,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 15308,
+          "requests": 7
+        },
+        "stylesheet": {
+          "bytes": 3806,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 729302,
+          "requests": 28
+        }
+      },
+      "scripts": 19,
+      "stylesheets": 2,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 4,
+      "bytes": 727902,
+      "mainThreadMs": 233.6,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 507656,
+          "mainThreadMs": 155,
+          "byType": {
+            "script": 507656
+          },
+          "typedBytes": 507656
+        },
+        {
+          "entity": "Usercentrics CMP",
+          "bytes": 219318,
+          "mainThreadMs": 78.1,
+          "byType": {
+            "script": 203402,
+            "other": 15251,
+            "image": 665
+          },
+          "typedBytes": 219318
+        },
+        {
+          "entity": "Google Fonts",
+          "bytes": 871,
+          "mainThreadMs": 0.5,
+          "byType": {
+            "stylesheet": 871
+          },
+          "typedBytes": 871
+        },
+        {
+          "entity": "Google Analytics",
+          "bytes": 57,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 57
+          },
+          "typedBytes": 57
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2260,
+      "byGroup": {
+        "scriptEvaluation": 1204.6,
+        "other": 573.3,
+        "styleLayout": 220.1,
+        "scriptParseCompile": 112,
+        "paintCompositeRender": 105.4,
+        "parseHTML": 36.3,
+        "garbageCollection": 8.2
+      },
+      "bootupMs": 1286.9,
+      "longTasks": 9,
+      "longestTaskMs": 176
+    },
+    "dom": {
+      "elements": 856,
+      "depth": 17,
+      "maxChildren": 22
+    },
+    "waste": {
+      "unusedJsBytes": 334888,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 11183,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 943,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 9460.1,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 29,
+      "failingNodes": 19,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 18
+        },
+        {
+          "id": "link-name",
+          "title": "Links do not have a discernible name",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 32
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2303.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-01T20:06:55.758Z",
+      "runtimeMs": 13609.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "astro",
+      "name": "Astro",
+      "icon": "Astro",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "astro"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MB9DTDAJPM19VVRNQSMZZZG7"
+    },
+    "violations": 20,
+    "passes": 1764,
+    "incomplete": 2,
+    "violationRules": 3,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 18,
+        "help": "Elements must have their visible text as part of their accessible name",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".astro-4p2ugmkl:nth-child(1) > .card.astro-6el7n6qy > .card-header.astro-6el7n6qy > .link[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+            "snippet": "<a href=\"https://github.com/trivago/prettier-plugin-sort-imports\" class=\"astro-6el7n6qy link\" aria-label=\"prettier-plugin-sort-imports on GitHub\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"pret…"
+          },
+          {
+            "selector": ".astro-4p2ugmkl:nth-child(1) > .card.astro-6el7n6qy > .card-footer.astro-6el7n6qy > .stats-list > .astro-6el7n6qy:nth-child(2) > .stat-link[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+            "snippet": "<a href=\"https://github.com/trivago/prettier-plugin-sort-imports/stargazers\" class=\"astro-6el7n6qy stat-link\" aria-label=\"prettier-plugin-sort-imports stars on GitHub\" rel=\"noopener noreferrer\" targe…"
+          },
+          {
+            "selector": ".astro-4p2ugmkl:nth-child(1) > .card.astro-6el7n6qy > .card-footer.astro-6el7n6qy > .stats-list > .astro-6el7n6qy:nth-child(3) > .stat-link[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+            "snippet": "<a href=\"https://github.com/trivago/prettier-plugin-sort-imports/network/members\" class=\"astro-6el7n6qy stat-link\" aria-label=\"prettier-plugin-sort-imports forks on GitHub\" rel=\"noopener noreferrer\" …"
+          },
+          {
+            "selector": "a[aria-label=\"parallel-webpack on GitHub\"]",
+            "snippet": "<a href=\"https://github.com/trivago/parallel-webpack\" class=\"astro-6el7n6qy link\" aria-label=\"parallel-webpack on GitHub\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"parallel-webpack on GitHub\">"
+          },
+          {
+            "selector": ".astro-4p2ugmkl:nth-child(2) > .card.astro-6el7n6qy > .card-footer.astro-6el7n6qy > .stats-list > .astro-6el7n6qy:nth-child(2) > .stat-link[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+            "snippet": "<a href=\"https://github.com/trivago/parallel-webpack/stargazers\" class=\"astro-6el7n6qy stat-link\" aria-label=\"parallel-webpack stars on GitHub\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"parall…"
+          }
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#usercentrics-root a[target=\"_blank\"]:nth-child(4)",
+            "snippet": "<a href=\"https://www.trivago.co.uk/en-GB/sp/privacy-policy\" target=\"_blank\"></a>"
+          }
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".astro-xszhpng7",
+            "snippet": "<div class=\"astro-xszhpng7 main-wrapper\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "9158f8dafd3c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"af9bee9b11f93fe046f2a2cf98979b76-ssl\""
+        }
+      },
+      {
+        "hash": "9158f8dafd3c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "10",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535990",
+          "etag": "W/\"af9bee9b11f93fe046f2a2cf98979b76-ssl\""
+        }
+      },
+      {
+        "hash": "9158f8dafd3c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "24",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535976",
+          "etag": "W/\"af9bee9b11f93fe046f2a2cf98979b76-ssl\""
+        }
+      },
+      {
+        "hash": "9158f8dafd3c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535963",
+          "etag": "W/\"af9bee9b11f93fe046f2a2cf98979b76-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
