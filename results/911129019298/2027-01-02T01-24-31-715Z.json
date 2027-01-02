@@ -1,0 +1,254 @@
+{
+  "url": "https://souradip.com/",
+  "name": "souradip.com",
+  "group": "11ty-community",
+  "groupName": "Built Awesome",
+  "timestamp": 1798853071715,
+  "date": "2027-01-02T01:24:31.715Z",
+  "runId": "2027-01-02T01-16-51-805Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 2,
+  "durationMs": 268517,
+  "error": null,
+  "partialErrors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+  ],
+  "variance": {
+    "min": 86,
+    "max": 87,
+    "spread": 1,
+    "runs": 2
+  },
+  "lab": {
+    "requestedUrl": "https://souradip.com/",
+    "finalUrl": "https://souradip.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 86,
+      "accessibility": 100,
+      "best-practices": 77,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1549,
+      "lcp": 3954,
+      "si": 3630,
+      "tbt": 13,
+      "tti": 9833,
+      "cls": 0.003,
+      "ttfb": 451,
+      "maxPotentialFid": 76,
+      "serverResponseTime": 43,
+      "networkRtt": 15.3,
+      "networkServerLatency": 7.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 117.8,
+      "resourceLoadDelay": 69.9,
+      "resourceLoadDuration": 152,
+      "elementRenderDelay": 107.3
+    },
+    "weight": {
+      "total": 3910355,
+      "requests": 70,
+      "mainDocument": 8154,
+      "byType": {
+        "total": {
+          "bytes": 3906927,
+          "requests": 68
+        },
+        "image": {
+          "bytes": 2541985,
+          "requests": 15
+        },
+        "other": {
+          "bytes": 1200952,
+          "requests": 43
+        },
+        "font": {
+          "bytes": 91414,
+          "requests": 3
+        },
+        "script": {
+          "bytes": 58349,
+          "requests": 4
+        },
+        "document": {
+          "bytes": 8154,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 6073,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 10474,
+          "requests": 1
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 10474,
+      "mainThreadMs": 7.2,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10474,
+          "mainThreadMs": 7.2,
+          "byType": {
+            "script": 10474
+          },
+          "typedBytes": 10474
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 1613.2,
+      "byGroup": {
+        "other": 773.4,
+        "scriptEvaluation": 397.4,
+        "styleLayout": 304.3,
+        "paintCompositeRender": 99,
+        "garbageCollection": 16.2,
+        "scriptParseCompile": 12.4,
+        "parseHTML": 10.5
+      },
+      "bootupMs": 371.3,
+      "longTasks": 1,
+      "longestTaskMs": 76
+    },
+    "dom": {
+      "elements": 409,
+      "depth": 9,
+      "maxChildren": 13
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10479,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 8239,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 310,
+      "renderBlockingCount": 4,
+      "poorlyCachedBytes": 4486.908028935186,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 27,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "deprecations",
+          "title": "Uses deprecated APIs",
+          "weight": 5,
+          "nodes": 2
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 37
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 37,
+      "baselineLimitedFeatures": 44
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 4171,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-02T01:24:32.886Z",
+      "runtimeMs": 10372
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": true,
+    "generator": null,
+    "probe": null,
+    "interstitial": "Just a moment...",
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a735fa8f1cca90fe-LAX",
+      "server": "cloudflare"
+    },
+    "violations": null,
+    "passes": null,
+    "incomplete": null,
+    "violationRules": null,
+    "version": "4.14.0",
+    "top": [],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "86adf3261cd3",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "0720d742d2e4",
+        "nonce": "809934051d07",
+        "stamp": null,
+        "marks": [],
+        "headers": {}
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
