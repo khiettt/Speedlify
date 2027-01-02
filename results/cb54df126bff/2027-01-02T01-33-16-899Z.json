@@ -1,0 +1,528 @@
+{
+  "url": "https://replicate.com/",
+  "name": "Replicate",
+  "group": "ai",
+  "groupName": "AI",
+  "timestamp": 1798853596899,
+  "date": "2027-01-02T01:33:16.899Z",
+  "runId": "2027-01-02T01-16-57-460Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 141873,
+  "error": null,
+  "variance": {
+    "min": 76,
+    "max": 81,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://replicate.com/",
+    "finalUrl": "https://replicate.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 80,
+      "accessibility": 86,
+      "best-practices": 92,
+      "seo": 92,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1937,
+      "lcp": 1937,
+      "si": 3567,
+      "tbt": 677,
+      "tti": 11142,
+      "cls": 0.007,
+      "ttfb": 546,
+      "maxPotentialFid": 524,
+      "serverResponseTime": 169,
+      "networkRtt": 2.1,
+      "networkServerLatency": 295.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 170.4,
+      "elementRenderDelay": 336.6
+    },
+    "weight": {
+      "total": 31641176,
+      "requests": 165,
+      "mainDocument": 35499,
+      "byType": {
+        "total": {
+          "bytes": 31641176,
+          "requests": 161
+        },
+        "image": {
+          "bytes": 22087705,
+          "requests": 51
+        },
+        "media": {
+          "bytes": 8470853,
+          "requests": 11
+        },
+        "script": {
+          "bytes": 704533,
+          "requests": 65
+        },
+        "other": {
+          "bytes": 163761,
+          "requests": 24
+        },
+        "font": {
+          "bytes": 144860,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 35499,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 33965,
+          "requests": 3
+        },
+        "third-party": {
+          "bytes": 31603800,
+          "requests": 159
+        }
+      },
+      "scripts": 65,
+      "stylesheets": 3,
+      "fonts": 6
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 31520880,
+      "mainThreadMs": 719.3,
+      "top": [
+        {
+          "entity": "replicate.delivery",
+          "bytes": 16268290,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 16268290
+          },
+          "typedBytes": 16268290
+        },
+        {
+          "entity": "replicateassets.com",
+          "bytes": 14235937,
+          "mainThreadMs": 700.2,
+          "byType": {
+            "script": 582025,
+            "stylesheet": 33965,
+            "media": 8470853,
+            "image": 4963499,
+            "font": 144860,
+            "other": 40735
+          },
+          "typedBytes": 14235937
+        },
+        {
+          "entity": "GitHub",
+          "bytes": 855916,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 855916
+          },
+          "typedBytes": 855916
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 122508,
+          "mainThreadMs": 19.1,
+          "byType": {
+            "script": 122508
+          },
+          "typedBytes": 122508
+        },
+        {
+          "entity": "cloudflarestatus.com",
+          "bytes": 38081,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 38081
+          },
+          "typedBytes": 38081
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 8290.7,
+      "byGroup": {
+        "scriptEvaluation": 3440.9,
+        "other": 2643.7,
+        "styleLayout": 1025.4,
+        "paintCompositeRender": 559.4,
+        "parseHTML": 392.9,
+        "garbageCollection": 165.6,
+        "scriptParseCompile": 62.7
+      },
+      "bootupMs": 3469.7,
+      "longTasks": 15,
+      "longestTaskMs": 524
+    },
+    "dom": {
+      "elements": 2296,
+      "depth": 21,
+      "maxChildren": 48
+    },
+    "waste": {
+      "unusedJsBytes": 179380,
+      "unusedCssBytes": 27211,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 941,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 2447081.833333333,
+      "poorlyCachedCount": 40
+    },
+    "accessibility": {
+      "failingCount": 5,
+      "applicableCount": 30,
+      "failingNodes": 48,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 33
+        },
+        {
+          "id": "button-name",
+          "title": "Buttons do not have an accessible name",
+          "weight": 10,
+          "nodes": 9
+        },
+        {
+          "id": "list",
+          "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+          "weight": 7,
+          "nodes": 4
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        },
+        {
+          "id": "landmark-one-main",
+          "title": "Document does not have a main landmark.",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 2,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": null,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 48
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2562,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2027-01-02T01:33:39.313Z",
+      "runtimeMs": 19846.7
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.9,
+    "elementRenderDelay": 3202.6
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "reactrouter",
+      "name": "React Router",
+      "icon": "Reactrouter",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "reactrouter",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7360717db685774-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 112,
+    "passes": 2093,
+    "incomplete": 30,
+    "violationRules": 7,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 61,
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".v2-banner-text",
+            "snippet": "<span class=\"v2-banner-text\">Kling Image 4.0 70% off</span>"
+          },
+          {
+            "selector": ".via-branding-pinkDarker",
+            "snippet": "<div class=\"absolute inset-0 z-[-1] bg-gradient-to-br from-branding-pink via-branding-pinkDarker to-branding-red object-cover overflow-hidden\">"
+          },
+          {
+            "selector": ".md\\:pr-0",
+            "snippet": "<div class=\"md:pr-0 space-y-4\">"
+          },
+          {
+            "selector": "#node",
+            "snippet": "<button id=\"node\" role=\"tab\" aria-selected=\"true\" class=\"r8-tabs__tab\" type=\"button\" data-active-item=\"true\" aria-controls=\"_R_1jcq55_\"><span class=\"r8-tabs__tab-text\">Node</span></button>"
+          },
+          {
+            "selector": "#python",
+            "snippet": "<button id=\"python\" role=\"tab\" aria-selected=\"false\" class=\"r8-tabs__tab\" type=\"button\" aria-controls=\"_R_2jcq55_\" tabindex=\"-1\"><span class=\"r8-tabs__tab-text\">Python</span></button>"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 33,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".flex:nth-child(1) > pre:nth-child(1) > .javascript > .hljs-keyword:nth-child(1)",
+            "snippet": "<span class=\"hljs-keyword\">import</span>"
+          },
+          {
+            "selector": ".hljs-keyword:nth-child(3)",
+            "snippet": "<span class=\"hljs-keyword\">from</span>"
+          },
+          {
+            "selector": "pre:nth-child(2) > .javascript > .hljs-keyword:nth-child(1)",
+            "snippet": "<span class=\"hljs-keyword\">const</span>"
+          },
+          {
+            "selector": "pre:nth-child(2) > .javascript > .hljs-keyword:nth-child(2)",
+            "snippet": "<span class=\"hljs-keyword\">new</span>"
+          },
+          {
+            "selector": ".flex:nth-child(5) > pre:nth-child(1) > .javascript > .hljs-keyword",
+            "snippet": "<span class=\"hljs-keyword\">const</span>"
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": 9,
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "#_R_1jcq55_ > .group.relative > .top-4.opacity-0.group-hover\\:opacity-100 > .undefined.r8-btn--icon.r8-btn--outlined",
+            "snippet": "<button class=\"r8-btn r8-btn--outlined r8-btn--primary r8-btn--md r8-btn--icon undefined\" type=\"button\">"
+          },
+          {
+            "selector": ".flex-1.min-w-0 > .code-snippet.border.border-r8-gray-12 > .group.relative > .top-4.opacity-0.group-hover\\:opacity-100 > .undefined.r8-btn--icon.r8-btn--outlined",
+            "snippet": "<button class=\"r8-btn r8-btn--outlined r8-btn--primary r8-btn--md r8-btn--icon undefined\" type=\"button\">"
+          },
+          {
+            "selector": ".lg\\:ml-8.lg\\:gap-12.top-0 > .pb-6.gap-8.flex-col > div:nth-child(1) > .code-snippet.border.border-r8-gray-12 > .group.relative > .top-4.opacity-0.group-hover\\:opacity-100 > .undefined.r8-btn--icon.r8-btn--outlined",
+            "snippet": "<button class=\"r8-btn r8-btn--outlined r8-btn--primary r8-btn--md r8-btn--icon undefined\" type=\"button\">"
+          },
+          {
+            "selector": "div:nth-child(3) > .code-snippet.border.border-r8-gray-12 > .group.relative > .top-4.opacity-0.group-hover\\:opacity-100 > .undefined.r8-btn--icon.r8-btn--outlined",
+            "snippet": "<button class=\"r8-btn r8-btn--outlined r8-btn--primary r8-btn--md r8-btn--icon undefined\" type=\"button\">"
+          },
+          {
+            "selector": ".pb-0.lg\\:gap-16.lg\\:border-l > .pb-6.gap-8.flex-col > div:nth-child(1) > .code-snippet.border.border-r8-gray-12 > .group.relative > .top-4.opacity-0.group-hover\\:opacity-100 > .undefined.r8-btn--icon.r8-btn--outlined",
+            "snippet": "<button class=\"r8-btn r8-btn--outlined r8-btn--primary r8-btn--md r8-btn--icon undefined\" type=\"button\">"
+          }
+        ]
+      },
+      {
+        "id": "list",
+        "impact": "serious",
+        "nodes": 4,
+        "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".-mt-4 > div > .marquee > .marquee__group:nth-child(1)",
+            "snippet": "<ul class=\"marquee__group\">"
+          },
+          {
+            "selector": ".marquee--reverse > .marquee__group:nth-child(1)",
+            "snippet": "<ul class=\"marquee__group\">"
+          },
+          {
+            "selector": ".marquee:nth-child(2) > .marquee__group:nth-child(1)",
+            "snippet": "<ul class=\"marquee__group\">"
+          },
+          {
+            "selector": ".mt-6",
+            "snippet": "<ul class=\"space-y-8 mt-6\">"
+          }
+        ]
+      },
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": 3,
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".flex-1.min-w-0 > .code-snippet.border.border-r8-gray-12 > .group.relative > .overflow-auto.bg-r8-gray-1.p-4",
+            "snippet": "<div class=\"bg-r8-gray-1 text-r8-gray-12 overflow-auto p-4 text-r8-sm\">"
+          },
+          {
+            "selector": "div:nth-child(3) > .code-snippet.border.border-r8-gray-12 > .group.relative > .overflow-auto.bg-r8-gray-1.p-4",
+            "snippet": "<div class=\"bg-r8-gray-1 text-r8-gray-12 overflow-auto p-4 text-r8-sm\">"
+          },
+          {
+            "selector": ".pb-6.gap-8.flex-col > div:nth-child(2) > .code-snippet.border.border-r8-gray-12 > .group.relative > .overflow-auto.bg-r8-gray-1.p-4",
+            "snippet": "<div class=\"bg-r8-gray-1 text-r8-gray-12 overflow-auto p-4 text-r8-sm\">"
+          }
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": ".border-l.border-t.border-branding-red:nth-child(1) > .space-y-1\\.5.p-4 > .lg\\:text-r8-3xl.text-r8-2xl.text-branding-red > h4",
+            "snippet": "<h4>Automatic scale</h4>"
+          }
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Document should have one main landmark",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" class=\"light\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "a026e93eb87c",
+        "nonce": "4224818b3576",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "7b1027fde0de",
+        "nonce": "c9e9eb6f6ad9",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "95c7b8ea5f94",
+        "nonce": "a97ed3fd8265",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "e6926d213fe8",
+        "nonce": "b124ad68b5c9",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      },
+      {
+        "hash": "b12504a23324",
+        "nonce": "bc94e5482323",
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cf-cache-status": "DYNAMIC"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
